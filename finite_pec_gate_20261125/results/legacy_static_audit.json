@@ -1,0 +1,39 @@
+{
+  "scope": "Necessary electrostatic energy tests, same existing geometry/basis",
+  "seconds": 1.1221293001435697,
+  "unknowns": 332,
+  "charge_points": 1408,
+  "charge_energy_min_eigenvalue": -3241.8405898802803,
+  "charge_energy_max_eigenvalue": 81633.83618496856,
+  "relative_negative_eigenvalue": -0.039711971669870005,
+  "max_pair_Cauchy_Schwarz_ratio": 84.19668035801192,
+  "violating_pair": {
+    "i": 528,
+    "j": 530,
+    "distance_m": 4.87424809999977e-05,
+    "point_mutual_1_per_m": 20515.984814151074,
+    "self_i_1_per_m": 243.66738364167384,
+    "self_j_1_per_m": 243.66738364167384,
+    "shape_i_m": [
+      0.0499756287595,
+      4.8742480999999435e-05,
+      0.000325
+    ],
+    "shape_j_m": [
+      0.0499756287595,
+      4.8742480999999435e-05,
+      0.000325
+    ],
+    "xyz_i_m": [
+      0.045036556860750004,
+      -0.010024371240499999,
+      -0.0011375
+    ],
+    "xyz_j_m": [
+      0.045036556860750004,
+      -0.009975628759500001,
+      -0.0011375
+    ]
+  },
+  "electrostatic_necessary_pass": false
+}

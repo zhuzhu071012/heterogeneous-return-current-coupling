@@ -1,0 +1,6 @@
+{
+  "max_MTL_roundtrip": 1.3648750371544626e-12,
+  "max_hybrid_augmented_difference": 1.051680080325997e-11,
+  "max_augmented_residual": 2.577522043320968e-13,
+  "max_loadedY_condition": 2507.88042460827
+}

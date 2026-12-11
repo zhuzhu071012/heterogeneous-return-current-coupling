@@ -1,0 +1,11 @@
+{
+  "phasor_rows": 800,
+  "all_phasors_finite": true,
+  "all_checks_finite": true,
+  "max_V_crosscheck": 9.926444543271766e-10,
+  "max_I_crosscheck": 1.2135215070834464e-12,
+  "tanh_audit_points": 1000,
+  "tanh_warning_count": 390,
+  "max_surface_decay_relative_difference": 0.0,
+  "explanation": "Large-real-part complex tanh saturation evaluated against its stable limit. Original completed responses retained."
+}

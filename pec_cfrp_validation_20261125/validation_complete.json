@@ -1,0 +1,10 @@
+{
+  "epoch": 1795581382.6258786,
+  "PEC_CM_scope_passed": true,
+  "CFRP_broadband_material_correction_validated": false,
+  "GI_lowband_preliminary_only": true,
+  "B4_executed": false,
+  "finite_plate_three_level_convergence_completed": false,
+  "decision": "Current hybrid not validated; no physical parameter refit",
+  "negative_stop_added_after_B2_before_B3_analysis": true
+}

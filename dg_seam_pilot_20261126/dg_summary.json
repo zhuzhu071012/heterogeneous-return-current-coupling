@@ -1,0 +1,123 @@
+{
+  "setup_seconds": {
+    "Legacy_DG": 0.135,
+    "TC_DG_MTL": 1.365
+  },
+  "solve_28cases_seconds": {
+    "Legacy_DG": 3.877,
+    "TC_DG_MTL": 6.44,
+    "TC_DG_noLy": 6.278
+  },
+  "total_seconds": 27.071,
+  "max_residual": 1.8646608467292902e-10,
+  "max_reciprocity": 0.0,
+  "min_power_W": 8.171507313432886e-05,
+  "x_convergence_6_to_12": [
+    {
+      "f_Hz": 10000000.0,
+      "mode": "CM",
+      "channel": "NEXT",
+      "dB_diff": 0.1754026422428251,
+      "deg_diff": -0.33809401927227795
+    },
+    {
+      "f_Hz": 10000000.0,
+      "mode": "CM",
+      "channel": "FEXT",
+      "dB_diff": 0.18106392228744705,
+      "deg_diff": -0.3345522652255291
+    },
+    {
+      "f_Hz": 10000000.0,
+      "mode": "DM",
+      "channel": "NEXT",
+      "dB_diff": 0.06690860544940916,
+      "deg_diff": 0.0711923243115999
+    },
+    {
+      "f_Hz": 10000000.0,
+      "mode": "DM",
+      "channel": "FEXT",
+      "dB_diff": 0.14191627714618818,
+      "deg_diff": 0.2917424901933969
+    },
+    {
+      "f_Hz": 100000000.0,
+      "mode": "CM",
+      "channel": "NEXT",
+      "dB_diff": 0.11432004968912318,
+      "deg_diff": -0.30820859370547227
+    },
+    {
+      "f_Hz": 100000000.0,
+      "mode": "CM",
+      "channel": "FEXT",
+      "dB_diff": 0.1167411610310059,
+      "deg_diff": -0.24573657135514893
+    },
+    {
+      "f_Hz": 100000000.0,
+      "mode": "DM",
+      "channel": "NEXT",
+      "dB_diff": 0.05953737049221448,
+      "deg_diff": -0.059442516572316965
+    },
+    {
+      "f_Hz": 100000000.0,
+      "mode": "DM",
+      "channel": "FEXT",
+      "dB_diff": 0.12946685597421628,
+      "deg_diff": 0.25280516941280995
+    }
+  ],
+  "mirror_symmetry_FEXT_AC_CA": [
+    {
+      "seam": "continuous",
+      "f_Hz": 10000000.0,
+      "mode": "CM",
+      "FEXT_AC_vs_CA_rel": 3.226796524653375e-05
+    },
+    {
+      "seam": "continuous",
+      "f_Hz": 10000000.0,
+      "mode": "DM",
+      "FEXT_AC_vs_CA_rel": 2.9100980439497756e-06
+    },
+    {
+      "seam": "continuous",
+      "f_Hz": 100000000.0,
+      "mode": "CM",
+      "FEXT_AC_vs_CA_rel": 0.0003045168987474813
+    },
+    {
+      "seam": "continuous",
+      "f_Hz": 100000000.0,
+      "mode": "DM",
+      "FEXT_AC_vs_CA_rel": 6.027181917554898e-05
+    },
+    {
+      "seam": "edge2",
+      "f_Hz": 10000000.0,
+      "mode": "CM",
+      "FEXT_AC_vs_CA_rel": 3.12203237465518e-05
+    },
+    {
+      "seam": "edge2",
+      "f_Hz": 10000000.0,
+      "mode": "DM",
+      "FEXT_AC_vs_CA_rel": 2.895595213364465e-06
+    },
+    {
+      "seam": "edge2",
+      "f_Hz": 100000000.0,
+      "mode": "CM",
+      "FEXT_AC_vs_CA_rel": 0.0002751576093311432
+    },
+    {
+      "seam": "edge2",
+      "f_Hz": 100000000.0,
+      "mode": "DM",
+      "FEXT_AC_vs_CA_rel": 5.9964886888841214e-05
+    }
+  ]
+}

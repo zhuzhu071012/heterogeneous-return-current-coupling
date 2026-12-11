@@ -1,0 +1,17 @@
+{
+  "name": "CC_B3_i026",
+  "kind": "CC",
+  "mode": "DM",
+  "level": "B3",
+  "index": 26,
+  "f_Hz": 657303030.3030303,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "boundary": "finite_CFRP",
+  "processes": 1,
+  "seconds": 1667.0957763195038,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "6e523de90dc6c3e6416c1692726978052f380e5c3dfe02111589e85e26e32b30"
+}

@@ -1,0 +1,14 @@
+{
+  "pid": 34392,
+  "epoch": 1795576833.0481536,
+  "job": {
+    "name": "PEC_n108_g9_i035",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 35,
+    "f_Hz": 884484848.4848485,
+    "main_segments": 108,
+    "ground_segments": 9
+  }
+}

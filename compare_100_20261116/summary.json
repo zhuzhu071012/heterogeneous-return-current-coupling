@@ -1,0 +1,60 @@
+{
+  "errors": [
+    {
+      "method": "DG-MTL",
+      "channel": "NEXT",
+      "points": 100,
+      "mean_absolute_magnitude_error_dB": 2.1096296642257806,
+      "max_absolute_magnitude_error_dB": 2.571607381298298,
+      "mean_absolute_phase_error_deg": 3.8327581750099187,
+      "max_absolute_phase_error_deg": 12.329768374564733,
+      "normalized_complex_L2_error": 0.3180522646221827,
+      "pass_1dB_10deg_count": 0
+    },
+    {
+      "method": "DG-MTL",
+      "channel": "FEXT",
+      "points": 100,
+      "mean_absolute_magnitude_error_dB": 1.1744430997741389,
+      "max_absolute_magnitude_error_dB": 2.0566950920262963,
+      "mean_absolute_phase_error_deg": 4.889983836555458,
+      "max_absolute_phase_error_deg": 18.264304560530437,
+      "normalized_complex_L2_error": 0.19951304803000416,
+      "pass_1dB_10deg_count": 28
+    },
+    {
+      "method": "GI-MTL",
+      "channel": "NEXT",
+      "points": 100,
+      "mean_absolute_magnitude_error_dB": 1.0470692476628698,
+      "max_absolute_magnitude_error_dB": 1.4015490827775783,
+      "mean_absolute_phase_error_deg": 2.620567858936373,
+      "max_absolute_phase_error_deg": 3.4569141830140175,
+      "normalized_complex_L2_error": 0.15912378677487518,
+      "pass_1dB_10deg_count": 44
+    },
+    {
+      "method": "GI-MTL",
+      "channel": "FEXT",
+      "points": 100,
+      "mean_absolute_magnitude_error_dB": 0.39244254397803613,
+      "max_absolute_magnitude_error_dB": 0.6416971397714348,
+      "mean_absolute_phase_error_deg": 3.7763426992494322,
+      "max_absolute_phase_error_deg": 5.19422754593576,
+      "normalized_complex_L2_error": 0.10287904082442682,
+      "pass_1dB_10deg_count": 100
+    }
+  ],
+  "diagnostics": {
+    "hash_verified_files": 1292,
+    "feko_completed": 105,
+    "feko_warning_count": 0,
+    "mesh_checks": 10,
+    "mesh_passes": 10,
+    "max_mesh_magnitude_change_dB": 0.08595362930805384,
+    "max_mesh_phase_change_deg": 0.297702386171903,
+    "max_mtl_V_crosscheck": 5.7826366799951e-10,
+    "max_mtl_I_crosscheck": 3.81909623008905e-13,
+    "max_gi_uniform_V_crosscheck": 7.1186578947539126e-12
+  }
+}

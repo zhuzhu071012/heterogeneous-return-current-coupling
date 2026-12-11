@@ -1,0 +1,39 @@
+{
+  "archive_sha256": "c7484c47f2b014bd6eb2b82fb48cf4656f106a934d7c708487606118df3169c0",
+  "outputs_verified": [
+    {
+      "file": "dg150.npz",
+      "sha256": "fef9044822d96723772e704abeae919ba4b76ea3cf9aa5409bf22fdbe5a5d285"
+    },
+    {
+      "file": "dg20.npz",
+      "sha256": "fd85ce3e23faa5bad5e77e22e3c8b2b3895c6b08214e0c49d76e0accec0e7d79"
+    },
+    {
+      "file": "dg40000.npz",
+      "sha256": "c2ce9023e49bb3896949d1f36dd88d374dc5fab54fba3736e5c63830551a36fc"
+    },
+    {
+      "file": "dg50.npz",
+      "sha256": "77b19e0f7a38728763a40e57041a9566162047eabc52f4ca439d0452518aebbc"
+    },
+    {
+      "file": "dg5000.npz",
+      "sha256": "1a86e0f2c205c416742623a0c64e6595f77e1b0543d51499a95f04bc6e46ff02"
+    },
+    {
+      "file": "free.npz",
+      "sha256": "11da74bc31242ff24ee25b578e9267979cf6907ed1db4d256b56608bcbc03e10"
+    },
+    {
+      "file": "gi.npz",
+      "sha256": "b37c3f449213fce34ead26ce14468ea8bcbe8e17ccda3b25133a01b853516f23"
+    },
+    {
+      "file": "pec.npz",
+      "sha256": "c74b60b4f1badb721b70f0535601c71c05742c33a06d43db1d7a924912e05708"
+    }
+  ],
+  "source_files_verified": 7,
+  "all_original_voltage_checks_pass": true
+}

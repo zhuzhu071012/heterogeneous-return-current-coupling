@@ -1,0 +1,18 @@
+{
+  "length_m": 0.2,
+  "pair_center_separation_m": 0.02,
+  "intrapair_separation_m": 0.0022,
+  "wire_radius_m": 0.00055,
+  "wire_height_above_ground_top_m": 0.004,
+  "ground_thickness_m": 0.0013,
+  "ground_conductivity_S_m": 16500.0,
+  "relative_permittivity": 1.0,
+  "differential_termination_ohm": 100.0,
+  "ground_star_arm_ohm": 0.001,
+  "dummy_xy_m": [
+    0.0,
+    -100.0
+  ],
+  "dummy_radius_m": 0.00055,
+  "source_voltage_V": 1.0
+}

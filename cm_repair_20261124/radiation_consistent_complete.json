@@ -1,0 +1,8 @@
+{
+  "epoch": 1795487925.8928819,
+  "wire_rows": 254,
+  "matched_rows": 400,
+  "eigenvalue_clipping": false,
+  "fitted": false,
+  "kernel": "1/sqrt(R0^2+a_eff^2)+(exp(-jkR0)-1)/R0, exact smooth limit at R0=0"
+}

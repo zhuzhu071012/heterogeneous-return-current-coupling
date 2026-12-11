@@ -1,0 +1,17 @@
+{
+  "name": "ACA4_PEC_i030",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "B2",
+  "index": 30,
+  "f_Hz": 758272727.2727273,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_PEC",
+  "processes": 1,
+  "seconds": 120.5743899345398,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "d2387f4ee2aa5f4d5565230e4b161e0fcbc197ff00f997ff0839cfef5dc50bdb"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "AC_M1_10000000_currents",
+  "kind": "AC",
+  "level": "M1",
+  "f_Hz": 10000000.0,
+  "seconds": 44.619163274765015,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "d90814a5e3c96f83dc45551bbea0fcd800e2dc5850e348e06713fd52d5e5ff4b",
+  "warnings": []
+}

@@ -1,0 +1,14 @@
+{
+  "date_local": "2026-11-16",
+  "host": "DESKTOP-730NDTB",
+  "connection_verified": true,
+  "cpu": "2 x AMD EPYC 9654 96-Core Processor",
+  "physical_cores": 192,
+  "logical_processors_reported": 192,
+  "total_physical_memory_bytes": 1099258028032,
+  "free_physical_memory_KiB_at_observation": 791855144,
+  "existing_campaign": "F:/CodexResearch/rotgerink_feko_full200_10ghz_20261116",
+  "existing_campaign_status": "running",
+  "existing_campaign_updated_epoch": 1794815573.8813057,
+  "scope": "Read-only SSH and CIM/state inspection. No new numerical solve. Resource availability is a point-in-time observation."
+}

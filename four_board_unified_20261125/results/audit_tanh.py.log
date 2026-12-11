@@ -1,0 +1,10 @@
+{
+  "scope": "Equivalent expm1 tanh audit only; no physical/kernel/parameter change to frozen outputs",
+  "primitive_max_relative": 1.3916698779295636e-15,
+  "max_full_port_relative": 4.758821448849707e-13,
+  "max_transfer_absolute": 3.094818845451024e-13,
+  "stable_warning_count": 0,
+  "original_warning_count": 334908,
+  "seconds": 8.790725499857217,
+  "passed": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": "B3r220_N64_840000000",
+  "variant": "B3r220",
+  "f_Hz": 840000000.0,
+  "kind": "AA",
+  "level": "M1",
+  "main_segments": 64,
+  "seconds": 44.693355560302734,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "09efd1e8a72458ae5aa6850c0e01f329ab2a0fbcf297fb9741b93b5fbba997a8",
+  "warnings": [
+    "WARNING   117: The ratio of the segment radius to length is too large",
+    "WARNING   117: The ratio of the segment radius to length is too large",
+    "WARNING   117: The ratio of the segment radius to length is too large",
+    "WARNING   117: The ratio of the segment radius to length is too large"
+  ]
+}

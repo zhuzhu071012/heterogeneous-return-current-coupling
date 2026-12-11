@@ -1,0 +1,3202 @@
+[
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 0,
+    "S_max_singular": 0.9999999999993374,
+    "port_reciprocity_relative": 6.079481050218141e-10,
+    "reference_boundary_residual": 1.0260660678129112e-15
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 0,
+    "S_max_singular": 0.9999999999993374,
+    "port_reciprocity_relative": 6.079481171229101e-10,
+    "reference_boundary_residual": 1.0260660678129112e-15
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 0,
+    "S_max_singular": 0.9999999999981893,
+    "port_reciprocity_relative": 2.0510671410679333e-11,
+    "reference_boundary_residual": 1.0260660678129112e-15
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 0,
+    "S_max_singular": 0.9999999999981892,
+    "port_reciprocity_relative": 2.051067816708319e-11,
+    "reference_boundary_residual": 1.0260660678129112e-15
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 1,
+    "S_max_singular": 0.9999999981377548,
+    "port_reciprocity_relative": 8.763882211646406e-13,
+    "reference_boundary_residual": 2.889618190769118e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 1,
+    "S_max_singular": 0.9999999981377633,
+    "port_reciprocity_relative": 8.763842882018176e-13,
+    "reference_boundary_residual": 2.889618190769118e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 1,
+    "S_max_singular": 0.9999999934026367,
+    "port_reciprocity_relative": 1.1372797482852704e-13,
+    "reference_boundary_residual": 2.889618190769118e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 1,
+    "S_max_singular": 0.9999999934026425,
+    "port_reciprocity_relative": 1.1347770408935081e-13,
+    "reference_boundary_residual": 2.889618190769118e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 2,
+    "S_max_singular": 0.9999999901680952,
+    "port_reciprocity_relative": 1.545333377173314e-13,
+    "reference_boundary_residual": 2.7814473424393703e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 2,
+    "S_max_singular": 0.9999999901686611,
+    "port_reciprocity_relative": 1.545534254545779e-13,
+    "reference_boundary_residual": 2.7814473424393703e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 2,
+    "S_max_singular": 0.9999999642201074,
+    "port_reciprocity_relative": 1.6498882321760016e-14,
+    "reference_boundary_residual": 2.7814473424393703e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 2,
+    "S_max_singular": 0.9999999642206353,
+    "port_reciprocity_relative": 1.6556756358734646e-14,
+    "reference_boundary_residual": 2.7814473424393703e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 3,
+    "S_max_singular": 0.999999973467415,
+    "port_reciprocity_relative": 2.128849834815506e-14,
+    "reference_boundary_residual": 4.1467223165718134e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 3,
+    "S_max_singular": 0.9999999734738158,
+    "port_reciprocity_relative": 2.1289868865075217e-14,
+    "reference_boundary_residual": 4.1467223165718134e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 3,
+    "S_max_singular": 0.999999902245857,
+    "port_reciprocity_relative": 7.381339722513713e-15,
+    "reference_boundary_residual": 4.1467223165718134e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 3,
+    "S_max_singular": 0.9999999022521965,
+    "port_reciprocity_relative": 7.358090614536781e-15,
+    "reference_boundary_residual": 4.1467223165718134e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 4,
+    "S_max_singular": 0.9999999458277066,
+    "port_reciprocity_relative": 3.190541669850847e-14,
+    "reference_boundary_residual": 2.557219746385621e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 4,
+    "S_max_singular": 0.9999999458635689,
+    "port_reciprocity_relative": 3.1927939359948757e-14,
+    "reference_boundary_residual": 2.557219746385621e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 4,
+    "S_max_singular": 0.9999997989517955,
+    "port_reciprocity_relative": 5.418303092554409e-15,
+    "reference_boundary_residual": 2.557219746385621e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 4,
+    "S_max_singular": 0.9999997989880746,
+    "port_reciprocity_relative": 5.3951482906023115e-15,
+    "reference_boundary_residual": 2.557219746385621e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 5,
+    "S_max_singular": 0.9999999050775288,
+    "port_reciprocity_relative": 4.352895286855935e-14,
+    "reference_boundary_residual": 3.2278440009458786e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 5,
+    "S_max_singular": 0.9999999052142742,
+    "port_reciprocity_relative": 4.353063896918067e-14,
+    "reference_boundary_residual": 3.2278440009458786e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 5,
+    "S_max_singular": 0.9999996460585036,
+    "port_reciprocity_relative": 3.3152338827564217e-15,
+    "reference_boundary_residual": 3.2278440009458786e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 5,
+    "S_max_singular": 0.9999996461981819,
+    "port_reciprocity_relative": 3.395426662479811e-15,
+    "reference_boundary_residual": 3.2278440009458786e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 6,
+    "S_max_singular": 0.9999998489061241,
+    "port_reciprocity_relative": 1.6333275932096313e-14,
+    "reference_boundary_residual": 3.6998041622409654e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 6,
+    "S_max_singular": 0.9999998493148935,
+    "port_reciprocity_relative": 1.644577601674494e-14,
+    "reference_boundary_residual": 3.6998041622409654e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 6,
+    "S_max_singular": 0.9999994349158182,
+    "port_reciprocity_relative": 2.696177757768959e-15,
+    "reference_boundary_residual": 3.6998041622409654e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 6,
+    "S_max_singular": 0.9999994353354185,
+    "port_reciprocity_relative": 2.7542887032917133e-15,
+    "reference_boundary_residual": 3.6998041622409654e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 7,
+    "S_max_singular": 0.9999997747344421,
+    "port_reciprocity_relative": 1.2079614059561463e-14,
+    "reference_boundary_residual": 2.503925137361625e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 7,
+    "S_max_singular": 0.9999997757673691,
+    "port_reciprocity_relative": 1.2047512436598174e-14,
+    "reference_boundary_residual": 2.503925137361625e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 7,
+    "S_max_singular": 0.9999991560864403,
+    "port_reciprocity_relative": 4.682462782651048e-15,
+    "reference_boundary_residual": 2.503925137361625e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 7,
+    "S_max_singular": 0.9999991571495916,
+    "port_reciprocity_relative": 4.7166994671961316e-15,
+    "reference_boundary_residual": 2.503925137361625e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 8,
+    "S_max_singular": 0.9999996795997134,
+    "port_reciprocity_relative": 7.245058599590597e-15,
+    "reference_boundary_residual": 2.558749772304784e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 8,
+    "S_max_singular": 0.999999681907611,
+    "port_reciprocity_relative": 7.251075137014237e-15,
+    "reference_boundary_residual": 2.558749772304784e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 8,
+    "S_max_singular": 0.9999987990036243,
+    "port_reciprocity_relative": 1.619101538312355e-15,
+    "reference_boundary_residual": 2.558749772304784e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 8,
+    "S_max_singular": 0.9999988013827478,
+    "port_reciprocity_relative": 1.7561046039689995e-15,
+    "reference_boundary_residual": 2.558749772304784e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 9,
+    "S_max_singular": 0.999999560042664,
+    "port_reciprocity_relative": 5.352674700037817e-15,
+    "reference_boundary_residual": 3.5065283140043466e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 9,
+    "S_max_singular": 0.999999564736202,
+    "port_reciprocity_relative": 5.450253530428222e-15,
+    "reference_boundary_residual": 3.5065283140043466e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 9,
+    "S_max_singular": 0.9999983516599861,
+    "port_reciprocity_relative": 1.3976902723423595e-15,
+    "reference_boundary_residual": 3.5065283140043466e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 9,
+    "S_max_singular": 0.9999983565031461,
+    "port_reciprocity_relative": 1.5748575720848532e-15,
+    "reference_boundary_residual": 3.5065283140043466e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 10,
+    "S_max_singular": 0.9999994119940472,
+    "port_reciprocity_relative": 2.1720860801997783e-15,
+    "reference_boundary_residual": 2.7959117809678216e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 10,
+    "S_max_singular": 0.9999994208553662,
+    "port_reciprocity_relative": 2.1955011475056325e-15,
+    "reference_boundary_residual": 2.7959117809678216e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 10,
+    "S_max_singular": 0.9999978003141122,
+    "port_reciprocity_relative": 1.651057442920485e-15,
+    "reference_boundary_residual": 2.7959117809678216e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 10,
+    "S_max_singular": 0.9999978094646143,
+    "port_reciprocity_relative": 1.7364570247397664e-15,
+    "reference_boundary_residual": 2.7959117809678216e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 11,
+    "S_max_singular": 0.9999992306618013,
+    "port_reciprocity_relative": 1.3897928676517133e-14,
+    "reference_boundary_residual": 2.484934769817877e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 11,
+    "S_max_singular": 0.9999992464129394,
+    "port_reciprocity_relative": 1.3918405438005628e-14,
+    "reference_boundary_residual": 2.484934769817877e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 11,
+    "S_max_singular": 0.999997129218125,
+    "port_reciprocity_relative": 8.767894515607079e-16,
+    "reference_boundary_residual": 2.484934769817877e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 11,
+    "S_max_singular": 0.9999971454941574,
+    "port_reciprocity_relative": 1.001192179587074e-15,
+    "reference_boundary_residual": 2.484934769817877e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 12,
+    "S_max_singular": 0.999999010424149,
+    "port_reciprocity_relative": 6.3609111911381835e-15,
+    "reference_boundary_residual": 2.303132164944118e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 12,
+    "S_max_singular": 0.9999990370576154,
+    "port_reciprocity_relative": 6.243319288158095e-15,
+    "reference_boundary_residual": 2.303132164944118e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 12,
+    "S_max_singular": 0.9999963203835536,
+    "port_reciprocity_relative": 1.2082797970144064e-15,
+    "reference_boundary_residual": 2.303132164944118e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 12,
+    "S_max_singular": 0.9999963479243019,
+    "port_reciprocity_relative": 1.1253575514756235e-15,
+    "reference_boundary_residual": 2.303132164944118e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 13,
+    "S_max_singular": 0.9999987447389034,
+    "port_reciprocity_relative": 3.777659213283848e-15,
+    "reference_boundary_residual": 2.389928707823438e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 13,
+    "S_max_singular": 0.9999987879137436,
+    "port_reciprocity_relative": 3.765620585733787e-15,
+    "reference_boundary_residual": 2.389928707823438e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 13,
+    "S_max_singular": 0.9999953534192993,
+    "port_reciprocity_relative": 9.18081552799057e-16,
+    "reference_boundary_residual": 2.389928707823438e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 13,
+    "S_max_singular": 0.999995398102083,
+    "port_reciprocity_relative": 9.021938916239093e-16,
+    "reference_boundary_residual": 2.389928707823438e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 14,
+    "S_max_singular": 0.9999984260857567,
+    "port_reciprocity_relative": 8.084205300844074e-15,
+    "reference_boundary_residual": 2.082214576225894e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 14,
+    "S_max_singular": 0.999998493589026,
+    "port_reciprocity_relative": 8.069123299396967e-15,
+    "reference_boundary_residual": 2.082214576225894e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 14,
+    "S_max_singular": 0.999994205496625,
+    "port_reciprocity_relative": 1.1147174662606058e-15,
+    "reference_boundary_residual": 2.082214576225894e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 14,
+    "S_max_singular": 0.9999942754260335,
+    "port_reciprocity_relative": 1.1611432083453258e-15,
+    "reference_boundary_residual": 2.082214576225894e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 15,
+    "S_max_singular": 0.9999980459672879,
+    "port_reciprocity_relative": 6.0303910666834855e-15,
+    "reference_boundary_residual": 3.1069372661693465e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 15,
+    "S_max_singular": 0.999998148235058,
+    "port_reciprocity_relative": 5.955941091385925e-15,
+    "reference_boundary_residual": 3.1069372661693465e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 15,
+    "S_max_singular": 0.9999928515236252,
+    "port_reciprocity_relative": 1.0599646378154686e-15,
+    "reference_boundary_residual": 3.1069372661693465e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 15,
+    "S_max_singular": 0.999992957587443,
+    "port_reciprocity_relative": 1.3672991815988429e-15,
+    "reference_boundary_residual": 3.1069372661693465e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 16,
+    "S_max_singular": 0.999997595006039,
+    "port_reciprocity_relative": 3.585447118837418e-15,
+    "reference_boundary_residual": 2.7185548989689e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 16,
+    "S_max_singular": 0.9999977456886308,
+    "port_reciprocity_relative": 3.620389556196341e-15,
+    "reference_boundary_residual": 2.7185548989689e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 16,
+    "S_max_singular": 0.9999912646460015,
+    "port_reciprocity_relative": 6.217558893140162e-16,
+    "reference_boundary_residual": 2.7185548989689e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 16,
+    "S_max_singular": 0.9999914211225606,
+    "port_reciprocity_relative": 7.129012240017416e-16,
+    "reference_boundary_residual": 2.7185548989689e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 17,
+    "S_max_singular": 0.9999970631892194,
+    "port_reciprocity_relative": 6.863887155586663e-15,
+    "reference_boundary_residual": 3.064119392032774e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 17,
+    "S_max_singular": 0.9999972797307172,
+    "port_reciprocity_relative": 6.958878225686987e-15,
+    "reference_boundary_residual": 3.064119392032774e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 17,
+    "S_max_singular": 0.9999894172301865,
+    "port_reciprocity_relative": 7.218377543748691e-16,
+    "reference_boundary_residual": 3.064119392032774e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 17,
+    "S_max_singular": 0.9999896424160806,
+    "port_reciprocity_relative": 8.133024152953143e-16,
+    "reference_boundary_residual": 3.064119392032774e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 18,
+    "S_max_singular": 0.9999964403275797,
+    "port_reciprocity_relative": 1.1363987604236727e-14,
+    "reference_boundary_residual": 3.3837240192627944e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 18,
+    "S_max_singular": 0.9999967445081122,
+    "port_reciprocity_relative": 1.1400849260984733e-14,
+    "reference_boundary_residual": 3.3837240192627944e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 18,
+    "S_max_singular": 0.9999872825221033,
+    "port_reciprocity_relative": 1.0012775863989594e-15,
+    "reference_boundary_residual": 3.3837240192627944e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 18,
+    "S_max_singular": 0.9999875993262906,
+    "port_reciprocity_relative": 1.1232246140351057e-15,
+    "reference_boundary_residual": 3.3837240192627944e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 19,
+    "S_max_singular": 0.9999957168062404,
+    "port_reciprocity_relative": 9.08413447392704e-15,
+    "reference_boundary_residual": 2.5180220973300117e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 19,
+    "S_max_singular": 0.9999961351660202,
+    "port_reciprocity_relative": 9.297981287075795e-15,
+    "reference_boundary_residual": 2.5180220973300117e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 19,
+    "S_max_singular": 0.9999848371950734,
+    "port_reciprocity_relative": 9.762388259574496e-16,
+    "reference_boundary_residual": 2.5180220973300117e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 19,
+    "S_max_singular": 0.999985273614177,
+    "port_reciprocity_relative": 1.049108134595574e-15,
+    "reference_boundary_residual": 2.5180220973300117e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 20,
+    "S_max_singular": 0.9999949084509461,
+    "port_reciprocity_relative": 6.9684462636391634e-15,
+    "reference_boundary_residual": 2.6550255615793383e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 20,
+    "S_max_singular": 0.9999954487317619,
+    "port_reciprocity_relative": 6.933291429800507e-15,
+    "reference_boundary_residual": 2.6550255615793383e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 20,
+    "S_max_singular": 0.9999820649763772,
+    "port_reciprocity_relative": 9.026033315437788e-16,
+    "reference_boundary_residual": 2.6550255615793383e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 20,
+    "S_max_singular": 0.9999826543274637,
+    "port_reciprocity_relative": 9.664023586150869e-16,
+    "reference_boundary_residual": 2.6550255615793383e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 21,
+    "S_max_singular": 0.9999943442640916,
+    "port_reciprocity_relative": 8.077489731755196e-15,
+    "reference_boundary_residual": 2.24009601119631e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 21,
+    "S_max_singular": 0.9999946852597974,
+    "port_reciprocity_relative": 8.258447168692534e-15,
+    "reference_boundary_residual": 2.24009601119631e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 21,
+    "S_max_singular": 0.9999789614325251,
+    "port_reciprocity_relative": 1.2105474610220618e-15,
+    "reference_boundary_residual": 2.24009601119631e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 21,
+    "S_max_singular": 0.9999797421786856,
+    "port_reciprocity_relative": 1.3293583927292947e-15,
+    "reference_boundary_residual": 2.24009601119631e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 22,
+    "S_max_singular": 0.9999945763496739,
+    "port_reciprocity_relative": 7.3132113199068e-15,
+    "reference_boundary_residual": 2.566454240068748e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 22,
+    "S_max_singular": 0.9999946824509351,
+    "port_reciprocity_relative": 7.427137198139878e-15,
+    "reference_boundary_residual": 2.566454240068748e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 22,
+    "S_max_singular": 0.999979193511175,
+    "port_reciprocity_relative": 9.454270829497016e-16,
+    "reference_boundary_residual": 2.566454240068748e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 22,
+    "S_max_singular": 0.9999793027657422,
+    "port_reciprocity_relative": 9.509518783821177e-16,
+    "reference_boundary_residual": 2.566454240068748e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 23,
+    "S_max_singular": 0.9999947970512625,
+    "port_reciprocity_relative": 7.872496734734076e-15,
+    "reference_boundary_residual": 2.0419359429689125e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 23,
+    "S_max_singular": 0.9999949132642849,
+    "port_reciprocity_relative": 7.919187883623789e-15,
+    "reference_boundary_residual": 2.0419359429689125e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 23,
+    "S_max_singular": 0.9999800679303268,
+    "port_reciprocity_relative": 1.0482483951027554e-15,
+    "reference_boundary_residual": 2.0419359429689125e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 23,
+    "S_max_singular": 0.9999801909635204,
+    "port_reciprocity_relative": 1.1918986264057592e-15,
+    "reference_boundary_residual": 2.0419359429689125e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 24,
+    "S_max_singular": 0.999995010743429,
+    "port_reciprocity_relative": 1.7021137657261015e-14,
+    "reference_boundary_residual": 3.711960278416571e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 24,
+    "S_max_singular": 0.9999951350989205,
+    "port_reciprocity_relative": 1.706861867127759e-14,
+    "reference_boundary_residual": 3.711960278416571e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 24,
+    "S_max_singular": 0.9999809100436584,
+    "port_reciprocity_relative": 1.4812568757391375e-15,
+    "reference_boundary_residual": 3.711960278416571e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 24,
+    "S_max_singular": 0.9999810464027835,
+    "port_reciprocity_relative": 1.3895441589709912e-15,
+    "reference_boundary_residual": 3.711960278416571e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 25,
+    "S_max_singular": 0.9999952251884574,
+    "port_reciprocity_relative": 6.65662439833858e-15,
+    "reference_boundary_residual": 2.6636875304132435e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 25,
+    "S_max_singular": 0.999995354653464,
+    "port_reciprocity_relative": 6.737999388436945e-15,
+    "reference_boundary_residual": 2.6636875304132435e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 25,
+    "S_max_singular": 0.9999817464752132,
+    "port_reciprocity_relative": 9.883017615862853e-16,
+    "reference_boundary_residual": 2.6636875304132435e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 25,
+    "S_max_singular": 0.9999818951108039,
+    "port_reciprocity_relative": 1.0374404280929955e-15,
+    "reference_boundary_residual": 2.6636875304132435e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 26,
+    "S_max_singular": 0.9999954561629615,
+    "port_reciprocity_relative": 1.4410968907463723e-14,
+    "reference_boundary_residual": 2.763860436735237e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 26,
+    "S_max_singular": 0.9999955857391829,
+    "port_reciprocity_relative": 1.4615372359802537e-14,
+    "reference_boundary_residual": 2.763860436735237e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 26,
+    "S_max_singular": 0.9999826323595896,
+    "port_reciprocity_relative": 2.822580230832104e-15,
+    "reference_boundary_residual": 2.763860436735237e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 26,
+    "S_max_singular": 0.9999827909454148,
+    "port_reciprocity_relative": 2.862855960101684e-15,
+    "reference_boundary_residual": 2.763860436735237e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 27,
+    "S_max_singular": 0.9999957430821712,
+    "port_reciprocity_relative": 4.467834101274719e-14,
+    "reference_boundary_residual": 2.0644076003456435e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 27,
+    "S_max_singular": 0.9999958622490276,
+    "port_reciprocity_relative": 4.5144282735567346e-14,
+    "reference_boundary_residual": 2.0644076003456435e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 27,
+    "S_max_singular": 0.9999837044266358,
+    "port_reciprocity_relative": 4.419725601879651e-15,
+    "reference_boundary_residual": 2.0644076003456435e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 27,
+    "S_max_singular": 0.9999838662193344,
+    "port_reciprocity_relative": 4.798486506678464e-15,
+    "reference_boundary_residual": 2.0644076003456435e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 28,
+    "S_max_singular": 0.9999962250419541,
+    "port_reciprocity_relative": 3.588487399211136e-14,
+    "reference_boundary_residual": 2.712970800017265e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 28,
+    "S_max_singular": 0.9999962962494298,
+    "port_reciprocity_relative": 3.695083705610328e-14,
+    "reference_boundary_residual": 2.712970800017265e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 28,
+    "S_max_singular": 0.9999854310906842,
+    "port_reciprocity_relative": 4.026591661797005e-15,
+    "reference_boundary_residual": 2.712970800017265e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 28,
+    "S_max_singular": 0.9999855576882324,
+    "port_reciprocity_relative": 2.7109284543915137e-15,
+    "reference_boundary_residual": 2.712970800017265e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 29,
+    "S_max_singular": 0.9999978670917838,
+    "port_reciprocity_relative": 2.232074813795782e-14,
+    "reference_boundary_residual": 2.5157640041131646e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 29,
+    "S_max_singular": 0.9999999032400161,
+    "port_reciprocity_relative": 2.072133903900483e-14,
+    "reference_boundary_residual": 2.5157640041131646e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 29,
+    "S_max_singular": 0.9999955962761344,
+    "port_reciprocity_relative": 8.835788957954666e-15,
+    "reference_boundary_residual": 2.5157640041131646e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 29,
+    "S_max_singular": 0.999999637907669,
+    "port_reciprocity_relative": 6.283697758279534e-15,
+    "reference_boundary_residual": 2.5157640041131646e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 30,
+    "S_max_singular": 0.9999895803272043,
+    "port_reciprocity_relative": 1.4027639171777508e-12,
+    "reference_boundary_residual": 2.24993014670086e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 30,
+    "S_max_singular": 0.9999898743426002,
+    "port_reciprocity_relative": 1.392588401441867e-12,
+    "reference_boundary_residual": 2.24993014670086e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 30,
+    "S_max_singular": 0.9999600004586178,
+    "port_reciprocity_relative": 8.645413004381368e-14,
+    "reference_boundary_residual": 2.24993014670086e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 30,
+    "S_max_singular": 0.9999603084263582,
+    "port_reciprocity_relative": 8.686331751196038e-14,
+    "reference_boundary_residual": 2.24993014670086e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 31,
+    "S_max_singular": 0.9999940468994093,
+    "port_reciprocity_relative": 5.3420829522333586e-14,
+    "reference_boundary_residual": 2.160081128884434e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 31,
+    "S_max_singular": 0.99999432757046,
+    "port_reciprocity_relative": 5.353621354265512e-14,
+    "reference_boundary_residual": 2.160081128884434e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 31,
+    "S_max_singular": 0.9999775233488299,
+    "port_reciprocity_relative": 1.0019244035600425e-14,
+    "reference_boundary_residual": 2.160081128884434e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 31,
+    "S_max_singular": 0.9999778439643117,
+    "port_reciprocity_relative": 9.677079841180765e-15,
+    "reference_boundary_residual": 2.160081128884434e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 32,
+    "S_max_singular": 0.9999945956119561,
+    "port_reciprocity_relative": 5.361815896072928e-14,
+    "reference_boundary_residual": 2.5976349081844557e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 32,
+    "S_max_singular": 0.9999948952025998,
+    "port_reciprocity_relative": 5.363797133721982e-14,
+    "reference_boundary_residual": 2.5976349081844557e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 32,
+    "S_max_singular": 0.9999797158343051,
+    "port_reciprocity_relative": 6.151843596488148e-15,
+    "reference_boundary_residual": 2.5976349081844557e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 32,
+    "S_max_singular": 0.9999800731457045,
+    "port_reciprocity_relative": 5.641207605380996e-15,
+    "reference_boundary_residual": 2.5976349081844557e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 33,
+    "S_max_singular": 0.9999947600273078,
+    "port_reciprocity_relative": 2.318760395156148e-14,
+    "reference_boundary_residual": 2.908014684262668e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 33,
+    "S_max_singular": 0.9999951039249532,
+    "port_reciprocity_relative": 2.3106809497603967e-14,
+    "reference_boundary_residual": 2.908014684262668e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 33,
+    "S_max_singular": 0.9999804828837054,
+    "port_reciprocity_relative": 2.4188743141946415e-15,
+    "reference_boundary_residual": 2.908014684262668e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 33,
+    "S_max_singular": 0.9999808959158566,
+    "port_reciprocity_relative": 1.9429601707851547e-15,
+    "reference_boundary_residual": 2.908014684262668e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 34,
+    "S_max_singular": 0.9999947708129608,
+    "port_reciprocity_relative": 1.8725747263279817e-14,
+    "reference_boundary_residual": 2.7030442271196793e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 34,
+    "S_max_singular": 0.9999951879535379,
+    "port_reciprocity_relative": 1.8990243274445233e-14,
+    "reference_boundary_residual": 2.7030442271196793e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 34,
+    "S_max_singular": 0.9999807396910112,
+    "port_reciprocity_relative": 2.6499246631796295e-15,
+    "reference_boundary_residual": 2.7030442271196793e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 34,
+    "S_max_singular": 0.9999812318311142,
+    "port_reciprocity_relative": 2.9482332548190132e-15,
+    "reference_boundary_residual": 2.7030442271196793e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 35,
+    "S_max_singular": 0.9999946758862048,
+    "port_reciprocity_relative": 1.136768048443882e-14,
+    "reference_boundary_residual": 3.351882771646308e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 35,
+    "S_max_singular": 0.9999952024662192,
+    "port_reciprocity_relative": 1.1840749456560304e-14,
+    "reference_boundary_residual": 3.351882771646308e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 35,
+    "S_max_singular": 0.9999806958542355,
+    "port_reciprocity_relative": 2.997363867306617e-15,
+    "reference_boundary_residual": 3.351882771646308e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 35,
+    "S_max_singular": 0.9999812974708373,
+    "port_reciprocity_relative": 2.825721350737089e-15,
+    "reference_boundary_residual": 3.351882771646308e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 36,
+    "S_max_singular": 0.9999945917940298,
+    "port_reciprocity_relative": 8.17547098423118e-15,
+    "reference_boundary_residual": 2.1854773373715605e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 36,
+    "S_max_singular": 0.9999951659871168,
+    "port_reciprocity_relative": 9.236987911643667e-15,
+    "reference_boundary_residual": 2.1854773373715605e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 36,
+    "S_max_singular": 0.9999804152607945,
+    "port_reciprocity_relative": 2.4752506603429798e-15,
+    "reference_boundary_residual": 2.1854773373715605e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 36,
+    "S_max_singular": 0.9999811656464948,
+    "port_reciprocity_relative": 2.4050450177304014e-15,
+    "reference_boundary_residual": 2.1854773373715605e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 37,
+    "S_max_singular": 0.9999945019232763,
+    "port_reciprocity_relative": 1.2602073336645716e-14,
+    "reference_boundary_residual": 1.6669506019876103e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 37,
+    "S_max_singular": 0.9999950853196312,
+    "port_reciprocity_relative": 1.1709371077693488e-14,
+    "reference_boundary_residual": 1.6669506019876103e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 37,
+    "S_max_singular": 0.9999799141112756,
+    "port_reciprocity_relative": 2.3052046705037804e-15,
+    "reference_boundary_residual": 1.6669506019876103e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 37,
+    "S_max_singular": 0.9999808632496806,
+    "port_reciprocity_relative": 1.4204055753540806e-15,
+    "reference_boundary_residual": 1.6669506019876103e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 38,
+    "S_max_singular": 0.9999943639458689,
+    "port_reciprocity_relative": 8.248381622701209e-15,
+    "reference_boundary_residual": 2.1892911953244806e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 38,
+    "S_max_singular": 0.9999949623716148,
+    "port_reciprocity_relative": 7.071562953799564e-15,
+    "reference_boundary_residual": 2.1892911953244806e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 38,
+    "S_max_singular": 0.9999791877778538,
+    "port_reciprocity_relative": 2.6800662963101836e-15,
+    "reference_boundary_residual": 2.1892911953244806e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 38,
+    "S_max_singular": 0.9999803980312414,
+    "port_reciprocity_relative": 2.339400042925664e-15,
+    "reference_boundary_residual": 2.1892911953244806e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 39,
+    "S_max_singular": 0.9999941771507562,
+    "port_reciprocity_relative": 1.547956535440465e-14,
+    "reference_boundary_residual": 1.9557449070076585e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 39,
+    "S_max_singular": 0.9999947965471757,
+    "port_reciprocity_relative": 1.555567127009522e-14,
+    "reference_boundary_residual": 1.9557449070076585e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 39,
+    "S_max_singular": 0.9999782202376264,
+    "port_reciprocity_relative": 1.8930924834682764e-15,
+    "reference_boundary_residual": 1.9557449070076585e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 39,
+    "S_max_singular": 0.9999797679887555,
+    "port_reciprocity_relative": 2.0915738526218635e-15,
+    "reference_boundary_residual": 1.9557449070076585e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 40,
+    "S_max_singular": 0.9999939390809414,
+    "port_reciprocity_relative": 7.288778300079133e-15,
+    "reference_boundary_residual": 2.429779321500494e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 40,
+    "S_max_singular": 0.9999945857356841,
+    "port_reciprocity_relative": 7.073560824826356e-15,
+    "reference_boundary_residual": 2.429779321500494e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 40,
+    "S_max_singular": 0.9999769879564604,
+    "port_reciprocity_relative": 2.0631270403907755e-15,
+    "reference_boundary_residual": 2.429779321500494e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 40,
+    "S_max_singular": 0.9999789652530782,
+    "port_reciprocity_relative": 1.916717953595771e-15,
+    "reference_boundary_residual": 2.429779321500494e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 41,
+    "S_max_singular": 0.9999936460765111,
+    "port_reciprocity_relative": 2.4512296586122007e-14,
+    "reference_boundary_residual": 2.8060769124135863e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 41,
+    "S_max_singular": 0.9999943267844813,
+    "port_reciprocity_relative": 2.4900492280008343e-14,
+    "reference_boundary_residual": 2.8060769124135863e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 41,
+    "S_max_singular": 0.9999755999918948,
+    "port_reciprocity_relative": 2.7790057953086183e-15,
+    "reference_boundary_residual": 2.8060769124135863e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 41,
+    "S_max_singular": 0.999977977950707,
+    "port_reciprocity_relative": 2.0139263904317517e-15,
+    "reference_boundary_residual": 2.8060769124135863e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 42,
+    "S_max_singular": 0.9999932935856823,
+    "port_reciprocity_relative": 1.6106279005608e-14,
+    "reference_boundary_residual": 2.362751348448281e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 42,
+    "S_max_singular": 0.9999940157733651,
+    "port_reciprocity_relative": 1.5949491187767876e-14,
+    "reference_boundary_residual": 2.362751348448281e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 42,
+    "S_max_singular": 0.9999742801928155,
+    "port_reciprocity_relative": 2.898908499340975e-15,
+    "reference_boundary_residual": 2.362751348448281e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 42,
+    "S_max_singular": 0.9999767912885359,
+    "port_reciprocity_relative": 2.371191648657533e-15,
+    "reference_boundary_residual": 2.362751348448281e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 43,
+    "S_max_singular": 0.9999928764049543,
+    "port_reciprocity_relative": 9.33143040875341e-15,
+    "reference_boundary_residual": 2.332159140702126e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 43,
+    "S_max_singular": 0.9999936482300369,
+    "port_reciprocity_relative": 9.250726534035076e-15,
+    "reference_boundary_residual": 2.332159140702126e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 43,
+    "S_max_singular": 0.9999727183600154,
+    "port_reciprocity_relative": 2.2534260106469274e-15,
+    "reference_boundary_residual": 2.332159140702126e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 43,
+    "S_max_singular": 0.9999753884051876,
+    "port_reciprocity_relative": 2.4403547019001366e-15,
+    "reference_boundary_residual": 2.332159140702126e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 44,
+    "S_max_singular": 0.9999923889385188,
+    "port_reciprocity_relative": 1.2041778213629409e-14,
+    "reference_boundary_residual": 2.2012272697447486e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 44,
+    "S_max_singular": 0.9999932193641843,
+    "port_reciprocity_relative": 1.2301298014139915e-14,
+    "reference_boundary_residual": 2.2012272697447486e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 44,
+    "S_max_singular": 0.9999708940340662,
+    "port_reciprocity_relative": 2.2525619174335887e-15,
+    "reference_boundary_residual": 2.2012272697447486e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 44,
+    "S_max_singular": 0.9999737512910517,
+    "port_reciprocity_relative": 2.139654646960196e-15,
+    "reference_boundary_residual": 2.2012272697447486e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 45,
+    "S_max_singular": 0.9999918255433551,
+    "port_reciprocity_relative": 1.2334031044248107e-14,
+    "reference_boundary_residual": 2.5426453347772085e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 45,
+    "S_max_singular": 0.9999927243773586,
+    "port_reciprocity_relative": 1.2475689767873852e-14,
+    "reference_boundary_residual": 2.5426453347772085e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 45,
+    "S_max_singular": 0.9999687866766531,
+    "port_reciprocity_relative": 3.6481511605779445e-15,
+    "reference_boundary_residual": 2.5426453347772085e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 45,
+    "S_max_singular": 0.9999718619971432,
+    "port_reciprocity_relative": 2.3126909374652723e-15,
+    "reference_boundary_residual": 2.5426453347772085e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 46,
+    "S_max_singular": 0.9999911810201649,
+    "port_reciprocity_relative": 1.1887309444398597e-14,
+    "reference_boundary_residual": 3.144764828559018e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 46,
+    "S_max_singular": 0.9999921589000716,
+    "port_reciprocity_relative": 1.1846024729908993e-14,
+    "reference_boundary_residual": 3.144764828559018e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 46,
+    "S_max_singular": 0.9999663775353429,
+    "port_reciprocity_relative": 2.4900732362091278e-15,
+    "reference_boundary_residual": 3.144764828559018e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 46,
+    "S_max_singular": 0.9999697043291497,
+    "port_reciprocity_relative": 2.0983570955904823e-15,
+    "reference_boundary_residual": 3.144764828559018e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 47,
+    "S_max_singular": 0.9999909870680086,
+    "port_reciprocity_relative": 2.9533811882764626e-14,
+    "reference_boundary_residual": 2.419154187095661e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 47,
+    "S_max_singular": 0.9999919960283592,
+    "port_reciprocity_relative": 2.983239737362119e-14,
+    "reference_boundary_residual": 2.419154187095661e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 47,
+    "S_max_singular": 0.9999654549332839,
+    "port_reciprocity_relative": 2.2849907831856845e-15,
+    "reference_boundary_residual": 2.419154187095661e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 47,
+    "S_max_singular": 0.9999688740745596,
+    "port_reciprocity_relative": 2.076831416694515e-15,
+    "reference_boundary_residual": 2.419154187095661e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 48,
+    "S_max_singular": 0.9999913585796107,
+    "port_reciprocity_relative": 1.1090791166154708e-14,
+    "reference_boundary_residual": 2.459820564712141e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 48,
+    "S_max_singular": 0.999992328341494,
+    "port_reciprocity_relative": 1.1308684869489208e-14,
+    "reference_boundary_residual": 2.459820564712141e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 48,
+    "S_max_singular": 0.9999668813440713,
+    "port_reciprocity_relative": 1.4665183513001918e-15,
+    "reference_boundary_residual": 2.459820564712141e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 48,
+    "S_max_singular": 0.9999701488889453,
+    "port_reciprocity_relative": 1.7108198357322776e-15,
+    "reference_boundary_residual": 2.459820564712141e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 49,
+    "S_max_singular": 0.999991707001912,
+    "port_reciprocity_relative": 1.416544984587971e-14,
+    "reference_boundary_residual": 2.180596831040123e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 49,
+    "S_max_singular": 0.9999926400394669,
+    "port_reciprocity_relative": 1.5316492502911968e-14,
+    "reference_boundary_residual": 2.180596831040123e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 49,
+    "S_max_singular": 0.9999682213369354,
+    "port_reciprocity_relative": 1.4754312655549046e-15,
+    "reference_boundary_residual": 2.180596831040123e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 49,
+    "S_max_singular": 0.9999713462119919,
+    "port_reciprocity_relative": 2.268988781268105e-15,
+    "reference_boundary_residual": 2.180596831040123e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 50,
+    "S_max_singular": 0.9999920350252844,
+    "port_reciprocity_relative": 1.1123160342492601e-14,
+    "reference_boundary_residual": 3.0127360261679855e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 50,
+    "S_max_singular": 0.9999929334414683,
+    "port_reciprocity_relative": 1.0216386010461624e-14,
+    "reference_boundary_residual": 3.0127360261679855e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 50,
+    "S_max_singular": 0.9999694850088046,
+    "port_reciprocity_relative": 1.665841781402626e-15,
+    "reference_boundary_residual": 3.0127360261679855e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 50,
+    "S_max_singular": 0.9999724748616358,
+    "port_reciprocity_relative": 1.7074525136106533e-15,
+    "reference_boundary_residual": 3.0127360261679855e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 51,
+    "S_max_singular": 0.9999923464294184,
+    "port_reciprocity_relative": 2.7262082869004654e-14,
+    "reference_boundary_residual": 2.37494871804158e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 51,
+    "S_max_singular": 0.9999932118357411,
+    "port_reciprocity_relative": 2.704422793126087e-14,
+    "reference_boundary_residual": 2.37494871804158e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 51,
+    "S_max_singular": 0.999970686736298,
+    "port_reciprocity_relative": 2.1282446071689182e-15,
+    "reference_boundary_residual": 2.37494871804158e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 51,
+    "S_max_singular": 0.9999735474710683,
+    "port_reciprocity_relative": 2.4411496768137584e-15,
+    "reference_boundary_residual": 2.37494871804158e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 52,
+    "S_max_singular": 0.9999926466457996,
+    "port_reciprocity_relative": 1.726514646662522e-14,
+    "reference_boundary_residual": 2.736152461455458e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 52,
+    "S_max_singular": 0.9999934799807819,
+    "port_reciprocity_relative": 1.7727758217354883e-14,
+    "reference_boundary_residual": 2.736152461455458e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 52,
+    "S_max_singular": 0.9999718473762645,
+    "port_reciprocity_relative": 2.2557456165186606e-15,
+    "reference_boundary_residual": 2.736152461455458e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 52,
+    "S_max_singular": 0.9999745824497475,
+    "port_reciprocity_relative": 2.0844035511330727e-15,
+    "reference_boundary_residual": 2.736152461455458e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 53,
+    "S_max_singular": 0.9999929439453595,
+    "port_reciprocity_relative": 1.7377482203537328e-14,
+    "reference_boundary_residual": 3.058351055172833e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 53,
+    "S_max_singular": 0.9999937451659622,
+    "port_reciprocity_relative": 1.8154213894190925e-14,
+    "reference_boundary_residual": 3.058351055172833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 53,
+    "S_max_singular": 0.999973170517205,
+    "port_reciprocity_relative": 2.239631923730621e-15,
+    "reference_boundary_residual": 3.058351055172833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 53,
+    "S_max_singular": 0.999975608125972,
+    "port_reciprocity_relative": 1.5531122330728101e-15,
+    "reference_boundary_residual": 3.058351055172833e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 54,
+    "S_max_singular": 0.9999932520032725,
+    "port_reciprocity_relative": 3.542708730770024e-14,
+    "reference_boundary_residual": 4.507935733032527e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 54,
+    "S_max_singular": 0.9999940195096441,
+    "port_reciprocity_relative": 3.696145600815662e-14,
+    "reference_boundary_residual": 4.507935733032527e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 54,
+    "S_max_singular": 0.9999746439078724,
+    "port_reciprocity_relative": 1.9960340063136012e-15,
+    "reference_boundary_residual": 4.507935733032527e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 54,
+    "S_max_singular": 0.9999766717114436,
+    "port_reciprocity_relative": 2.966867950655773e-15,
+    "reference_boundary_residual": 4.507935733032527e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 55,
+    "S_max_singular": 0.9999935959204076,
+    "port_reciprocity_relative": 2.7162604586233206e-14,
+    "reference_boundary_residual": 3.468840583088495e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 55,
+    "S_max_singular": 0.9999943254009734,
+    "port_reciprocity_relative": 2.59861545753184e-14,
+    "reference_boundary_residual": 3.468840583088495e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 55,
+    "S_max_singular": 0.9999763073578664,
+    "port_reciprocity_relative": 3.177209682289841e-15,
+    "reference_boundary_residual": 3.468840583088495e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 55,
+    "S_max_singular": 0.9999778604843705,
+    "port_reciprocity_relative": 5.811425183391611e-15,
+    "reference_boundary_residual": 3.468840583088495e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 56,
+    "S_max_singular": 0.999994028421532,
+    "port_reciprocity_relative": 2.3356967200520148e-14,
+    "reference_boundary_residual": 2.853095426389434e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 56,
+    "S_max_singular": 0.9999947105793161,
+    "port_reciprocity_relative": 2.440137689716067e-14,
+    "reference_boundary_residual": 2.853095426389434e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 56,
+    "S_max_singular": 0.999978397967824,
+    "port_reciprocity_relative": 4.609847449622996e-15,
+    "reference_boundary_residual": 2.853095426389434e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 56,
+    "S_max_singular": 0.9999793601419921,
+    "port_reciprocity_relative": 6.406580596688815e-15,
+    "reference_boundary_residual": 2.853095426389434e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 57,
+    "S_max_singular": 0.9999950630897065,
+    "port_reciprocity_relative": 2.5356350377704023e-14,
+    "reference_boundary_residual": 3.820762802398616e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 57,
+    "S_max_singular": 0.9999961542652428,
+    "port_reciprocity_relative": 2.92175622781773e-14,
+    "reference_boundary_residual": 3.820762802398616e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 57,
+    "S_max_singular": 0.999981542813159,
+    "port_reciprocity_relative": 4.9982265277043735e-15,
+    "reference_boundary_residual": 3.820762802398616e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 57,
+    "S_max_singular": 0.9999857189152039,
+    "port_reciprocity_relative": 8.504784669071588e-15,
+    "reference_boundary_residual": 3.820762802398616e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 58,
+    "S_max_singular": 0.9999966709880664,
+    "port_reciprocity_relative": 1.3006533258133153e-14,
+    "reference_boundary_residual": 3.169315557255884e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 58,
+    "S_max_singular": 0.9999997338527148,
+    "port_reciprocity_relative": 1.8501658835422207e-14,
+    "reference_boundary_residual": 3.169315557255884e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 58,
+    "S_max_singular": 0.999987386060037,
+    "port_reciprocity_relative": 5.945426630964321e-15,
+    "reference_boundary_residual": 3.169315557255884e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 58,
+    "S_max_singular": 0.9999990588762895,
+    "port_reciprocity_relative": 1.4413622237992674e-14,
+    "reference_boundary_residual": 3.169315557255884e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 59,
+    "S_max_singular": 0.9999996149414061,
+    "port_reciprocity_relative": 9.017984306142849e-13,
+    "reference_boundary_residual": 2.704174930448349e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 59,
+    "S_max_singular": 0.9999999957301036,
+    "port_reciprocity_relative": 8.196998578656067e-13,
+    "reference_boundary_residual": 2.704174930448349e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 59,
+    "S_max_singular": 0.9999991432295977,
+    "port_reciprocity_relative": 8.428527545638703e-14,
+    "reference_boundary_residual": 2.704174930448349e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 59,
+    "S_max_singular": 0.9999999834366761,
+    "port_reciprocity_relative": 1.0836117531784196e-13,
+    "reference_boundary_residual": 2.704174930448349e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 60,
+    "S_max_singular": 0.9999826870079784,
+    "port_reciprocity_relative": 2.0131911557846563e-12,
+    "reference_boundary_residual": 2.9604494864613066e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 60,
+    "S_max_singular": 0.999984938217677,
+    "port_reciprocity_relative": 1.984309175692075e-12,
+    "reference_boundary_residual": 2.9604494864613066e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 60,
+    "S_max_singular": 0.9999372011749847,
+    "port_reciprocity_relative": 5.223631763830707e-13,
+    "reference_boundary_residual": 2.9604494864613066e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 60,
+    "S_max_singular": 0.9999409041533477,
+    "port_reciprocity_relative": 5.189299107201354e-13,
+    "reference_boundary_residual": 2.9604494864613066e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 61,
+    "S_max_singular": 0.9999892343429003,
+    "port_reciprocity_relative": 3.7442654280471565e-13,
+    "reference_boundary_residual": 3.0086779120475907e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 61,
+    "S_max_singular": 0.9999905685348341,
+    "port_reciprocity_relative": 3.708452610010123e-13,
+    "reference_boundary_residual": 3.0086779120475907e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 61,
+    "S_max_singular": 0.999959674522129,
+    "port_reciprocity_relative": 1.2080252156692906e-13,
+    "reference_boundary_residual": 3.0086779120475907e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 61,
+    "S_max_singular": 0.9999631086890163,
+    "port_reciprocity_relative": 1.1964616004795197e-13,
+    "reference_boundary_residual": 3.0086779120475907e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 62,
+    "S_max_singular": 0.9999905474728132,
+    "port_reciprocity_relative": 1.217659646632267e-13,
+    "reference_boundary_residual": 3.2768841331464847e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 62,
+    "S_max_singular": 0.9999917128373804,
+    "port_reciprocity_relative": 1.239920225520055e-13,
+    "reference_boundary_residual": 3.2768841331464847e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 62,
+    "S_max_singular": 0.9999639807769266,
+    "port_reciprocity_relative": 1.8028703705265615e-14,
+    "reference_boundary_residual": 3.2768841331464847e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 62,
+    "S_max_singular": 0.9999676118550973,
+    "port_reciprocity_relative": 2.0868697225563052e-14,
+    "reference_boundary_residual": 3.2768841331464847e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 63,
+    "S_max_singular": 0.9999910329998319,
+    "port_reciprocity_relative": 1.1409750758924218e-13,
+    "reference_boundary_residual": 3.352493226768477e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 63,
+    "S_max_singular": 0.999992147149289,
+    "port_reciprocity_relative": 1.1508814671190724e-13,
+    "reference_boundary_residual": 3.352493226768477e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 63,
+    "S_max_singular": 0.9999657967941725,
+    "port_reciprocity_relative": 1.7646622055815274e-14,
+    "reference_boundary_residual": 3.352493226768477e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 63,
+    "S_max_singular": 0.9999693254801097,
+    "port_reciprocity_relative": 1.852375782603067e-14,
+    "reference_boundary_residual": 3.352493226768477e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 64,
+    "S_max_singular": 0.9999912120278268,
+    "port_reciprocity_relative": 1.184767535393652e-13,
+    "reference_boundary_residual": 3.0808720917870005e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 64,
+    "S_max_singular": 0.9999923211017804,
+    "port_reciprocity_relative": 1.187288050746862e-13,
+    "reference_boundary_residual": 3.0808720917870005e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 64,
+    "S_max_singular": 0.9999665820208536,
+    "port_reciprocity_relative": 9.958839550012947e-15,
+    "reference_boundary_residual": 3.0808720917870005e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 64,
+    "S_max_singular": 0.9999700189597467,
+    "port_reciprocity_relative": 1.049097787222429e-14,
+    "reference_boundary_residual": 3.0808720917870005e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 65,
+    "S_max_singular": 0.9999912247568983,
+    "port_reciprocity_relative": 7.363043440258631e-14,
+    "reference_boundary_residual": 2.7354318236710644e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 65,
+    "S_max_singular": 0.9999923567891649,
+    "port_reciprocity_relative": 7.44588380353082e-14,
+    "reference_boundary_residual": 2.7354318236710644e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 65,
+    "S_max_singular": 0.9999667462233952,
+    "port_reciprocity_relative": 4.734797069556746e-15,
+    "reference_boundary_residual": 2.7354318236710644e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 65,
+    "S_max_singular": 0.9999701724205008,
+    "port_reciprocity_relative": 4.511082847694797e-15,
+    "reference_boundary_residual": 2.7354318236710644e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 66,
+    "S_max_singular": 0.9999911222431075,
+    "port_reciprocity_relative": 3.954535719923873e-14,
+    "reference_boundary_residual": 2.268989981592083e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 66,
+    "S_max_singular": 0.9999922994352802,
+    "port_reciprocity_relative": 3.9224415172710634e-14,
+    "reference_boundary_residual": 2.268989981592083e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 66,
+    "S_max_singular": 0.9999664920710203,
+    "port_reciprocity_relative": 9.058409388057902e-15,
+    "reference_boundary_residual": 2.268989981592083e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 66,
+    "S_max_singular": 0.9999699638043822,
+    "port_reciprocity_relative": 8.465410401954018e-15,
+    "reference_boundary_residual": 2.268989981592083e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 67,
+    "S_max_singular": 0.9999909254628842,
+    "port_reciprocity_relative": 2.12350628093793e-14,
+    "reference_boundary_residual": 2.492047969069037e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 67,
+    "S_max_singular": 0.9999921682362661,
+    "port_reciprocity_relative": 2.2053425575801083e-14,
+    "reference_boundary_residual": 2.492047969069037e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 67,
+    "S_max_singular": 0.9999659052396391,
+    "port_reciprocity_relative": 4.035674214892035e-15,
+    "reference_boundary_residual": 2.492047969069037e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 67,
+    "S_max_singular": 0.9999694688474525,
+    "port_reciprocity_relative": 4.277655744624145e-15,
+    "reference_boundary_residual": 2.492047969069037e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 68,
+    "S_max_singular": 0.9999906427608171,
+    "port_reciprocity_relative": 2.5875545589622153e-14,
+    "reference_boundary_residual": 2.653257239798825e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 68,
+    "S_max_singular": 0.9999919713858514,
+    "port_reciprocity_relative": 2.71016922246753e-14,
+    "reference_boundary_residual": 2.653257239798825e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 68,
+    "S_max_singular": 0.9999650221382168,
+    "port_reciprocity_relative": 2.8079725133864096e-15,
+    "reference_boundary_residual": 2.653257239798825e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 68,
+    "S_max_singular": 0.9999687201471649,
+    "port_reciprocity_relative": 2.584111584571918e-15,
+    "reference_boundary_residual": 2.653257239798825e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 69,
+    "S_max_singular": 0.9999902763051245,
+    "port_reciprocity_relative": 3.044932376372958e-14,
+    "reference_boundary_residual": 2.8789480192697504e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 69,
+    "S_max_singular": 0.9999917116331912,
+    "port_reciprocity_relative": 3.142211985046851e-14,
+    "reference_boundary_residual": 2.8789480192697504e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 69,
+    "S_max_singular": 0.9999638549345524,
+    "port_reciprocity_relative": 3.803572968254493e-15,
+    "reference_boundary_residual": 2.8789480192697504e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 69,
+    "S_max_singular": 0.9999677290090243,
+    "port_reciprocity_relative": 4.221292601199753e-15,
+    "reference_boundary_residual": 2.8789480192697504e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 70,
+    "S_max_singular": 0.999989824892753,
+    "port_reciprocity_relative": 1.7584910910828613e-14,
+    "reference_boundary_residual": 3.1290694102138885e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 70,
+    "S_max_singular": 0.9999913886985257,
+    "port_reciprocity_relative": 1.695542253771341e-14,
+    "reference_boundary_residual": 3.1290694102138885e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 70,
+    "S_max_singular": 0.9999624024150237,
+    "port_reciprocity_relative": 4.634522709718997e-15,
+    "reference_boundary_residual": 3.1290694102138885e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 70,
+    "S_max_singular": 0.9999664949454968,
+    "port_reciprocity_relative": 3.668926318848669e-15,
+    "reference_boundary_residual": 3.1290694102138885e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 71,
+    "S_max_singular": 0.9999892853634049,
+    "port_reciprocity_relative": 1.8128858277233595e-14,
+    "reference_boundary_residual": 2.6515574944202417e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 71,
+    "S_max_singular": 0.9999910004904587,
+    "port_reciprocity_relative": 1.8287662292902434e-14,
+    "reference_boundary_residual": 2.6515574944202417e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 71,
+    "S_max_singular": 0.9999606554392134,
+    "port_reciprocity_relative": 4.29635234526488e-15,
+    "reference_boundary_residual": 2.6515574944202417e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 71,
+    "S_max_singular": 0.9999650104662743,
+    "port_reciprocity_relative": 4.4314515667619496e-15,
+    "reference_boundary_residual": 2.6515574944202417e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 72,
+    "S_max_singular": 0.999988653461853,
+    "port_reciprocity_relative": 1.7540485791841346e-14,
+    "reference_boundary_residual": 4.082696388201663e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 72,
+    "S_max_singular": 0.9999905438419339,
+    "port_reciprocity_relative": 1.8916973468497438e-14,
+    "reference_boundary_residual": 4.082696388201663e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 72,
+    "S_max_singular": 0.9999586002211659,
+    "port_reciprocity_relative": 3.954369672703807e-15,
+    "reference_boundary_residual": 4.082696388201663e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 72,
+    "S_max_singular": 0.9999632639751524,
+    "port_reciprocity_relative": 3.4856682242957397e-15,
+    "reference_boundary_residual": 4.082696388201663e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 73,
+    "S_max_singular": 0.9999879245197573,
+    "port_reciprocity_relative": 9.201025147353575e-15,
+    "reference_boundary_residual": 2.7851491564507953e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 73,
+    "S_max_singular": 0.9999900150770462,
+    "port_reciprocity_relative": 9.95639482323636e-15,
+    "reference_boundary_residual": 2.7851491564507953e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 73,
+    "S_max_singular": 0.9999562208452888,
+    "port_reciprocity_relative": 2.444247026365378e-15,
+    "reference_boundary_residual": 2.7851491564507953e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 73,
+    "S_max_singular": 0.9999612419965791,
+    "port_reciprocity_relative": 3.2309400901479023e-15,
+    "reference_boundary_residual": 2.7851491564507953e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 74,
+    "S_max_singular": 0.9999874087934224,
+    "port_reciprocity_relative": 2.6241347380280248e-14,
+    "reference_boundary_residual": 2.5169318453659734e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 74,
+    "S_max_singular": 0.9999897359891056,
+    "port_reciprocity_relative": 2.6923968295780477e-14,
+    "reference_boundary_residual": 2.5169318453659734e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 74,
+    "S_max_singular": 0.9999546619701908,
+    "port_reciprocity_relative": 3.285823539444554e-15,
+    "reference_boundary_residual": 2.5169318453659734e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 74,
+    "S_max_singular": 0.9999601028606775,
+    "port_reciprocity_relative": 2.8648220718893162e-15,
+    "reference_boundary_residual": 2.5169318453659734e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 75,
+    "S_max_singular": 0.9999878941892235,
+    "port_reciprocity_relative": 1.4101660815147972e-14,
+    "reference_boundary_residual": 3.589902430671357e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 75,
+    "S_max_singular": 0.9999901944150092,
+    "port_reciprocity_relative": 1.5084083115552633e-14,
+    "reference_boundary_residual": 3.589902430671357e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 75,
+    "S_max_singular": 0.9999566140883899,
+    "port_reciprocity_relative": 3.302021841404391e-15,
+    "reference_boundary_residual": 3.589902430671357e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 75,
+    "S_max_singular": 0.9999618629165167,
+    "port_reciprocity_relative": 2.6408164340436628e-15,
+    "reference_boundary_residual": 3.589902430671357e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 76,
+    "S_max_singular": 0.9999883503387325,
+    "port_reciprocity_relative": 1.864815490547652e-14,
+    "reference_boundary_residual": 3.974191012691633e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 76,
+    "S_max_singular": 0.9999906205769836,
+    "port_reciprocity_relative": 1.9182413274808586e-14,
+    "reference_boundary_residual": 3.974191012691633e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 76,
+    "S_max_singular": 0.9999584353362205,
+    "port_reciprocity_relative": 3.5034726918311308e-15,
+    "reference_boundary_residual": 3.974191012691633e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 76,
+    "S_max_singular": 0.9999635004976783,
+    "port_reciprocity_relative": 4.106320887379972e-15,
+    "reference_boundary_residual": 3.974191012691633e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 77,
+    "S_max_singular": 0.9999887799486373,
+    "port_reciprocity_relative": 1.8662731797639457e-14,
+    "reference_boundary_residual": 3.019772749681073e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 77,
+    "S_max_singular": 0.9999910170442133,
+    "port_reciprocity_relative": 1.9697139747569986e-14,
+    "reference_boundary_residual": 3.019772749681073e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 77,
+    "S_max_singular": 0.9999601366573329,
+    "port_reciprocity_relative": 2.144290904886215e-15,
+    "reference_boundary_residual": 3.019772749681073e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 77,
+    "S_max_singular": 0.9999650253924951,
+    "port_reciprocity_relative": 2.8744907166205118e-15,
+    "reference_boundary_residual": 3.019772749681073e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 78,
+    "S_max_singular": 0.9999891862598426,
+    "port_reciprocity_relative": 2.445696070133216e-14,
+    "reference_boundary_residual": 2.9164438911812356e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 78,
+    "S_max_singular": 0.9999913870595262,
+    "port_reciprocity_relative": 2.4255386393930084e-14,
+    "reference_boundary_residual": 2.9164438911812356e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 78,
+    "S_max_singular": 0.9999617317297892,
+    "port_reciprocity_relative": 2.9697281903664272e-15,
+    "reference_boundary_residual": 2.9164438911812356e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 78,
+    "S_max_singular": 0.9999664500235996,
+    "port_reciprocity_relative": 2.0429361150350183e-15,
+    "reference_boundary_residual": 2.9164438911812356e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 79,
+    "S_max_singular": 0.9999895731808984,
+    "port_reciprocity_relative": 1.93758470586505e-14,
+    "reference_boundary_residual": 4.130432272432001e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 79,
+    "S_max_singular": 0.9999917346420226,
+    "port_reciprocity_relative": 2.027981046505625e-14,
+    "reference_boundary_residual": 4.130432272432001e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 79,
+    "S_max_singular": 0.9999632374339149,
+    "port_reciprocity_relative": 2.43462308530261e-15,
+    "reference_boundary_residual": 4.130432272432001e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 79,
+    "S_max_singular": 0.999967789861889,
+    "port_reciprocity_relative": 2.2232174700922675e-15,
+    "reference_boundary_residual": 4.130432272432001e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 80,
+    "S_max_singular": 0.9999899456161085,
+    "port_reciprocity_relative": 2.4743722780625402e-14,
+    "reference_boundary_residual": 3.79286157668173e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 80,
+    "S_max_singular": 0.9999920648865412,
+    "port_reciprocity_relative": 2.5874413201314853e-14,
+    "reference_boundary_residual": 3.79286157668173e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 80,
+    "S_max_singular": 0.9999646751437788,
+    "port_reciprocity_relative": 1.6806628696418442e-15,
+    "reference_boundary_residual": 3.79286157668173e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 80,
+    "S_max_singular": 0.9999690646026766,
+    "port_reciprocity_relative": 2.1576815531307086e-15,
+    "reference_boundary_residual": 3.79286157668173e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 81,
+    "S_max_singular": 0.9999903101186857,
+    "port_reciprocity_relative": 2.0729637705497827e-14,
+    "reference_boundary_residual": 3.9174573944272833e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 81,
+    "S_max_singular": 0.9999923845811365,
+    "port_reciprocity_relative": 2.164719793128797e-14,
+    "reference_boundary_residual": 3.9174573944272833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 81,
+    "S_max_singular": 0.9999660733540015,
+    "port_reciprocity_relative": 2.7612328504031103e-15,
+    "reference_boundary_residual": 3.9174573944272833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 81,
+    "S_max_singular": 0.9999703005770186,
+    "port_reciprocity_relative": 2.7699089476509263e-15,
+    "reference_boundary_residual": 3.9174573944272833e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 82,
+    "S_max_singular": 0.9999906761609478,
+    "port_reciprocity_relative": 1.8522502375154624e-14,
+    "reference_boundary_residual": 3.2928560221588196e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 82,
+    "S_max_singular": 0.9999927034145503,
+    "port_reciprocity_relative": 1.9855538112349077e-14,
+    "reference_boundary_residual": 3.2928560221588196e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 82,
+    "S_max_singular": 0.9999674727736013,
+    "port_reciprocity_relative": 2.593266706481952e-15,
+    "reference_boundary_residual": 3.2928560221588196e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 82,
+    "S_max_singular": 0.9999715354538771,
+    "port_reciprocity_relative": 3.217670661458701e-15,
+    "reference_boundary_residual": 3.2928560221588196e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 83,
+    "S_max_singular": 0.999991058693879,
+    "port_reciprocity_relative": 7.78985958489817e-15,
+    "reference_boundary_residual": 4.333252452891327e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 83,
+    "S_max_singular": 0.9999930364211672,
+    "port_reciprocity_relative": 8.234659663619941e-15,
+    "reference_boundary_residual": 4.333252452891327e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 83,
+    "S_max_singular": 0.9999689364876166,
+    "port_reciprocity_relative": 1.9062575777115275e-15,
+    "reference_boundary_residual": 4.333252452891327e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 83,
+    "S_max_singular": 0.999972827730495,
+    "port_reciprocity_relative": 2.523599588666792e-15,
+    "reference_boundary_residual": 4.333252452891327e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 84,
+    "S_max_singular": 0.9999914836700068,
+    "port_reciprocity_relative": 2.6939186502449288e-14,
+    "reference_boundary_residual": 3.4068991348791564e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 84,
+    "S_max_singular": 0.9999934094301872,
+    "port_reciprocity_relative": 2.876473400027446e-14,
+    "reference_boundary_residual": 3.4068991348791564e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 84,
+    "S_max_singular": 0.9999705716663533,
+    "port_reciprocity_relative": 3.4395653521214707e-15,
+    "reference_boundary_residual": 3.4068991348791564e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 84,
+    "S_max_singular": 0.9999742777426378,
+    "port_reciprocity_relative": 3.701729503271789e-15,
+    "reference_boundary_residual": 3.4068991348791564e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 85,
+    "S_max_singular": 0.999992001214233,
+    "port_reciprocity_relative": 2.2379336131217966e-14,
+    "reference_boundary_residual": 2.88759783703293e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 85,
+    "S_max_singular": 0.999993874579534,
+    "port_reciprocity_relative": 2.3249719092806528e-14,
+    "reference_boundary_residual": 2.88759783703293e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 85,
+    "S_max_singular": 0.999972580967066,
+    "port_reciprocity_relative": 5.005106260425123e-15,
+    "reference_boundary_residual": 2.88759783703293e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 85,
+    "S_max_singular": 0.9999760863074917,
+    "port_reciprocity_relative": 3.2672035629000074e-15,
+    "reference_boundary_residual": 2.88759783703293e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 86,
+    "S_max_singular": 0.9999927218189809,
+    "port_reciprocity_relative": 4.770001566901711e-14,
+    "reference_boundary_residual": 3.3725214982485953e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 86,
+    "S_max_singular": 0.9999964511019847,
+    "port_reciprocity_relative": 6.186375064529865e-14,
+    "reference_boundary_residual": 3.3725214982485953e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 86,
+    "S_max_singular": 0.9999769130986692,
+    "port_reciprocity_relative": 4.488453903797409e-15,
+    "reference_boundary_residual": 3.3725214982485953e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 86,
+    "S_max_singular": 0.9999868983492969,
+    "port_reciprocity_relative": 3.3452242999162107e-15,
+    "reference_boundary_residual": 3.3725214982485953e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 87,
+    "S_max_singular": 0.9999951356413559,
+    "port_reciprocity_relative": 1.9244956250426125e-14,
+    "reference_boundary_residual": 2.8707878535280433e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 87,
+    "S_max_singular": 0.999999988993083,
+    "port_reciprocity_relative": 8.081103514609717e-15,
+    "reference_boundary_residual": 2.8707878535280433e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 87,
+    "S_max_singular": 0.9999833410371547,
+    "port_reciprocity_relative": 6.970595634198975e-15,
+    "reference_boundary_residual": 2.8707878535280433e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 87,
+    "S_max_singular": 0.9999999607778713,
+    "port_reciprocity_relative": 5.953145227534308e-15,
+    "reference_boundary_residual": 2.8707878535280433e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 88,
+    "S_max_singular": 0.9999971979700576,
+    "port_reciprocity_relative": 3.3694696567682466e-13,
+    "reference_boundary_residual": 2.979020110298565e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 88,
+    "S_max_singular": 0.9999980506117677,
+    "port_reciprocity_relative": 3.074874838537016e-13,
+    "reference_boundary_residual": 2.979020110298565e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 88,
+    "S_max_singular": 0.9999907005989341,
+    "port_reciprocity_relative": 3.3664744932644137e-14,
+    "reference_boundary_residual": 2.979020110298565e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 88,
+    "S_max_singular": 0.9999924141803331,
+    "port_reciprocity_relative": 2.572105040577175e-14,
+    "reference_boundary_residual": 2.979020110298565e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 89,
+    "S_max_singular": 0.9999601451386098,
+    "port_reciprocity_relative": 8.614184605052592e-11,
+    "reference_boundary_residual": 2.5167687216246116e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 89,
+    "S_max_singular": 0.9999663944717979,
+    "port_reciprocity_relative": 8.763095341060925e-11,
+    "reference_boundary_residual": 2.5167687216246116e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 89,
+    "S_max_singular": 0.999904731000276,
+    "port_reciprocity_relative": 2.2913046365417706e-12,
+    "reference_boundary_residual": 2.5167687216246116e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 89,
+    "S_max_singular": 0.9999181750982893,
+    "port_reciprocity_relative": 2.3051684489707307e-12,
+    "reference_boundary_residual": 2.5167687216246116e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 90,
+    "S_max_singular": 0.9999770358390466,
+    "port_reciprocity_relative": 4.4923923692413505e-13,
+    "reference_boundary_residual": 2.1446280885375582e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 90,
+    "S_max_singular": 0.9999810454295928,
+    "port_reciprocity_relative": 4.440943376594009e-13,
+    "reference_boundary_residual": 2.1446280885375582e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 90,
+    "S_max_singular": 0.9999148471101161,
+    "port_reciprocity_relative": 4.992482472846236e-14,
+    "reference_boundary_residual": 2.1446280885375582e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 90,
+    "S_max_singular": 0.9999256014450468,
+    "port_reciprocity_relative": 5.160149602958087e-14,
+    "reference_boundary_residual": 2.1446280885375582e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 91,
+    "S_max_singular": 0.9999839124839194,
+    "port_reciprocity_relative": 3.3207383441697887e-13,
+    "reference_boundary_residual": 2.79380072475314e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 91,
+    "S_max_singular": 0.9999870812283845,
+    "port_reciprocity_relative": 3.3250068229047167e-13,
+    "reference_boundary_residual": 2.79380072475314e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 91,
+    "S_max_singular": 0.9999420749071619,
+    "port_reciprocity_relative": 2.1815873427364585e-14,
+    "reference_boundary_residual": 2.79380072475314e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 91,
+    "S_max_singular": 0.9999494264367299,
+    "port_reciprocity_relative": 1.9867771620968852e-14,
+    "reference_boundary_residual": 2.79380072475314e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 92,
+    "S_max_singular": 0.9999856153332004,
+    "port_reciprocity_relative": 1.715130557760548e-13,
+    "reference_boundary_residual": 3.319667616885368e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 92,
+    "S_max_singular": 0.9999886975331423,
+    "port_reciprocity_relative": 1.7226920714477204e-13,
+    "reference_boundary_residual": 3.319667616885368e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 92,
+    "S_max_singular": 0.9999492143919637,
+    "port_reciprocity_relative": 1.96784864316797e-14,
+    "reference_boundary_residual": 3.319667616885368e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 92,
+    "S_max_singular": 0.9999557957611589,
+    "port_reciprocity_relative": 1.7139956269353014e-14,
+    "reference_boundary_residual": 3.319667616885368e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 93,
+    "S_max_singular": 0.9999861593884786,
+    "port_reciprocity_relative": 1.524267641971317e-13,
+    "reference_boundary_residual": 2.921271634938993e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 93,
+    "S_max_singular": 0.9999893538836025,
+    "port_reciprocity_relative": 1.567462044144234e-13,
+    "reference_boundary_residual": 2.921271634938993e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 93,
+    "S_max_singular": 0.9999519824727107,
+    "port_reciprocity_relative": 1.742150808785405e-14,
+    "reference_boundary_residual": 2.921271634938993e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 93,
+    "S_max_singular": 0.9999583880398754,
+    "port_reciprocity_relative": 1.8162103571276042e-14,
+    "reference_boundary_residual": 2.921271634938993e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 94,
+    "S_max_singular": 0.99998620627398,
+    "port_reciprocity_relative": 5.200198785846135e-14,
+    "reference_boundary_residual": 2.43374036151349e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 94,
+    "S_max_singular": 0.9999896279062689,
+    "port_reciprocity_relative": 5.240432817299522e-14,
+    "reference_boundary_residual": 2.43374036151349e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 94,
+    "S_max_singular": 0.9999529825540681,
+    "port_reciprocity_relative": 7.653346765168719e-15,
+    "reference_boundary_residual": 2.43374036151349e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 94,
+    "S_max_singular": 0.9999594798832855,
+    "port_reciprocity_relative": 7.399701116645908e-15,
+    "reference_boundary_residual": 2.43374036151349e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 95,
+    "S_max_singular": 0.9999859521202308,
+    "port_reciprocity_relative": 1.1949821378437312e-13,
+    "reference_boundary_residual": 2.83454000671304e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 95,
+    "S_max_singular": 0.9999896951736685,
+    "port_reciprocity_relative": 1.2110059720701722e-13,
+    "reference_boundary_residual": 2.83454000671304e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 95,
+    "S_max_singular": 0.999952999417776,
+    "port_reciprocity_relative": 5.347942881828334e-15,
+    "reference_boundary_residual": 2.83454000671304e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 95,
+    "S_max_singular": 0.9999597626621916,
+    "port_reciprocity_relative": 4.0517147193339415e-15,
+    "reference_boundary_residual": 2.83454000671304e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 96,
+    "S_max_singular": 0.9999854711257563,
+    "port_reciprocity_relative": 8.142728408249721e-14,
+    "reference_boundary_residual": 2.605397051075201e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 96,
+    "S_max_singular": 0.9999896251920638,
+    "port_reciprocity_relative": 8.229171526427933e-14,
+    "reference_boundary_residual": 2.605397051075201e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 96,
+    "S_max_singular": 0.9999523402395651,
+    "port_reciprocity_relative": 4.2171097951840015e-15,
+    "reference_boundary_residual": 2.605397051075201e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 96,
+    "S_max_singular": 0.9999595101691432,
+    "port_reciprocity_relative": 3.810765628559381e-15,
+    "reference_boundary_residual": 2.605397051075201e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 97,
+    "S_max_singular": 0.9999847943676713,
+    "port_reciprocity_relative": 1.6629886089190497e-14,
+    "reference_boundary_residual": 1.9958004194572685e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 97,
+    "S_max_singular": 0.9999894493654159,
+    "port_reciprocity_relative": 1.671569984161683e-14,
+    "reference_boundary_residual": 1.9958004194572685e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 97,
+    "S_max_singular": 0.9999511416609144,
+    "port_reciprocity_relative": 4.483458226574667e-15,
+    "reference_boundary_residual": 1.9958004194572685e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 97,
+    "S_max_singular": 0.9999588463672053,
+    "port_reciprocity_relative": 2.7946609387677967e-15,
+    "reference_boundary_residual": 1.9958004194572685e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 98,
+    "S_max_singular": 0.9999839347714273,
+    "port_reciprocity_relative": 3.401756727083271e-14,
+    "reference_boundary_residual": 2.3583865340186824e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 98,
+    "S_max_singular": 0.9999891825095016,
+    "port_reciprocity_relative": 3.486058928424915e-14,
+    "reference_boundary_residual": 2.3583865340186824e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 98,
+    "S_max_singular": 0.9999494668404825,
+    "port_reciprocity_relative": 4.116741920779144e-15,
+    "reference_boundary_residual": 2.3583865340186824e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 98,
+    "S_max_singular": 0.9999578300858032,
+    "port_reciprocity_relative": 4.82988235012296e-15,
+    "reference_boundary_residual": 2.3583865340186824e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 99,
+    "S_max_singular": 0.9999828968330936,
+    "port_reciprocity_relative": 1.7989516581977933e-14,
+    "reference_boundary_residual": 2.1697701520896693e-16
+  },
+  {
+    "method": "DG-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 99,
+    "S_max_singular": 0.9999888311980021,
+    "port_reciprocity_relative": 1.7998102783756505e-14,
+    "reference_boundary_residual": 2.1697701520896693e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "full_geometry_Green_correction",
+    "index": 99,
+    "S_max_singular": 0.9999473430754123,
+    "port_reciprocity_relative": 5.5972216197761485e-15,
+    "reference_boundary_residual": 2.1697701520896693e-16
+  },
+  {
+    "method": "GI-MTL",
+    "variant": "static_geometry_Green_correction",
+    "index": 99,
+    "S_max_singular": 0.9999564878667939,
+    "port_reciprocity_relative": 5.49573158012134e-15,
+    "reference_boundary_residual": 2.1697701520896693e-16
+  }
+]

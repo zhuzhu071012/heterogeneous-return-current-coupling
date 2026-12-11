@@ -1,0 +1,11 @@
+{
+  "name": "CC_M0_3000000",
+  "kind": "CC",
+  "level": "M0",
+  "f_Hz": 3000000.0,
+  "seconds": 15.568042993545532,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "23b45a5e63eb6919764b70f45f8f98c148d383f58468ca8ba27cd8aec9d5ee59",
+  "warnings": []
+}

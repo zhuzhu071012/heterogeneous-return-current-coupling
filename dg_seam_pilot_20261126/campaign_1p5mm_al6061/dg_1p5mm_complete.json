@@ -1,0 +1,68 @@
+{
+  "t_g_mm": 1.5,
+  "sigma_Al_Sm": 24000000.0,
+  "sigma_CF_Sm": 16500.0,
+  "algebraic_checks": {
+    "1MHz": {
+      "f_Hz": 1000000.0,
+      "n_dof": 1036,
+      "n_y_branches": 940,
+      "reciprocity_matrix_rel": 7.436439591678082e-16,
+      "reciprocity_port_rel": 1.5868780779214184e-10,
+      "kcl_residual_rel": 3.1138140825896965e-11,
+      "p_in_W": 0.0012497896996794123,
+      "min_eig_all": -4.487609869350458e-15,
+      "min_eig_nonref": 1.48098817224598e-14
+    },
+    "10MHz": {
+      "f_Hz": 10000000.0,
+      "n_dof": 1036,
+      "n_y_branches": 940,
+      "reciprocity_matrix_rel": 8.633526191422698e-16,
+      "reciprocity_port_rel": 2.224046907639282e-12,
+      "kcl_residual_rel": 3.479131894252357e-12,
+      "p_in_W": 0.0012331677103852546,
+      "min_eig_all": -9.959002543012927e-16,
+      "min_eig_nonref": 2.4538916552169264e-13
+    },
+    "100MHz": {
+      "f_Hz": 100000000.0,
+      "n_dof": 1036,
+      "n_y_branches": 940,
+      "reciprocity_matrix_rel": 8.99113979232656e-16,
+      "reciprocity_port_rel": 1.7274108294675347e-13,
+      "kcl_residual_rel": 6.834023704866458e-13,
+      "p_in_W": 0.0005638114013572841,
+      "min_eig_all": 7.211297253693996e-15,
+      "min_eig_nonref": 4.3870072678908044e-11
+    },
+    "300MHz": {
+      "f_Hz": 300000000.0,
+      "n_dof": 1036,
+      "n_y_branches": 940,
+      "reciprocity_matrix_rel": 1.2875152797097044e-15,
+      "reciprocity_port_rel": 3.910960004185227e-13,
+      "kcl_residual_rel": 2.9795090640865346e-13,
+      "p_in_W": 0.0001842088746907938,
+      "min_eig_all": 1.178349813713694e-13,
+      "min_eig_nonref": 2.88422397040209e-11
+    },
+    "100MHz_asym3": {
+      "f_Hz": 100000000.0,
+      "n_dof": 1036,
+      "n_y_branches": 940,
+      "reciprocity_matrix_rel": 8.99113979232656e-16,
+      "reciprocity_port_rel": 0.03996399373160453,
+      "kcl_residual_rel": 6.318232159293957e-13,
+      "p_in_W": 0.0005791489795477269,
+      "min_eig_all": 7.387960786253337e-15,
+      "min_eig_nonref": 4.387016643084533e-11
+    }
+  },
+  "timing_server_s": {
+    "setup_single_seam_s": 4.001,
+    "setup_multi_seam_s": 5.57,
+    "per_freq_single_seam_s": 0.4566,
+    "per_freq_multi_seam_s": 0.5626
+  }
+}

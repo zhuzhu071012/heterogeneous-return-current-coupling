@@ -1,0 +1,13 @@
+{
+  "name": "B3r110_N64_800000000",
+  "variant": "B3r110",
+  "f_Hz": 800000000.0,
+  "kind": "AA",
+  "level": "M1",
+  "main_segments": 64,
+  "seconds": 45.83540368080139,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "0b149af3148093099efc1a9893b8ec21bbc588aaf997ed0f45b9cc2c36d7276b",
+  "warnings": []
+}

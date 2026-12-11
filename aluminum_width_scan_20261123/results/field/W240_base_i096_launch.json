@@ -1,0 +1,13 @@
+{
+  "pid": 2484,
+  "epoch": 1795434890.033525,
+  "job": {
+    "name": "W240_base_i096",
+    "kind": "AA",
+    "level": "W240_base",
+    "mode": "DM",
+    "width_mm": 240,
+    "index": 96,
+    "f_Hz": 2424272727.272727
+  }
+}

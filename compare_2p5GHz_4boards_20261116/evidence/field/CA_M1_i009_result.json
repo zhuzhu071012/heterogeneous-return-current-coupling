@@ -1,0 +1,12 @@
+{
+  "name": "CA_M1_i009",
+  "kind": "CA",
+  "level": "M1",
+  "index": 9,
+  "f_Hz": 228181818.1818182,
+  "seconds": 44.09208273887634,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "1a1642e9eddd14a28f111e74359722a1f4181159fef41bed5555eb3a5335d95e",
+  "warnings": []
+}

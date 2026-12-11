@@ -1,0 +1,1 @@
+{"conductivity_alone_preserves_signature": true, "geometry_change_invalidates_signature": true, "wire_change_invalidates_signature": true, "mesh_change_invalidates_signature": true, "permittivity_change_invalidates_signature": true, "operator_change_changes_hash": true, "failed_PEC_blocks_before_any_material_solve": true}

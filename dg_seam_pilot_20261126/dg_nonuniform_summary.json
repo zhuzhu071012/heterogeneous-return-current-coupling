@@ -1,0 +1,7 @@
+{
+  "ng": 64,
+  "n_nodes": 26,
+  "setup_seconds": 6.634,
+  "solve_28cases_seconds": 20.577,
+  "seconds_per_case": 0.735
+}

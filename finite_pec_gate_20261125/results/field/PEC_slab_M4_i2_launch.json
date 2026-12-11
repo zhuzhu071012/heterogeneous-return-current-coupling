@@ -1,0 +1,23 @@
+{
+  "pid": 30388,
+  "epoch": 1795615766.397065,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_slab_M4_i2",
+    "--execute-prefeko",
+    "-np",
+    "1",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_slab_M4_i2",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M4",
+    "index": 2,
+    "f_Hz": 1500000000.0,
+    "main_segments": 108,
+    "ground_segments": 12
+  }
+}

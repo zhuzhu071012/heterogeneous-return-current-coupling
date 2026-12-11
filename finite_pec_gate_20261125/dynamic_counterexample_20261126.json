@@ -1,0 +1,89 @@
+{
+  "scope": "single basis thin-layer counterexample; does not establish full-system error attribution",
+  "rows": [
+    {
+      "cell_width_m": 0.015,
+      "thickness_m": 1e-05,
+      "f_Hz": 100000000.0,
+      "static_consistent": 0.18567723071236325,
+      "dynamic_code_real": -0.003216590887786249,
+      "dynamic_code_imag": 1.0788291914476389e-05,
+      "dynamic_consistent_real": 1.087471957908717e-08,
+      "dynamic_consistent_imag": -7.671529206273623e-11,
+      "quadrature_static_relative": 3.552713678800501e-15,
+      "quadrature_dynamic_relative": 0.0,
+      "dynamic_code_real_over_static": -0.01732356129744924,
+      "charge_contribution_to_weak_real_Ohm": 0.00015431716174373476
+    },
+    {
+      "cell_width_m": 0.015,
+      "thickness_m": 1e-05,
+      "f_Hz": 1500000000.0,
+      "static_consistent": 0.18567723071236325,
+      "dynamic_code_real": -0.7221918091581754,
+      "dynamic_code_imag": 0.03635344433110488,
+      "dynamic_consistent_real": 2.4231800324542167e-06,
+      "dynamic_consistent_imag": -2.5701199859242537e-07,
+      "quadrature_static_relative": 3.552713678800501e-15,
+      "quadrature_dynamic_relative": 4.461862569021866e-16,
+      "dynamic_code_real_over_static": -3.8895011864806346,
+      "charge_contribution_to_weak_real_Ohm": 0.034666966703395564
+    },
+    {
+      "cell_width_m": 0.015,
+      "thickness_m": 1e-05,
+      "f_Hz": 2500000000.0,
+      "static_consistent": 0.18567723071236325,
+      "dynamic_code_real": -1.998469493938344,
+      "dynamic_code_imag": 0.16783267848460337,
+      "dynamic_consistent_real": 6.6156733938692095e-06,
+      "dynamic_consistent_imag": -1.1743401568753485e-06,
+      "quadrature_static_relative": 3.552713678800501e-15,
+      "quadrature_dynamic_relative": 6.206161519351029e-17,
+      "dynamic_code_real_over_static": -10.763137118488254,
+      "charge_contribution_to_weak_real_Ohm": 0.09602803779100298
+    },
+    {
+      "cell_width_m": 0.03,
+      "thickness_m": 1e-05,
+      "f_Hz": 100000000.0,
+      "static_consistent": 0.04647557676716786,
+      "dynamic_code_real": -0.006437123209929577,
+      "dynamic_code_imag": 4.315248911773706e-05,
+      "dynamic_consistent_real": 5.438690214942142e-09,
+      "dynamic_consistent_imag": -7.670771058845615e-11,
+      "quadrature_static_relative": 8.288680852786001e-11,
+      "quadrature_dynamic_relative": 2.553810242111639e-14,
+      "dynamic_code_real_over_static": -0.1385055045616348,
+      "charge_contribution_to_weak_real_Ohm": 0.0006172589410461635
+    },
+    {
+      "cell_width_m": 0.03,
+      "thickness_m": 1e-05,
+      "f_Hz": 1500000000.0,
+      "static_consistent": 0.04647557676716786,
+      "dynamic_code_real": -1.4360684440406701,
+      "dynamic_code_imag": 0.144729634746825,
+      "dynamic_consistent_real": 1.177243816457368e-06,
+      "dynamic_consistent_imag": -2.5138217844024773e-07,
+      "quadrature_static_relative": 8.288680852786001e-11,
+      "quadrature_dynamic_relative": 2.7225623793617317e-14,
+      "dynamic_code_real_over_static": -30.899421673345735,
+      "charge_contribution_to_weak_real_Ohm": 0.13801546238824552
+    },
+    {
+      "cell_width_m": 0.03,
+      "thickness_m": 1e-05,
+      "f_Hz": 2500000000.0,
+      "static_consistent": 0.04647557676716786,
+      "dynamic_code_real": -3.928959583768539,
+      "dynamic_code_imag": 0.6626015921953301,
+      "dynamic_consistent_real": 3.053779710725473e-06,
+      "dynamic_consistent_imag": -1.1047645108013573e-06,
+      "quadrature_static_relative": 8.288680852786001e-11,
+      "quadrature_dynamic_relative": 2.7248551483182987e-14,
+      "dynamic_code_real_over_static": -84.53815653438232,
+      "charge_contribution_to_weak_real_Ohm": 0.3791176504493971
+    }
+  ]
+}

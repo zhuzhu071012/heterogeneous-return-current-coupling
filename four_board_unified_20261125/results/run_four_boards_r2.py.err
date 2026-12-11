@@ -1,0 +1,4 @@
+F:\CodexResearch\heterogeneous_four_board_unified_20261125\dependencies\gi_source.py:26: RuntimeWarning: overflow encountered in tanh
+  th = np.tanh(q*thickness)
+F:\CodexResearch\heterogeneous_four_board_unified_20261125\dependencies\gi_source.py:26: RuntimeWarning: overflow encountered in tanh
+  th = np.tanh(q*thickness)

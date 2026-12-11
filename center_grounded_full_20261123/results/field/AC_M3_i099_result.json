@@ -1,0 +1,13 @@
+{
+  "name": "AC_M3_i099",
+  "kind": "AC",
+  "level": "M3",
+  "mode": "DM",
+  "index": 99,
+  "f_Hz": 2500000000.0,
+  "seconds": 1664.308932542801,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "0a504f04965222c5cd7ba67485a6cc428bbca8759ee15629b7a915cb1ab164ab",
+  "warnings": []
+}

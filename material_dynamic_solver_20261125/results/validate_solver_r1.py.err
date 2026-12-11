@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_material_dynamic_solver_20261125\validate_solver_r1.py", line 88, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_material_dynamic_solver_20261125\validate_solver_r1.py", line 87, in main
+    assert summary['implementation_passed'],'Failed checks preserved; do not label as validated'
+AssertionError: Failed checks preserved; do not label as validated

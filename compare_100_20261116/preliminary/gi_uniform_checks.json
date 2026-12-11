@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "AA",
+    "index": 0,
+    "V_relative": 3.795005250259865e-12
+  },
+  {
+    "kind": "CC",
+    "index": 0,
+    "V_relative": 7.1186578947539126e-12
+  },
+  {
+    "kind": "AA",
+    "index": 25,
+    "V_relative": 1.6533679700284823e-15
+  },
+  {
+    "kind": "CC",
+    "index": 25,
+    "V_relative": 2.405545587309075e-15
+  },
+  {
+    "kind": "AA",
+    "index": 50,
+    "V_relative": 1.436130784866284e-15
+  },
+  {
+    "kind": "CC",
+    "index": 50,
+    "V_relative": 1.0155230463782591e-15
+  },
+  {
+    "kind": "AA",
+    "index": 75,
+    "V_relative": 9.956509344259727e-16
+  },
+  {
+    "kind": "CC",
+    "index": 75,
+    "V_relative": 1.233137471414433e-15
+  },
+  {
+    "kind": "AA",
+    "index": 99,
+    "V_relative": 6.757164604704244e-16
+  },
+  {
+    "kind": "CC",
+    "index": 99,
+    "V_relative": 1.0282197542424725e-15
+  }
+]

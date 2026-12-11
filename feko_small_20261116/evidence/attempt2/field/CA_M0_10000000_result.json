@@ -1,0 +1,11 @@
+{
+  "name": "CA_M0_10000000",
+  "kind": "CA",
+  "level": "M0",
+  "f_Hz": 10000000.0,
+  "seconds": 15.12580156326294,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "3437d25b7754ca81f91062f33ce25f71448cebe29d1aec7051540548885a9072",
+  "warnings": []
+}

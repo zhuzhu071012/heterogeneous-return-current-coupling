@@ -1,0 +1,58 @@
+{
+  "common_points": [
+    {
+      "method": "FEKO",
+      "f_Hz": 1000000.0,
+      "channel": "NEXT",
+      "old_dB": -98.40677779159599,
+      "new_dB": -98.40677779159599,
+      "old_phase_deg": -103.09501175361704,
+      "new_phase_deg": -103.09501175361704,
+      "absolute_complex_difference": 0.0
+    },
+    {
+      "method": "FEKO",
+      "f_Hz": 1000000.0,
+      "channel": "FEXT",
+      "old_dB": -101.62598370304364,
+      "new_dB": -101.62598370304364,
+      "old_phase_deg": 71.01335793349803,
+      "new_phase_deg": 71.01335793349803,
+      "absolute_complex_difference": 0.0
+    },
+    {
+      "method": "DG-MTL",
+      "f_Hz": 1000000.0,
+      "channel": "NEXT",
+      "old_dB": -96.54553785386285,
+      "new_dB": -96.54553785386285,
+      "old_phase_deg": -115.42478012818177,
+      "new_phase_deg": -115.42478012818177,
+      "absolute_complex_difference": 0.0
+    },
+    {
+      "method": "DG-MTL",
+      "f_Hz": 1000000.0,
+      "channel": "FEXT",
+      "old_dB": -99.56928861101736,
+      "new_dB": -99.56928861101736,
+      "old_phase_deg": 52.749053372967595,
+      "new_phase_deg": 52.749053372967595,
+      "absolute_complex_difference": 0.0
+    }
+  ],
+  "file_checks": {
+    "_loads.csv": {
+      "byte_identical": true,
+      "old_sha256": "92c530ad08ac657f7b03a4d8977510cc66900a8c8fe766e46b5c5f7effed4357",
+      "new_sha256": "92c530ad08ac657f7b03a4d8977510cc66900a8c8fe766e46b5c5f7effed4357"
+    },
+    "_ground.cfm": {
+      "byte_identical": true,
+      "old_sha256": "9d2b5ba6908963e821dea7907134ae07daadf50ee3942def3cbdfbc13b00f97e",
+      "new_sha256": "9d2b5ba6908963e821dea7907134ae07daadf50ee3942def3cbdfbc13b00f97e"
+    },
+    "pre_identical_except_mesh_filename": true,
+    "DG_source_identical": true
+  }
+}

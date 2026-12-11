@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_four_board_unified_20261125\run_four_boards.py", line 89, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_four_board_unified_20261125\run_four_boards.py", line 33, in main
+    ff=[r for r in rows('feko_responses.csv') if r['variant']=='M2'];native=[r for r in read('field_results.json') if r['level']=='M2']
+  File "F:\CodexResearch\heterogeneous_four_board_unified_20261125\run_four_boards.py", line 14, in rows
+    def rows(n):return list(csv.DictReader((I/n).open(encoding='utf8-sig')))
+  File "C:\Program Files\ANSYS Inc\v251\commonfiles\CPython\3_10\winx64\Release\python\lib\pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+LookupError: unknown encoding: utf8-sig

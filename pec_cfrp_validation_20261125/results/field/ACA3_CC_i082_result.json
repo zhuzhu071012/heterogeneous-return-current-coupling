@@ -1,0 +1,19 @@
+{
+  "name": "ACA3_CC_i082",
+  "kind": "CC",
+  "mode": "DM",
+  "level": "B2",
+  "index": 82,
+  "f_Hz": 2070878787.8787878,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_CFRP",
+  "processes": 1,
+  "seconds": 6.023809909820557,
+  "returncode": 99,
+  "finished": false,
+  "warnings": [
+    "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+  ],
+  "pre_sha256": "6d9f0c31be6f894887616a85abfd46fad3f7c37445cc43571be41a6b414f373e"
+}

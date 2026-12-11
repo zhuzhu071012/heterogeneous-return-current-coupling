@@ -1,0 +1,13 @@
+{
+  "pid": 33108,
+  "epoch": 1795486185.7194555,
+  "job": {
+    "name": "infinite_PEC_M2_i083",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 83,
+    "f_Hz": 2096121212.121212,
+    "plane": "infinite_PEC"
+  }
+}

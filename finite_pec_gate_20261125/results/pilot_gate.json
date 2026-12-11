@@ -1,0 +1,215 @@
+{
+  "reference": "EFIE M3, not converged",
+  "model_errors": [
+    {
+      "model": "Repaired static / coarse space",
+      "mode": "DM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 2.5408459645473433,
+      "max_dB": 13.206421609623183,
+      "max_deg": 56.55703907117781
+    },
+    {
+      "model": "Refined wire / coarse plate",
+      "mode": "DM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 9.572179165242229,
+      "max_dB": 24.990829756856957,
+      "max_deg": 28.924891895912545
+    },
+    {
+      "model": "Refined wire / thin boundary layers",
+      "mode": "DM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 3.388929716680594,
+      "max_dB": 15.788659408155997,
+      "max_deg": 179.54467181689992
+    },
+    {
+      "model": "Refined wire and plate",
+      "mode": "DM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 0.3657832287956193,
+      "max_dB": 1.2645205347107389,
+      "max_deg": 33.3964983426066
+    },
+    {
+      "model": "Finer plate (GHz samples only)",
+      "mode": "DM",
+      "channel": "NEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.0853244593085569,
+      "max_dB": 0.7786170513111279,
+      "max_deg": 4.103586094042397
+    },
+    {
+      "model": "Repaired static / coarse space",
+      "mode": "DM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 5.014412795379857,
+      "max_dB": 17.58352939785066,
+      "max_deg": 33.650510489585045
+    },
+    {
+      "model": "Refined wire / coarse plate",
+      "mode": "DM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 19.343838456918213,
+      "max_dB": 31.462529793465535,
+      "max_deg": 49.06067489634828
+    },
+    {
+      "model": "Refined wire / thin boundary layers",
+      "mode": "DM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 5.167519198480427,
+      "max_dB": 20.110458566948815,
+      "max_deg": 39.28106366176374
+    },
+    {
+      "model": "Refined wire and plate",
+      "mode": "DM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 1.2113652546295275,
+      "max_dB": 8.83135610176506,
+      "max_deg": 56.14848693565146
+    },
+    {
+      "model": "Finer plate (GHz samples only)",
+      "mode": "DM",
+      "channel": "FEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.1733515118549162,
+      "max_dB": 1.0099977612556452,
+      "max_deg": 14.872294435150422
+    },
+    {
+      "model": "Repaired static / coarse space",
+      "mode": "CM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 1.3276754905991757,
+      "max_dB": 15.995731776368354,
+      "max_deg": 69.16586645475053
+    },
+    {
+      "model": "Refined wire / coarse plate",
+      "mode": "CM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 2.9575253878617227,
+      "max_dB": 24.758735489671395,
+      "max_deg": 86.65476281422774
+    },
+    {
+      "model": "Refined wire / thin boundary layers",
+      "mode": "CM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 1.1483594159833337,
+      "max_dB": 12.573630369042803,
+      "max_deg": 87.9962858580331
+    },
+    {
+      "model": "Refined wire and plate",
+      "mode": "CM",
+      "channel": "NEXT",
+      "samples": 4,
+      "complex_relative_L2": 0.49165212307589584,
+      "max_dB": 7.990870359918182,
+      "max_deg": 38.636885896985405
+    },
+    {
+      "model": "Finer plate (GHz samples only)",
+      "mode": "CM",
+      "channel": "NEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.2516226023953476,
+      "max_dB": 2.4006048559393673,
+      "max_deg": 11.358164428527846
+    },
+    {
+      "model": "Repaired static / coarse space",
+      "mode": "CM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 2.8278060958131954,
+      "max_dB": 22.502884652727694,
+      "max_deg": 64.44962221062866
+    },
+    {
+      "model": "Refined wire / coarse plate",
+      "mode": "CM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 4.833154570050235,
+      "max_dB": 24.792005789627403,
+      "max_deg": 67.23153686425466
+    },
+    {
+      "model": "Refined wire / thin boundary layers",
+      "mode": "CM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 3.552509510386587,
+      "max_dB": 24.45997501876846,
+      "max_deg": 66.99487000906988
+    },
+    {
+      "model": "Refined wire and plate",
+      "mode": "CM",
+      "channel": "FEXT",
+      "samples": 4,
+      "complex_relative_L2": 0.4667116604363736,
+      "max_dB": 10.614672543095553,
+      "max_deg": 37.88852040877479
+    },
+    {
+      "model": "Finer plate (GHz samples only)",
+      "mode": "CM",
+      "channel": "FEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.17370523022156867,
+      "max_dB": 2.1546236971351247,
+      "max_deg": 19.64660682825725
+    }
+  ],
+  "reference_mesh_changes": [
+    {
+      "mode": "DM",
+      "channel": "NEXT",
+      "max_dB": 0.4449900590128776,
+      "max_deg": 0.4330189033554574
+    },
+    {
+      "mode": "DM",
+      "channel": "FEXT",
+      "max_dB": 4.299841300338423,
+      "max_deg": 11.591361254354146
+    },
+    {
+      "mode": "CM",
+      "channel": "NEXT",
+      "max_dB": 0.28556360750348975,
+      "max_deg": 38.42997517469312
+    },
+    {
+      "mode": "CM",
+      "channel": "FEXT",
+      "max_dB": 1.9713315257264683,
+      "max_deg": 71.01035240209329
+    }
+  ],
+  "CFIE_reference_rejected_as_unconverged": true,
+  "PEC_gate_passed": false,
+  "material_stage_enabled": false,
+  "scope": "four pilot samples; no full-band convergence claim"
+}

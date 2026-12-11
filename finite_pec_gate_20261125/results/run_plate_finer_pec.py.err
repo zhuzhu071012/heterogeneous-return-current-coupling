@@ -1,0 +1,3 @@
+F:\CodexResearch\heterogeneous_finite_pec_gate_20261125\legacy\kernels.py:32: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  result+=quad(outer,0,1,epsabs=1e-9,epsrel=1e-8,limit=200,points=pp)[0]

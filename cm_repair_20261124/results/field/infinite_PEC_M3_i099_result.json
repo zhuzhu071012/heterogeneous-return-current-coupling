@@ -1,0 +1,15 @@
+{
+  "name": "infinite_PEC_M3_i099",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M3",
+  "index": 99,
+  "f_Hz": 2500000000.0,
+  "plane": "infinite_PEC",
+  "ground_segments": 6,
+  "seconds": 3.0560431480407715,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "eabf2899132a7cd8a0f4a418a8b1a36ba3bffa78cbf24ad99eddffe90b8ef2df",
+  "warnings": []
+}

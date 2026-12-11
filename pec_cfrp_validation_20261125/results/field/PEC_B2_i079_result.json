@@ -1,0 +1,17 @@
+{
+  "name": "PEC_B2_i079",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "B2",
+  "index": 79,
+  "f_Hz": 1995151515.1515152,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_PEC",
+  "processes": 1,
+  "seconds": 265.24220871925354,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "77c0d61381943de0980afc828076d02b9d51987670fb69640458b3391edaa938"
+}

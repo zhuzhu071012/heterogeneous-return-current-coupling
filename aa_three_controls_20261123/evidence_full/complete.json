@@ -1,0 +1,7 @@
+{
+  "rows": 300,
+  "max_residual": 8.976962126977442e-16,
+  "all_finite": true,
+  "endpoint_all_controls_pass": false,
+  "epoch": 1795414222.6713593
+}

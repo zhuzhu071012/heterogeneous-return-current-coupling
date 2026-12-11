@@ -1,0 +1,14 @@
+{
+  "pid": 23172,
+  "epoch": 1795486190.6462965,
+  "job": {
+    "name": "finite_PEC_M2_i027",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "plane": "finite_PEC",
+    "ground_segments": 3
+  }
+}

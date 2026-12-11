@@ -1,0 +1,2014 @@
+{
+  "baseline\\field\\AA_M2_i000.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i000.pre",
+    "sha256": "e8ce23ef1affd75750687a836b9c20e4c0ba7851d41ff763ed9aa85eaa6f1413"
+  },
+  "baseline\\field\\AA_M2_i000_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i000_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i000.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i000.out",
+    "sha256": "7ae7c902a76a2e825a5d9ce064b3890d8baae396e5a73f0389a63479016bc8b3"
+  },
+  "baseline\\field\\AA_M2_i000_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i000_sp.csv",
+    "sha256": "19e2366f9457fb2310799f7d4a0a2dba705ac494d864c87b4adae99977e8a137"
+  },
+  "baseline\\field\\AA_M2_i000_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i000_result.json",
+    "sha256": "552f3f9f47250d5b1f2431015799be0555b662940eb9de24e46f29d775a2f9a8"
+  },
+  "baseline\\field\\AA_M2_i001.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i001.pre",
+    "sha256": "55e007d6870abb18331d22577e5618d056746a2ac7968d874d9f2d05304bf0ba"
+  },
+  "baseline\\field\\AA_M2_i001_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i001_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i001.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i001.out",
+    "sha256": "a5179de743fbcc23a2c0d6488986d3018ef822dc311a5b27f4ec0fbbd0a27788"
+  },
+  "baseline\\field\\AA_M2_i001_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i001_sp.csv",
+    "sha256": "1a91a502ca5353637e72aad3d729bf7657e009aa2ac97e5aa0341a5a5abcc55d"
+  },
+  "baseline\\field\\AA_M2_i001_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i001_result.json",
+    "sha256": "17ea82126271636255c834207edd5ab12586e627b2c093b1b412da219f1266b5"
+  },
+  "baseline\\field\\AA_M2_i002.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i002.pre",
+    "sha256": "145f2c76e9f3f7cb54dc442a3a33b0310244c0fb6b545e294d4153ba1554c1ec"
+  },
+  "baseline\\field\\AA_M2_i002_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i002_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i002.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i002.out",
+    "sha256": "fd89e25e04cdc576637dffa22a613a7897f89603e5eeb1cb87fefa4e19a85842"
+  },
+  "baseline\\field\\AA_M2_i002_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i002_sp.csv",
+    "sha256": "6fbc38acc1f54e8acc0da5b19b154451ee8af0a451de523daf8495d2d0c761cd"
+  },
+  "baseline\\field\\AA_M2_i002_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i002_result.json",
+    "sha256": "9c3f837830c33f58db36f75d72cc4e462d1375ef6f9039e5ab8a992d134666fc"
+  },
+  "baseline\\field\\AA_M2_i003.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i003.pre",
+    "sha256": "2e2975e7577ccfa6b1a12bcea87d3c8d1c620feae9184ba0433298fd6a921724"
+  },
+  "baseline\\field\\AA_M2_i003_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i003_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i003.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i003.out",
+    "sha256": "e02fa7303fd1356328a7bca04d951a71166c6823f692aa8966b4c9972bd65505"
+  },
+  "baseline\\field\\AA_M2_i003_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i003_sp.csv",
+    "sha256": "118c0bc9267fcdb028af32c3dabc533318f45f5afb43c9743bece79ef18561f0"
+  },
+  "baseline\\field\\AA_M2_i003_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i003_result.json",
+    "sha256": "81c788a0a993cba4463a9f933b20ae9e711d789ad692240af74696d2e22eb78f"
+  },
+  "baseline\\field\\AA_M2_i004.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i004.pre",
+    "sha256": "0dcae894e08c6a3ff7e022d672dae53dd388dc594bb3b1e47ab744769b990f90"
+  },
+  "baseline\\field\\AA_M2_i004_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i004_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i004.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i004.out",
+    "sha256": "8bbf4073c96794ed360029b9ad4f6de5d78948eedd2de5abbe08235af38009ed"
+  },
+  "baseline\\field\\AA_M2_i004_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i004_sp.csv",
+    "sha256": "2092ac55b132cdd381a35090d374911a6229158c06b80ba9c3639ce578a51d39"
+  },
+  "baseline\\field\\AA_M2_i004_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i004_result.json",
+    "sha256": "086a1d2ef2ca01528d508a2e22b7a96c784df074ca8b064cfd1e7dfe44cf9829"
+  },
+  "baseline\\field\\AA_M2_i005.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i005.pre",
+    "sha256": "657f2070c131c50c4a840788520d41894aa972f5c9f5052bb85bc1d320300dc4"
+  },
+  "baseline\\field\\AA_M2_i005_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i005_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i005.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i005.out",
+    "sha256": "5d5080de3d4fd2c50cd0c4228cc7734cd532d6650f76d1e688ec42b76089ab07"
+  },
+  "baseline\\field\\AA_M2_i005_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i005_sp.csv",
+    "sha256": "bb3ba1e26bd97c13c796cc6e613fa7a2b0ebbe04905236e29338dfa793be9e90"
+  },
+  "baseline\\field\\AA_M2_i005_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i005_result.json",
+    "sha256": "4219fba90fea441005e82054553f83482d21920414f4840b8988844a7ca8dc33"
+  },
+  "baseline\\field\\AA_M2_i006.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i006.pre",
+    "sha256": "25d874c402b1ac9548f5d39dc7900d777e8688ee61357904bb76ddd013e998b7"
+  },
+  "baseline\\field\\AA_M2_i006_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i006_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i006.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i006.out",
+    "sha256": "658a7258bf67a9dff1ee3deacb1cfc973e6fef99d03dca84ae6b1898d1ddb5cb"
+  },
+  "baseline\\field\\AA_M2_i006_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i006_sp.csv",
+    "sha256": "12158e34a32eea6173b74798c15c74636432f410bf7f485e7e837396ccf2c821"
+  },
+  "baseline\\field\\AA_M2_i006_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i006_result.json",
+    "sha256": "e78e7de5d3c73d3b396e7f3e4e98a385360c87529e80c0e68b9e92df0e55c793"
+  },
+  "baseline\\field\\AA_M2_i007.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i007.pre",
+    "sha256": "1a63253ec0a6b3b9327046fdc83aa02b8f0fcd0af666830ae17426a9ba5b1d6a"
+  },
+  "baseline\\field\\AA_M2_i007_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i007_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i007.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i007.out",
+    "sha256": "5b0c42913b54f82531b0bf95f49be5e2107c9c4501d5946ad5fe5b358d656a2d"
+  },
+  "baseline\\field\\AA_M2_i007_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i007_sp.csv",
+    "sha256": "8e5935eece26c7cc46c8149ccd2f09165edb688c425ca2530bee84d19b9270a4"
+  },
+  "baseline\\field\\AA_M2_i007_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i007_result.json",
+    "sha256": "b1806b1249d67645dd1d96ea812f2995597de96a2b988a6d1ececbe30cb5113c"
+  },
+  "baseline\\field\\AA_M2_i008.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i008.pre",
+    "sha256": "55252354e89977407af2b20c199863f241d2fb8da787e2c88fee86dfe9c88f0b"
+  },
+  "baseline\\field\\AA_M2_i008_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i008_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i008.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i008.out",
+    "sha256": "8647de810e490c07a5b62d4a51b06e908bddd65b6fdfcfc560d816aa1db69d7b"
+  },
+  "baseline\\field\\AA_M2_i008_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i008_sp.csv",
+    "sha256": "c166239beb536b108fdc570a777c486ba7a5d7ce1b5b5bf5e829de07cf0de504"
+  },
+  "baseline\\field\\AA_M2_i008_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i008_result.json",
+    "sha256": "d36e670386212bdf763bb7001068455e11d2f158626c7f97bbe9636437694bba"
+  },
+  "baseline\\field\\AA_M2_i009.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i009.pre",
+    "sha256": "db989247b98e44d486397517e6ba04af176a298814fd500d26d997a25dbde63d"
+  },
+  "baseline\\field\\AA_M2_i009_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i009_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i009.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i009.out",
+    "sha256": "ef9b3636e04015856124bf1df00f491930dd48f749e5b613f2b9fad1c131f2f9"
+  },
+  "baseline\\field\\AA_M2_i009_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i009_sp.csv",
+    "sha256": "787a83d4e6fbb42c5bb6ad583d4aeb2164638b8ed9d871ca2295b544863f11e9"
+  },
+  "baseline\\field\\AA_M2_i009_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i009_result.json",
+    "sha256": "8b2d4acd2f0c5e664cc003304449f4c0f0c4840b8792a0552f2be8b8d60851a7"
+  },
+  "baseline\\field\\AA_M2_i010.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i010.pre",
+    "sha256": "9165eadda43272cdf790b57519bbe3ab4f05dedd67299f56fbc002c727ba0100"
+  },
+  "baseline\\field\\AA_M2_i010_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i010_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i010.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i010.out",
+    "sha256": "fdc7826c207b51736be30f3f9675487e87b036d6a62d659d808266f759808cb3"
+  },
+  "baseline\\field\\AA_M2_i010_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i010_sp.csv",
+    "sha256": "0df43b522ab4080b08e394783006a00faf0688f37d1996072d787cc0cf9d1953"
+  },
+  "baseline\\field\\AA_M2_i010_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i010_result.json",
+    "sha256": "a1ba1b19a14224006eaa77856106920cc2bfb3b014ab8af8d46ece88acdd07ba"
+  },
+  "baseline\\field\\AA_M2_i011.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i011.pre",
+    "sha256": "064c11a97b91a5348f6ee0833ff220bc39f7ac70e9bd5e1df14845d7c63d7e36"
+  },
+  "baseline\\field\\AA_M2_i011_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i011_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i011.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i011.out",
+    "sha256": "71d1e9176901a1a75480d664e7f0785e6a4287da3249ce4f9ef18fcfa03d7e00"
+  },
+  "baseline\\field\\AA_M2_i011_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i011_sp.csv",
+    "sha256": "4a638d3e743469a73ef88f7b4134c3b3fa55aec8f1135cb7b53876069525e720"
+  },
+  "baseline\\field\\AA_M2_i011_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i011_result.json",
+    "sha256": "3c25eb819bef8823066bf2fc3b0581ca24931c3b0a090a8151aff00c1382d69b"
+  },
+  "baseline\\field\\AA_M2_i012.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i012.pre",
+    "sha256": "84aaf20761f09d71200ef9b4d5e358c58b1191630e32a910adb37f2fdf94f04d"
+  },
+  "baseline\\field\\AA_M2_i012_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i012_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i012.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i012.out",
+    "sha256": "d31f7f57b7385133b94825d8c13aca65a7adce75f518ed28d885ff370e204346"
+  },
+  "baseline\\field\\AA_M2_i012_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i012_sp.csv",
+    "sha256": "a82289364f0a7e938f12c46b0ea70c8b7f7e9d4184f4afdfeb8fd3a281dcddf1"
+  },
+  "baseline\\field\\AA_M2_i012_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i012_result.json",
+    "sha256": "dac9e400c35fdc9a05377ac5c4ead7c067283f0d547b6574eb853cadf93f9ea4"
+  },
+  "baseline\\field\\AA_M2_i013.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i013.pre",
+    "sha256": "b14688008949a019786c2ee1f6459fb20cb6da6ed1277b625e053ccda11d3d08"
+  },
+  "baseline\\field\\AA_M2_i013_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i013_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i013.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i013.out",
+    "sha256": "4352fb9f5f50d9a63e20e74aacd84908df1e8c4e41092c50939fdeac97a34e0c"
+  },
+  "baseline\\field\\AA_M2_i013_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i013_sp.csv",
+    "sha256": "f936abf4d0eecbaff32fbf18d09597a34ff85b0e2fa629c6ded7f57d63f348fb"
+  },
+  "baseline\\field\\AA_M2_i013_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i013_result.json",
+    "sha256": "c3fd9439b9b9a31b87aa51760e74088e451ca5b96dbe693611f728b175f677ef"
+  },
+  "baseline\\field\\AA_M2_i014.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i014.pre",
+    "sha256": "3eff76818a967903d83e7aeb664287a3415324e83980e4245a1b027d5629ca68"
+  },
+  "baseline\\field\\AA_M2_i014_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i014_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i014.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i014.out",
+    "sha256": "28823b27417ae8da5d488f370f0152ed91209d52c02bb0f8b91374963e1b0e95"
+  },
+  "baseline\\field\\AA_M2_i014_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i014_sp.csv",
+    "sha256": "ebeec889799df6284357be4e998fdeb490e5f722750f904bf3a9e9fe816a8a75"
+  },
+  "baseline\\field\\AA_M2_i014_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i014_result.json",
+    "sha256": "b8dc113d9be1ab2477fbb0a155170d60a1e05e952f252a5246c6489ed9f0797f"
+  },
+  "baseline\\field\\AA_M2_i015.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i015.pre",
+    "sha256": "18466b12f44cbf6626909066e188db6e9e2f269f71a437a9253ff35a6e089c2b"
+  },
+  "baseline\\field\\AA_M2_i015_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i015_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i015.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i015.out",
+    "sha256": "eed603be27571240fbc3148b54d1169cbd330506f9a6cd8bb7be85425e3f3efd"
+  },
+  "baseline\\field\\AA_M2_i015_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i015_sp.csv",
+    "sha256": "6cdb1bc441e070d424532fc1c2a84e431763bfd7f8b10267387c9c7ae04a9486"
+  },
+  "baseline\\field\\AA_M2_i015_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i015_result.json",
+    "sha256": "4f07321ff58054b6520c8e285d24da48fb67486ed40d88702910715673257b3e"
+  },
+  "baseline\\field\\AA_M2_i016.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i016.pre",
+    "sha256": "7f92ad099656969e6ba5a0b31c1b2ae1c734afe956bf3f3ed880bf9fc194658b"
+  },
+  "baseline\\field\\AA_M2_i016_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i016_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i016.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i016.out",
+    "sha256": "62f52a12757b51a226815fa28b97affa7dc86c31beff927876e48c529ef52ce8"
+  },
+  "baseline\\field\\AA_M2_i016_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i016_sp.csv",
+    "sha256": "ab9c656f9a143c64ab16d961983f20707acaf4f5a30f4aaa3e4754898b0c2ad9"
+  },
+  "baseline\\field\\AA_M2_i016_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i016_result.json",
+    "sha256": "33fe3247115e833b41c4adf9eca31abec24ea1994a4faee88e550e9250acae54"
+  },
+  "baseline\\field\\AA_M2_i017.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i017.pre",
+    "sha256": "7633cf6378a5f0faaeca61a9f6d05fcbff4b90441045cb830c3e6126e49767fa"
+  },
+  "baseline\\field\\AA_M2_i017_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i017_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i017.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i017.out",
+    "sha256": "55964c950395e1a1dfc245bfdf6721a11f982911783c218f40d27e30e03d39b2"
+  },
+  "baseline\\field\\AA_M2_i017_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i017_sp.csv",
+    "sha256": "e2bda00de5d513d7d43c0eeaf88724c456b5a5f75b054db6456bd814f65b04d9"
+  },
+  "baseline\\field\\AA_M2_i017_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i017_result.json",
+    "sha256": "3e98657e0b153cf73f1a6beddb16dcac98f278e6b6e1ca1cdbeb6ced8d6e2187"
+  },
+  "baseline\\field\\AA_M2_i018.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i018.pre",
+    "sha256": "d0a2c1c28d7e6f693b4566fe3efc55dfc21ac3dff548c672a70a2c0e9a122151"
+  },
+  "baseline\\field\\AA_M2_i018_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i018_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i018.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i018.out",
+    "sha256": "6e0009230a64cd2650c6d75b7f8b5ce6e24d46ffee03e611c03e2949c34dfdb6"
+  },
+  "baseline\\field\\AA_M2_i018_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i018_sp.csv",
+    "sha256": "59da00d561d4732a0a65ed5c1c3754f74faad01806d21a929248d8b2ddd1f871"
+  },
+  "baseline\\field\\AA_M2_i018_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i018_result.json",
+    "sha256": "64fdaa38eeb411b6805c7d387895be068d42bd06a9b2f5f4ef2d97458548a5c9"
+  },
+  "baseline\\field\\AA_M2_i019.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i019.pre",
+    "sha256": "fbfa9a7b0efb7dfd55b58bde8bf7f49de49db47dac459cf9b7a7597cf4c03131"
+  },
+  "baseline\\field\\AA_M2_i019_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i019_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i019.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i019.out",
+    "sha256": "f7f371eba0dc91770061b3077f766c229e932e2021d73d1fc69153697d10de79"
+  },
+  "baseline\\field\\AA_M2_i019_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i019_sp.csv",
+    "sha256": "1eb00b9b73b6049e9caec5f9329d7cb5aa45048d7758dc70d07f6a11b7be92a9"
+  },
+  "baseline\\field\\AA_M2_i019_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i019_result.json",
+    "sha256": "4ce997745663d3019463f0da1d50fcb5cecfce747d5fa3e97e024efe40474465"
+  },
+  "baseline\\field\\AA_M2_i020.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i020.pre",
+    "sha256": "6de02e2b6b682988663e2a636e8dc1a873cfa8d95da06cc22849f677a859b7a4"
+  },
+  "baseline\\field\\AA_M2_i020_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i020_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i020.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i020.out",
+    "sha256": "6a07a7f7e83e52f638b1c26b357110254c573338f15bb4bf56c66d1d73850661"
+  },
+  "baseline\\field\\AA_M2_i020_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i020_sp.csv",
+    "sha256": "6cffac478ea27ff6060674bb801be91dcc8e672660046edffa2f51bfd364b54d"
+  },
+  "baseline\\field\\AA_M2_i020_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i020_result.json",
+    "sha256": "c4d99f983b745d3401cf0c8c718dc97d03da333e0a0852e257c314edbb8389e1"
+  },
+  "baseline\\field\\AA_M2_i021.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i021.pre",
+    "sha256": "681aa15bc7644ff92bc45a28fa3e71056a7f3e1231311246f03ddf7041a87ad4"
+  },
+  "baseline\\field\\AA_M2_i021_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i021_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i021.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i021.out",
+    "sha256": "7b95d4e9460c444f99cb3b6d467e1807965178d2b2cf59fce90bbc296374dfc3"
+  },
+  "baseline\\field\\AA_M2_i021_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i021_sp.csv",
+    "sha256": "51b8d3f066389d8017fe6c01846225c589027ff2a48274243eefd1802d3b388a"
+  },
+  "baseline\\field\\AA_M2_i021_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i021_result.json",
+    "sha256": "b271d54f49ea5b05dc892da8f2850ec3392446445e5bb54ea18e9bfcc155e085"
+  },
+  "baseline\\field\\AA_M2_i022.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i022.pre",
+    "sha256": "438beab1eeadc3f3aaae09f9953347bc478a34904419796a56fae1373237372a"
+  },
+  "baseline\\field\\AA_M2_i022_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i022_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i022.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i022.out",
+    "sha256": "daeacb4368b6e861c38188bcf4882244406df976c3e07553ffa8d08250bd8bbf"
+  },
+  "baseline\\field\\AA_M2_i022_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i022_sp.csv",
+    "sha256": "0cb5667e1db61ae2a16acc9f65d2f408bba3dfc05d61ae1674c2f5751c915dc6"
+  },
+  "baseline\\field\\AA_M2_i022_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i022_result.json",
+    "sha256": "079ed9690f1142cb9cc3874838c1b5e4d0aa8c05ae4ddbdea48466a3a51690b0"
+  },
+  "baseline\\field\\AA_M2_i023.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i023.pre",
+    "sha256": "0fefc9c0bbf335d774c7f0708f6ee68948f695840ec4cd9ea8024f7157a50cfe"
+  },
+  "baseline\\field\\AA_M2_i023_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i023_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i023.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i023.out",
+    "sha256": "bccad357844da3601a41c41eee04b95fe25c2aec24461063a7b0962a7645e685"
+  },
+  "baseline\\field\\AA_M2_i023_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i023_sp.csv",
+    "sha256": "c1d2363a2c1826cb21f41652d3ed1962cb7fd3c3cbf7c1227d4ef1625ae920b6"
+  },
+  "baseline\\field\\AA_M2_i023_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i023_result.json",
+    "sha256": "b982201b59cbfdbdc904b399e272ba0407bdff27aff416e40fe7ed7123d1c6bf"
+  },
+  "baseline\\field\\AA_M2_i024.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i024.pre",
+    "sha256": "a70543eb6003a83f416189cd94d266250ce0afb2164151c4f6d1b4f172a22c47"
+  },
+  "baseline\\field\\AA_M2_i024_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i024_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i024.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i024.out",
+    "sha256": "306bf2bb70733429a0327a695d5e5b10103a453f2bc6822e7012246e57fc73bf"
+  },
+  "baseline\\field\\AA_M2_i024_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i024_sp.csv",
+    "sha256": "3b90827bdd2696e799136b64658324f84ead8efc26ff1ed82b8e100e25b1af45"
+  },
+  "baseline\\field\\AA_M2_i024_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i024_result.json",
+    "sha256": "37b778720023ab7aeb9b107a0e5cad6661481378839f3db7854725e19ba64997"
+  },
+  "baseline\\field\\AA_M2_i025.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i025.pre",
+    "sha256": "62be9f2edfb606ea0d50128cfd157b5c6d301a27ab579911428c2ee70d075a97"
+  },
+  "baseline\\field\\AA_M2_i025_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i025_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i025.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i025.out",
+    "sha256": "8c4926015c99f543c578e32ffc670c0e015dd7de14fb74374909580a3ea5c6fb"
+  },
+  "baseline\\field\\AA_M2_i025_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i025_sp.csv",
+    "sha256": "1670eae8d685c84e1cd8e0fe4ccd11f7bceb530579825eb64367a08dbef11f1d"
+  },
+  "baseline\\field\\AA_M2_i025_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i025_result.json",
+    "sha256": "b9b36e3f425501e6af123f0dab78bdc7a71c1058074461f6b1a3df219a175e49"
+  },
+  "baseline\\field\\AA_M2_i026.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i026.pre",
+    "sha256": "efcc2a17a34eda4a0932d9dd99cda228ac174bd6e9da5c8487940e6de8e7a35a"
+  },
+  "baseline\\field\\AA_M2_i026_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i026_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i026.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i026.out",
+    "sha256": "6cb83efc7b73d433491606b795ce6200b7977f8fdc13c76c971c538f5c19f770"
+  },
+  "baseline\\field\\AA_M2_i026_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i026_sp.csv",
+    "sha256": "0e5cab189472540958d37ad8b8ff4167868714b62c533b1e23ee774a8472ac3f"
+  },
+  "baseline\\field\\AA_M2_i026_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i026_result.json",
+    "sha256": "065683f14a57287e9b34ce767841a186c114b3e7a340ea26e07d1c378809bf00"
+  },
+  "baseline\\field\\AA_M2_i027.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i027.pre",
+    "sha256": "5d647b2e1cc843d241e424d36fac9e3aa136a72ba17d9b633f88325b57585b9a"
+  },
+  "baseline\\field\\AA_M2_i027_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i027_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i027.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i027.out",
+    "sha256": "a5275e373ae1dff3f63de377e2884026028764916b78c5af015ab5def3d472f2"
+  },
+  "baseline\\field\\AA_M2_i027_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i027_sp.csv",
+    "sha256": "6cfa91736d814c6fe64de03fb09a9c5ff530795096d1e6109bd2e07a82ac6063"
+  },
+  "baseline\\field\\AA_M2_i027_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i027_result.json",
+    "sha256": "3feca2d6ccd0b064c7a84ed5c6068b0d40a9834235b5f35381ce438cfe84d102"
+  },
+  "baseline\\field\\AA_M2_i028.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i028.pre",
+    "sha256": "0fb9e91f062d9c2de23267baef76ca85569d1729739de6d2cd8af7bce1394dc5"
+  },
+  "baseline\\field\\AA_M2_i028_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i028_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i028.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i028.out",
+    "sha256": "171af19ef71568aa0be6157260103d63cbef9e27f579fcbed0a2be8bb64894e5"
+  },
+  "baseline\\field\\AA_M2_i028_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i028_sp.csv",
+    "sha256": "61998c2dd5c4c5588f8f12db94b7839ddde51318118833260fbbe8ff1467cbdc"
+  },
+  "baseline\\field\\AA_M2_i028_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i028_result.json",
+    "sha256": "372061d4675f92408221e1212d7baa476f621ef3a3b3ee2a1bcc8c09cdddd102"
+  },
+  "baseline\\field\\AA_M2_i029.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i029.pre",
+    "sha256": "1a64e9d4042b14596cb0e024bac0147d71bf9ffa5a195cf96e7acdee038a1f47"
+  },
+  "baseline\\field\\AA_M2_i029_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i029_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i029.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i029.out",
+    "sha256": "cc987cd1abd212c6b197efd78cb8a23ad99d100e502a0f4f49d17bb9c0eea978"
+  },
+  "baseline\\field\\AA_M2_i029_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i029_sp.csv",
+    "sha256": "3ba9f824d88e649df84a7db24207c071526c0fdd2a3169520cc46b68bc6cbfeb"
+  },
+  "baseline\\field\\AA_M2_i029_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i029_result.json",
+    "sha256": "618bf9afb6a6899d9bd1becb8cfb9392a30578eb99c92bc787ab30958e3747c3"
+  },
+  "baseline\\field\\AA_M2_i030.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i030.pre",
+    "sha256": "852d9c79195a00a94f116db1eea426a950d2a2ece249faaf1cb22329b5f86dd3"
+  },
+  "baseline\\field\\AA_M2_i030_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i030_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i030.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i030.out",
+    "sha256": "309c4122695239933a0db139e0fef642e9980cfe2cd40f59b1106caa3e6f8c27"
+  },
+  "baseline\\field\\AA_M2_i030_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i030_sp.csv",
+    "sha256": "ee80f7135e2f4c0065e9d9e5af5f1cc22cce8376f883920b1d94b5414d8b7390"
+  },
+  "baseline\\field\\AA_M2_i030_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i030_result.json",
+    "sha256": "6405f5afdf548749025fd9b37075b7614bad62bd42d438ecf56cf1a2e973297b"
+  },
+  "baseline\\field\\AA_M2_i031.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i031.pre",
+    "sha256": "fab6941f8c96a8746b23470a347719abfbd5e2502656e020b137c09685e206c0"
+  },
+  "baseline\\field\\AA_M2_i031_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i031_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i031.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i031.out",
+    "sha256": "c0b42bbae552b5d929f23bbd8b18f811a0fbb02858d1e2c83f28cf86c2ec9236"
+  },
+  "baseline\\field\\AA_M2_i031_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i031_sp.csv",
+    "sha256": "ae5010bf327bcbd1dd68fa7e802d7c7d314b6ebc2591fbd267f5d51a8037a136"
+  },
+  "baseline\\field\\AA_M2_i031_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i031_result.json",
+    "sha256": "f8556258f620426120352d54095395b5f59d5140232e1d65f249c9125989976c"
+  },
+  "baseline\\field\\AA_M2_i032.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i032.pre",
+    "sha256": "b1265bf37cf8c952fadb9378ee2b475b9c59ae61a2391f41f62fb52090a1eeba"
+  },
+  "baseline\\field\\AA_M2_i032_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i032_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i032.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i032.out",
+    "sha256": "d5418de8e203fa8839ac1af94ca786a767fe13eb67854412e22cc5902e8b4187"
+  },
+  "baseline\\field\\AA_M2_i032_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i032_sp.csv",
+    "sha256": "f229a4a32a180278f0adb7d92abcb9a339497bee6c9238bff6e4d2db31507283"
+  },
+  "baseline\\field\\AA_M2_i032_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i032_result.json",
+    "sha256": "829c4d09b341339eda04b1ad2269aae85df6a6970c44d8c0e12fdcf953dcf6a5"
+  },
+  "baseline\\field\\AA_M2_i033.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i033.pre",
+    "sha256": "2b083b503cb6c0165c81c1deaf8d5e2d1ded105de8c0ee7cbac9b3f2a2f7bb5b"
+  },
+  "baseline\\field\\AA_M2_i033_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i033_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i033.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i033.out",
+    "sha256": "a6874a092d122667251108b8da5bd211237a842f27a2d26794cbd9d245c48e03"
+  },
+  "baseline\\field\\AA_M2_i033_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i033_sp.csv",
+    "sha256": "cc460a3df7cd068ded8ef34702e018bd38638275b4421c2b53188319d65af5fc"
+  },
+  "baseline\\field\\AA_M2_i033_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i033_result.json",
+    "sha256": "10ed7691213ef465075aa7d33f5c8439fbc91838a4798ca25bd941b5e5e52e16"
+  },
+  "baseline\\field\\AA_M2_i034.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i034.pre",
+    "sha256": "8c92abdaded2174ab16e75215c1f141e989863834bb6828c157ccd7daf577c44"
+  },
+  "baseline\\field\\AA_M2_i034_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i034_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i034.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i034.out",
+    "sha256": "ea476dc79b9d35d2e57cfc96d56c42e07c7b0a810055e70e5f11d2275c3e6c20"
+  },
+  "baseline\\field\\AA_M2_i034_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i034_sp.csv",
+    "sha256": "7422e16fa14ea7508e10c45dd88c22b0d70ed7cdd941f8328cc88d2539797b67"
+  },
+  "baseline\\field\\AA_M2_i034_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i034_result.json",
+    "sha256": "194bd7475e7cfbf45574e8c6c556e67d73d2debbda93c0b07721888a6d16c106"
+  },
+  "baseline\\field\\AA_M2_i035.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i035.pre",
+    "sha256": "8006f65c1b06ae1c45ea777244b814aa9cb6f5fc99fda673681e9167bdec8af4"
+  },
+  "baseline\\field\\AA_M2_i035_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i035_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i035.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i035.out",
+    "sha256": "04b58113e6d99b4cb4655f37ceb416dae5f612a050775be6b9b034598566f6f6"
+  },
+  "baseline\\field\\AA_M2_i035_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i035_sp.csv",
+    "sha256": "7be3395e4fe2b7859aa0f1ae297fe73b253eb1f8946ac8ca79abdad409369854"
+  },
+  "baseline\\field\\AA_M2_i035_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i035_result.json",
+    "sha256": "4dc5f459586174b40853e2305d78a20153caab8beef9e27dcec6c4b957ffb923"
+  },
+  "baseline\\field\\AA_M2_i036.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i036.pre",
+    "sha256": "db079960c758beafe3dd53e648cfd4b6da1fcc61dc69aa9c1160e14321375215"
+  },
+  "baseline\\field\\AA_M2_i036_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i036_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i036.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i036.out",
+    "sha256": "ed66f633eb9cc3adb0f921aa3bd7c58e1f4b0c710bf12081861e994c91e6103f"
+  },
+  "baseline\\field\\AA_M2_i036_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i036_sp.csv",
+    "sha256": "568f4be502f7855f089019e9ab46f33bd504301ea0e8eec666d534654326f0de"
+  },
+  "baseline\\field\\AA_M2_i036_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i036_result.json",
+    "sha256": "c4f8398610963527634a45417ab77e83d238ac82afcffe2c53bcf4b19105f49f"
+  },
+  "baseline\\field\\AA_M2_i037.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i037.pre",
+    "sha256": "724e6e9bfce66540ecddf966bf1e6fb68421296d622abaa916e3a72f36d09fd8"
+  },
+  "baseline\\field\\AA_M2_i037_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i037_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i037.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i037.out",
+    "sha256": "e1bfaeb172b216c14ba988e4fbb0a81f21e3901a5356afd6c989f8937dac17d2"
+  },
+  "baseline\\field\\AA_M2_i037_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i037_sp.csv",
+    "sha256": "de9019c26066515c352a2a4edb28f6c472a04144f872c75de9fef1ab06f06ff7"
+  },
+  "baseline\\field\\AA_M2_i037_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i037_result.json",
+    "sha256": "4f5a13781e32962da5607fe37de8a6e2c4307f8ffd2e9b6d3c2a8dcea2e4aee7"
+  },
+  "baseline\\field\\AA_M2_i038.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i038.pre",
+    "sha256": "2a1bcd3b8a86207c2d29b5588714c4bc28b8455db75dfaa179620f79cf3081f2"
+  },
+  "baseline\\field\\AA_M2_i038_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i038_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i038.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i038.out",
+    "sha256": "d8d5ca7d6ec1004cf7a9ffa7cb9271b9528539e1d68b7292d8a4d41eeef4a2d3"
+  },
+  "baseline\\field\\AA_M2_i038_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i038_sp.csv",
+    "sha256": "9d86e889150e0cad29ad5a45e9f50e559b04b93b6ed1359f6bdb0bd21318c7a3"
+  },
+  "baseline\\field\\AA_M2_i038_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i038_result.json",
+    "sha256": "ab8457c9a38897e49ba006ed68de923b6f3af2303418efc548148cc00208e00c"
+  },
+  "baseline\\field\\AA_M2_i039.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i039.pre",
+    "sha256": "7a9929b55c6cf86557c398156d5ed966f77652591ddcd67d8c7a3e35ce22ac19"
+  },
+  "baseline\\field\\AA_M2_i039_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i039_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i039.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i039.out",
+    "sha256": "49d0ce9ab87aa109da2da939ae50d47ce418cbaeebf21284bc6d44f1974c85d9"
+  },
+  "baseline\\field\\AA_M2_i039_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i039_sp.csv",
+    "sha256": "61bd5c83cf1d4d96fdb7b9a2649dbfd8f501d44d25becc54cd02649e501ba0f9"
+  },
+  "baseline\\field\\AA_M2_i039_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i039_result.json",
+    "sha256": "0dc2a93179baf2c83c7b2f8d22bbedad9692fb83f6f48b6211e8f9554b5e48ac"
+  },
+  "baseline\\field\\AA_M2_i040.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i040.pre",
+    "sha256": "d4531ebff21e0f741da22ab4e8d33a1a220b293d5824232d55304657a619607c"
+  },
+  "baseline\\field\\AA_M2_i040_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i040_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i040.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i040.out",
+    "sha256": "832f8a30c3160dd3c886e76a5309e5970b5f7fb9ec159840f6d24d2491954739"
+  },
+  "baseline\\field\\AA_M2_i040_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i040_sp.csv",
+    "sha256": "2d7c66efa675fb89df6fd9140995efc1a2a64b50e3ca3fce59305ebcaf616141"
+  },
+  "baseline\\field\\AA_M2_i040_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i040_result.json",
+    "sha256": "8a492c10ac208f5b0cca5bd206deceeb1ee165c6597c4419d43ace750be84ba3"
+  },
+  "baseline\\field\\AA_M2_i041.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i041.pre",
+    "sha256": "ff084371a0b54528b2aadf45eaf13eecddd7a5cf1971d4355bd38cff73a4bb2a"
+  },
+  "baseline\\field\\AA_M2_i041_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i041_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i041.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i041.out",
+    "sha256": "6ae26315460909b840a8c2d403f8f69d510ff6bd2b7891232692e77ca64d7efe"
+  },
+  "baseline\\field\\AA_M2_i041_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i041_sp.csv",
+    "sha256": "9f1fee28c8bfd72d6d8d1fe20a95a18da30065f10ec434225b18f74b48fd2a2c"
+  },
+  "baseline\\field\\AA_M2_i041_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i041_result.json",
+    "sha256": "d6eec9a387eefc173c7f88abf6fff9d26ba27deb19a2784afa74d2f66dd9135d"
+  },
+  "baseline\\field\\AA_M2_i042.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i042.pre",
+    "sha256": "28eb6b1fc42487c8dc4f79ab1a2576a0e0dd497b73e187740f0d99f968dd91bc"
+  },
+  "baseline\\field\\AA_M2_i042_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i042_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i042.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i042.out",
+    "sha256": "162579f17b6866c500fbb327698aebf5cbed51d5cac4d2bf343793bc2f52e4a9"
+  },
+  "baseline\\field\\AA_M2_i042_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i042_sp.csv",
+    "sha256": "9f31491064672f955a86ba351fb992a9e80ff95cb1f7dc7b1493849e21eef49c"
+  },
+  "baseline\\field\\AA_M2_i042_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i042_result.json",
+    "sha256": "54139f464ddb9c7f1f38020c54df000ce9cf29e354611c5581fcd82853b25ebe"
+  },
+  "baseline\\field\\AA_M2_i043.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i043.pre",
+    "sha256": "0dd4c8ebc3b8aa6d16f221e92b96f330b40e7e53067be54c75592c55924985d2"
+  },
+  "baseline\\field\\AA_M2_i043_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i043_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i043.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i043.out",
+    "sha256": "8f945312f37af819d7ac52935ed89cd382e79518d68fb0f36f552ef1a2a4dcc5"
+  },
+  "baseline\\field\\AA_M2_i043_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i043_sp.csv",
+    "sha256": "66ed8eddd25252f76c35e46357c98e6af35dc3671a75f3ba726f26eef607b5c0"
+  },
+  "baseline\\field\\AA_M2_i043_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i043_result.json",
+    "sha256": "33e0435d0a4ed0820830e713312bd5d4cd7229c0cfa958f8b599f4da22024f5b"
+  },
+  "baseline\\field\\AA_M2_i044.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i044.pre",
+    "sha256": "3645c84871fbdb69d371f0438b880ab75a6acd25e88510155545a62c0c5a8f7f"
+  },
+  "baseline\\field\\AA_M2_i044_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i044_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i044.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i044.out",
+    "sha256": "a7418e6aae52d26248e04fef28d6cbbd0c35d9688bb25330ca663eb718c2cc5b"
+  },
+  "baseline\\field\\AA_M2_i044_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i044_sp.csv",
+    "sha256": "f9c747c748a587d9b46a5ae4843cb1b2018bc1fbca21111d6810eb8cc4b1f51c"
+  },
+  "baseline\\field\\AA_M2_i044_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i044_result.json",
+    "sha256": "69524a01433dd74eb4cc100c15b143f184839d98a18ffc225496f6a11bbe179b"
+  },
+  "baseline\\field\\AA_M2_i045.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i045.pre",
+    "sha256": "25c42fa53e17ab1ae687c4f79033fa7c81eefb73042d653c26d8c7fbc990e797"
+  },
+  "baseline\\field\\AA_M2_i045_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i045_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i045.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i045.out",
+    "sha256": "bd2cdac4d7d7861f44f9f5a3ddfb91cf5398bc4f0206e2a5e18b3db51313a3c7"
+  },
+  "baseline\\field\\AA_M2_i045_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i045_sp.csv",
+    "sha256": "b045e327de05cc7e5ec7c274ea8f6e8abddc1ee53b9e92be88a4fd36275616ff"
+  },
+  "baseline\\field\\AA_M2_i045_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i045_result.json",
+    "sha256": "b5bf290a7d0670c538f2bc1b99d4b48bd3993deb6168b894b92921fd14d65206"
+  },
+  "baseline\\field\\AA_M2_i046.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i046.pre",
+    "sha256": "78c8add2bbc6509a4b28323eceee7cd2fe1c63137c7a51103975d89b1afec0aa"
+  },
+  "baseline\\field\\AA_M2_i046_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i046_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i046.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i046.out",
+    "sha256": "c9dd2247c05626bc80bf452aae22d25c124b71f29a1fb4f8e654c7bb59d78984"
+  },
+  "baseline\\field\\AA_M2_i046_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i046_sp.csv",
+    "sha256": "88d0e0d652a7c3c4ab85d988f3619d2f520d0c6f69956a6e67bfa2730101b1c9"
+  },
+  "baseline\\field\\AA_M2_i046_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i046_result.json",
+    "sha256": "1e4c202005c2f59d4b553d5eedb2151baf3d51963f346a9c64d321647e7e421b"
+  },
+  "baseline\\field\\AA_M2_i047.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i047.pre",
+    "sha256": "7b8f7db3030bb79f64fcf4efb8918b138dea2e81c65f48cb98fa3e2e9da2439f"
+  },
+  "baseline\\field\\AA_M2_i047_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i047_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i047.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i047.out",
+    "sha256": "264478efff64425ec476876eeb594c44a240c58fe36ef54005455dcfb9107eb3"
+  },
+  "baseline\\field\\AA_M2_i047_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i047_sp.csv",
+    "sha256": "b210c0adc92e66382a291ee640f9c015bf0bb70443a313e3465ea7b97c71fbe8"
+  },
+  "baseline\\field\\AA_M2_i047_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i047_result.json",
+    "sha256": "4623aa584b3e62ca306dfbcfe3c504c854190a7540491135e77e77586c181b83"
+  },
+  "baseline\\field\\AA_M2_i048.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i048.pre",
+    "sha256": "c23f5cb02b050c01ae8161d75e7683f05391918297d480df4d9a840492e7170d"
+  },
+  "baseline\\field\\AA_M2_i048_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i048_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i048.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i048.out",
+    "sha256": "02d26abf865db6390439a66431594d8c2c82b34b5221bd689eb76a1789fb16ca"
+  },
+  "baseline\\field\\AA_M2_i048_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i048_sp.csv",
+    "sha256": "c0fa92ddfaa4b2f6a01b068ebe5bb86881bddaeb1c363254125386cb53761137"
+  },
+  "baseline\\field\\AA_M2_i048_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i048_result.json",
+    "sha256": "9f45ec83041d0a48bd9f2d04a47e63e48cb593eaadceeab34547ed325a4b7c55"
+  },
+  "baseline\\field\\AA_M2_i049.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i049.pre",
+    "sha256": "c5bf0a4ca60a6c3c473f9e59124a877c90fbd6cccf84c5584db37e0464acb467"
+  },
+  "baseline\\field\\AA_M2_i049_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i049_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i049.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i049.out",
+    "sha256": "898fa75892d105f983d50b7d40f690651bafd19560c0734881b151056b98e5a8"
+  },
+  "baseline\\field\\AA_M2_i049_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i049_sp.csv",
+    "sha256": "df45f92e34e06ea294d2840c8f4b302e935eef51dd5e1fa1fc726226cb6682af"
+  },
+  "baseline\\field\\AA_M2_i049_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i049_result.json",
+    "sha256": "c374b8e09aa90faf45cc94a34555fd8d971afac6c54956c610bfa3105842a6e8"
+  },
+  "baseline\\field\\AA_M2_i050.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i050.pre",
+    "sha256": "b87254e880549d90f82b7355555dc72959b67cd48d5dd0b0fb2321aa44e3f3ae"
+  },
+  "baseline\\field\\AA_M2_i050_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i050_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i050.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i050.out",
+    "sha256": "3fe1fb4ddd55c6e6ff033583c8aed329e5c92d130ac5f90e9d5ad876dd177bcf"
+  },
+  "baseline\\field\\AA_M2_i050_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i050_sp.csv",
+    "sha256": "5975b2a93412821a3ed7987d1e43db48b8cd98bb027641af6a953328e0df3caa"
+  },
+  "baseline\\field\\AA_M2_i050_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i050_result.json",
+    "sha256": "51c0c6f82a2868c755e277077a32552ed377e6d0fe71dac2470307abdc995c8e"
+  },
+  "baseline\\field\\AA_M2_i051.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i051.pre",
+    "sha256": "771e367747a2f274a9d3d144ac413333b8dd3b6db2ac74084065156e35b4ab9a"
+  },
+  "baseline\\field\\AA_M2_i051_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i051_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i051.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i051.out",
+    "sha256": "5362c2842f761b5a27099e73f18155763276061f5e0e9bb68c369ae1f382f87f"
+  },
+  "baseline\\field\\AA_M2_i051_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i051_sp.csv",
+    "sha256": "32f46a258707d0e06536e633ea4b508a8e6ed6bbe51cb24260b9aecacba4b4cd"
+  },
+  "baseline\\field\\AA_M2_i051_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i051_result.json",
+    "sha256": "b6adcc08f7988a98cd128e6e5e400f2fb98cd43da183cd5cd6119333ac9111c5"
+  },
+  "baseline\\field\\AA_M2_i052.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i052.pre",
+    "sha256": "1f70d9d6d353a113ad3b72779a2b91d843e01057feb1f45c07fe4dffb3b9ef90"
+  },
+  "baseline\\field\\AA_M2_i052_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i052_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i052.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i052.out",
+    "sha256": "e05359e69c64df96aeadb3ee4ab7193bd9b6f3caa9e1eb2a315b68caeec53593"
+  },
+  "baseline\\field\\AA_M2_i052_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i052_sp.csv",
+    "sha256": "5b6f71ae3e47157f4e0c3599f4fe65bb8e63e6f8bb6a0ef8445314f4c9e20b99"
+  },
+  "baseline\\field\\AA_M2_i052_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i052_result.json",
+    "sha256": "96c557ad0d4585d4506dce3dd96287bae7d9a6180aa450e74c46b067dbd1d24b"
+  },
+  "baseline\\field\\AA_M2_i053.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i053.pre",
+    "sha256": "e672b2faa7ca7a59129ac1216a1ba7a637cadd3b117869a2adc92f0720330742"
+  },
+  "baseline\\field\\AA_M2_i053_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i053_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i053.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i053.out",
+    "sha256": "134b78b24b5dec241d8b5baec6b2e0e0ff5f62abeb19007f37d6583757e5a195"
+  },
+  "baseline\\field\\AA_M2_i053_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i053_sp.csv",
+    "sha256": "d766c5b2a85c0cf9b12ba0fc054c8f000c791832e098d6545d01121bf408191a"
+  },
+  "baseline\\field\\AA_M2_i053_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i053_result.json",
+    "sha256": "947844412bacb08b178a5097bc9c6c65c36a390d7be5714bc7c36f72a13bc394"
+  },
+  "baseline\\field\\AA_M2_i054.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i054.pre",
+    "sha256": "98fdfe9eb8ababbb68513f3e9387eac6d13d3366b3e361cb368a97ba3c0f02ae"
+  },
+  "baseline\\field\\AA_M2_i054_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i054_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i054.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i054.out",
+    "sha256": "3735051a64b53d3db25bab799ba90f5f9485f2dfd2abd244b865fe8b312d3c27"
+  },
+  "baseline\\field\\AA_M2_i054_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i054_sp.csv",
+    "sha256": "eafce23c7f858cfdd1768b003148dbef54572d541403c5792a02948e2412f305"
+  },
+  "baseline\\field\\AA_M2_i054_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i054_result.json",
+    "sha256": "1bbafe5b5e60e1a9c71c7dc14018ea4ab20f829b76e5a16fa32c9a0b64948220"
+  },
+  "baseline\\field\\AA_M2_i055.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i055.pre",
+    "sha256": "a6896a29a7d3b9477bdeee8e0b51dec5af71d9e3041c6419f9c397b441c8247b"
+  },
+  "baseline\\field\\AA_M2_i055_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i055_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i055.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i055.out",
+    "sha256": "4ad52e44eead6cda2fcecb8662a768bbde7d162dd155d44614447065161f0a96"
+  },
+  "baseline\\field\\AA_M2_i055_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i055_sp.csv",
+    "sha256": "6ead333e9e2411809ceb22faa89d31d954b66576d8b3d2b0a1f92875969e11d9"
+  },
+  "baseline\\field\\AA_M2_i055_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i055_result.json",
+    "sha256": "551bb141f45135d4230bab2de7be976ccf41018a158945a06aad61fbd4b320af"
+  },
+  "baseline\\field\\AA_M2_i056.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i056.pre",
+    "sha256": "88b5d8d24ed88fa470998494587a28883c31d79f9a1ca734fae4f7ee8b188a0f"
+  },
+  "baseline\\field\\AA_M2_i056_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i056_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i056.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i056.out",
+    "sha256": "95e4c4a5d7b5826e0d306d7543d9dd25622a467302946fb175c80a9df28c56cc"
+  },
+  "baseline\\field\\AA_M2_i056_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i056_sp.csv",
+    "sha256": "a451af36d0d7ce473e38f1ed1c6e1ed1dc835b14f2d790b1bcedb4dc74d8ea9d"
+  },
+  "baseline\\field\\AA_M2_i056_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i056_result.json",
+    "sha256": "95d045c433aae02695f233817c7ea597862db6a44efd9868566b5bd172a0a108"
+  },
+  "baseline\\field\\AA_M2_i057.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i057.pre",
+    "sha256": "a59401bf711fc4d435de9aba029b8b9ffce2b839a9d421c6f85b858cb1756e97"
+  },
+  "baseline\\field\\AA_M2_i057_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i057_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i057.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i057.out",
+    "sha256": "5d304db2e6c7de02372339329ff3fe4c9d02fa622c4203bf12d08fbaecefe4c7"
+  },
+  "baseline\\field\\AA_M2_i057_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i057_sp.csv",
+    "sha256": "c7f5a8040bf01d9c66b2acdb1480fe9d45042550b749b8d8aec0d9e52250248e"
+  },
+  "baseline\\field\\AA_M2_i057_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i057_result.json",
+    "sha256": "4d60f6b4942c309e1f8d92f6cf27e3392072642ddf5be6837581c2acc753453b"
+  },
+  "baseline\\field\\AA_M2_i058.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i058.pre",
+    "sha256": "4753468ea98516d8f017febf69729ad774457c88ad90608754873c5b25872b3a"
+  },
+  "baseline\\field\\AA_M2_i058_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i058_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i058.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i058.out",
+    "sha256": "d9cd0ff4e7390250bf8a9cb28992c8a80baf05f42117fb5aeea1d503fb12fd3a"
+  },
+  "baseline\\field\\AA_M2_i058_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i058_sp.csv",
+    "sha256": "380dec38c14f06c92ff2b27166666c8353cb963c10f9dbb537330bfc3d179626"
+  },
+  "baseline\\field\\AA_M2_i058_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i058_result.json",
+    "sha256": "1528056863a22d3fc67a507b85265d39cbbe89c4f338431b18409f49a8208e30"
+  },
+  "baseline\\field\\AA_M2_i059.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i059.pre",
+    "sha256": "1c539fc75a9a5a91b61b557747c0fe58cac4f2a6f8344d43e95d780eb0d29b80"
+  },
+  "baseline\\field\\AA_M2_i059_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i059_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i059.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i059.out",
+    "sha256": "dede0f9152d525c1a8788b1462753e1dc6418902f0967363d3c71ad5272aecd1"
+  },
+  "baseline\\field\\AA_M2_i059_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i059_sp.csv",
+    "sha256": "56972c6f46cc15748cb057077e9e3a4095587fcdc27920f25937e3e863ff2f06"
+  },
+  "baseline\\field\\AA_M2_i059_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i059_result.json",
+    "sha256": "87eb75e6d531a2f444a232a6000957bf2997ab098924b33bde76d392bc627b6a"
+  },
+  "baseline\\field\\AA_M2_i060.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i060.pre",
+    "sha256": "04e01bcc41a418ddef55e842bb81e278b83cfa5a852e1cf5df822cb63373ae9b"
+  },
+  "baseline\\field\\AA_M2_i060_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i060_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i060.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i060.out",
+    "sha256": "9a3c7a2f92e2d5e2a034a831a6f43966947c3ba63aac22555a1499f3f0edf520"
+  },
+  "baseline\\field\\AA_M2_i060_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i060_sp.csv",
+    "sha256": "e87ceb3b981e42fd655778c63a915f1913b850c062f4929ff9060fc1d3bdec5d"
+  },
+  "baseline\\field\\AA_M2_i060_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i060_result.json",
+    "sha256": "5700e496e89696012c3c74c332d539cf0f62d714fda0c552609d103c5f9aa5d4"
+  },
+  "baseline\\field\\AA_M2_i061.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i061.pre",
+    "sha256": "df97c1791ed91c2880d716fc3bcb3033e00594b1e899f24743ba33aa1b5cb00e"
+  },
+  "baseline\\field\\AA_M2_i061_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i061_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i061.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i061.out",
+    "sha256": "e830e043da3b305a333393712543b7d9c211feefc7e4eb3a1c2d05c9096a9acf"
+  },
+  "baseline\\field\\AA_M2_i061_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i061_sp.csv",
+    "sha256": "fdfacfec7289d3a7a29930775eb832e1fbf2493e9763ec1e7704538d37f39c8d"
+  },
+  "baseline\\field\\AA_M2_i061_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i061_result.json",
+    "sha256": "db67d189d1844cbc18067f58fd6b650e13004128fb2d80eb54733972477eac60"
+  },
+  "baseline\\field\\AA_M2_i062.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i062.pre",
+    "sha256": "887915a2b5657da3e3ce9d05374ec7e0c33d079852c754daa6f1f020de5b3931"
+  },
+  "baseline\\field\\AA_M2_i062_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i062_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i062.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i062.out",
+    "sha256": "1fc5941c3564cb32d0e4939ac1b3b09736f3dfc6bd88b0ce3959d0fc565aad9c"
+  },
+  "baseline\\field\\AA_M2_i062_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i062_sp.csv",
+    "sha256": "ecbaa570aac8e5bf9550fd6c4d336c4a684ec515daa504d2df05b71acd7f08b4"
+  },
+  "baseline\\field\\AA_M2_i062_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i062_result.json",
+    "sha256": "37ddaf77498804ce825049d24db15b15096b6f9e1dfaaee10c3e01df00e1061d"
+  },
+  "baseline\\field\\AA_M2_i063.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i063.pre",
+    "sha256": "bd8868f003d79e6d602739467ef75c1fab45e610d901aae82d61018ea8b90dd7"
+  },
+  "baseline\\field\\AA_M2_i063_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i063_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i063.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i063.out",
+    "sha256": "ac9cb6a18f4692bad3fa6b966d737ce21d709861bc7bc36268e7e5cbce575b10"
+  },
+  "baseline\\field\\AA_M2_i063_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i063_sp.csv",
+    "sha256": "55a87c42212901ad8933d313e465c0494e3903063f0c527594f9ca2fa4357ac2"
+  },
+  "baseline\\field\\AA_M2_i063_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i063_result.json",
+    "sha256": "2a5340020de074a137af479ce48ec700df9a56d4189dd269b21cd0e7e0468442"
+  },
+  "baseline\\field\\AA_M2_i064.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i064.pre",
+    "sha256": "6229c2e150f66462a6ff5c7060002b5eedec6bf4ebc9744ac0baa59aa6419fe5"
+  },
+  "baseline\\field\\AA_M2_i064_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i064_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i064.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i064.out",
+    "sha256": "6cafc861be9e812d0f08eb58250ee714ff5eeb3aaf392404eb83b7e9efa70126"
+  },
+  "baseline\\field\\AA_M2_i064_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i064_sp.csv",
+    "sha256": "1fba40a31e5b4f1696a42c61ae0ac21bc63765b5a9f0724dc71002d39edc3984"
+  },
+  "baseline\\field\\AA_M2_i064_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i064_result.json",
+    "sha256": "6888b921b68d2ba8e3840f4c7afbb81b8d0f175961fe05898c9becfbe7cf85d2"
+  },
+  "baseline\\field\\AA_M2_i065.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i065.pre",
+    "sha256": "6928e46c4db7550a24a2b7360144733b280bfb516baad80e2d1766ef00cdb88e"
+  },
+  "baseline\\field\\AA_M2_i065_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i065_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i065.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i065.out",
+    "sha256": "432edb9aef9fb0b1379c05d8fd6b41d47c58771ed82cc7b66330578aeb401333"
+  },
+  "baseline\\field\\AA_M2_i065_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i065_sp.csv",
+    "sha256": "6070c42ea4023d675b7054751cf3479ca12f756dd95ed30d99c9a391760da4ef"
+  },
+  "baseline\\field\\AA_M2_i065_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i065_result.json",
+    "sha256": "a0a0c7bf1a0cbd6010f04de00f75cf2ae7ef99a4dc72a07ee0210c6c2834f4b6"
+  },
+  "baseline\\field\\AA_M2_i066.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i066.pre",
+    "sha256": "78cef9b03a2188ecea5cd8039433287f2b41fe22f9c3bd64376834e02f69d2a2"
+  },
+  "baseline\\field\\AA_M2_i066_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i066_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i066.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i066.out",
+    "sha256": "b1e81a8d4580d283bf445f0a51cbef590afc1d070ee343382491f9a02dc4d5f7"
+  },
+  "baseline\\field\\AA_M2_i066_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i066_sp.csv",
+    "sha256": "8e9c4aa2f922b0fcbe8dce0439c544f1fece2262034f5461ff9b50c58ed31fac"
+  },
+  "baseline\\field\\AA_M2_i066_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i066_result.json",
+    "sha256": "68502013360aa3e320f3d940572925c5f2bf0d44a20f948eeaf3ea1ed4236c1a"
+  },
+  "baseline\\field\\AA_M2_i067.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i067.pre",
+    "sha256": "a472b308ab2f7036f71d3abf7e11b9680c49f7d76e4d95fcaec65fbb6a40c360"
+  },
+  "baseline\\field\\AA_M2_i067_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i067_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i067.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i067.out",
+    "sha256": "11148467232b54b45324463d443fac5343fe5f0971cc2e58aca3c7bba0c6d620"
+  },
+  "baseline\\field\\AA_M2_i067_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i067_sp.csv",
+    "sha256": "bb0d3009a6213124881f3367731f2cd9dd12238bb75eb7bbe69bccd67f9c8887"
+  },
+  "baseline\\field\\AA_M2_i067_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i067_result.json",
+    "sha256": "9e411d252649ada25c9cc767c7f13ed0e83a29084e6661101b05661924f512a4"
+  },
+  "baseline\\field\\AA_M2_i068.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i068.pre",
+    "sha256": "ba57a8bfd6bbeef0e041a12770e733e40ba5f4e727d021ca86fbd3c46f8589a1"
+  },
+  "baseline\\field\\AA_M2_i068_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i068_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i068.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i068.out",
+    "sha256": "f559b30ff6bd18886c10b86ba9c3271bea3f3102c1ab18160754953b38c5e575"
+  },
+  "baseline\\field\\AA_M2_i068_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i068_sp.csv",
+    "sha256": "c0eb9322ef4c12d591ba3ffd7411f84f0d823022ae1c313753df8fb29784f36e"
+  },
+  "baseline\\field\\AA_M2_i068_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i068_result.json",
+    "sha256": "f393e8904f3fcc82f09bb094af8bda88a6a2e4de2fd6e657f61be8b8ef6174b2"
+  },
+  "baseline\\field\\AA_M2_i069.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i069.pre",
+    "sha256": "719227990352bd682ff3ff6ec1324aa9c40291dcfb986f0f637ce18c798efc9a"
+  },
+  "baseline\\field\\AA_M2_i069_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i069_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i069.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i069.out",
+    "sha256": "a653ce113f873957763e8e3b4777fbac5b6cf738df4bb09bb7e7dd437aa72ecc"
+  },
+  "baseline\\field\\AA_M2_i069_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i069_sp.csv",
+    "sha256": "b7b903dc2e5086d5b938ddf597270b873e7e670059447a2a5732aa31f06b66da"
+  },
+  "baseline\\field\\AA_M2_i069_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i069_result.json",
+    "sha256": "b94821d3dbb771096e4a105bc05656f1c6f8bc933b5897d82dc6b21fa3dc58a5"
+  },
+  "baseline\\field\\AA_M2_i070.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i070.pre",
+    "sha256": "ccc86ccfe9c7b3b25440f0c4734ada306e617c27c7cd6bfbff4fa124a7274899"
+  },
+  "baseline\\field\\AA_M2_i070_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i070_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i070.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i070.out",
+    "sha256": "209a69f33185cc13dca4a3e29f84b28e9fb907872f470993594564e0956cda15"
+  },
+  "baseline\\field\\AA_M2_i070_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i070_sp.csv",
+    "sha256": "d833a932c1c4b66d20a8ee3732d33349ba24dcab635d6fea1d53dd2df217d626"
+  },
+  "baseline\\field\\AA_M2_i070_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i070_result.json",
+    "sha256": "824d991feb7bd35651f0f3efb8100bf4adf35664e059f498cf14e76ef07f6277"
+  },
+  "baseline\\field\\AA_M2_i071.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i071.pre",
+    "sha256": "b0c2c5a4c8281852a757f9b1335e6b9096101f8ace7dbf3fbf4ed9fa48074a61"
+  },
+  "baseline\\field\\AA_M2_i071_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i071_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i071.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i071.out",
+    "sha256": "a62a2003166e94e5e0f3f4c25fc403929869d9c0faf872dfd9d62ba9e4c57178"
+  },
+  "baseline\\field\\AA_M2_i071_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i071_sp.csv",
+    "sha256": "4799f1551a931d27395191b63134bce43648feb9ba87a96f8f65a11b7186b705"
+  },
+  "baseline\\field\\AA_M2_i071_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i071_result.json",
+    "sha256": "dc05bb16dcf4098ea8be17344d2fa9c240cd8c40cbda45fc8bb971a48f6806d5"
+  },
+  "baseline\\field\\AA_M2_i072.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i072.pre",
+    "sha256": "88ee1438530361c8934b169b3817077815f0d708cbe7048193828e72da43520a"
+  },
+  "baseline\\field\\AA_M2_i072_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i072_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i072.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i072.out",
+    "sha256": "b199669b935ec0a477ba019984eea5c81d48fb42c45136376a58d9350d9bced6"
+  },
+  "baseline\\field\\AA_M2_i072_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i072_sp.csv",
+    "sha256": "c9e2626ee5e33de63817f890e6cf3cea29918bc3f527190068f41046a47a5f69"
+  },
+  "baseline\\field\\AA_M2_i072_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i072_result.json",
+    "sha256": "dc1b292013af56c4f65472121d95853d18070b4336a5ba99a9a382855c39053f"
+  },
+  "baseline\\field\\AA_M2_i073.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i073.pre",
+    "sha256": "e78419ea171403ef52ad3714da937d9f1c569b3403ecef16ca0931440de1563c"
+  },
+  "baseline\\field\\AA_M2_i073_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i073_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i073.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i073.out",
+    "sha256": "e8f1e068e3abc36813de8ec55d1faa1a274a97112d926063d0f3520261c9adcc"
+  },
+  "baseline\\field\\AA_M2_i073_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i073_sp.csv",
+    "sha256": "69a1e103fd1131b5864a355f4f3d38b5de1d7495fcb8c87f6fdf4470f02b8448"
+  },
+  "baseline\\field\\AA_M2_i073_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i073_result.json",
+    "sha256": "42cb465ca545bec591b0f6dc96c3d27d8044a60c76a0c162919574fbb18821a5"
+  },
+  "baseline\\field\\AA_M2_i074.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i074.pre",
+    "sha256": "18ade3f168717995c486b9cb15dc7670747cc7ecc75e73202b40b14b5b59aca1"
+  },
+  "baseline\\field\\AA_M2_i074_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i074_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i074.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i074.out",
+    "sha256": "ba69bf9e80d2ea3897b33eb4e6d02529fabf90e83a0b8cb33f2d9e7bfbe0f586"
+  },
+  "baseline\\field\\AA_M2_i074_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i074_sp.csv",
+    "sha256": "f8166fe4117c06f410219fd9122fc0d6a52bb5b25d94bbdf6f4e97d1558d3eab"
+  },
+  "baseline\\field\\AA_M2_i074_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i074_result.json",
+    "sha256": "352055efbdafc370bf0efc53fa97315bb6b5b7d9350d0001609ef25501727919"
+  },
+  "baseline\\field\\AA_M2_i075.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i075.pre",
+    "sha256": "664178e639e7269c4535c19cc7d97f1a32de07c6d26e749724d5e5ffff5668ca"
+  },
+  "baseline\\field\\AA_M2_i075_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i075_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i075.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i075.out",
+    "sha256": "e8280dbf1df4272f524c1fd60b13cfd2130ee91cca622753a7b4c32b90e7b6ed"
+  },
+  "baseline\\field\\AA_M2_i075_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i075_sp.csv",
+    "sha256": "7df38fbb1da5de5f7a098213e597a484fb28c41100f702e4cbe8aae3ccf4ef21"
+  },
+  "baseline\\field\\AA_M2_i075_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i075_result.json",
+    "sha256": "22d92b9b36855cc8569fdf7846f5a19b028d6b4cfc6a5025a6fd8be9c5171b14"
+  },
+  "baseline\\field\\AA_M2_i076.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i076.pre",
+    "sha256": "ca442d90f3c69d8181138c0ae466a2fbf4815de514cb12cf62ffc8aa43f1a508"
+  },
+  "baseline\\field\\AA_M2_i076_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i076_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i076.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i076.out",
+    "sha256": "de1041e9c88ec2947294587ad17b6baa8fb1f87abc89f31d105d4f8f67982460"
+  },
+  "baseline\\field\\AA_M2_i076_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i076_sp.csv",
+    "sha256": "de29998caca0069a121accca4e8ef89f9a78b57e95186a4d0b9b477160e3f863"
+  },
+  "baseline\\field\\AA_M2_i076_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i076_result.json",
+    "sha256": "acf85d559d6540c342bb965fa3cdb4d771f8665f7de9d6ccfafc9944af03b7d1"
+  },
+  "baseline\\field\\AA_M2_i077.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i077.pre",
+    "sha256": "34b41ae0a11c9f1bd6af71c4593d391cab27aefa4b6b24c6ce3c6a60ddeb6342"
+  },
+  "baseline\\field\\AA_M2_i077_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i077_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i077.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i077.out",
+    "sha256": "c956ca49230ab4f37b374f157d028c03bbbe3be456193406c0fb07eb6c2e6ab0"
+  },
+  "baseline\\field\\AA_M2_i077_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i077_sp.csv",
+    "sha256": "77e31dab603e3902e61f996708f813c6db30092f2cdd32fa829a2d5f4edbf809"
+  },
+  "baseline\\field\\AA_M2_i077_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i077_result.json",
+    "sha256": "fa8726582110b89a5556dbd8ff79103b5000d4a9d561de146e94719f534daaa7"
+  },
+  "baseline\\field\\AA_M2_i078.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i078.pre",
+    "sha256": "29aff49640aa9b018024a54ccc9272f7def1eca65a8c8a12a3a64b61e4d3d447"
+  },
+  "baseline\\field\\AA_M2_i078_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i078_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i078.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i078.out",
+    "sha256": "b1ca76d167bed0c849a63cf9462935a2737cf51069c299d357a5f625dfa29bda"
+  },
+  "baseline\\field\\AA_M2_i078_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i078_sp.csv",
+    "sha256": "874ca3867f0097ea2fd10ea0e88520ea955403a1d92e2402e2c084f3af9afc11"
+  },
+  "baseline\\field\\AA_M2_i078_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i078_result.json",
+    "sha256": "a9525f80ef656c91565d9d00bd4cd3f06121f933bdfa404e6e8592cf40a67601"
+  },
+  "baseline\\field\\AA_M2_i079.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i079.pre",
+    "sha256": "e6bcb1bbfd0fc67842a0644ce0f7898818bbdc5d613d044101f7a5e77ab0e0a1"
+  },
+  "baseline\\field\\AA_M2_i079_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i079_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i079.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i079.out",
+    "sha256": "4912ec6d12de6dcad8457289d313689ff71d1251f55c471750a55bed589b9442"
+  },
+  "baseline\\field\\AA_M2_i079_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i079_sp.csv",
+    "sha256": "759fc15dabc0f4fe97c470af8ad9c0eef0bb9f020dff25dc85e63a88f9ce6d5b"
+  },
+  "baseline\\field\\AA_M2_i079_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i079_result.json",
+    "sha256": "4ae9e4cf0f24390791283d033b20cf161d9ceaf47a68b9242ea9fae6b89e2cc1"
+  },
+  "baseline\\field\\AA_M2_i080.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i080.pre",
+    "sha256": "ec9f677cdb0d58c265487f0bbe5987d31ddc613b96cf72ac88a38636ac0be724"
+  },
+  "baseline\\field\\AA_M2_i080_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i080_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i080.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i080.out",
+    "sha256": "35739bf773a7da79cfb26fab616ca501c9a56d019434c94a319289d186faa1fb"
+  },
+  "baseline\\field\\AA_M2_i080_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i080_sp.csv",
+    "sha256": "e26f33ebbd8e5a53694b8757bf2a42a886c98489530934712a51aa200b968703"
+  },
+  "baseline\\field\\AA_M2_i080_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i080_result.json",
+    "sha256": "0c2fd719359ffc1a1e4120775a724e8bc1baba57750c5796528862010b89faf5"
+  },
+  "baseline\\field\\AA_M2_i081.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i081.pre",
+    "sha256": "9560e86a7528b0108391cc6d0daf702531c79f28609a16c04e6efa738f15998d"
+  },
+  "baseline\\field\\AA_M2_i081_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i081_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i081.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i081.out",
+    "sha256": "8770f6d9c9230841079146dfe4971051e666ffd304a3f93c364557acc2d652f2"
+  },
+  "baseline\\field\\AA_M2_i081_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i081_sp.csv",
+    "sha256": "086bee2052f75414a57795381b060a7cefe6b717df2e66bfb734f2d0a400ebe1"
+  },
+  "baseline\\field\\AA_M2_i081_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i081_result.json",
+    "sha256": "93b4fc9b315a282482ab4d4beb0fd885cbadc1219c088af722cadab85b2a0b4b"
+  },
+  "baseline\\field\\AA_M2_i082.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i082.pre",
+    "sha256": "62589221b2e4d12f3f2234da2a12a4d792c74e412e11129fb232ac3049c25c98"
+  },
+  "baseline\\field\\AA_M2_i082_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i082_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i082.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i082.out",
+    "sha256": "701615658200f24d52af85fc90d340a194be4be95d2fb104a4adab737be97e52"
+  },
+  "baseline\\field\\AA_M2_i082_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i082_sp.csv",
+    "sha256": "41b623b42a0f101927f20a8d2c1a158571c6e18869b339075d823973f73d3758"
+  },
+  "baseline\\field\\AA_M2_i082_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i082_result.json",
+    "sha256": "a6d1db1a7123962cafabf5398c226088d50194b3d484b7118a46a1833da1f611"
+  },
+  "baseline\\field\\AA_M2_i083.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i083.pre",
+    "sha256": "2791e50452f02cf8238645755b2c9406579ea9e12c1c73eb1d65360727d77f56"
+  },
+  "baseline\\field\\AA_M2_i083_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i083_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i083.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i083.out",
+    "sha256": "9f9ac593294eca07841314830a4b9e37afd6440fcf6de386c62cfb3239ee6cf1"
+  },
+  "baseline\\field\\AA_M2_i083_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i083_sp.csv",
+    "sha256": "7829460ede68b1f517dd774abed311ce2988b1fcad7639f8e677d3f7cee77af4"
+  },
+  "baseline\\field\\AA_M2_i083_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i083_result.json",
+    "sha256": "570c143ba8aada085ac39f90b5b1e2c6f14c5fd9d67dd9820d7f2835769cd2bf"
+  },
+  "baseline\\field\\AA_M2_i084.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i084.pre",
+    "sha256": "069f0ea7f619411bee4a73cb2c78ec29fe47c5f27209a3ff718c0242b9c2e680"
+  },
+  "baseline\\field\\AA_M2_i084_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i084_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i084.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i084.out",
+    "sha256": "194fccab9d548373e27b4d05843edd7b463ea62122848e15a7cd9cde41501ead"
+  },
+  "baseline\\field\\AA_M2_i084_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i084_sp.csv",
+    "sha256": "f4ddf13cd280cbd707f246486d25af634c7aa81e8ecf9cba06b7316568029cb2"
+  },
+  "baseline\\field\\AA_M2_i084_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i084_result.json",
+    "sha256": "3b94fab0c176fc884e8c6b485a7c112007fe2de64477a0c62b63ad060cc7cb12"
+  },
+  "baseline\\field\\AA_M2_i085.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i085.pre",
+    "sha256": "6b0e4eaa6ed4910d6066160846462c4a85265b778a8d4cc8c29431d30d47ff3a"
+  },
+  "baseline\\field\\AA_M2_i085_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i085_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i085.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i085.out",
+    "sha256": "4fe4fd502c3522d08ace61bba9742e050e4261ae1b460acc494aab624f961bb1"
+  },
+  "baseline\\field\\AA_M2_i085_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i085_sp.csv",
+    "sha256": "9ab0f05dbbd1464cf01d5bcbad1a86a9da73fa42b03375048e1b51a25bcb0ee9"
+  },
+  "baseline\\field\\AA_M2_i085_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i085_result.json",
+    "sha256": "b5e0a6416612b738e34e617fd7f6a6188f90a96c26c875d74de875a47645a45d"
+  },
+  "baseline\\field\\AA_M2_i086.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i086.pre",
+    "sha256": "be41d3c5c6fbbfbfad17205d19ae305dd56d5c1571ee3f68dde10ba68ebcd7b6"
+  },
+  "baseline\\field\\AA_M2_i086_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i086_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i086.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i086.out",
+    "sha256": "bfc384a04166601c09c71bf5ab63962f383e80a8f8e0d0e2445f23135b007952"
+  },
+  "baseline\\field\\AA_M2_i086_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i086_sp.csv",
+    "sha256": "88d5b6aacd200c8e1c6c6ddbf8df0a27ff75673f18bba67a8b7ed6240e569442"
+  },
+  "baseline\\field\\AA_M2_i086_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i086_result.json",
+    "sha256": "1b104085bf83d10ed6cb12fc571eb23c9d5ba40e4d80e8cf9de80499bdfcc775"
+  },
+  "baseline\\field\\AA_M2_i087.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i087.pre",
+    "sha256": "171bd6e08216b5051533a9b3c9eab6a44893c52b7c71c226ecc811ffc8205078"
+  },
+  "baseline\\field\\AA_M2_i087_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i087_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i087.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i087.out",
+    "sha256": "1135cd0f70e988d781f15ea18e831a44e26c77c8d9cdd8b1977be60aa4181ba5"
+  },
+  "baseline\\field\\AA_M2_i087_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i087_sp.csv",
+    "sha256": "c484c546ef0c31f799ec90853f9355fa6f592747b4816a348044aa94d69f81a2"
+  },
+  "baseline\\field\\AA_M2_i087_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i087_result.json",
+    "sha256": "42aef53ef9aa7bc4085e9fdc20320703ab52c0ac5ca258def7be1e6cf35a18cc"
+  },
+  "baseline\\field\\AA_M2_i088.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i088.pre",
+    "sha256": "00abd95ec4baa503dfb2a3befcb9fa367558796aab3fa94950ec11547adb4d69"
+  },
+  "baseline\\field\\AA_M2_i088_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i088_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i088.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i088.out",
+    "sha256": "81524be56daba688a10ca72564dc58860bd2b7a724952a3145ded8c446441079"
+  },
+  "baseline\\field\\AA_M2_i088_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i088_sp.csv",
+    "sha256": "34db8fc8e86ecfa523d5fdbdec2ccc46de4b440d047986d9a16584115bf2af2d"
+  },
+  "baseline\\field\\AA_M2_i088_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i088_result.json",
+    "sha256": "cbf58210aca02d1db3369c66113f11b657db0508f8bdd61d70772d116fe187bf"
+  },
+  "baseline\\field\\AA_M2_i089.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i089.pre",
+    "sha256": "3bd7f8b469ec952535742def37db9cdee34f6edac675ba77ce554c5436dbb8fd"
+  },
+  "baseline\\field\\AA_M2_i089_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i089_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i089.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i089.out",
+    "sha256": "c3bad0d16c464887a8481cc1aa5eb18d3ed9ae5b792c03819a365185e335976a"
+  },
+  "baseline\\field\\AA_M2_i089_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i089_sp.csv",
+    "sha256": "283fd3ba4af3254e017cfdb6cd5541576d098442f6a2da9f6817fce365d49a31"
+  },
+  "baseline\\field\\AA_M2_i089_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i089_result.json",
+    "sha256": "52db0b546dd4441569cd4f2ff70a3b053458b8616cef2c8114a31c74fea8864e"
+  },
+  "baseline\\field\\AA_M2_i090.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i090.pre",
+    "sha256": "acbc375997c90e4f38acc504ac5d3e1eb2e38afcd7c3c64d92e7f21cac2ff2a4"
+  },
+  "baseline\\field\\AA_M2_i090_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i090_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i090.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i090.out",
+    "sha256": "2d0b4371f39dbde4721de9662b5a6ad64b6f92cef09ac258172de3e8557c69f4"
+  },
+  "baseline\\field\\AA_M2_i090_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i090_sp.csv",
+    "sha256": "aa24a06bb51383380bd5b7e3ddf67080ae7b6fe49cf130a28925a054d4f55bb3"
+  },
+  "baseline\\field\\AA_M2_i090_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i090_result.json",
+    "sha256": "9749bb661b735154a14debb9c4e7d69395a24a5c4d18de0c1c33646b9e91448a"
+  },
+  "baseline\\field\\AA_M2_i091.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i091.pre",
+    "sha256": "35112b3c270b862cf71b07dd5063950d2d8cd1a42ec81f3737acaea53b1622f7"
+  },
+  "baseline\\field\\AA_M2_i091_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i091_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i091.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i091.out",
+    "sha256": "f141879340f590e58684706152eefcd0cbef78b9e480a5a568dddc67b572d722"
+  },
+  "baseline\\field\\AA_M2_i091_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i091_sp.csv",
+    "sha256": "0ad27cd388f1dfc8b0e3bb807cc110881d8c369ed9545394b456b50d88613064"
+  },
+  "baseline\\field\\AA_M2_i091_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i091_result.json",
+    "sha256": "6e4662d7561517b99d1817849967b5cbd3b03871106c3e6ff65b56bd21310a43"
+  },
+  "baseline\\field\\AA_M2_i092.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i092.pre",
+    "sha256": "9c5d5995d3c3b26ae9c69bd7b1ed4c4949e9faf8c721c72eecc7017c99831714"
+  },
+  "baseline\\field\\AA_M2_i092_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i092_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i092.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i092.out",
+    "sha256": "678ad92e8ed387ef1c13bb4be46c85663f3cf4e1d581a3cc5da98e31ddbb7fcb"
+  },
+  "baseline\\field\\AA_M2_i092_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i092_sp.csv",
+    "sha256": "fa6d3b018a5b99ac9a9adaf2283232129c091f8597693a83f1e395a59a40b314"
+  },
+  "baseline\\field\\AA_M2_i092_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i092_result.json",
+    "sha256": "ac77d88eabe1a99938b3d7a3f2a0a9080d1230876fadfb6aebef6cd74e8ff455"
+  },
+  "baseline\\field\\AA_M2_i093.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i093.pre",
+    "sha256": "fd602838c6ad6a889d1ccea42c757650130c5fe7ea01198ece660aef8ba634c2"
+  },
+  "baseline\\field\\AA_M2_i093_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i093_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i093.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i093.out",
+    "sha256": "6075a3ad2caa2cefaac31d5e2375c2fdc681f213b768299eb2999ac3a6249a2b"
+  },
+  "baseline\\field\\AA_M2_i093_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i093_sp.csv",
+    "sha256": "e1721cf5bd32837f3101ee9f3571e597e70dba02ce10d13c9dd0c4b8e7214bf3"
+  },
+  "baseline\\field\\AA_M2_i093_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i093_result.json",
+    "sha256": "cc6aa738f4efb92c951f6b052c76e50d0aa39db6ad97d2b48bca7d27344cc19c"
+  },
+  "baseline\\field\\AA_M2_i094.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i094.pre",
+    "sha256": "59ba8c7c3abc406fdaa13370fa52f5c4c4e29662d4ac40ecfae499fc62f44df7"
+  },
+  "baseline\\field\\AA_M2_i094_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i094_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i094.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i094.out",
+    "sha256": "4ee2f50bcfa34e2dda97cd9ff0e9cce0942b56233a06e9b686e162601c1038bf"
+  },
+  "baseline\\field\\AA_M2_i094_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i094_sp.csv",
+    "sha256": "ca4ec7de67d3917e719e03c6f669942a9744269155d23eb41c6f10c2e77ed799"
+  },
+  "baseline\\field\\AA_M2_i094_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i094_result.json",
+    "sha256": "8da1126ce33896ddcfe7aee59c60ca1e5ee2abdd9e10f199e8fa374f69993e61"
+  },
+  "baseline\\field\\AA_M2_i095.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i095.pre",
+    "sha256": "14f5e29375d49ea43ccd56dfa88ef18df8757e60044c5097620d4a39a3a67665"
+  },
+  "baseline\\field\\AA_M2_i095_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i095_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i095.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i095.out",
+    "sha256": "3c8cad449d2b4eee1a5a2ad2d636221947b7ed1b913a4069ad2a23ec97a82f0a"
+  },
+  "baseline\\field\\AA_M2_i095_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i095_sp.csv",
+    "sha256": "b7163a1a41a3fe712ff63ddfbc972dd317b8639f556ac586865fdf929e666684"
+  },
+  "baseline\\field\\AA_M2_i095_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i095_result.json",
+    "sha256": "86b6dfab9da20b625b3bf9fd1f48cc6ccbdc706f3e174b32d4a69a004265fe46"
+  },
+  "baseline\\field\\AA_M2_i096.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i096.pre",
+    "sha256": "12d086e6f889eeda420ebfee78e9fc335a187b5c3f0c960724dcabeac3901de6"
+  },
+  "baseline\\field\\AA_M2_i096_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i096_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i096.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i096.out",
+    "sha256": "d1f99d58961566bb06b1fed3be03669d8b2f82d783b2de26382328a43f7da7d6"
+  },
+  "baseline\\field\\AA_M2_i096_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i096_sp.csv",
+    "sha256": "66ee1540d581a7337bf38397f0a27cb8745441fc6559ffa9de528a1191cee8c5"
+  },
+  "baseline\\field\\AA_M2_i096_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i096_result.json",
+    "sha256": "46cded87e15990870e29b4e1b5cda6ffb6087c3461fc7dfa67f5f6014f491a4b"
+  },
+  "baseline\\field\\AA_M2_i097.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i097.pre",
+    "sha256": "1a7dd7b9c9531419b46696a4f6a44865336b35f6ca6043c0063ca0aa409df2ab"
+  },
+  "baseline\\field\\AA_M2_i097_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i097_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i097.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i097.out",
+    "sha256": "8527d0c66588d2d9a8a09dc033ff3266b637430ef14f1ef731333e810f48f081"
+  },
+  "baseline\\field\\AA_M2_i097_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i097_sp.csv",
+    "sha256": "641702c0f5f2b1a0deb184d8752ec881155f108018971da603bb75cdb799a24a"
+  },
+  "baseline\\field\\AA_M2_i097_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i097_result.json",
+    "sha256": "dc6e076488658e9690976cf1dd200a5ac568407ada0b1b5515564650621568f4"
+  },
+  "baseline\\field\\AA_M2_i098.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i098.pre",
+    "sha256": "165d16c006ffe922d8ceef8158d1651d601855a6745cfba8e39ef911bdd87af9"
+  },
+  "baseline\\field\\AA_M2_i098_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i098_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i098.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i098.out",
+    "sha256": "089e054102fa301c1225eff0447104df52ca3985608c87a9cbae480458d9c196"
+  },
+  "baseline\\field\\AA_M2_i098_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i098_sp.csv",
+    "sha256": "f8e48c7b0eb77fb1db372583b0f616084f8873ea2fde15d15c67a49cfb5caf2f"
+  },
+  "baseline\\field\\AA_M2_i098_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i098_result.json",
+    "sha256": "79015fb41c63672424396e214c6b0ae83ed6a4bfea766cc87d29ce1daf70212c"
+  },
+  "baseline\\field\\AA_M2_i099.pre": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i099.pre",
+    "sha256": "223f433be6c4cb2c908e0254ef33ebfefc93272d5d7ad2347668abbf55ddde4d"
+  },
+  "baseline\\field\\AA_M2_i099_ground.cfm": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i099_ground.cfm",
+    "sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "baseline\\field\\AA_M2_i099.out": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i099.out",
+    "sha256": "72a97a16a3e186d4a6fa0e38bdaa6ec711099f839b213c50d3eafd1d87d19e78"
+  },
+  "baseline\\field\\AA_M2_i099_sp.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i099_sp.csv",
+    "sha256": "81600eadf58290f00175331bae1c9bd63ff84976166987041949311127ed84c1"
+  },
+  "baseline\\field\\AA_M2_i099_result.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\field\\AA_M2_i099_result.json",
+    "sha256": "b5e47fe5fe22f88af60e0e44da043f69ed477b9215346b9bba6aa952057fd5c7"
+  },
+  "baseline\\mtl_responses.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\mtl_responses.csv",
+    "sha256": "ad16a7c618f3a3567091d923f83225afc4a8b84b073a357e94567128608ff13d"
+  },
+  "baseline\\endpoint_network.json": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\endpoint_network.json",
+    "sha256": "e834c2086a9eafd2e3ea148b33915af03014f9ec32be3e4237a81c0dd8dbc1ba"
+  },
+  "baseline\\feko_responses.csv": {
+    "source": "F:\\CodexResearch\\heterogeneous_center_grounded_full_20261123\\feko_responses.csv",
+    "sha256": "f78f4c3d821559a22e44a4c9e45de6fff044fc8cd5440cb5758b7aae57fe91aa"
+  }
+}

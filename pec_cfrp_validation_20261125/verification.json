@@ -1,0 +1,13 @@
+{
+  "archive_files_verified": 3275,
+  "archive_bad_hashes": [],
+  "analysis_inputs_match_archived_sources": true,
+  "baseline_sources_hash_match": true,
+  "report_links_exist": true,
+  "complex_response_rows": 1000,
+  "owned_remaining_processes": 0,
+  "zip_sha256": "f3c0b8bc5edfbd26a0e68b94d8d087e679f0e85e0919e8935965a81758a2ab43",
+  "PEC_CM_pass": true,
+  "CFRP_broadband_material_pass": false,
+  "B4_executed": false
+}

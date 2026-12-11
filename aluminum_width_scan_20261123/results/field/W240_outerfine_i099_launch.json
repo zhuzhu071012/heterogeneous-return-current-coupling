@@ -1,0 +1,13 @@
+{
+  "pid": 33324,
+  "epoch": 1795433997.9885402,
+  "job": {
+    "name": "W240_outerfine_i099",
+    "kind": "AA",
+    "level": "W240_outerfine",
+    "mode": "DM",
+    "width_mm": 240,
+    "index": 99,
+    "f_Hz": 2500000000.0
+  }
+}

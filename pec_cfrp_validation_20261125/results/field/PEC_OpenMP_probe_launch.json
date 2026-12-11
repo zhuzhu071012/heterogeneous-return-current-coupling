@@ -1,0 +1,26 @@
+{
+  "pid": 25328,
+  "epoch": 1795577422.0398617,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_OpenMP_probe",
+    "--execute-prefeko",
+    "-np",
+    "8",
+    "--use-openmp-threading",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_OpenMP_probe",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "threads": 8
+  }
+}

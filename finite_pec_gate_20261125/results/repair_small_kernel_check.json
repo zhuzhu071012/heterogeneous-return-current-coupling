@@ -1,0 +1,13 @@
+{
+  "points": 16,
+  "log_order": 12,
+  "log_nodes": 168,
+  "smin_per_m": 0.0001,
+  "smax_per_m": 10000000000.0,
+  "seconds": 0.20349420001730323,
+  "max_analytic_self_relative": 2.1616464174201155e-10,
+  "max_pair_Cauchy_Schwarz_ratio": 1.0,
+  "min_interval_gaussian": 0.0,
+  "reciprocity_relative": 1.2746374175416159e-17,
+  "kernel": "distributed-cell averaged Coulomb; old thin-wire radial kernel retained exactly"
+}

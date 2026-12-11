@@ -1,0 +1,471 @@
+Altair Feko - Solver (seq) Version 2020-444 from 2020-05-13
+          Altair Feko - PREFEKO Version 2020-30 from 2020-04-22 [FEK: default 172; used 172] BINARY
+          CADFEKO version unknown
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+          Intel(R) MKL version 2018.0.4 (build 20180808) on Intel(R) Architecture processors, Intel(R) 64 architecture (1 thread)
+Computer: PC WIN64 EM64T MKL -- DESKTOP-730NDTB
+          Microsoft Windows 10 vNEXT Professional  (Build 22621), Version 10.0.22621 x64 (SP 0.0)
+          AMD EPYC 9654 96-Core Processor                ; AuthenticAMD family 25 model 1 stepping 1 brand id 0
+          1 physical CPU with a total of 64 processors found (multi-core CPU with max. 64 cores per physical CPU)
+Threads:  OpenMP threading not used
+Date:     2026-11-23 19:40:15                     
+File:     W060_base_i029
+Memory:   Unlimited, system allows maximum usage of 1023.569 GByte
+          (installed memory 1023.764 GByte, thereof free 616.012 GByte)
+Md5 check:470349A546401F3E4535762C01A25EC3
+MD5 total:E4E21B01D31079F5A082E8EA2A92421B
+ Licence:  Altair HyperWorks
+
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+
+Spice Engine:  HyperSpice Version 2020-41367 from 2020-01-31
+
+                    Linear segments are used
+
+          Surface of all triangles in m*m:     1.44000E-02
+
+          Length of the segments in m:         8.24800E-01
+
+
+                                DATA FOR MEMORY USAGE
+
+ Number of metallic triangles:            3600                                max. triangles:    MAXNDR    =     3600
+ Number of dielectric triangles:             0
+ Number of aperture triangles:               0
+ Number of RL-GO triangles:                  0
+ Number of windscreen triangles:             0
+ Number of FEM surface triangles:            0
+ Number of modal port triangles:             0
+ Number of metallic segments:              292                                max. segments:     MAXNSEG   =      292
+ Number of combined MoM/MTL segments:        0
+ Number of dielectr./magnet. cuboids:        0                                max. cuboids:      MAXNQUA   =        0
+ Number of tetrahedra:                       0                                max. tetrahedra:   MAXNTETRA =        0
+ Number of edges in PO region:               0                                max. edges:        MAXPOKA   =        0
+ Number of wedges in PO region:              0                                max. wedges:       MAXPOKL   =        0
+ Number of Fock regions:                     0                                max. Fock regions: MAXFOGE   =        0
+ Number of polygonal surfaces:               0                                max. surfaces:     MAXPOLYF  =        0
+                                                                              max. corner pts.:  MAXPOLYP  =        0
+ Number of UTD cylinders:                    0
+
+ Number of metallic edges (MoM):          5310  unknown:     5310 (electr.)   max. edges:        MAXNKA    =     5310
+                                             0  unknown:        0 (magnet.)
+ Number of metallic edges (PO):              0  unknown:        0 (electr.)
+                                                unknown:        0 (magnet.)
+ Number of dielectric edges (MoM):           0  unknown:        0 (electr.)
+                                             0                  0 (magnet.)
+ Number of dielectric edges (PO):            0  unknown:        0 (electr.)
+                                                unknown:        0 (magnet.)
+ Number of aperture edges (MoM):             0  unknown:        0 (magnet.) 
+ Number of edges FEM/MoM surface:            0  unknown:        0 (electr.)
+                                             0                  0 (magnet.)
+ Number of nodes between segments:         292  unknown:      292             max. nodes:        MAXNKNO   =      448
+ Number of connection points:                4  unknown:        4             max. conn.:        MAXNV     =      100
+ Number of dielectric cuboids:               0  unknown:        0             max. cuboids:      MAXNQUA   =        0
+ Number of magnetic cuboids:                 0  unknown:        0
+ Number of dielectric faces (VEP):           0  unknown:        0
+ Number of magnetic faces (VEP):             0  unknown:        0
+
+ Number of basis funct. for MoM:          5606  unknown:     5606             max. basisf.       MAXNZEILE =     5606
+ Number of basis funct. for PO:              0  unknown:        0             max. basisf.       MAXNKAPO  =        0
+
+ read from input file:
+PS       0    0    3    1    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+CG      -1    0   -1    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00-1.000E+00-1.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       0    0   -1    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 1.000E+03 0.000E+00 0.000E+00
+ read from input file:
+DI       1   -1    3    0    0 0.000E+00 1.000E+00 3.500E+07 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+DI       2   -1    3    0    0 0.000E+00 1.000E+00 1.650E+04 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+SK      25    3   -1    1    0 1.300E-03 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+SK      26    3   -1    1    0 1.300E-03 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+PW       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+A1       0    6    0    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1    8    0    0    0 1.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   11    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   13    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   16    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   18    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   21    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+A1       1   23    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 5.000E+01 0.000E+00 0.000E+00
+ read from input file:
+FR       1    0    0    0    0 7.330E+08 7.330E+08 7.330E+08 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+SP       0    0    0    0    0 5.000E+01 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                                   DATA FOR DIELECTRIC MEDIA
+
+internal  relative     relative  conductivity   tan(delta)    tan(delta)    wavelength   mass density    volume     medium
+index  permittivity permeability   in S/m       (electric)    (magnetic)       in m       in kg/m^3      in m^3
+    0      1.00000      1.00000  0.00000E+00   0.00000E+00   0.00000E+00   4.08977E-01   1.00000E+03    infinite    Free space
+
+
+
+                    S-PARAMETER REFERENCE IMPEDANCES AT PORTS
+
+                           port     impedance in Ohm
+                              1        5.00000E+01
+                              2        5.00000E+01
+                              3        5.00000E+01
+                              4        5.00000E+01
+                              5        5.00000E+01
+                              6        5.00000E+01
+                              7        5.00000E+01
+                              8        5.00000E+01
+
+
+                    EXCITATION BY VOLTAGE SOURCE AT A SEGMENT
+
+ Name:                          
+ Excitation index:              1
+ Frequency in Hz:               FREQ =    7.33030E+08
+ Wavelength in m:               LAMBDA =  4.08977E-01
+ Open circuit voltage in V:     |U0| =    1.00000E+00 
+ Phase in degrees:              ARG(U0) =        0.00
+ Attached to port:              Segment port
+ Port at segment with label:    1
+ Absolute number of segment:    258
+ Radius of segment in m:        5.50000E-05
+ Location of the port in m:     x =  2.00000E-02, y = -1.05500E-02, z =  4.00000E-03
+ Positive direction:            x =  0.00000E+00, y = -1.00000E+00, z =  0.00000E+00
+
+
+                         DATA FOR THE GREEN'S FUNCTION
+
+                                   free space
+
+
+
+                      DATA FOR LABELS
+
+ Label 500: 
+          Metallic conductor (skin effect)
+          Surface thickness:  1.30000E-03 m
+          Sigma =   3.500E+07 S/m   Mue_r =   1.000E+00   tan(delta_mue) =   0.000E+00
+          Penetration depth of the skin effect:  3.14214E-06 m
+          Conductor impedance due to the skin effect: (  9.093E-03 +j   9.093E-03) Ohm
+
+ Label 501: 
+          Metallic conductor (skin effect)
+          Surface thickness:  1.30000E-03 m
+          Sigma =   3.500E+07 S/m   Mue_r =   1.000E+00   tan(delta_mue) =   0.000E+00
+          Penetration depth of the skin effect:  3.14214E-06 m
+          Conductor impedance due to the skin effect: (  9.093E-03 +j   9.093E-03) Ohm
+
+ All segments and triangles without a listed label are perfectly conducting.
+
+
+                      DATA FOR SEGMENT LOADS
+
+ Label 1: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 2: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 3: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 4: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 5: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 6: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 7: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 8: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+
+               DATA FOR STORAGE OF THE MATRIX
+
+ Storage using double precision
+
+ Memory requirement for MoM matrix: 5616 rows * 5606 columns = 31483296 complex numbers
+ For the MoM matrix, a memory of 31483296 complex numbers is used (i.e. 480.397 MByte)
+ Storing the matrix and solving the linear set of equations in main memory (storage scheme 1)
+
+     A total of 482.012 MByte of memory has been allocated dynamically
+     (peak memory usage of 482.012 MByte so far)
+
+
+     CPU time for calculation of the MoM matrix elements:      33.320 seconds
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.051 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+
+               Condition number of the matrix:  1.24208E+05
+
+               Floating point performance for LU decomposition:
+                            21.285 GFLOPS(DP) for CPU-time      22.083 seconds
+                            21.285 GFLOPS(DP) for run-time      22.083 seconds
+
+     CPU time for solving the linear set of equations:      22.422 seconds
+
+
+
+                              SCATTERING PARAMETERS
+
+       ports                                        magnitude          phase 
+    sink source     real part   imag. part      linear      in dB     in deg.
+ S     1      1   8.07722E-02  1.86009E-01   2.02790E-01  -13.8591     66.53
+ S     2      1   8.09753E-02  1.76424E-01   1.94120E-01  -14.2386     65.35
+ S     3      1  -9.18685E-01  1.73096E-01   9.34850E-01   -0.5852    169.33
+ S     4      1   8.10451E-02  1.92711E-01   2.09060E-01  -13.5946     67.19
+ S     5      1  -4.47328E-03 -5.54064E-03   7.12102E-03  -42.9492   -128.92
+ S     6      1  -3.79062E-03 -4.01478E-03   5.52153E-03  -45.1588   -133.35
+ S     7      1  -4.23114E-03 -4.48016E-03   6.16234E-03  -44.2051   -133.36
+ S     8      1  -3.53866E-03 -3.21655E-03   4.78208E-03  -46.4077   -137.73
+         Sum |S|^2 of these S-parameters:    9.96599E-01   -0.0148
+
+
+
+                    EXCITATION BY VOLTAGE SOURCE AT A SEGMENT
+
+ Name:                          
+ Excitation index:              2
+ Frequency in Hz:               FREQ =    7.33030E+08
+ Wavelength in m:               LAMBDA =  4.08977E-01
+ Open circuit voltage in V:     |U0| =    1.00000E+00 
+ Phase in degrees:              ARG(U0) =        0.00
+ Attached to port:              Segment port
+ Port at segment with label:    2
+ Absolute number of segment:    261
+ Radius of segment in m:        5.50000E-05
+ Location of the port in m:     x =  2.00000E-02, y = -9.45000E-03, z =  4.00000E-03
+ Positive direction:            x =  0.00000E+00, y =  1.00000E+00, z =  0.00000E+00
+
+
+                      DATA FOR LABELS
+
+ Label 500: 
+          Metallic conductor (skin effect)
+          Surface thickness:  1.30000E-03 m
+          Sigma =   3.500E+07 S/m   Mue_r =   1.000E+00   tan(delta_mue) =   0.000E+00
+          Penetration depth of the skin effect:  3.14214E-06 m
+          Conductor impedance due to the skin effect: (  9.093E-03 +j   9.093E-03) Ohm
+
+ Label 501: 
+          Metallic conductor (skin effect)
+          Surface thickness:  1.30000E-03 m
+          Sigma =   3.500E+07 S/m   Mue_r =   1.000E+00   tan(delta_mue) =   0.000E+00
+          Penetration depth of the skin effect:  3.14214E-06 m
+          Conductor impedance due to the skin effect: (  9.093E-03 +j   9.093E-03) Ohm
+
+ All segments and triangles without a listed label are perfectly conducting.
+
+
+                      DATA FOR SEGMENT LOADS
+
+ Label 1: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 2: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 3: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 4: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 5: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 6: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 7: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+ Label 8: 
+          Loaded wire
+          RSS=   0.000E+00 Ohm/m  LSS=   0.000E+00 H/m    CSS=   0.000E+00 F
+          RS =   0.000E+00 Ohm    LS =   0.000E+00 H      CS =   0.000E+00 F
+          RP =   0.000E+00 Ohm    LP =   0.000E+00 H      CP =   0.000E+00 F
+          ZS =   (  5.000E+01 +j  0.000E+00) Ohm          (indep. of freq.)
+          Zload'=(  0.000E+00 +j  0.000E+00) Ohm/m        (freq. dep.)
+          Zload =(  5.000E+01 +j  0.000E+00) Ohm          (freq. dep.)
+
+
+               PRE-CONDITIONING OF THE LINEAR SET OF EQUATIONS
+
+               Selected preconditioner algorithm: 1
+
+     CPU time for preconditioning:       0.000 seconds
+
+
+               SOLUTION OF THE LINEAR SET OF EQUATIONS WITH LAPAGAU
+                 (LU decomposition of the matrix already available)
+
+     CPU time for solving the linear set of equations:       0.024 seconds
+
+
+
+                              SCATTERING PARAMETERS
+
+       ports                                        magnitude          phase 
+    sink source     real part   imag. part      linear      in dB     in deg.
+ S     1      2   8.09726E-02  1.76423E-01   1.94117E-01  -14.2387     65.35
+ S     2      2   8.08400E-02  1.86253E-01   2.03040E-01  -13.8484     66.54
+ S     3      2   8.10388E-02  1.92711E-01   2.09057E-01  -13.5947     67.19
+ S     4      2  -9.18666E-01  1.73200E-01   9.34850E-01   -0.5852    169.32
+ S     5      2  -5.14932E-03 -7.84306E-03   9.38238E-03  -40.5537   -123.29
+ S     6      2  -4.47020E-03 -5.53528E-03   7.11492E-03  -42.9566   -128.92
+ S     7      2  -4.92723E-03 -6.23504E-03   7.94690E-03  -41.9960   -128.32
+ S     8      2  -4.22833E-03 -4.47311E-03   6.15528E-03  -44.2150   -133.39
+         Sum |S|^2 of these S-parameters:    9.96796E-01   -0.0139
+
+ read from input file:
+DA       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+ read from input file:
+EN       0    0    0    0    0 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00 0.000E+00
+
+
+                    SUMMARY OF REQUIRED TIMES IN SECONDS
+
+                                             CPU-time       runtime
+ Reading and constructing the geometry          0.033         0.033
+ Checking the geometry                          0.105         0.105
+ Initialisation of the Green's function         0.000         0.000
+ Calcul. of coupling for PO/Fock                0.000         0.000
+ Transformation to equivalent sources           0.000         0.000
+ Ray launching/tracing phase of RL-GO           0.000         0.000
+ Calcul. of matrix elements                    33.320        33.320
+ Calcul. of right-hand side vector              0.000         0.001
+ Preconditioning system of linear eqns.         0.051         0.051
+ Solution of the system of linear eqns.        22.446        22.446
+ Calcul. of characteristic modes                0.000         0.000
+ Determination of surface currents              0.000         0.000
+ Calcul. of impedances/powers/losses            0.000         0.001
+ Calcul. of averaged SAR values                 0.000         0.000
+ Calcul. of power receiving antenna             0.000         0.000
+ Calcul. of cable coupling                      0.000         0.000
+ Calcul. of error estimates                     0.000         0.000
+ Calcul. of electric near field                 0.000         0.000
+ Calcul. of magnetic near field                 0.000         0.000
+ Calcul. of far field                           0.000         0.000
+                            other               0.184         0.182
+                                         ------------  ------------
+                         total times:          56.139        56.139
+               (total times in hours:           0.016         0.016)
+
+ Peak memory usage during the whole solution: 482.290 MByte
+
+Finished: 2026-11-23 19:41:11                     

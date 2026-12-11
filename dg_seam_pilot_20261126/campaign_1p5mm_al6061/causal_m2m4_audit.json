@@ -1,0 +1,217 @@
+{
+  "ACA_double_edge2_Legacy_DG_CM_11pts": {
+    "mean_N_dB": 8.17,
+    "mean_F_dB": 9.06,
+    "max_dB": 15.53,
+    "mean_N_deg": 16.34,
+    "mean_F_deg": 17.83,
+    "at_100M_NEXT_dB": -22.6,
+    "at_100M_FEKO_dB": -27.35,
+    "at_300M_NEXT_err_dB": 1.17,
+    "at_300M_NEXT_err_deg": 5.34
+  },
+  "ACA_double_edge2_TC_DG_MTL_CM_11pts": {
+    "mean_N_dB": 0.4,
+    "mean_F_dB": 0.31,
+    "max_dB": 1.12,
+    "mean_N_deg": 1.46,
+    "mean_F_deg": 1.01,
+    "at_100M_NEXT_dB": -27.53,
+    "at_100M_FEKO_dB": -27.35,
+    "at_300M_NEXT_err_dB": 0.79,
+    "at_300M_NEXT_err_deg": 2.52
+  },
+  "ACA_double_shift2_Legacy_DG_CM_11pts": {
+    "mean_N_dB": 24.09,
+    "mean_F_dB": 23.72,
+    "max_dB": 47.76,
+    "mean_N_deg": 46.81,
+    "mean_F_deg": 42.08,
+    "at_100M_NEXT_dB": -17.61,
+    "at_100M_FEKO_dB": -30.58,
+    "at_300M_NEXT_err_dB": 17.99,
+    "at_300M_NEXT_err_deg": 41.67
+  },
+  "ACA_double_shift2_TC_DG_MTL_CM_11pts": {
+    "mean_N_dB": 0.5,
+    "mean_F_dB": 0.38,
+    "max_dB": 1.39,
+    "mean_N_deg": 2.04,
+    "mean_F_deg": 1.1,
+    "at_100M_NEXT_dB": -30.79,
+    "at_100M_FEKO_dB": -30.58,
+    "at_300M_NEXT_err_dB": 1.02,
+    "at_300M_NEXT_err_deg": 5.92
+  },
+  "causal_shift_M4_minus_M2_10to300MHz": {
+    "feko_dB": [
+      [
+        10.0,
+        -3.82
+      ],
+      [
+        30.0,
+        -3.58
+      ],
+      [
+        60.0,
+        -3.31
+      ],
+      [
+        100.0,
+        -3.23
+      ],
+      [
+        150.0,
+        -3.4
+      ],
+      [
+        200.0,
+        -3.82
+      ],
+      [
+        250.0,
+        -4.51
+      ],
+      [
+        300.0,
+        -5.55
+      ]
+    ],
+    "tc_dB": [
+      [
+        10.0,
+        -3.85
+      ],
+      [
+        30.0,
+        -3.6
+      ],
+      [
+        60.0,
+        -3.33
+      ],
+      [
+        100.0,
+        -3.26
+      ],
+      [
+        150.0,
+        -3.46
+      ],
+      [
+        200.0,
+        -3.92
+      ],
+      [
+        250.0,
+        -4.67
+      ],
+      [
+        300.0,
+        -5.79
+      ]
+    ],
+    "max_shift_err_dB": 0.24
+  },
+  "ACA_double_edge2_100M_LD50": {
+    "sp_gate": {
+      "NEXT_diff_dB": 3e-05,
+      "NEXT_diff_deg": 0.0003,
+      "FEXT_diff_dB": 3e-05,
+      "FEXT_diff_deg": 0.0004
+    },
+    "bridges": [
+      {
+        "name": "S1 Bot (-40)",
+        "feko_mA": 3.413,
+        "feko_deg": 126.28,
+        "tc_mA": 3.431,
+        "tc_deg": 126.46,
+        "mag_err_pct": 0.52,
+        "ph_err_deg": 0.18,
+        "cplx_err_pct": 0.61
+      },
+      {
+        "name": "S1 Top (+40)",
+        "feko_mA": 2.048,
+        "feko_deg": 121.54,
+        "tc_mA": 1.996,
+        "tc_deg": 121.57,
+        "mag_err_pct": -2.52,
+        "ph_err_deg": 0.03,
+        "cplx_err_pct": 2.52
+      },
+      {
+        "name": "S2 Bot (-40)",
+        "feko_mA": 3.579,
+        "feko_deg": 124.18,
+        "tc_mA": 3.599,
+        "tc_deg": 124.35,
+        "mag_err_pct": 0.54,
+        "ph_err_deg": 0.16,
+        "cplx_err_pct": 0.61
+      },
+      {
+        "name": "S2 Top (+40)",
+        "feko_mA": 2.157,
+        "feko_deg": 119.59,
+        "tc_mA": 2.103,
+        "tc_deg": 119.62,
+        "mag_err_pct": -2.51,
+        "ph_err_deg": 0.03,
+        "cplx_err_pct": 2.51
+      }
+    ]
+  },
+  "ACA_double_shift2_100M_LD50": {
+    "sp_gate": {
+      "NEXT_diff_dB": 2e-05,
+      "NEXT_diff_deg": 0.0001,
+      "FEXT_diff_dB": 0.00013,
+      "FEXT_diff_deg": 0.0003
+    },
+    "bridges": [
+      {
+        "name": "S1 Bot (-40)",
+        "feko_mA": 3.665,
+        "feko_deg": 128.79,
+        "tc_mA": 3.68,
+        "tc_deg": 128.92,
+        "mag_err_pct": 0.41,
+        "ph_err_deg": 0.12,
+        "cplx_err_pct": 0.47
+      },
+      {
+        "name": "S1 Top (+40)",
+        "feko_mA": 2.283,
+        "feko_deg": 125.65,
+        "tc_mA": 2.228,
+        "tc_deg": 125.7,
+        "mag_err_pct": -2.38,
+        "ph_err_deg": 0.05,
+        "cplx_err_pct": 2.38
+      },
+      {
+        "name": "S2 Aggr (-10)",
+        "feko_mA": 5.207,
+        "feko_deg": 128.38,
+        "tc_mA": 5.298,
+        "tc_deg": 128.38,
+        "mag_err_pct": 1.74,
+        "ph_err_deg": -0.0,
+        "cplx_err_pct": 1.74
+      },
+      {
+        "name": "S2 Vict (+10)",
+        "feko_mA": 0.993,
+        "feko_deg": 110.71,
+        "tc_mA": 0.88,
+        "tc_deg": 109.16,
+        "mag_err_pct": -11.34,
+        "ph_err_deg": -1.55,
+        "cplx_err_pct": 11.62
+      }
+    ]
+  }
+}

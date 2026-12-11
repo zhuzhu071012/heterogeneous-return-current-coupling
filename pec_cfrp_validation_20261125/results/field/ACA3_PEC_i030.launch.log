@@ -1,0 +1,51 @@
+
+Altair Feko - RUNFEKO Version 2020-6 from 2020-04-21
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+NOTE: Running PREFEKO since option --execute-prefeko is used
+
+Altair Feko - PREFEKO Version 2020-30 from 2020-04-22
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+
+Creating file ACA3_PEC_i030.fek, please be patient ...
+File ACA3_PEC_i030.fek has been created:
+    292 metallic wire segments in free space
+   7200 metallic triangles in free space
+
+Altair Feko - Solver (seq) Version 2020-444 from 2020-05-13
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+File:     ACA3_PEC_i030
+Memory:   Unlimited, system allows maximum usage of 1023.569 GByte
+          (installed memory 1023.764 GByte, thereof free 798.605 GByte)
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+    See also message in the output file ACA3_PEC_i030.out
+
+
+
+ Processing the geometrical data for triangles
+   Searching for duplicate triangles
+    0%  100%  
+   Creating edge interconnectivity data for triangles
+  100%  
+ Processing the geometrical data for wire segments
+ Processing the geometrical data for connection points
+ Checking the geometrical input data
+   Checking the geometrical input data for triangles
+  100%  
+ NOTE    33242: For the MLFMM there is the possibility to save memory by switching to single precision, this is normally recommended
+    See also message in the output file ACA3_PEC_i030.out
+ --- Processing frequency 1 of 1 ( 7.58273E+08 Hz)
+ Checking the geometrical input data (frequency dependent)
+ Storing the MLFMM sparse near field matrix in main memory
+ --> Currently a memory of 3.042 MByte has been allocated
+     (peak memory usage of 3.042 MByte so far)
+ Calculation of the elements of MoM submatrices
+   Grouping and boxing for the MLFMM
+   Computing number of near field interactions
+    0%   50%  100%  
+ ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix
+    See also message in the output file ACA3_PEC_i030.out

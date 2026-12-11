@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_center_grounded_20261123\pilot.py", line 102, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_center_grounded_20261123\pilot.py", line 92, in main
+    save('field_results.json',results);assert all(r['finished'] and r['returncode']==0 for r in results)
+AssertionError

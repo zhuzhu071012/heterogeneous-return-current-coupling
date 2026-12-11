@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_pec_cfrp_validation_20261125\after_stage1.py", line 16, in <module>
+    stage2.main()
+  File "F:\CodexResearch\heterogeneous_pec_cfrp_validation_20261125\stage2.py", line 74, in main
+    probe=run_one(pilot);save('stage2_OpenMP_probe.json',probe);assert probe['finished'] and probe['returncode']==0 and not probe['warnings'],probe
+  File "F:\CodexResearch\heterogeneous_pec_cfrp_validation_20261125\stage2.py", line 47, in run_one
+    subprocess.run(['taskkill','/PID',str(proc.pid),'/T','/F'],capture_output=True);raise RuntimeError('OpenMP execution requested credentials; owned task stopped')
+RuntimeError: OpenMP execution requested credentials; owned task stopped

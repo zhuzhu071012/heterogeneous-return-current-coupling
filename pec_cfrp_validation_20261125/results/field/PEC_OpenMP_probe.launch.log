@@ -1,0 +1,29 @@
+
+NOTE  31127:
+OpenMP threading is ignored due to better performance without this option
+
+
+Altair Feko - RUNFEKO Version 2020-6 from 2020-04-21
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+NOTE: Running PREFEKO since option --execute-prefeko is used
+
+Altair Feko - PREFEKO Version 2020-30 from 2020-04-22
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+
+Creating file PEC_OpenMP_probe.fek, please be patient ...
+File PEC_OpenMP_probe.fek has been created:
+    292 metallic wire segments in free space
+   7200 metallic triangles in free space
+
+NOTE: The file "E:\software\Altair\2020\feko\shared\mpi\machines.feko"
+      does not seem to contain enough entries.
+      Read so far were data for 2 processes, but
+      this computation shall have 8 processes.
+      Will start again from the beginning of the file reading
+      machine names and number of processors.
+User credentials needed to launch processes:
+account (domain\user) [DESKTOP-730NDTB\hipeson]: 

@@ -1,0 +1,33 @@
+{
+  "scope": "Formal symbolic algebra only; no new field solve or validation of junction discretization/singular quadrature/Sommerfeld contour",
+  "all_symbolic_checks_passed": true,
+  "checks": {
+    "TE_input_admittance_to_surface_derivative": true,
+    "GI_reflection_difference_integrand": true,
+    "PEC_tangential_reflection_limit": true,
+    "matched_media_reflection_zero": true,
+    "stable_tanh_exponential_identity": true,
+    "PEC_full_dyadic_image_00": true,
+    "PEC_full_dyadic_image_01": true,
+    "PEC_full_dyadic_image_02": true,
+    "PEC_full_dyadic_image_10": true,
+    "PEC_full_dyadic_image_11": true,
+    "PEC_full_dyadic_image_12": true,
+    "PEC_full_dyadic_image_20": true,
+    "PEC_full_dyadic_image_21": true,
+    "PEC_full_dyadic_image_22": true,
+    "spectral_reciprocity_00": true,
+    "spectral_reciprocity_01": true,
+    "spectral_reciprocity_02": true,
+    "spectral_reciprocity_10": true,
+    "spectral_reciprocity_11": true,
+    "spectral_reciprocity_12": true,
+    "spectral_reciprocity_20": true,
+    "spectral_reciprocity_21": true,
+    "spectral_reciprocity_22": true,
+    "loaded_block_elimination": true,
+    "passive_material_inverse_realpart": true
+  },
+  "Schur_nonadditivity_expression": "(-b*w + c*v)**2/(c*w*(c + w))",
+  "sympy_version": "1.11.1"
+}

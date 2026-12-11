@@ -1,0 +1,14 @@
+{
+  "name": "W060_base_i035",
+  "kind": "AA",
+  "level": "W060_base",
+  "mode": "DM",
+  "width_mm": 60,
+  "index": 35,
+  "f_Hz": 884484848.4848485,
+  "seconds": 61.37927722930908,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "89a3d29a6baba850e72641ae36875f701ee068e485695759150f2674e5ab7921",
+  "warnings": []
+}

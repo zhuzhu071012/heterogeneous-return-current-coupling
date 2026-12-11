@@ -1,0 +1,25 @@
+{
+  "pid": 25512,
+  "epoch": 1795578475.4186275,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_B3_i013",
+    "--execute-prefeko",
+    "-np",
+    "1",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_B3_i013",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B3",
+    "index": 13,
+    "f_Hz": 329151515.1515151,
+    "main_segments": 96,
+    "ground_segments": 6,
+    "boundary": "finite_PEC",
+    "processes": 1
+  }
+}

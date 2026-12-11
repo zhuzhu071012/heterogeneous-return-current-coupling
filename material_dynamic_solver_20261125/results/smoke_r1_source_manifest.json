@@ -1,0 +1,17 @@
+{
+  "config_smoke.json": "bb9516dd5ec31f0f7a9c4f094f05174212454dd537e5d63eec54e8d6c97dbb1a",
+  "EXECUTION_NOTE.md": "89c91a1e8206b41942cc4db3d2cbe60576f320d92eb725883342e4ad99490828",
+  "geometry.py": "a8f21358f5e8460255ac6577b22834b1abc807cfdb3e538f9530b5be3e25de92",
+  "IMPLEMENTATION.md": "9526eebd42081775204e4d572bfea2fe4961fe69f0708fdb9256e7d516edffd5",
+  "kernels.py": "61b53599802ce4f9ee310c3f41a48e384c2feec8926bb12924e0019456fd4707",
+  "layered.py": "98409f197bc0c6c0308e183efbe7241c66718386cdc6d0ce6beca9fb70b5dbca",
+  "materials.py": "0d954326b0fa85c5db86b6f4ddfd9bbe1322b5963d13675d476e978a88fa7cfa",
+  "README.md": "244998eab7d37289b14e57f479eae3978ac2449b71c06e573c68e9fe3a8635ad",
+  "smoke_geometry.json": "6ebc6769644bc40c93cfb577811d0c159f43404b4ff84ff24221fe0835355167",
+  "smoke_kernel_checks.json": "4c923a0ea5a377b2397a800bf7b67f657705dd0de4df9d74c2f8ec56d3dc08db",
+  "smoke_source_manifest.json": "7ea57cf5cf33290eb3fda7656975fa624521dc8f7eb3fe2a87da4e0cac68a95d",
+  "solver.py": "74d3c8bddda6f8025d21e320dbadfd9d9c520ffb1cfc959c7cc3728fe6315cf3",
+  "validate_solver.py": "7aa343ea80f456e96b7f94a5b9f4c613a06dde6a69d047f0320357a41442be82",
+  "validate_solver_r1.py": "0b58bab6b0d2679b9fd63db51a04bc5e8b0362ba07689af48beb217660f44487",
+  "wire_basis.py": "afade7862fb63b11c7ce44b70b43666d15878f067f47210053915803b7be5474"
+}

@@ -1,0 +1,39 @@
+{
+  "contacts": [
+    {
+      "x": 0.02,
+      "y": -0.01,
+      "vertex": 635,
+      "incident": 6
+    },
+    {
+      "x": 0.02,
+      "y": 0.01,
+      "vertex": 645,
+      "incident": 6
+    },
+    {
+      "x": 0.22,
+      "y": -0.01,
+      "vertex": 6735,
+      "incident": 6
+    },
+    {
+      "x": 0.22,
+      "y": 0.01,
+      "vertex": 6745,
+      "incident": 6
+    }
+  ],
+  "triangles": 14400,
+  "ground_labels": [
+    700,
+    701,
+    702,
+    703
+  ],
+  "source_phases_deg": [
+    180,
+    0
+  ]
+}

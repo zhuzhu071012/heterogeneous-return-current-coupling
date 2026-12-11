@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_material_dynamic_solver_20261125\validate_solver.py", line 87, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_material_dynamic_solver_20261125\validate_solver.py", line 69, in main
+    allrows.extend(rows);allchecks.append(dict(index=index,f_Hz=f,kind=kind,**kcheck,**check))
+TypeError: dict() got multiple values for keyword argument 'reciprocity_relative'

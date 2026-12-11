@@ -1,0 +1,58 @@
+[
+  {
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "field": {
+      "reciprocity_relative": 1.9126581440361994e-16,
+      "weak_vs_farfield_radiation_relative": 0.0013994844071421912
+    },
+    "solve": {
+      "residual": 2.0772519347694123e-11,
+      "reciprocity_relative": 1.9126581440361994e-16,
+      "max_S_singular": 1.000000000031875,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  },
+  {
+    "index": 1,
+    "f_Hz": 100000000.0,
+    "field": {
+      "reciprocity_relative": 1.8044058891808045e-16,
+      "weak_vs_farfield_radiation_relative": 0.00147992073537116
+    },
+    "solve": {
+      "residual": 1.5930342782477499e-13,
+      "reciprocity_relative": 1.8044058891808045e-16,
+      "max_S_singular": 0.999999999980728,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  },
+  {
+    "index": 2,
+    "f_Hz": 1500000000.0,
+    "field": {
+      "reciprocity_relative": 1.8918388030265888e-16,
+      "weak_vs_farfield_radiation_relative": 0.03510470619788985
+    },
+    "solve": {
+      "residual": 8.114479145119667e-15,
+      "reciprocity_relative": 1.8918388030265888e-16,
+      "max_S_singular": 0.9999958668342084,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  },
+  {
+    "index": 3,
+    "f_Hz": 2500000000.0,
+    "field": {
+      "reciprocity_relative": 2.5209434834276385e-16,
+      "weak_vs_farfield_radiation_relative": 0.03378600539937011
+    },
+    "solve": {
+      "residual": 2.1218852372300068e-15,
+      "reciprocity_relative": 2.5209434834276385e-16,
+      "max_S_singular": 0.9998782702990792,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  }
+]

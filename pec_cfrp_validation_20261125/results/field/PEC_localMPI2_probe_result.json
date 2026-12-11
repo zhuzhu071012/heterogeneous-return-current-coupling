@@ -1,0 +1,17 @@
+{
+  "name": "PEC_localMPI2_probe",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "B2",
+  "index": 82,
+  "f_Hz": 2070878787.8787878,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_PEC",
+  "processes": 8,
+  "seconds": 4.0192389488220215,
+  "returncode": 99,
+  "finished": false,
+  "warnings": [],
+  "pre_sha256": "aeccd4536c068f4c322d5f20506e2a808ea2133b5cd0b31a3998b8962352eae4"
+}

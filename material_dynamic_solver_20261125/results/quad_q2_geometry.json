@@ -1,0 +1,77 @@
+{
+  "unknowns": 332,
+  "wire_unknowns": 48,
+  "independent_plate_unknowns": 284,
+  "raw_plate_faces": 288,
+  "cells": 72,
+  "current_quadrature_points": 928,
+  "charge_quadrature_points": 1408,
+  "grid_edges_m": [
+    [
+      0.0,
+      0.019951257519,
+      0.020048742481,
+      0.12,
+      0.219951257519,
+      0.220048742481,
+      0.24
+    ],
+    [
+      -0.06,
+      -0.010048742481,
+      -0.009951257519,
+      0.0,
+      0.009951257519,
+      0.010048742481,
+      0.06
+    ],
+    [
+      -0.0013,
+      -0.00065,
+      0.0
+    ]
+  ],
+  "contact_trace_relative": 0.0,
+  "net_divergence_relative": 5.053870128150566e-16,
+  "divergence_first_moment_relative": 9.114029577570539e-11,
+  "contacts": [
+    {
+      "xyz_m": [
+        0.02,
+        -0.01,
+        0.0
+      ],
+      "area_m2": 9.503317816141562e-09,
+      "equivalent_radius_m": 5.500000011294919e-05
+    },
+    {
+      "xyz_m": [
+        0.22,
+        -0.01,
+        0.0
+      ],
+      "area_m2": 9.503317816142916e-09,
+      "equivalent_radius_m": 5.5000000112953106e-05
+    },
+    {
+      "xyz_m": [
+        0.02,
+        0.01,
+        0.0
+      ],
+      "area_m2": 9.503317816141562e-09,
+      "equivalent_radius_m": 5.500000011294919e-05
+    },
+    {
+      "xyz_m": [
+        0.22,
+        0.01,
+        0.0
+      ],
+      "area_m2": 9.503317816142916e-09,
+      "equivalent_radius_m": 5.5000000112953106e-05
+    }
+  ],
+  "contact_model": "thin-wire trace averaged over equal-area square pi*r^2; not an exact resolved circular wire-cylinder/plate junction",
+  "approximation": "RT0 volume basis; independent half traces at true seam; composite midpoint field quadrature, analytic constitutive mass; no PEC image/MTL port increment"
+}

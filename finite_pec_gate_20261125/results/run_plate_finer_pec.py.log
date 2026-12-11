@@ -1,0 +1,34 @@
+FINER STATIC {"blocks_done": 8, "blocks_total": 247, "seconds": 26.94261550018564}
+FINER STATIC {"blocks_done": 16, "blocks_total": 247, "seconds": 48.78211010014638}
+FINER STATIC {"blocks_done": 24, "blocks_total": 247, "seconds": 55.291507199872285}
+FINER STATIC {"blocks_done": 32, "blocks_total": 247, "seconds": 74.3532826998271}
+FINER STATIC {"blocks_done": 40, "blocks_total": 247, "seconds": 96.44314179988578}
+FINER STATIC {"blocks_done": 48, "blocks_total": 247, "seconds": 107.29323900025338}
+FINER STATIC {"blocks_done": 56, "blocks_total": 247, "seconds": 124.66912139998749}
+FINER STATIC {"blocks_done": 64, "blocks_total": 247, "seconds": 141.20617859996855}
+FINER STATIC {"blocks_done": 72, "blocks_total": 247, "seconds": 164.4798536999151}
+FINER STATIC {"blocks_done": 80, "blocks_total": 247, "seconds": 182.28909240011126}
+FINER STATIC {"blocks_done": 88, "blocks_total": 247, "seconds": 208.36535590002313}
+FINER STATIC {"blocks_done": 96, "blocks_total": 247, "seconds": 227.31458020024002}
+FINER STATIC {"blocks_done": 104, "blocks_total": 247, "seconds": 249.47570569999516}
+FINER STATIC {"blocks_done": 112, "blocks_total": 247, "seconds": 273.7612288999371}
+FINER STATIC {"blocks_done": 120, "blocks_total": 247, "seconds": 291.64223210001364}
+FINER STATIC {"blocks_done": 128, "blocks_total": 247, "seconds": 314.90887340018526}
+FINER STATIC {"blocks_done": 136, "blocks_total": 247, "seconds": 335.55449210014194}
+FINER STATIC {"blocks_done": 144, "blocks_total": 247, "seconds": 355.67833600007}
+FINER STATIC {"blocks_done": 152, "blocks_total": 247, "seconds": 379.50372450007126}
+FINER STATIC {"blocks_done": 160, "blocks_total": 247, "seconds": 401.69948709988967}
+FINER STATIC {"blocks_done": 168, "blocks_total": 247, "seconds": 421.42670350009575}
+FINER STATIC {"blocks_done": 176, "blocks_total": 247, "seconds": 444.13222480006516}
+FINER STATIC {"blocks_done": 184, "blocks_total": 247, "seconds": 466.45390179986134}
+FINER STATIC {"blocks_done": 192, "blocks_total": 247, "seconds": 486.615452399943}
+FINER STATIC {"blocks_done": 200, "blocks_total": 247, "seconds": 509.1509241000749}
+FINER STATIC {"blocks_done": 208, "blocks_total": 247, "seconds": 529.3110481998883}
+FINER STATIC {"blocks_done": 216, "blocks_total": 247, "seconds": 548.1469590999186}
+FINER STATIC {"blocks_done": 224, "blocks_total": 247, "seconds": 572.0973391002044}
+FINER STATIC {"blocks_done": 232, "blocks_total": 247, "seconds": 592.8225938999094}
+FINER STATIC {"blocks_done": 240, "blocks_total": 247, "seconds": 605.6589239002205}
+FINER ENERGY {"charge_min": -5.007666358454317e-11, "charge_max": 212150.18006608405, "current_min": 1.9849345776794895e-10, "current_max": 10.918002157007106}
+FINER PEC 1500000000.0 [{'mode': 'DM', 'NEXT_c_real': -0.0009371541477678736, 'NEXT_c_imag': -0.0005434107449656773, 'power_balance_relative': 1.500072540784531e-14}, {'mode': 'CM', 'NEXT_c_real': -0.003663135813572135, 'NEXT_c_imag': -0.00198096708489581, 'power_balance_relative': 1.921960780547492e-15}]
+FINER PEC 2500000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0005854464148889829, 'NEXT_c_imag': 0.00029301370146757446, 'power_balance_relative': 1.703562660126639e-14}, {'mode': 'CM', 'NEXT_c_real': -0.001695528365505984, 'NEXT_c_imag': 0.0018975752768622103, 'power_balance_relative': 1.526587829705947e-14}]
+FINER COMPLETE 1151.7395970001817

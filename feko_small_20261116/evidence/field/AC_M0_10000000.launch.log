@@ -1,0 +1,17 @@
+
+Altair Feko - RUNFEKO Version 2020-6 from 2020-04-21
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+NOTE: Running PREFEKO since option --execute-prefeko is used
+
+Altair Feko - PREFEKO Version 2020-30 from 2020-04-22
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+
+Creating file AC_M0_10000000.fek, please be patient ...
+
+ERROR  30493 in line 433 of the file AC_M0_10000000.pre:
+Invalid character '-' in the name "-" of a label (allowed are only letters A-Z, digits 0-9, the underscore _ as well as the dot .)
+

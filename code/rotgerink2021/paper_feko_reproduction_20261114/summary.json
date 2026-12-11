@@ -1,0 +1,79 @@
+{
+  "paper_comparison": [
+    {
+      "kind": "free",
+      "count": 25,
+      "fmin_Hz": 112794.41124742948,
+      "fmax_Hz": 29257077.14264511,
+      "signed_median_dB": -0.2272628225752058,
+      "median_absolute_dB": 0.2272628225752058,
+      "p95_absolute_dB": 0.45644099266812455,
+      "max_absolute_dB": 0.5350723721916921,
+      "paper_p95_gate_pass": true
+    },
+    {
+      "kind": "tds",
+      "count": 25,
+      "fmin_Hz": 112794.41124742948,
+      "fmax_Hz": 29257077.14264511,
+      "signed_median_dB": -0.9071939587774978,
+      "median_absolute_dB": 0.9071939587774978,
+      "p95_absolute_dB": 1.813166310489221,
+      "max_absolute_dB": 1.8211551640907047,
+      "paper_p95_gate_pass": false
+    }
+  ],
+  "local_mesh_checks": [
+    {
+      "f_Hz": 100000.0,
+      "M0_dB": -94.60813807154038,
+      "M1_dB": -94.60428731843948,
+      "delta_dB": 0.0038507531009059903,
+      "delta_complex": 8.909249584493622e-09,
+      "limit_complex": 3.72233649023221e-07,
+      "passed": true
+    },
+    {
+      "f_Hz": 1000000.0,
+      "M0_dB": -74.59252149425294,
+      "M1_dB": -74.60707596733309,
+      "delta_dB": 0.01455447308015323,
+      "delta_complex": 3.344767490481889e-07,
+      "limit_complex": 3.721141607056889e-06,
+      "passed": true
+    },
+    {
+      "f_Hz": 31080000.0,
+      "M0_dB": -56.724950599082234,
+      "M1_dB": -56.705198811176125,
+      "delta_dB": 0.01975178790610954,
+      "delta_complex": 3.319832624379116e-06,
+      "limit_complex": 2.9226045434476122e-05,
+      "passed": true
+    },
+    {
+      "f_Hz": 125000000.0,
+      "M0_dB": -57.15342267839765,
+      "M1_dB": -57.147034463240864,
+      "delta_dB": 0.006388215156782451,
+      "delta_complex": 2.0672584819062746e-06,
+      "limit_complex": 2.7776548049896836e-05,
+      "passed": true
+    },
+    {
+      "f_Hz": 250000000.0,
+      "M0_dB": -58.33191213607161,
+      "M1_dB": -58.25267116259114,
+      "delta_dB": 0.07924097348046644,
+      "delta_complex": 1.1493866813840788e-05,
+      "limit_complex": 2.445662010549783e-05,
+      "passed": true
+    }
+  ],
+  "all_mesh_checks_pass": true,
+  "solved_cases": 101,
+  "warnings": [],
+  "negative_plate_loss": [],
+  "total_solver_seconds": 11369.500961303711,
+  "max_peak_MiB": 1953.792
+}

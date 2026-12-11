@@ -1,0 +1,14 @@
+{
+  "pid": 32424,
+  "epoch": 1795576649.8681638,
+  "job": {
+    "name": "PEC_n128_probe",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "main_segments": 128,
+    "ground_segments": 9
+  }
+}

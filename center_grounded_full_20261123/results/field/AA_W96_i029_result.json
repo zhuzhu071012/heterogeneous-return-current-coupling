@@ -1,0 +1,13 @@
+{
+  "name": "AA_W96_i029",
+  "kind": "AA",
+  "index": 29,
+  "mode": "DM",
+  "level": "W96",
+  "f_Hz": 733030303.030303,
+  "seconds": 287.8762276172638,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "f6f951495d768b87c2d3d1bd679c3756851dfc3462022425ebcc5553b45bf0e9",
+  "warnings": []
+}

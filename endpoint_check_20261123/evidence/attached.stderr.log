@@ -1,0 +1,2 @@
+F:\CodexResearch\heterogeneous_endpoint_20261123\dependencies\gi_source.py:26: RuntimeWarning: overflow encountered in tanh
+  th = np.tanh(q*thickness)

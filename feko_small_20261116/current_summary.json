@@ -1,0 +1,23 @@
+[
+  {
+    "kind": "AA",
+    "triangle_count": 3200,
+    "maximum_current_A_m": 0.14274518590831706,
+    "transverse_squared_current_fraction_near_seam": 1.2806813526372012e-08,
+    "note": "qualitative diagnostic on one mesh; squared current weighted equally because triangle areas are equal"
+  },
+  {
+    "kind": "CC",
+    "triangle_count": 3200,
+    "maximum_current_A_m": 0.09166324563313258,
+    "transverse_squared_current_fraction_near_seam": 6.439521461757136e-08,
+    "note": "qualitative diagnostic on one mesh; squared current weighted equally because triangle areas are equal"
+  },
+  {
+    "kind": "AC",
+    "triangle_count": 3200,
+    "maximum_current_A_m": 0.14273951800395013,
+    "transverse_squared_current_fraction_near_seam": 0.004663183634703088,
+    "note": "qualitative diagnostic on one mesh; squared current weighted equally because triangle areas are equal"
+  }
+]

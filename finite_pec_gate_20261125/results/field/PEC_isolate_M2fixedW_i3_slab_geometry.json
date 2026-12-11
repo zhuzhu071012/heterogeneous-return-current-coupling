@@ -1,0 +1,17 @@
+{
+  "triangles": 1296,
+  "closed_edges": 1944,
+  "all_edges_incidence_two": true,
+  "oriented_volume_m3": 3.7439999999999994e-05,
+  "plate_top_z_m": 0,
+  "plate_bottom_z_m": -0.0013,
+  "source": "same original 8 load arms / 4 directly connected ground wires",
+  "contact_x_m": [
+    0.02,
+    0.22
+  ],
+  "contact_y_m": [
+    -0.01,
+    0.01
+  ]
+}

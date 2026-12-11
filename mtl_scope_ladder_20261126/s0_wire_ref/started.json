@@ -1,0 +1,63 @@
+{
+  "jobs": [
+    {
+      "name": "S0_free_n640_f1000000",
+      "kind": "free",
+      "level": "M1",
+      "segments": 640,
+      "f_Hz": 1000000.0
+    },
+    {
+      "name": "S0_free_n640_f31080000",
+      "kind": "free",
+      "level": "M1",
+      "segments": 640,
+      "f_Hz": 31080000.0
+    },
+    {
+      "name": "S0_free_n900_f1000000",
+      "kind": "free",
+      "level": "M1",
+      "segments": 900,
+      "f_Hz": 1000000.0
+    },
+    {
+      "name": "S0_free_n900_f31080000",
+      "kind": "free",
+      "level": "M1",
+      "segments": 900,
+      "f_Hz": 31080000.0
+    },
+    {
+      "name": "S0_tds_n640_f1000000",
+      "kind": "tds",
+      "level": "M1",
+      "segments": 640,
+      "f_Hz": 1000000.0
+    },
+    {
+      "name": "S0_tds_n640_f31080000",
+      "kind": "tds",
+      "level": "M1",
+      "segments": 640,
+      "f_Hz": 31080000.0
+    },
+    {
+      "name": "S0_tds_n900_f1000000",
+      "kind": "tds",
+      "level": "M1",
+      "segments": 900,
+      "f_Hz": 1000000.0
+    },
+    {
+      "name": "S0_tds_n900_f31080000",
+      "kind": "tds",
+      "level": "M1",
+      "segments": 900,
+      "f_Hz": 31080000.0
+    }
+  ],
+  "workers": 4,
+  "ground_mesh_sha256": "996fa25f4cb591cec8a2f56c2e6f70343e1df9022d3c705f38f13a900d620947",
+  "fixed": "1.8m, epsr2.5, original floating 100ohm DM and 3-segment bridges; frozen M1 plate"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CC_M2_i083",
+  "kind": "CC",
+  "level": "M2",
+  "mode": "DM",
+  "index": 83,
+  "f_Hz": 2096121212.121212,
+  "seconds": 279.2820334434509,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "fa9542d3efe30134a738fc55d80b4002714db2871752ebf52dcf71d50d1fa83b",
+  "warnings": []
+}

@@ -1,0 +1,16 @@
+{
+  "archive_files_verified": 80,
+  "bad_hashes": [],
+  "core_source_hashes_match_server": true,
+  "all_local_python_AST_passed": true,
+  "implementation_checks_passed": true,
+  "physical_accuracy_validated": false,
+  "spatial_convergence_completed": false,
+  "failed_check_history_preserved": true,
+  "solver_refinement_did_not_change_loaded_matrices": true,
+  "final_current_charge_arrays_finite": true,
+  "all_report_links_exist": true,
+  "owned_remaining_processes": 0,
+  "raw_archive_sha256": "f3a532a799d86ec5df304d7da85d2f778ebe3b5d2bf7b9718a042cd651aed9ca",
+  "scope": "Working prototype only; observed CC CM 1MHz amplitude discrepancy about 20.6dB retained"
+}

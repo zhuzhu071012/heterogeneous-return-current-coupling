@@ -1,0 +1,15 @@
+{
+  "name": "PEC_cfie_M2_i2",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 2,
+  "f_Hz": 1500000000.0,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "seconds": 58.22700572013855,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "cdacb84562e314b59695dd13102951a125317f6db32df96edc3231ebf94fe7f3"
+}

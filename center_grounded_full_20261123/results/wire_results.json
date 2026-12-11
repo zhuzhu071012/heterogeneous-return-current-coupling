@@ -1,0 +1,28 @@
+[
+  {
+    "name": "AA_W96_i026",
+    "kind": "AA",
+    "index": 26,
+    "mode": "DM",
+    "level": "W96",
+    "f_Hz": 657303030.3030303,
+    "seconds": 306.9895250797272,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "1b5f388c33a764e2da1a90c9ca5fa8c87c652a63bb4211428ee7a0a4c4474342",
+    "warnings": []
+  },
+  {
+    "name": "AA_W96_i029",
+    "kind": "AA",
+    "index": 29,
+    "mode": "DM",
+    "level": "W96",
+    "f_Hz": 733030303.030303,
+    "seconds": 287.8762276172638,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "f6f951495d768b87c2d3d1bd679c3756851dfc3462022425ebcc5553b45bf0e9",
+    "warnings": []
+  }
+]

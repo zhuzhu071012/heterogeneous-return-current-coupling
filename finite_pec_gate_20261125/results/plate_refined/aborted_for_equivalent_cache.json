@@ -1,0 +1,19 @@
+{
+  "pid": 20664,
+  "cmdline": [
+    "C:\\Program Files\\ANSYS Inc\\v251\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-u",
+    "run_plate_refined_pec.py"
+  ],
+  "created": 1795613769.4156916,
+  "epoch": 1795614625.0851398,
+  "reason": "Equivalent cached interval evaluation verified; restart same geometry/current basis/constitutive settings under new output directory",
+  "equivalence_check": {
+    "relative_max_error": 1.723987148602731e-17,
+    "without_cache_seconds": 1.0042512002401054,
+    "with_cache_seconds": 0.21962690027430654,
+    "same_integral": true
+  }
+}

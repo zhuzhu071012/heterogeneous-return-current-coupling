@@ -1,0 +1,61 @@
+{
+  "n_feko_solves": 62,
+  "n_freqs_per_case": 31,
+  "PWR_healthy4_Legacy_DG_freq_31pts": {
+    "mean_N_dB": 9.67,
+    "mean_F_dB": 9.41,
+    "max_dB": 12.83,
+    "mean_N_deg": 12.29,
+    "mean_F_deg": 9.39
+  },
+  "PWR_healthy4_TC_DG_MTL_freq_31pts": {
+    "mean_N_dB": 0.4,
+    "mean_F_dB": 0.29,
+    "max_dB": 1.58,
+    "mean_N_deg": 1.21,
+    "mean_F_deg": 0.29
+  },
+  "PWR_fault_open_Legacy_DG_freq_31pts": {
+    "mean_N_dB": 12.03,
+    "mean_F_dB": 11.8,
+    "max_dB": 16.36,
+    "mean_N_deg": 21.42,
+    "mean_F_deg": 19.03
+  },
+  "PWR_fault_open_TC_DG_MTL_freq_31pts": {
+    "mean_N_dB": 0.44,
+    "mean_F_dB": 0.34,
+    "max_dB": 1.79,
+    "mean_N_deg": 0.86,
+    "mean_F_deg": 0.23
+  },
+  "fault_lift_freq_dB": {
+    "feko_min": 1.44,
+    "feko_max": 3.22,
+    "tc_min": 1.36,
+    "tc_max": 3.26,
+    "max_lift_err_dB": 0.21
+  },
+  "time_domain_SiC_PWM": {
+    "PWR_healthy4": {
+      "peak_FEKO_V": 1.244,
+      "peak_TC_V": 1.202,
+      "peak_SegDG_V": 4.212,
+      "peak_TC_err_pct": -3.38,
+      "peak_SegDG_err_pct": 238.5,
+      "waveform_RMSE_V": 0.014,
+      "waveform_rel_L2_pct": 3.68
+    },
+    "PWR_fault_open": {
+      "peak_FEKO_V": 1.654,
+      "peak_TC_V": 1.594,
+      "peak_SegDG_V": 9.31,
+      "peak_TC_err_pct": -3.63,
+      "peak_SegDG_err_pct": 462.9,
+      "waveform_RMSE_V": 0.02,
+      "waveform_rel_L2_pct": 3.76
+    },
+    "fault_peak_increase_FEKO_pct": 33.0,
+    "fault_peak_increase_TC_pct": 32.6
+  }
+}

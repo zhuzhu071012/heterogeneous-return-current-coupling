@@ -1,0 +1,15 @@
+{
+  "scope": "Postprocessing only; prototype markers are three computed frequencies, no interpolated prototype curve",
+  "inputs": {
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\Heterogeneous Material Interface Return-Current Coupling\\center_grounded_full_20261123\\results\\feko_responses.csv": "f78f4c3d821559a22e44a4c9e45de6fff044fc8cd5440cb5758b7aae57fe91aa",
+    "results\\smoke_r2_responses.csv": "0b0d4a421fe7e7dec33200586eac5c8ccb22215358278891e63720d133cf8537",
+    "results\\quad_q2_responses.csv": "be84b8d9859847bf59b0af7cce49d219a56511a893b6c2a1ce8ab8bb4600ec5d",
+    "results\\unvalidated_reference_diagnostic.csv": "ff1194e35ebc7977e0f790afb6946b22625849b8ea51ba10744d4e5b99920842"
+  },
+  "outputs": {
+    "figures/CC_new_solver_sparse_comparison.png": "17e2093b403eda80ebcd25cd6aa6dd5ba68247d3a869d8395eb0bf878aff31be",
+    "figures/four_boards_1MHz_diagnostic.png": "12c692ffdbc866d052e255fac28163a8777c2fdb555bba03cf1c0f00d0748ff4",
+    "figures/CC_new_solver_sparse_comparison.pdf": "2960a3383d781a318b0484b568b59e7ffb487b1dd30b134bfb9e14033d83d5d1",
+    "figures/four_boards_1MHz_diagnostic.pdf": "9a30043f52abf4050d62ca2ae71398701bec3d8c658ff5f415155ce30990024a"
+  }
+}

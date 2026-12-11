@@ -1,0 +1,12 @@
+{
+  "name": "AA_M1_i081",
+  "kind": "AA",
+  "level": "M1",
+  "index": 81,
+  "f_Hz": 2045636363.6363635,
+  "seconds": 44.51224207878113,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "573ff89bb44d0b676a151d45c622a114a636e5075365c0b8c3cc17c83a6a98c7",
+  "warnings": []
+}

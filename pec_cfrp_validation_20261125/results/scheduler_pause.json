@@ -1,0 +1,1079 @@
+{
+  "pid": 31164,
+  "create_time": 1795577896.4622707,
+  "epoch": 1795578562.808275,
+  "cmdline": [
+    "C:\\Program Files\\ANSYS Inc\\v251\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\python.exe",
+    "-X",
+    "utf8",
+    "-u",
+    "stage2_serial_r3.py"
+  ],
+  "reason": "B2 completed; evaluate numerical accelerator before scheduling more expensive fine grids; field children left running",
+  "children": [
+    {
+      "pid": 15024,
+      "create_time": 1795577896.521816,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 37868,
+      "create_time": 1795578475.4037497,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i000",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 25512,
+      "create_time": 1795578475.4512053,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i013",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 23716,
+      "create_time": 1795578475.8112855,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i030",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 24764,
+      "create_time": 1795578475.9191048,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i054",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 20128,
+      "create_time": 1795578475.9362588,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i099",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 25012,
+      "create_time": 1795578475.960621,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i026",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 32224,
+      "create_time": 1795578476.3002908,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i041",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 15040,
+      "create_time": 1795578476.4077923,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i069",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 18436,
+      "create_time": 1795578476.4087188,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i082",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 28980,
+      "create_time": 1795578476.615203,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i058",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 26996,
+      "create_time": 1795578476.615348,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i030",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 25304,
+      "create_time": 1795578476.61594,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i027",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 27848,
+      "create_time": 1795578476.6159472,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i027",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 34124,
+      "create_time": 1795578476.6231508,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i013",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 28332,
+      "create_time": 1795578476.6231525,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i026",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 35260,
+      "create_time": 1795578476.623922,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "PEC_B3_i086",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 26072,
+      "create_time": 1795578476.6260529,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i041",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 14584,
+      "create_time": 1795578476.626554,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i069",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 14092,
+      "create_time": 1795578476.6863875,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i000",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 14788,
+      "create_time": 1795578476.7118988,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i082",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 24272,
+      "create_time": 1795578476.8068883,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i058",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 18200,
+      "create_time": 1795578476.8671875,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i086",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 38148,
+      "create_time": 1795578476.8921854,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i054",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 14596,
+      "create_time": 1795578476.910562,
+      "cmdline": [
+        "E:/software/Altair/2020/feko/bin/runfeko.exe",
+        "CC_B3_i099",
+        "--execute-prefeko",
+        "-np",
+        "1",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 20792,
+      "create_time": 1795578476.9201748,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 24332,
+      "create_time": 1795578482.4428742,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i099",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 36896,
+      "create_time": 1795578482.8955498,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "380",
+        "396",
+        "384",
+        "392",
+        "24332",
+        "2"
+      ]
+    },
+    {
+      "pid": 34740,
+      "create_time": 1795578476.9019513,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 20964,
+      "create_time": 1795578482.442866,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i054",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 34592,
+      "create_time": 1795578482.8955472,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "20964",
+        "2"
+      ]
+    },
+    {
+      "pid": 37560,
+      "create_time": 1795578476.8787055,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 35864,
+      "create_time": 1795578482.1461537,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i086",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 29344,
+      "create_time": 1795578482.2126231,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "35864",
+        "2"
+      ]
+    },
+    {
+      "pid": 17788,
+      "create_time": 1795578476.8197284,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 27372,
+      "create_time": 1795578481.9204812,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i058",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 7124,
+      "create_time": 1795578482.117694,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "27372",
+        "2"
+      ]
+    },
+    {
+      "pid": 31768,
+      "create_time": 1795578476.7210486,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 33020,
+      "create_time": 1795578481.5985818,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i082",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 8256,
+      "create_time": 1795578481.9466138,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "33020",
+        "2"
+      ]
+    },
+    {
+      "pid": 32340,
+      "create_time": 1795578476.6951077,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 29424,
+      "create_time": 1795578481.326269,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i000",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 23300,
+      "create_time": 1795578481.4998927,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "436",
+        "448",
+        "440",
+        "444",
+        "29424",
+        "2"
+      ]
+    },
+    {
+      "pid": 25828,
+      "create_time": 1795578476.6375422,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 24772,
+      "create_time": 1795578480.7268848,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i069",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 5684,
+      "create_time": 1795578480.7616277,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "24772",
+        "2"
+      ]
+    },
+    {
+      "pid": 30804,
+      "create_time": 1795578476.6362057,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 15672,
+      "create_time": 1795578480.1570368,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i041",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 29776,
+      "create_time": 1795578480.2205527,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "15672",
+        "2"
+      ]
+    },
+    {
+      "pid": 7072,
+      "create_time": 1795578476.633279,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 21152,
+      "create_time": 1795578479.0083537,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i086",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 32364,
+      "create_time": 1795578479.063881,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "396",
+        "408",
+        "400",
+        "404",
+        "21152",
+        "2"
+      ]
+    },
+    {
+      "pid": 8216,
+      "create_time": 1795578476.6384075,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 25976,
+      "create_time": 1795578480.4201066,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i026",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 22732,
+      "create_time": 1795578480.465741,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "396",
+        "408",
+        "400",
+        "404",
+        "25976",
+        "2"
+      ]
+    },
+    {
+      "pid": 26180,
+      "create_time": 1795578476.6343598,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 37248,
+      "create_time": 1795578481.04991,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i013",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 20496,
+      "create_time": 1795578481.307681,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "37248",
+        "2"
+      ]
+    },
+    {
+      "pid": 18540,
+      "create_time": 1795578476.6257937,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 7544,
+      "create_time": 1795578479.3085856,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i027",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 24640,
+      "create_time": 1795578479.347105,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "7544",
+        "2"
+      ]
+    },
+    {
+      "pid": 1884,
+      "create_time": 1795578476.6269715,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 37036,
+      "create_time": 1795578479.882542,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i027",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 16784,
+      "create_time": 1795578479.9555635,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "37036",
+        "2"
+      ]
+    },
+    {
+      "pid": 28992,
+      "create_time": 1795578476.6277075,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 10564,
+      "create_time": 1795578479.664706,
+      "cmdline": [
+        "feko_mkl.exe",
+        "CC_B3_i030",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 30428,
+      "create_time": 1795578479.7250135,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "432",
+        "444",
+        "436",
+        "440",
+        "10564",
+        "2"
+      ]
+    },
+    {
+      "pid": 15944,
+      "create_time": 1795578476.6247132,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 2292,
+      "create_time": 1795578478.7101505,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i058",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 1956,
+      "create_time": 1795578478.7641485,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "2292",
+        "2"
+      ]
+    },
+    {
+      "pid": 34464,
+      "create_time": 1795578476.4171493,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 27084,
+      "create_time": 1795578478.4413593,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i082",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 10352,
+      "create_time": 1795578478.4748144,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "27084",
+        "2"
+      ]
+    },
+    {
+      "pid": 27208,
+      "create_time": 1795578476.417909,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 32728,
+      "create_time": 1795578478.1494915,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i069",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 19808,
+      "create_time": 1795578478.1894088,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "396",
+        "408",
+        "400",
+        "404",
+        "32728",
+        "2"
+      ]
+    },
+    {
+      "pid": 30276,
+      "create_time": 1795578476.3092575,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 8492,
+      "create_time": 1795578477.9782171,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i041",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 29084,
+      "create_time": 1795578478.074419,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "8492",
+        "2"
+      ]
+    },
+    {
+      "pid": 36636,
+      "create_time": 1795578475.9693317,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 33716,
+      "create_time": 1795578477.5619695,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i026",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 15828,
+      "create_time": 1795578477.7054896,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "33716",
+        "2"
+      ]
+    },
+    {
+      "pid": 23196,
+      "create_time": 1795578475.9445024,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 24908,
+      "create_time": 1795578477.2941897,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i099",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 19860,
+      "create_time": 1795578477.3596787,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "24908",
+        "2"
+      ]
+    },
+    {
+      "pid": 20788,
+      "create_time": 1795578475.9282205,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 26804,
+      "create_time": 1795578476.99984,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i054",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 34052,
+      "create_time": 1795578477.0697565,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "26804",
+        "2"
+      ]
+    },
+    {
+      "pid": 24520,
+      "create_time": 1795578475.8207202,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 24756,
+      "create_time": 1795578476.8717675,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i030",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 28544,
+      "create_time": 1795578476.911805,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "24756",
+        "2"
+      ]
+    },
+    {
+      "pid": 7420,
+      "create_time": 1795578475.4593363,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 33268,
+      "create_time": 1795578476.5404112,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i013",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 27136,
+      "create_time": 1795578476.572554,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "384",
+        "396",
+        "388",
+        "392",
+        "33268",
+        "2"
+      ]
+    },
+    {
+      "pid": 34840,
+      "create_time": 1795578475.4126906,
+      "cmdline": [
+        "\\??\\C:\\Windows\\system32\\conhost.exe",
+        "0x4"
+      ]
+    },
+    {
+      "pid": 30516,
+      "create_time": 1795578476.1051955,
+      "cmdline": [
+        "feko_mkl.exe",
+        "PEC_B3_i000",
+        "--use-gpu",
+        "0"
+      ]
+    },
+    {
+      "pid": 17360,
+      "create_time": 1795578476.1415675,
+      "cmdline": [
+        "radflex_2020_win64.exe",
+        "396",
+        "408",
+        "400",
+        "404",
+        "30516",
+        "2"
+      ]
+    }
+  ]
+}

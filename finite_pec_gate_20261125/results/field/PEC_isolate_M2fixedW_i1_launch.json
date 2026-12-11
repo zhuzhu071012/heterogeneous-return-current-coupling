@@ -1,0 +1,24 @@
+{
+  "pid": 21448,
+  "epoch": 1795615172.6709538,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_isolate_M2fixedW_i1",
+    "--execute-prefeko",
+    "-np",
+    "1",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_isolate_M2fixedW_i1",
+    "case": "M2fixedW",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 1,
+    "f_Hz": 100000000.0,
+    "main_segments": 96,
+    "ground_segments": 6
+  }
+}

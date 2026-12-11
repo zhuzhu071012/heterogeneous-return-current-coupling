@@ -1,0 +1,12 @@
+SMALL KERNEL {"points": 16, "log_order": 12, "log_nodes": 168, "smin_per_m": 0.0001, "smax_per_m": 10000000000.0, "seconds": 0.20349420001730323, "max_analytic_self_relative": 2.1616464174201155e-10, "max_pair_Cauchy_Schwarz_ratio": 1.0, "min_interval_gaussian": 0.0, "reciprocity_relative": 1.2746374175416159e-17, "kernel": "distributed-cell averaged Coulomb; old thin-wire radial kernel retained exactly"}
+STATIC {"blocks_done": 4, "blocks_total": 23, "seconds": 4.408619400113821}
+STATIC {"blocks_done": 8, "blocks_total": 23, "seconds": 9.904518200084567}
+STATIC {"blocks_done": 12, "blocks_total": 23, "seconds": 15.441155599895865}
+STATIC {"blocks_done": 16, "blocks_total": 23, "seconds": 20.211456200107932}
+STATIC {"blocks_done": 20, "blocks_total": 23, "seconds": 24.742186299990863}
+STATIC ENERGY {"charge_min": -8.622012311445075e-12, "charge_max": 57553.49463966487, "charge_min_relative": -1.4980866697020573e-16, "current_min": 9.408061776515817e-09, "current_max": 11.560874384229301, "current_min_relative": 8.137846207679385e-10}
+PEC REPAIRED 0 [{'mode': 'DM', 'NEXT_c_real': 5.343020717178359e-07, 'FEXT_c_real': -5.236997212315214e-07, 'power_balance_relative': 4.170337538935369e-15}, {'mode': 'CM', 'NEXT_c_real': 2.611243321795204e-05, 'FEXT_c_real': -2.5850806154602842e-05, 'power_balance_relative': 5.381699383224214e-15}]
+PEC REPAIRED 1 [{'mode': 'DM', 'NEXT_c_real': 0.00045199930630561647, 'FEXT_c_real': -0.00041988751593825883, 'power_balance_relative': 7.827406268279469e-16}, {'mode': 'CM', 'NEXT_c_real': 0.004964520219799187, 'FEXT_c_real': -0.004733977985285446, 'power_balance_relative': 2.5804748719432234e-15}]
+PEC REPAIRED 2 [{'mode': 'DM', 'NEXT_c_real': -0.0016666948824072057, 'FEXT_c_real': 0.0014190650731782412, 'power_balance_relative': 3.0719317246819008e-15}, {'mode': 'CM', 'NEXT_c_real': 0.0034681664193904785, 'FEXT_c_real': -0.001374756509637671, 'power_balance_relative': 4.598785441792602e-15}]
+PEC REPAIRED 3 [{'mode': 'DM', 'NEXT_c_real': 0.0008330758954123386, 'FEXT_c_real': -0.0006010104772656323, 'power_balance_relative': 2.0133577079949984e-15}, {'mode': 'CM', 'NEXT_c_real': -0.004560629862627836, 'FEXT_c_real': -0.00567065040146992, 'power_balance_relative': 3.412977933378925e-15}]
+REPAIR COMPLETE 38.741240500006825

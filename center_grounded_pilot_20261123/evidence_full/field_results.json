@@ -1,0 +1,98 @@
+[
+  {
+    "name": "AA_DM_M0_1MHz",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M0",
+    "f_Hz": 1000000.0,
+    "seconds": 2.029222011566162,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "d285e782759b4e751f038aea46da370e3fd63f9df5b1904d371165c55c435e94",
+    "warnings": []
+  },
+  {
+    "name": "AC_CM_M0_1MHz",
+    "kind": "AC",
+    "mode": "CM",
+    "level": "M0",
+    "f_Hz": 1000000.0,
+    "seconds": 2.0572216510772705,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "c743db1bb292c44019483c070e6a7bbae38fec32f20e12da5f42644b81d96bab",
+    "warnings": []
+  },
+  {
+    "name": "AA_DM_M1_1MHz",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M1",
+    "f_Hz": 1000000.0,
+    "seconds": 2.1872220039367676,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "32fdffa8aa1426cf3e4ecc579bd5d77473a83a9828bde7c5e5f835d54acdf685",
+    "warnings": []
+  },
+  {
+    "name": "AC_DM_M1_1MHz",
+    "kind": "AC",
+    "mode": "DM",
+    "level": "M1",
+    "f_Hz": 1000000.0,
+    "seconds": 2.4222211837768555,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "ff3ceba63658a579da12889e45ce855d0320aed4c26b1fde9095cd8c5b30fe21",
+    "warnings": []
+  },
+  {
+    "name": "AC_CM_M1_1MHz",
+    "kind": "AC",
+    "mode": "CM",
+    "level": "M1",
+    "f_Hz": 1000000.0,
+    "seconds": 2.7049944400787354,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "120d1a2a4c4fc9f6fbf03504c60dd51d00e8e13bd9cce613a5c7c29d57a393b5",
+    "warnings": []
+  },
+  {
+    "name": "AA_CM_M1_1MHz",
+    "kind": "AA",
+    "mode": "CM",
+    "level": "M1",
+    "f_Hz": 1000000.0,
+    "seconds": 2.941995859146118,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "297c2af6c5c2456006a709cf20fea00ff795f791e65decba595c6203862a1fd0",
+    "warnings": []
+  },
+  {
+    "name": "AC_DM_M0_1MHz",
+    "kind": "AC",
+    "mode": "DM",
+    "level": "M0",
+    "f_Hz": 1000000.0,
+    "seconds": 3.410996437072754,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "cefc020d52fb8cf57d6cc02d5f16bf6a8bbf8b332108baa0ef17084238003848",
+    "warnings": []
+  },
+  {
+    "name": "AA_CM_M0_1MHz",
+    "kind": "AA",
+    "mode": "CM",
+    "level": "M0",
+    "f_Hz": 1000000.0,
+    "seconds": 3.413996934890747,
+    "returncode": 99,
+    "finished": false,
+    "pre_sha256": "e88802d609a5e532eb44486d7ccc313e45cd56ae9f543570751a5aabedd1f52b",
+    "warnings": []
+  }
+]

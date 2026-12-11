@@ -1,0 +1,30 @@
+{
+  "4": {
+    "harmonics": 4,
+    "unknowns": 36,
+    "boundary_holdout_max_V": 0.00029881331272762314,
+    "C_relative_asymmetry": 2.349521690704203e-07,
+    "C_min_eigenvalue_F_per_m": 1.3631336904998916e-11,
+    "loss_model": "pec_lossless",
+    "epsilon_r": 1.0
+  },
+  "8": {
+    "harmonics": 8,
+    "unknowns": 68,
+    "boundary_holdout_max_V": 7.933173143275003e-07,
+    "C_relative_asymmetry": 1.8950737328281042e-11,
+    "C_min_eigenvalue_F_per_m": 1.363133721384287e-11,
+    "loss_model": "pec_lossless",
+    "epsilon_r": 1.0
+  },
+  "12": {
+    "harmonics": 12,
+    "unknowns": 100,
+    "boundary_holdout_max_V": 2.8027219434179074e-09,
+    "C_relative_asymmetry": 6.2281319450456e-16,
+    "C_min_eigenvalue_F_per_m": 1.3631337213843907e-11,
+    "loss_model": "pec_lossless",
+    "epsilon_r": 1.0
+  },
+  "C_8_vs12": 1.297297775235707e-11
+}

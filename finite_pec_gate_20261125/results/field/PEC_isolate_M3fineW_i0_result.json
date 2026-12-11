@@ -1,0 +1,16 @@
+{
+  "name": "PEC_isolate_M3fineW_i0",
+  "case": "M3fineW",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M3",
+  "index": 0,
+  "f_Hz": 1000000.0,
+  "main_segments": 108,
+  "ground_segments": 12,
+  "seconds": 136.77756595611572,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "75dd40040b899900787bb6d428b44e7ab4468e3390af8050fd1c98d4f594de65"
+}

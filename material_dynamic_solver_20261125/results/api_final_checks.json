@@ -1,0 +1,28 @@
+{
+  "kernel": {
+    "Hertzian_radiation_relative": 4.440892098500626e-16,
+    "GI_limit_integrand_relative": 9.303854423296918e-14,
+    "layered_reciprocity_relative": 0.0,
+    "matched_layer_reflection_abs": 6.446712713679863e-17,
+    "volume_self_length_scaling_relative": 0.0,
+    "equal_material_label_matrix_relative": 0.0
+  },
+  "rows": [
+    {
+      "index": 0,
+      "f_Hz": 100000000.0,
+      "kind": "CC",
+      "radiation_min_eigenvalue": -2.9211041818894253e-15,
+      "radiation_max_eigenvalue": 31.225764806846634,
+      "weak_vs_farfield_radiation_relative": 0.0014799207353711867,
+      "radiation_method": "transverse far-field Gram identity; no eigenvalue clipping/damping; weak-form discrepancy retained as quadrature diagnostic",
+      "field_reciprocity_relative": 2.1939713694340287e-16,
+      "radiation_angular_refinement_relative": 2.198790583234179e-16,
+      "residual": 1.5335043618456245e-13,
+      "reciprocity_relative": 2.1939713670835695e-16,
+      "max_S_singular": 0.9999999873096664,
+      "material_min_Hermitian_eigenvalue": -1.6887808202065952e-15
+    }
+  ],
+  "warnings": []
+}

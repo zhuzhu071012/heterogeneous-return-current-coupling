@@ -1,0 +1,12 @@
+{
+  "name": "AA_DM_M2_1MHz",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "f_Hz": 1000000.0,
+  "seconds": 265.6672468185425,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "cb49b46ec38bbaf452de68c17b9d5db34b572a91fab9ef9bbc5133a46218949c",
+  "warnings": []
+}

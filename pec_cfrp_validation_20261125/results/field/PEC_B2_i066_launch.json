@@ -1,0 +1,25 @@
+{
+  "pid": 36120,
+  "epoch": 1795577902.2679806,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_B2_i066",
+    "--execute-prefeko",
+    "-np",
+    "1",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_B2_i066",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 66,
+    "f_Hz": 1667000000.0,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "processes": 1
+  }
+}

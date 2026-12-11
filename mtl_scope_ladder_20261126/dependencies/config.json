@@ -1,0 +1,26 @@
+{
+  "schema": "rotgerink2021_initial_baseline_v1",
+  "paper_doi": "10.1109/TEMC.2020.3040689",
+  "length_m": 1.8,
+  "pair_center_separation_m": 0.020,
+  "intrapair_separation_m": 0.0022,
+  "wire_radius_m": 0.00055,
+  "wire_height_above_ground_top_m": 0.004,
+  "ground_thickness_m": 0.0013,
+  "ground_conductivity_S_m": 16500.0,
+  "relative_permittivity": 2.5,
+  "differential_termination_ohm": 100.0,
+  "ground_star_arm_ohm": 0.001,
+  "dummy_xy_m": [0.0, -100.0],
+  "dummy_radius_m": 0.00055,
+  "source_voltage_V": 1.0,
+  "frequency_start_Hz": 100000.0,
+  "frequency_stop_Hz": 200000000.0,
+  "frequency_count": 81,
+  "notes": {
+    "paper_inputs": "Dimensions, Rd, Rg, dummy location/radius, isotropic sigma and homogeneous epsilon from Sections II-III.",
+    "own_choices": "1 V source normalization, 81 log frequencies over 0.1-200 MHz, centered cylinder row, top surface y=0, independent modal terminal solve.",
+    "not_available": "Author source/complex data; aluminum conductivity; exact frequency list; FEKO mesh and end geometry.",
+    "reference_status": "MTL-only reconstruction; no new full-wave validation. GI Eq13 unresolved; GI not run."
+  }
+}

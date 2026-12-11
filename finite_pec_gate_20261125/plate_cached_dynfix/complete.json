@@ -1,0 +1,7 @@
+{
+  "rows": 30,
+  "seconds": 947.0297445002943,
+  "fixed_unknowns": 1648,
+  "reused_static_grams": "plate_cached/static_grams.npz",
+  "material_stage_enabled": false
+}

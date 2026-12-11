@@ -1,0 +1,12 @@
+{
+  "name": "AA_CM_M1_1MHz",
+  "kind": "AA",
+  "mode": "CM",
+  "level": "M1",
+  "f_Hz": 1000000.0,
+  "seconds": 2.941995859146118,
+  "returncode": 99,
+  "finished": false,
+  "pre_sha256": "297c2af6c5c2456006a709cf20fea00ff795f791e65decba595c6203862a1fd0",
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PEC_cfie_M3_i3",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M3",
+  "index": 3,
+  "f_Hz": 2500000000.0,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "seconds": 667.2555913925171,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "88395b84a296ec6d224fa8be7fd0da5ec085b958a5b4bb55da9ed07f3c15cd38"
+}

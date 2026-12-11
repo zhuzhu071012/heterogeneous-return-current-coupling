@@ -1,0 +1,21 @@
+# Redundant packed backup archives (unzipped results/evidence directories are already tracked;
+# finite_pec_gate_20261125/results.zip is 109.77 MB, exceeding GitHub's 100 MB single-file limit)
+**/results*.zip
+**/*_results.zip
+**/evidence*.zip
+**/*_evidence.zip
+**/bundle.zip
+**/solver_release.zip
+**/source.zip
+
+# Temporary and cache files
+tmp/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+acad.err
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~$*.pptx

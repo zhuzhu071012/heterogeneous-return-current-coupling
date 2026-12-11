@@ -1,0 +1,11 @@
+{
+  "returncode": 0,
+  "finished": true,
+  "seconds": 263.33242678642273,
+  "warnings": [],
+  "timing_lines": [
+    "                            21.309 GFLOPS(DP) for CPU-time     165.520 seconds",
+    "                            21.309 GFLOPS(DP) for run-time     165.520 seconds",
+    "                         total times:         260.870       260.870"
+  ]
+}

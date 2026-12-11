@@ -1,0 +1,13 @@
+{
+  "pid": 18540,
+  "epoch": 1795433997.9885402,
+  "job": {
+    "name": "W060_corefine_i026",
+    "kind": "AA",
+    "level": "W060_corefine",
+    "mode": "DM",
+    "width_mm": 60,
+    "index": 26,
+    "f_Hz": 657303030.3030303
+  }
+}

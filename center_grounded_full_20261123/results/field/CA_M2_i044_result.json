@@ -1,0 +1,13 @@
+{
+  "name": "CA_M2_i044",
+  "kind": "CA",
+  "level": "M2",
+  "mode": "DM",
+  "index": 44,
+  "f_Hz": 1111666666.6666667,
+  "seconds": 285.02926754951477,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "aea8d1af3c4ca6865c1fe551456417e614e1b744cd1fb7374262969809ca72bf",
+  "warnings": []
+}

@@ -1,0 +1,1608 @@
+{
+  "max_MTL_roundtrip": 1.3648750371544626e-12,
+  "max_hybrid_augmented_difference": 1.051680080325997e-11,
+  "max_augmented_residual": 2.577522043320968e-13,
+  "max_loadedY_condition": 2507.88042460827,
+  "rows": [
+    {
+      "method": "DG-MTL",
+      "index": 0,
+      "CC_MTL_loadedY_condition": 2507.88042460827,
+      "roundtrip_max_relative_CM_transfer": 1.3648750371544626e-12,
+      "hybrid_augmented_max_relative_CM_transfer": 9.234791994099167e-14,
+      "augmented_residual": 7.285155884792255e-14
+    },
+    {
+      "method": "GI-MTL",
+      "index": 0,
+      "CC_MTL_loadedY_condition": 2377.594268358617,
+      "roundtrip_max_relative_CM_transfer": 1.2624626499772616e-12,
+      "hybrid_augmented_max_relative_CM_transfer": 1.5661489951221846e-12,
+      "augmented_residual": 4.869132161018005e-14
+    },
+    {
+      "method": "DG-MTL",
+      "index": 1,
+      "CC_MTL_loadedY_condition": 95.03046127136392,
+      "roundtrip_max_relative_CM_transfer": 3.751178171126238e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.0187352028403356e-15,
+      "augmented_residual": 2.803747332293051e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 1,
+      "CC_MTL_loadedY_condition": 90.08057275043316,
+      "roundtrip_max_relative_CM_transfer": 5.662386517549723e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 8.173663709789713e-15,
+      "augmented_residual": 3.3460291824074727e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 2,
+      "CC_MTL_loadedY_condition": 47.69691502791907,
+      "roundtrip_max_relative_CM_transfer": 3.038760444594556e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.744887084364254e-15,
+      "augmented_residual": 1.2409352705762805e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 2,
+      "CC_MTL_loadedY_condition": 45.20313622537557,
+      "roundtrip_max_relative_CM_transfer": 4.0118882920311694e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.0785846824898945e-15,
+      "augmented_residual": 1.4284766751330366e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 3,
+      "CC_MTL_loadedY_condition": 31.210553593764164,
+      "roundtrip_max_relative_CM_transfer": 8.411832727045497e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.733210001392751e-16,
+      "augmented_residual": 1.8805822097914834e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 3,
+      "CC_MTL_loadedY_condition": 29.574285592663735,
+      "roundtrip_max_relative_CM_transfer": 9.048854673130364e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2946928043926464e-15,
+      "augmented_residual": 1.2883245117196377e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 4,
+      "CC_MTL_loadedY_condition": 22.688311383950452,
+      "roundtrip_max_relative_CM_transfer": 2.946206970517868e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.0965919100836415e-15,
+      "augmented_residual": 1.1850714860592194e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 4,
+      "CC_MTL_loadedY_condition": 21.496631401173875,
+      "roundtrip_max_relative_CM_transfer": 1.2701225429401406e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3933005221838043e-15,
+      "augmented_residual": 8.623336218098587e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 5,
+      "CC_MTL_loadedY_condition": 17.41420717109134,
+      "roundtrip_max_relative_CM_transfer": 2.3041070581264865e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 8.427668463083678e-16,
+      "augmented_residual": 5.614878717832146e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 5,
+      "CC_MTL_loadedY_condition": 16.498262683416808,
+      "roundtrip_max_relative_CM_transfer": 1.3246310806507369e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.1177226574192368e-15,
+      "augmented_residual": 8.805399968550186e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 6,
+      "CC_MTL_loadedY_condition": 13.797270220758582,
+      "roundtrip_max_relative_CM_transfer": 7.368725451840887e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 8.537188074003106e-16,
+      "augmented_residual": 8.570697957504134e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 6,
+      "CC_MTL_loadedY_condition": 13.070647249835519,
+      "roundtrip_max_relative_CM_transfer": 5.247742313610995e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.089289742743589e-15,
+      "augmented_residual": 6.0686834251885855e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 7,
+      "CC_MTL_loadedY_condition": 11.150389776523415,
+      "roundtrip_max_relative_CM_transfer": 1.3638638502502118e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.148378827226325e-16,
+      "augmented_residual": 5.024677215670772e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 7,
+      "CC_MTL_loadedY_condition": 10.56234862654038,
+      "roundtrip_max_relative_CM_transfer": 5.743708885352594e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.940083106868125e-16,
+      "augmented_residual": 4.1075996952883813e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 8,
+      "CC_MTL_loadedY_condition": 9.127179377237022,
+      "roundtrip_max_relative_CM_transfer": 1.096261751935631e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.365942678776144e-16,
+      "augmented_residual": 1.8366515103385617e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 8,
+      "CC_MTL_loadedY_condition": 8.645012338619345,
+      "roundtrip_max_relative_CM_transfer": 4.030934416113468e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.6269808797969143e-16,
+      "augmented_residual": 2.378544714815227e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 9,
+      "CC_MTL_loadedY_condition": 7.532970613349504,
+      "roundtrip_max_relative_CM_transfer": 7.681891172132193e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.3712165439892584e-16,
+      "augmented_residual": 3.464617764334521e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 9,
+      "CC_MTL_loadedY_condition": 7.134141645662199,
+      "roundtrip_max_relative_CM_transfer": 5.677884157001997e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.451325650072447e-16,
+      "augmented_residual": 2.3554252678351306e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 10,
+      "CC_MTL_loadedY_condition": 6.249041985653217,
+      "roundtrip_max_relative_CM_transfer": 2.6056107589727706e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.666703308368627e-16,
+      "augmented_residual": 3.1821369038935253e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 10,
+      "CC_MTL_loadedY_condition": 5.917248160939997,
+      "roundtrip_max_relative_CM_transfer": 4.129765443206026e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.8727028453148883e-16,
+      "augmented_residual": 3.3269523735704167e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 11,
+      "CC_MTL_loadedY_condition": 5.198219751966568,
+      "roundtrip_max_relative_CM_transfer": 8.001357254907176e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.562048420871078e-16,
+      "augmented_residual": 4.924764007781938e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 11,
+      "CC_MTL_loadedY_condition": 4.921231873554152,
+      "roundtrip_max_relative_CM_transfer": 2.4131129362651495e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.455778549562074e-16,
+      "augmented_residual": 4.615791628115287e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 12,
+      "CC_MTL_loadedY_condition": 4.327734606773919,
+      "roundtrip_max_relative_CM_transfer": 6.374682411411226e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.566146830355907e-16,
+      "augmented_residual": 2.65054729656588e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 12,
+      "CC_MTL_loadedY_condition": 4.096124021906309,
+      "roundtrip_max_relative_CM_transfer": 2.7807318571882176e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.498391733619207e-16,
+      "augmented_residual": 1.911940759785891e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 13,
+      "CC_MTL_loadedY_condition": 3.600022209729217,
+      "roundtrip_max_relative_CM_transfer": 1.7132833933129723e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.825978310104061e-16,
+      "augmented_residual": 6.88354860637182e-17
+    },
+    {
+      "method": "GI-MTL",
+      "index": 13,
+      "CC_MTL_loadedY_condition": 3.4063635404276793,
+      "roundtrip_max_relative_CM_transfer": 2.8549775159644164e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.45671576238297e-16,
+      "augmented_residual": 1.588352032164549e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 14,
+      "CC_MTL_loadedY_condition": 2.987473969511895,
+      "roundtrip_max_relative_CM_transfer": 8.561636198404329e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.977681200931168e-16,
+      "augmented_residual": 1.2793557437930974e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 14,
+      "CC_MTL_loadedY_condition": 2.82582020833117,
+      "roundtrip_max_relative_CM_transfer": 5.806493891464623e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.096360490854072e-16,
+      "augmented_residual": 3.171911970284413e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 15,
+      "CC_MTL_loadedY_condition": 3.175417549214765,
+      "roundtrip_max_relative_CM_transfer": 6.342893459121196e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.3366860416388017e-16,
+      "augmented_residual": 1.6220452556998373e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 15,
+      "CC_MTL_loadedY_condition": 3.0765353120106353,
+      "roundtrip_max_relative_CM_transfer": 1.2455576760026587e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.4779282531252555e-16,
+      "augmented_residual": 1.6874238825069327e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 16,
+      "CC_MTL_loadedY_condition": 3.7867032952991413,
+      "roundtrip_max_relative_CM_transfer": 1.0358037973240727e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.872937458257313e-16,
+      "augmented_residual": 4.972788856935199e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 16,
+      "CC_MTL_loadedY_condition": 3.666933276425419,
+      "roundtrip_max_relative_CM_transfer": 3.4272151265852323e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.578074336122997e-16,
+      "augmented_residual": 1.1535955000048007e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 17,
+      "CC_MTL_loadedY_condition": 4.504794043990999,
+      "roundtrip_max_relative_CM_transfer": 1.0129373255058684e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.16531232859459e-16,
+      "augmented_residual": 1.9392031442363726e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 17,
+      "CC_MTL_loadedY_condition": 4.36064170448163,
+      "roundtrip_max_relative_CM_transfer": 5.764313532059767e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.317909991957211e-16,
+      "augmented_residual": 1.9220183643754955e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 18,
+      "CC_MTL_loadedY_condition": 5.353202334320698,
+      "roundtrip_max_relative_CM_transfer": 7.415830738872129e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.1191544089119883e-16,
+      "augmented_residual": 7.722377403868861e-17
+    },
+    {
+      "method": "GI-MTL",
+      "index": 18,
+      "CC_MTL_loadedY_condition": 5.180583699528066,
+      "roundtrip_max_relative_CM_transfer": 7.579582155131082e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.9679684528138046e-16,
+      "augmented_residual": 3.2945952425643556e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 19,
+      "CC_MTL_loadedY_condition": 6.363167017950352,
+      "roundtrip_max_relative_CM_transfer": 9.454399385799055e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.637208963615024e-16,
+      "augmented_residual": 2.0782839022585417e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 19,
+      "CC_MTL_loadedY_condition": 6.157317282738139,
+      "roundtrip_max_relative_CM_transfer": 2.6236642491779716e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.8622730758777237e-16,
+      "augmented_residual": 5.846130544159574e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 20,
+      "CC_MTL_loadedY_condition": 7.577443683322946,
+      "roundtrip_max_relative_CM_transfer": 1.1113198230686322e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.1625562389886032e-15,
+      "augmented_residual": 2.2074684635341223e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 20,
+      "CC_MTL_loadedY_condition": 7.332838240169606,
+      "roundtrip_max_relative_CM_transfer": 8.691533948497316e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2803304740152302e-15,
+      "augmented_residual": 5.951918634253614e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 21,
+      "CC_MTL_loadedY_condition": 9.05679696841839,
+      "roundtrip_max_relative_CM_transfer": 7.212642125017682e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.3798615944675656e-16,
+      "augmented_residual": 7.548837590473354e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 21,
+      "CC_MTL_loadedY_condition": 8.767125506117443,
+      "roundtrip_max_relative_CM_transfer": 8.028290109970329e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.126006731503697e-16,
+      "augmented_residual": 5.743536771828876e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 22,
+      "CC_MTL_loadedY_condition": 10.891754745101249,
+      "roundtrip_max_relative_CM_transfer": 1.6363744500662002e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.5271417797011465e-16,
+      "augmented_residual": 7.093602539734534e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 22,
+      "CC_MTL_loadedY_condition": 10.550055601679677,
+      "roundtrip_max_relative_CM_transfer": 9.283304350543724e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.2630121664200507e-16,
+      "augmented_residual": 7.65794563218161e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 23,
+      "CC_MTL_loadedY_condition": 13.225302376340839,
+      "roundtrip_max_relative_CM_transfer": 1.2962909987423167e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.628449055196656e-16,
+      "augmented_residual": 6.985334907599471e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 23,
+      "CC_MTL_loadedY_condition": 12.824555532622755,
+      "roundtrip_max_relative_CM_transfer": 3.810906331982395e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.265065731677971e-16,
+      "augmented_residual": 7.779549274631626e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 24,
+      "CC_MTL_loadedY_condition": 16.300290367597864,
+      "roundtrip_max_relative_CM_transfer": 1.647230291385543e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.0433125572763978e-15,
+      "augmented_residual": 1.0565486408662409e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 24,
+      "CC_MTL_loadedY_condition": 15.835372308088122,
+      "roundtrip_max_relative_CM_transfer": 1.1280274296975022e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.370413115667059e-15,
+      "augmented_residual": 1.3735223233545415e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 25,
+      "CC_MTL_loadedY_condition": 20.569170575892993,
+      "roundtrip_max_relative_CM_transfer": 1.535744742091912e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2666425685369456e-15,
+      "augmented_residual": 6.860046318051693e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 25,
+      "CC_MTL_loadedY_condition": 20.04324151013031,
+      "roundtrip_max_relative_CM_transfer": 1.0956065973735297e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.6090092332436154e-15,
+      "augmented_residual": 7.831937515834496e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 26,
+      "CC_MTL_loadedY_condition": 26.98723756606627,
+      "roundtrip_max_relative_CM_transfer": 5.086498754440743e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.476490356087078e-15,
+      "augmented_residual": 9.380986283093244e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 26,
+      "CC_MTL_loadedY_condition": 26.43462627085366,
+      "roundtrip_max_relative_CM_transfer": 2.634715675115283e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3911911797770709e-15,
+      "augmented_residual": 1.3630231640246633e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 27,
+      "CC_MTL_loadedY_condition": 38.20524330152322,
+      "roundtrip_max_relative_CM_transfer": 1.0934873981572852e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 3.593745701064993e-15,
+      "augmented_residual": 1.2939993456894448e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 27,
+      "CC_MTL_loadedY_condition": 37.56380146550686,
+      "roundtrip_max_relative_CM_transfer": 3.3699252207214693e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.8719973526576506e-15,
+      "augmented_residual": 1.3112267559027346e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 28,
+      "CC_MTL_loadedY_condition": 61.960538777727,
+      "roundtrip_max_relative_CM_transfer": 9.505151076611083e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.844577867218019e-14,
+      "augmented_residual": 4.679199994418038e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 28,
+      "CC_MTL_loadedY_condition": 62.70181421399593,
+      "roundtrip_max_relative_CM_transfer": 2.0440079682449208e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3630404116114662e-14,
+      "augmented_residual": 4.156650903753998e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 29,
+      "CC_MTL_loadedY_condition": 162.11615159182148,
+      "roundtrip_max_relative_CM_transfer": 1.3316143671401355e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.051680080325997e-11,
+      "augmented_residual": 2.577522043320968e-13
+    },
+    {
+      "method": "GI-MTL",
+      "index": 29,
+      "CC_MTL_loadedY_condition": 179.28339693797068,
+      "roundtrip_max_relative_CM_transfer": 1.2915331965774166e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 9.598249458577799e-12,
+      "augmented_residual": 1.5715678167853314e-13
+    },
+    {
+      "method": "DG-MTL",
+      "index": 30,
+      "CC_MTL_loadedY_condition": 254.4322935758391,
+      "roundtrip_max_relative_CM_transfer": 4.5862790694680816e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2570173510841812e-13,
+      "augmented_residual": 2.2715864154833076e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 30,
+      "CC_MTL_loadedY_condition": 184.03251065757127,
+      "roundtrip_max_relative_CM_transfer": 7.549256879106042e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2096074530312745e-13,
+      "augmented_residual": 4.698824677570846e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 31,
+      "CC_MTL_loadedY_condition": 69.59600893744867,
+      "roundtrip_max_relative_CM_transfer": 3.1089029684238953e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 9.231650187427056e-15,
+      "augmented_residual": 1.496444129401283e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 31,
+      "CC_MTL_loadedY_condition": 61.145584485540695,
+      "roundtrip_max_relative_CM_transfer": 4.10710712210784e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.255256241855858e-15,
+      "augmented_residual": 1.0532607342964488e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 32,
+      "CC_MTL_loadedY_condition": 39.164790072617095,
+      "roundtrip_max_relative_CM_transfer": 1.2103019662537347e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.4667660752312786e-15,
+      "augmented_residual": 1.6812840862742833e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 32,
+      "CC_MTL_loadedY_condition": 35.50963472153758,
+      "roundtrip_max_relative_CM_transfer": 1.0569351050132663e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.650408844579787e-15,
+      "augmented_residual": 6.662018824241689e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 33,
+      "CC_MTL_loadedY_condition": 26.48803121888645,
+      "roundtrip_max_relative_CM_transfer": 1.1878139812043943e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.7208127412790979e-15,
+      "augmented_residual": 5.948507727702744e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 33,
+      "CC_MTL_loadedY_condition": 24.316291187526613,
+      "roundtrip_max_relative_CM_transfer": 1.3903685636354828e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.9165352839227385e-15,
+      "augmented_residual": 5.844827830969536e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 34,
+      "CC_MTL_loadedY_condition": 19.455121682435536,
+      "roundtrip_max_relative_CM_transfer": 1.1762327382178363e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3966591624426747e-15,
+      "augmented_residual": 7.070647228550372e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 34,
+      "CC_MTL_loadedY_condition": 17.975226874540446,
+      "roundtrip_max_relative_CM_transfer": 1.0412003002023353e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.562999528314493e-16,
+      "augmented_residual": 5.761546497377011e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 35,
+      "CC_MTL_loadedY_condition": 14.948539187020867,
+      "roundtrip_max_relative_CM_transfer": 1.9530287900109284e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.751676800806819e-16,
+      "augmented_residual": 4.0745430649515535e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 35,
+      "CC_MTL_loadedY_condition": 13.86357219762228,
+      "roundtrip_max_relative_CM_transfer": 9.497372299625958e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.0558650893695061e-15,
+      "augmented_residual": 8.256899616629354e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 36,
+      "CC_MTL_loadedY_condition": 11.802346247402893,
+      "roundtrip_max_relative_CM_transfer": 6.474234909017581e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.146306546929606e-15,
+      "augmented_residual": 8.060409554752753e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 36,
+      "CC_MTL_loadedY_condition": 10.971301090870988,
+      "roundtrip_max_relative_CM_transfer": 6.83017378674637e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.1009497356538027e-15,
+      "augmented_residual": 6.990488970124262e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 37,
+      "CC_MTL_loadedY_condition": 9.48028537057459,
+      "roundtrip_max_relative_CM_transfer": 9.152942981279884e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2417962758164098e-15,
+      "augmented_residual": 5.813171304979011e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 37,
+      "CC_MTL_loadedY_condition": 8.825561479601918,
+      "roundtrip_max_relative_CM_transfer": 5.804154638065225e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.483203802701948e-16,
+      "augmented_residual": 1.6918266923265595e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 38,
+      "CC_MTL_loadedY_condition": 7.699957908336631,
+      "roundtrip_max_relative_CM_transfer": 2.9402796308567655e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 8.880780637756381e-16,
+      "augmented_residual": 2.3074643525039008e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 38,
+      "CC_MTL_loadedY_condition": 7.174316111749904,
+      "roundtrip_max_relative_CM_transfer": 2.546034889874145e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.000305084234387e-16,
+      "augmented_residual": 2.1988108541724918e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 39,
+      "CC_MTL_loadedY_condition": 6.297504235836886,
+      "roundtrip_max_relative_CM_transfer": 1.6494521974457887e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.210854562502983e-16,
+      "augmented_residual": 3.1826453394891546e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 39,
+      "CC_MTL_loadedY_condition": 5.870019237475732,
+      "roundtrip_max_relative_CM_transfer": 2.419046808110026e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.09102552224317e-16,
+      "augmented_residual": 3.745340351953785e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 40,
+      "CC_MTL_loadedY_condition": 5.170624724071586,
+      "roundtrip_max_relative_CM_transfer": 1.0883156504510232e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.56568054549368e-16,
+      "augmented_residual": 3.3853451325962446e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 40,
+      "CC_MTL_loadedY_condition": 4.81992545555979,
+      "roundtrip_max_relative_CM_transfer": 2.8074367113182857e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.3141489443800445e-16,
+      "augmented_residual": 2.4980075238604717e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 41,
+      "CC_MTL_loadedY_condition": 4.251716129803363,
+      "roundtrip_max_relative_CM_transfer": 6.99536614556946e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.976645924611448e-16,
+      "augmented_residual": 2.31920185110466e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 41,
+      "CC_MTL_loadedY_condition": 3.9624130809945552,
+      "roundtrip_max_relative_CM_transfer": 2.481585970313694e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.088920875330859e-16,
+      "augmented_residual": 7.038247106248328e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 42,
+      "CC_MTL_loadedY_condition": 3.494058526931434,
+      "roundtrip_max_relative_CM_transfer": 4.164795724635155e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.039041760680714e-15,
+      "augmented_residual": 5.271348283904722e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 42,
+      "CC_MTL_loadedY_condition": 3.254710582448973,
+      "roundtrip_max_relative_CM_transfer": 7.006531184642783e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.832493428613663e-16,
+      "augmented_residual": 6.304846024583721e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 43,
+      "CC_MTL_loadedY_condition": 3.2075035024479024,
+      "roundtrip_max_relative_CM_transfer": 6.467299265370481e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.265360894596678e-16,
+      "augmented_residual": 8.181458134425555e-17
+    },
+    {
+      "method": "GI-MTL",
+      "index": 43,
+      "CC_MTL_loadedY_condition": 3.1272676258647385,
+      "roundtrip_max_relative_CM_transfer": 7.094541532710655e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.836589646677488e-16,
+      "augmented_residual": 1.6558008103794921e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 44,
+      "CC_MTL_loadedY_condition": 3.3058730307979274,
+      "roundtrip_max_relative_CM_transfer": 7.120976776667959e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.3397278917263166e-16,
+      "augmented_residual": 4.83687229168333e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 44,
+      "CC_MTL_loadedY_condition": 3.2285155095871207,
+      "roundtrip_max_relative_CM_transfer": 2.0011883689172947e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.094850663936816e-16,
+      "augmented_residual": 7.356930096020472e-17
+    },
+    {
+      "method": "DG-MTL",
+      "index": 45,
+      "CC_MTL_loadedY_condition": 3.912167609111774,
+      "roundtrip_max_relative_CM_transfer": 2.0897556077362239e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.067695841588067e-16,
+      "augmented_residual": 3.3069072471236733e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 45,
+      "CC_MTL_loadedY_condition": 3.8173488367429473,
+      "roundtrip_max_relative_CM_transfer": 1.1291367061865743e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.134220428139772e-16,
+      "augmented_residual": 1.8245047927916854e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 46,
+      "CC_MTL_loadedY_condition": 4.616762031264301,
+      "roundtrip_max_relative_CM_transfer": 9.252566097179836e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.649350897148788e-16,
+      "augmented_residual": 1.2233489669878567e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 46,
+      "CC_MTL_loadedY_condition": 4.501713236514059,
+      "roundtrip_max_relative_CM_transfer": 4.2468003024435773e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.162893776633837e-16,
+      "augmented_residual": 2.35762400691717e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 47,
+      "CC_MTL_loadedY_condition": 5.439233358758915,
+      "roundtrip_max_relative_CM_transfer": 1.2291690114726461e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.621755127312685e-16,
+      "augmented_residual": 6.722159633990732e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 47,
+      "CC_MTL_loadedY_condition": 5.300841109515587,
+      "roundtrip_max_relative_CM_transfer": 5.119887064282483e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.365510183132553e-16,
+      "augmented_residual": 4.537592939957564e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 48,
+      "CC_MTL_loadedY_condition": 6.404889172935838,
+      "roundtrip_max_relative_CM_transfer": 1.0966058914418155e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.171341020163262e-15,
+      "augmented_residual": 2.380545146598017e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 48,
+      "CC_MTL_loadedY_condition": 6.2397075754025115,
+      "roundtrip_max_relative_CM_transfer": 2.5824705852623516e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.222190300695486e-16,
+      "augmented_residual": 2.3831820501612873e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 49,
+      "CC_MTL_loadedY_condition": 7.547350962353245,
+      "roundtrip_max_relative_CM_transfer": 5.76404476909685e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.43755970847794e-16,
+      "augmented_residual": 3.724264113146371e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 49,
+      "CC_MTL_loadedY_condition": 7.351678622673961,
+      "roundtrip_max_relative_CM_transfer": 1.9149131707708145e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.374114823332758e-16,
+      "augmented_residual": 3.263821162719113e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 50,
+      "CC_MTL_loadedY_condition": 8.91289983696194,
+      "roundtrip_max_relative_CM_transfer": 6.007067731501494e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.726860988327254e-16,
+      "augmented_residual": 4.82671819695226e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 50,
+      "CC_MTL_loadedY_condition": 8.682992032612992,
+      "roundtrip_max_relative_CM_transfer": 5.639686502179476e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.4131075709344863e-16,
+      "augmented_residual": 7.839246409715975e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 51,
+      "CC_MTL_loadedY_condition": 10.568183195391466,
+      "roundtrip_max_relative_CM_transfer": 1.7051869059902742e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.7464136967560129e-15,
+      "augmented_residual": 6.320572023407435e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 51,
+      "CC_MTL_loadedY_condition": 10.300760508815205,
+      "roundtrip_max_relative_CM_transfer": 5.056433706531556e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.1531246018824933e-15,
+      "augmented_residual": 6.285124497586408e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 52,
+      "CC_MTL_loadedY_condition": 12.614937147745346,
+      "roundtrip_max_relative_CM_transfer": 1.0301538562252401e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 9.686400545232354e-16,
+      "augmented_residual": 6.190927312890696e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 52,
+      "CC_MTL_loadedY_condition": 12.308578705897283,
+      "roundtrip_max_relative_CM_transfer": 1.4626981502130301e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.5305959946211867e-15,
+      "augmented_residual": 6.572021506148459e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 53,
+      "CC_MTL_loadedY_condition": 15.402587715547927,
+      "roundtrip_max_relative_CM_transfer": 2.5527196005115454e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.488295665079215e-15,
+      "augmented_residual": 1.1604659629081212e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 53,
+      "CC_MTL_loadedY_condition": 15.116911445888832,
+      "roundtrip_max_relative_CM_transfer": 1.2558597904290568e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.471323149177354e-15,
+      "augmented_residual": 1.1072078506015432e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 54,
+      "CC_MTL_loadedY_condition": 19.478473942061296,
+      "roundtrip_max_relative_CM_transfer": 3.2633410442621753e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.0595600473582426e-15,
+      "augmented_residual": 1.4880124365155448e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 54,
+      "CC_MTL_loadedY_condition": 18.691728361855326,
+      "roundtrip_max_relative_CM_transfer": 2.2495156251226915e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.0820833050633195e-15,
+      "augmented_residual": 1.2077440248343426e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 55,
+      "CC_MTL_loadedY_condition": 23.50130546100056,
+      "roundtrip_max_relative_CM_transfer": 3.0219815665381536e-13,
+      "hybrid_augmented_max_relative_CM_transfer": 1.930883446399429e-15,
+      "augmented_residual": 1.2558510225401016e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 55,
+      "CC_MTL_loadedY_condition": 23.153097647947423,
+      "roundtrip_max_relative_CM_transfer": 2.2735691040734203e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.0079923309831915e-15,
+      "augmented_residual": 2.7741013930336183e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 56,
+      "CC_MTL_loadedY_condition": 30.99523766059926,
+      "roundtrip_max_relative_CM_transfer": 4.688785263815957e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.7642401682305676e-15,
+      "augmented_residual": 1.4133234267367765e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 56,
+      "CC_MTL_loadedY_condition": 30.805163813172197,
+      "roundtrip_max_relative_CM_transfer": 1.765739742954249e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.486878202867921e-15,
+      "augmented_residual": 1.931017738974257e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 57,
+      "CC_MTL_loadedY_condition": 44.57947720911146,
+      "roundtrip_max_relative_CM_transfer": 5.0703995158271575e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.803363563859657e-15,
+      "augmented_residual": 2.9541550934718703e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 57,
+      "CC_MTL_loadedY_condition": 45.07752699893694,
+      "roundtrip_max_relative_CM_transfer": 6.982481976928345e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3679210917252724e-14,
+      "augmented_residual": 3.3068891397346865e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 58,
+      "CC_MTL_loadedY_condition": 78.37058352467538,
+      "roundtrip_max_relative_CM_transfer": 5.4994694688242426e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.5170885460945759e-13,
+      "augmented_residual": 4.6122978048369546e-14
+    },
+    {
+      "method": "GI-MTL",
+      "index": 58,
+      "CC_MTL_loadedY_condition": 82.77852848423221,
+      "roundtrip_max_relative_CM_transfer": 1.9049796517453702e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.2907927022102707e-12,
+      "augmented_residual": 3.244864582653557e-14
+    },
+    {
+      "method": "DG-MTL",
+      "index": 59,
+      "CC_MTL_loadedY_condition": 335.95206839100706,
+      "roundtrip_max_relative_CM_transfer": 1.0415721830915386e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 5.326368208337881e-13,
+      "augmented_residual": 3.119331704577398e-14
+    },
+    {
+      "method": "GI-MTL",
+      "index": 59,
+      "CC_MTL_loadedY_condition": 386.72780570363136,
+      "roundtrip_max_relative_CM_transfer": 1.9348751880184194e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 6.31688163837968e-13,
+      "augmented_residual": 2.7951473508703594e-14
+    },
+    {
+      "method": "DG-MTL",
+      "index": 60,
+      "CC_MTL_loadedY_condition": 135.46926328826254,
+      "roundtrip_max_relative_CM_transfer": 7.685573905782704e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.9766478355252476e-14,
+      "augmented_residual": 1.647948397976127e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 60,
+      "CC_MTL_loadedY_condition": 103.85451208447687,
+      "roundtrip_max_relative_CM_transfer": 1.731420765289398e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.5458030786206178e-13,
+      "augmented_residual": 1.1423480255444865e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 61,
+      "CC_MTL_loadedY_condition": 54.235248985544146,
+      "roundtrip_max_relative_CM_transfer": 1.0460945324744955e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.790464092138598e-15,
+      "augmented_residual": 5.659847039915479e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 61,
+      "CC_MTL_loadedY_condition": 46.96981281165674,
+      "roundtrip_max_relative_CM_transfer": 4.52763330285026e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.142424279708682e-14,
+      "augmented_residual": 9.70838794301411e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 62,
+      "CC_MTL_loadedY_condition": 32.6255796984896,
+      "roundtrip_max_relative_CM_transfer": 9.07881582837886e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.320634796447572e-15,
+      "augmented_residual": 7.303851895845091e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 62,
+      "CC_MTL_loadedY_condition": 29.15377830692192,
+      "roundtrip_max_relative_CM_transfer": 1.2114705728071783e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.348462432627347e-15,
+      "augmented_residual": 8.617953251858594e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 63,
+      "CC_MTL_loadedY_condition": 22.517570367605906,
+      "roundtrip_max_relative_CM_transfer": 1.0226120021161802e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.194368317413154e-15,
+      "augmented_residual": 9.237650349135974e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 63,
+      "CC_MTL_loadedY_condition": 20.398597166558655,
+      "roundtrip_max_relative_CM_transfer": 5.6825451707098055e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.3096248229549344e-15,
+      "augmented_residual": 5.742281726252694e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 64,
+      "CC_MTL_loadedY_condition": 16.619070026651777,
+      "roundtrip_max_relative_CM_transfer": 1.8932447514345715e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.701821495484703e-15,
+      "augmented_residual": 9.341978244813223e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 64,
+      "CC_MTL_loadedY_condition": 15.16475339172289,
+      "roundtrip_max_relative_CM_transfer": 6.117183030312261e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.707775042712611e-15,
+      "augmented_residual": 5.940087467011564e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 65,
+      "CC_MTL_loadedY_condition": 12.742239525461834,
+      "roundtrip_max_relative_CM_transfer": 1.2165434383386567e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.8376114696438396e-15,
+      "augmented_residual": 5.294795585517651e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 65,
+      "CC_MTL_loadedY_condition": 11.67557443917755,
+      "roundtrip_max_relative_CM_transfer": 7.045085118063494e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.7115742485143986e-15,
+      "augmented_residual": 4.605409710098301e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 66,
+      "CC_MTL_loadedY_condition": 10.000731428097765,
+      "roundtrip_max_relative_CM_transfer": 7.703346870285451e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.404063401832113e-16,
+      "augmented_residual": 4.559898441094499e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 66,
+      "CC_MTL_loadedY_condition": 9.185383582228594,
+      "roundtrip_max_relative_CM_transfer": 2.354276009876506e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.002782379666876e-15,
+      "augmented_residual": 6.538873055600745e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 67,
+      "CC_MTL_loadedY_condition": 7.965610924760528,
+      "roundtrip_max_relative_CM_transfer": 2.5682587228788704e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.3718055064962583e-15,
+      "augmented_residual": 2.419853117792401e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 67,
+      "CC_MTL_loadedY_condition": 7.3251493067291324,
+      "roundtrip_max_relative_CM_transfer": 3.817917852474785e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.0390324817484802e-15,
+      "augmented_residual": 3.151831073122412e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 68,
+      "CC_MTL_loadedY_condition": 6.402861308316846,
+      "roundtrip_max_relative_CM_transfer": 2.666728551763424e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.814079120579612e-16,
+      "augmented_residual": 2.1406607851550351e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 68,
+      "CC_MTL_loadedY_condition": 5.890360989696166,
+      "roundtrip_max_relative_CM_transfer": 5.953356512389364e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.2118814989661814e-15,
+      "augmented_residual": 1.1883545259367588e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 69,
+      "CC_MTL_loadedY_condition": 5.173210833560806,
+      "roundtrip_max_relative_CM_transfer": 2.7257716781443296e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.162991972660424e-15,
+      "augmented_residual": 1.448682042189831e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 69,
+      "CC_MTL_loadedY_condition": 4.757885589484286,
+      "roundtrip_max_relative_CM_transfer": 6.841935840832123e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3451947322323247e-15,
+      "augmented_residual": 1.7261852000534463e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 70,
+      "CC_MTL_loadedY_condition": 4.188140263808777,
+      "roundtrip_max_relative_CM_transfer": 8.738809003541536e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.662961204931242e-15,
+      "augmented_residual": 3.618227326114998e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 70,
+      "CC_MTL_loadedY_condition": 3.8487606529606815,
+      "roundtrip_max_relative_CM_transfer": 2.978185103505917e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.425433290082142e-16,
+      "augmented_residual": 4.524557581454351e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 71,
+      "CC_MTL_loadedY_condition": 3.4482905587227215,
+      "roundtrip_max_relative_CM_transfer": 1.5955519636154392e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.811420810900443e-15,
+      "augmented_residual": 2.331742868612029e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 71,
+      "CC_MTL_loadedY_condition": 3.384500422109946,
+      "roundtrip_max_relative_CM_transfer": 2.4941834605504843e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.295931003442121e-15,
+      "augmented_residual": 3.564854907986598e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 72,
+      "CC_MTL_loadedY_condition": 3.4909770021821993,
+      "roundtrip_max_relative_CM_transfer": 5.256952168627629e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.248620467277346e-16,
+      "augmented_residual": 4.665661925097123e-17
+    },
+    {
+      "method": "GI-MTL",
+      "index": 72,
+      "CC_MTL_loadedY_condition": 3.422848589237138,
+      "roundtrip_max_relative_CM_transfer": 1.2832241623315478e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.0733578669088645e-15,
+      "augmented_residual": 3.9745191136887575e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 73,
+      "CC_MTL_loadedY_condition": 3.524293773443357,
+      "roundtrip_max_relative_CM_transfer": 1.0958779532749373e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.823807950508274e-16,
+      "augmented_residual": 1.8566726048695924e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 73,
+      "CC_MTL_loadedY_condition": 3.452547131229445,
+      "roundtrip_max_relative_CM_transfer": 4.305698610189924e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 9.431495452983496e-16,
+      "augmented_residual": 4.0053614735471e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 74,
+      "CC_MTL_loadedY_condition": 4.01388036295683,
+      "roundtrip_max_relative_CM_transfer": 1.943004495757517e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.88888490206719e-16,
+      "augmented_residual": 1.8103025840329754e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 74,
+      "CC_MTL_loadedY_condition": 3.9399841075012954,
+      "roundtrip_max_relative_CM_transfer": 2.958845758096592e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.71385096113321e-16,
+      "augmented_residual": 2.891414854313789e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 75,
+      "CC_MTL_loadedY_condition": 4.71009126403874,
+      "roundtrip_max_relative_CM_transfer": 1.2551738189221568e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.733600345455112e-16,
+      "augmented_residual": 2.74037380056474e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 75,
+      "CC_MTL_loadedY_condition": 4.619032473686584,
+      "roundtrip_max_relative_CM_transfer": 1.1045958722094308e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 8.404160279665249e-16,
+      "augmented_residual": 1.683754912346265e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 76,
+      "CC_MTL_loadedY_condition": 5.514304614795098,
+      "roundtrip_max_relative_CM_transfer": 1.0328103485314051e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 4.6194397447724815e-16,
+      "augmented_residual": 3.7379903422968226e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 76,
+      "CC_MTL_loadedY_condition": 5.403521989288144,
+      "roundtrip_max_relative_CM_transfer": 5.557237665555697e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 4.1144686719649275e-16,
+      "augmented_residual": 3.78361035295568e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 77,
+      "CC_MTL_loadedY_condition": 6.4471776321780485,
+      "roundtrip_max_relative_CM_transfer": 1.0436270264078533e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 7.756741044293156e-16,
+      "augmented_residual": 5.964830081212722e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 77,
+      "CC_MTL_loadedY_condition": 6.31395405373477,
+      "roundtrip_max_relative_CM_transfer": 1.1051242852617625e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.8014372718495294e-16,
+      "augmented_residual": 3.812327336775556e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 78,
+      "CC_MTL_loadedY_condition": 7.535438429560607,
+      "roundtrip_max_relative_CM_transfer": 8.443331664677144e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.259460600953891e-16,
+      "augmented_residual": 3.33777092337945e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 78,
+      "CC_MTL_loadedY_condition": 7.377138969247211,
+      "roundtrip_max_relative_CM_transfer": 5.585897606533243e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.5567570646353577e-15,
+      "augmented_residual": 5.446084166799676e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 79,
+      "CC_MTL_loadedY_condition": 8.81615598202488,
+      "roundtrip_max_relative_CM_transfer": 1.0643628467708396e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.701498996272175e-16,
+      "augmented_residual": 5.178856113651392e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 79,
+      "CC_MTL_loadedY_condition": 8.634766799084789,
+      "roundtrip_max_relative_CM_transfer": 2.060380921176715e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.4245118480433936e-15,
+      "augmented_residual": 4.903309882988305e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 80,
+      "CC_MTL_loadedY_condition": 10.7513805370974,
+      "roundtrip_max_relative_CM_transfer": 1.5240077182023458e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.1277243462639968e-15,
+      "augmented_residual": 1.2512993339792173e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 80,
+      "CC_MTL_loadedY_condition": 10.734194388941031,
+      "roundtrip_max_relative_CM_transfer": 2.3969637711713262e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.30097745298089e-15,
+      "augmented_residual": 4.911601271292116e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 81,
+      "CC_MTL_loadedY_condition": 13.404091728105588,
+      "roundtrip_max_relative_CM_transfer": 4.168121012983812e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 7.051283750565258e-16,
+      "augmented_residual": 8.967207281608715e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 81,
+      "CC_MTL_loadedY_condition": 12.904285386918483,
+      "roundtrip_max_relative_CM_transfer": 1.198417662395131e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.5258801976264418e-15,
+      "augmented_residual": 1.0004027637677714e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 82,
+      "CC_MTL_loadedY_condition": 15.445185816027161,
+      "roundtrip_max_relative_CM_transfer": 1.863793689821231e-13,
+      "hybrid_augmented_max_relative_CM_transfer": 4.1364413514667626e-15,
+      "augmented_residual": 1.146673627127607e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 82,
+      "CC_MTL_loadedY_condition": 14.424936622102278,
+      "roundtrip_max_relative_CM_transfer": 3.312396665376027e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.8494957548354068e-15,
+      "augmented_residual": 8.642127959380418e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 83,
+      "CC_MTL_loadedY_condition": 17.272156712168353,
+      "roundtrip_max_relative_CM_transfer": 2.7087467001110072e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.1143928880985687e-15,
+      "augmented_residual": 1.2605993292913833e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 83,
+      "CC_MTL_loadedY_condition": 16.990575045263043,
+      "roundtrip_max_relative_CM_transfer": 8.356778688135842e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.0948633145560978e-15,
+      "augmented_residual": 1.0448041861791814e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 84,
+      "CC_MTL_loadedY_condition": 21.092607532740114,
+      "roundtrip_max_relative_CM_transfer": 2.8977338066095776e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.6497534033884584e-15,
+      "augmented_residual": 2.3870053727236635e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 84,
+      "CC_MTL_loadedY_condition": 20.835327378912904,
+      "roundtrip_max_relative_CM_transfer": 3.8163381401610138e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 5.264195257063207e-15,
+      "augmented_residual": 1.0133821415541496e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 85,
+      "CC_MTL_loadedY_condition": 26.568864646706132,
+      "roundtrip_max_relative_CM_transfer": 1.2163746759496487e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 6.646485291248192e-15,
+      "augmented_residual": 1.9023929226214984e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 85,
+      "CC_MTL_loadedY_condition": 26.4316483503527,
+      "roundtrip_max_relative_CM_transfer": 5.508407679898112e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 6.518232979502e-15,
+      "augmented_residual": 1.031197445101185e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 86,
+      "CC_MTL_loadedY_condition": 35.3576737393136,
+      "roundtrip_max_relative_CM_transfer": 2.9394082176550373e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.0011839090033295e-14,
+      "augmented_residual": 3.299581861611686e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 86,
+      "CC_MTL_loadedY_condition": 35.62980171220792,
+      "roundtrip_max_relative_CM_transfer": 8.970158760900672e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.2332126757851195e-14,
+      "augmented_residual": 3.4455389630839493e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 87,
+      "CC_MTL_loadedY_condition": 52.5020319652293,
+      "roundtrip_max_relative_CM_transfer": 2.123868448736758e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.2999320427749784e-14,
+      "augmented_residual": 1.3384549595682774e-14
+    },
+    {
+      "method": "GI-MTL",
+      "index": 87,
+      "CC_MTL_loadedY_condition": 54.3363974939634,
+      "roundtrip_max_relative_CM_transfer": 2.141129529420628e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.604515245241998e-13,
+      "augmented_residual": 1.0617877852499826e-14
+    },
+    {
+      "method": "DG-MTL",
+      "index": 88,
+      "CC_MTL_loadedY_condition": 103.79847343895273,
+      "roundtrip_max_relative_CM_transfer": 1.7665388110131878e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.4385590913547112e-14,
+      "augmented_residual": 1.64784791455982e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 88,
+      "CC_MTL_loadedY_condition": 115.65781817906925,
+      "roundtrip_max_relative_CM_transfer": 1.6079621481833271e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 2.0980264156861885e-14,
+      "augmented_residual": 2.0292600098458627e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 89,
+      "CC_MTL_loadedY_condition": 1587.967524760915,
+      "roundtrip_max_relative_CM_transfer": 1.2113892250557008e-13,
+      "hybrid_augmented_max_relative_CM_transfer": 3.8304391464017776e-13,
+      "augmented_residual": 2.4149468679741063e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 89,
+      "CC_MTL_loadedY_condition": 1203.8091664830804,
+      "roundtrip_max_relative_CM_transfer": 2.152994943833338e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.8298722669779762e-13,
+      "augmented_residual": 2.6637270802015462e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 90,
+      "CC_MTL_loadedY_condition": 90.16294307977947,
+      "roundtrip_max_relative_CM_transfer": 2.560518514285274e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 5.378639352593444e-14,
+      "augmented_residual": 1.4706919518388629e-15
+    },
+    {
+      "method": "GI-MTL",
+      "index": 90,
+      "CC_MTL_loadedY_condition": 71.17629350010759,
+      "roundtrip_max_relative_CM_transfer": 1.8021121770899253e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 3.4523092434835384e-14,
+      "augmented_residual": 2.4606270096684016e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 91,
+      "CC_MTL_loadedY_condition": 43.4033130473563,
+      "roundtrip_max_relative_CM_transfer": 2.2379775381045573e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 8.609540964143864e-15,
+      "augmented_residual": 6.012059806111831e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 91,
+      "CC_MTL_loadedY_condition": 37.3493221134138,
+      "roundtrip_max_relative_CM_transfer": 9.447155126319673e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.636728909257115e-14,
+      "augmented_residual": 1.2743185289339926e-15
+    },
+    {
+      "method": "DG-MTL",
+      "index": 92,
+      "CC_MTL_loadedY_condition": 27.308091988248453,
+      "roundtrip_max_relative_CM_transfer": 7.072371314526748e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3772647273983184e-14,
+      "augmented_residual": 7.196626876914884e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 92,
+      "CC_MTL_loadedY_condition": 24.17179396125238,
+      "roundtrip_max_relative_CM_transfer": 1.1532343450582797e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 8.479561388510773e-15,
+      "augmented_residual": 9.560265180723629e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 93,
+      "CC_MTL_loadedY_condition": 19.115943201345107,
+      "roundtrip_max_relative_CM_transfer": 2.7165134066814277e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 7.54699802195145e-15,
+      "augmented_residual": 3.5749281210046986e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 93,
+      "CC_MTL_loadedY_condition": 17.14451059649197,
+      "roundtrip_max_relative_CM_transfer": 3.600219624754374e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 7.890286114575477e-15,
+      "augmented_residual": 5.394380371286481e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 94,
+      "CC_MTL_loadedY_condition": 14.142792135967836,
+      "roundtrip_max_relative_CM_transfer": 3.287550015210071e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.7862027172273756e-15,
+      "augmented_residual": 7.38052481816514e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 94,
+      "CC_MTL_loadedY_condition": 12.773005868594707,
+      "roundtrip_max_relative_CM_transfer": 3.7555547484986765e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 3.1596309487010493e-15,
+      "augmented_residual": 7.187403887098604e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 95,
+      "CC_MTL_loadedY_condition": 10.806632724258053,
+      "roundtrip_max_relative_CM_transfer": 1.1049856090833133e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 2.672998639374923e-15,
+      "augmented_residual": 8.011702087452824e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 95,
+      "CC_MTL_loadedY_condition": 9.79672906904291,
+      "roundtrip_max_relative_CM_transfer": 4.491833828689244e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.6660835194983501e-15,
+      "augmented_residual": 3.7040328098213135e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 96,
+      "CC_MTL_loadedY_condition": 8.422394100344329,
+      "roundtrip_max_relative_CM_transfer": 3.263820552258579e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.6025902217125287e-15,
+      "augmented_residual": 3.582698973054503e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 96,
+      "CC_MTL_loadedY_condition": 7.649007414595361,
+      "roundtrip_max_relative_CM_transfer": 4.551059707682787e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.891590306102443e-15,
+      "augmented_residual": 6.344817381401093e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 97,
+      "CC_MTL_loadedY_condition": 6.643853050842404,
+      "roundtrip_max_relative_CM_transfer": 7.261421925296283e-15,
+      "hybrid_augmented_max_relative_CM_transfer": 1.3873369297920219e-15,
+      "augmented_residual": 2.6082367827803186e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 97,
+      "CC_MTL_loadedY_condition": 6.0363513427391045,
+      "roundtrip_max_relative_CM_transfer": 7.168203576867008e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.8169774676487684e-15,
+      "augmented_residual": 3.2868598280644994e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 98,
+      "CC_MTL_loadedY_condition": 5.27635506016368,
+      "roundtrip_max_relative_CM_transfer": 2.523314611715875e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.6487573687333973e-15,
+      "augmented_residual": 3.2748705171076726e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 98,
+      "CC_MTL_loadedY_condition": 4.790861670284083,
+      "roundtrip_max_relative_CM_transfer": 7.07636027937125e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 2.9498216788726412e-15,
+      "augmented_residual": 1.147797279086655e-16
+    },
+    {
+      "method": "DG-MTL",
+      "index": 99,
+      "CC_MTL_loadedY_condition": 4.201582142648077,
+      "roundtrip_max_relative_CM_transfer": 2.780601365495953e-14,
+      "hybrid_augmented_max_relative_CM_transfer": 1.7281477751613196e-15,
+      "augmented_residual": 6.508389217838031e-16
+    },
+    {
+      "method": "GI-MTL",
+      "index": 99,
+      "CC_MTL_loadedY_condition": 3.8091611551479834,
+      "roundtrip_max_relative_CM_transfer": 6.962094579471632e-16,
+      "hybrid_augmented_max_relative_CM_transfer": 1.4722629404088377e-15,
+      "augmented_residual": 4.82385542168548e-16
+    }
+  ]
+}

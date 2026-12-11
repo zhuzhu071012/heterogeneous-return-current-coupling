@@ -1,0 +1,27 @@
+{
+  "epoch": 1795615765.6047056,
+  "jobs": [
+    {
+      "name": "PEC_slab_M4_i2",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M4",
+      "index": 2,
+      "f_Hz": 1500000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    },
+    {
+      "name": "PEC_slab_M4_i3",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M4",
+      "index": 3,
+      "f_Hz": 2500000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    }
+  ],
+  "workers": 4,
+  "geometry": "closed PEC slab .24x.12x.0013 m; original wire/loads"
+}

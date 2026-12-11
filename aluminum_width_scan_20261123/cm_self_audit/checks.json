@@ -1,0 +1,8 @@
+{
+  "native_Scc_voltage_reconstruction_max_absolute": 5.187780393722228e-16,
+  "reconstructed_Feko_cases": 300,
+  "source_emf_per_wire_peak_V": 0.5,
+  "single_ended_reference_ohm": 50.0,
+  "modal_common_voltage_current_reference_ohm": 25.0,
+  "new_physical_solves": 0
+}

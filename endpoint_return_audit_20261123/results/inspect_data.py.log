@@ -1,0 +1,7 @@
+------ Lua 5.1 ------
+Running 'F:/CodexResearch/heterogeneous_endpoint_return_audit_20261123/inspect_data.lua'
+RESULT	Currents1	false
+DATA	false	[string "F:/CodexResearch/heterogeneous_endpoint_return_audit_20261123/inspect_data.lua"]:8: Error 17421: Could not import data set. The entity is not valid.
+RESULT	SurfaceCurrents1	false
+DATA	false	[string "F:/CodexResearch/heterogeneous_endpoint_return_audit_20261123/inspect_data.lua"]:8: Error 17421: Could not import data set. The entity is not valid.
+

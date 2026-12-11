@@ -1,0 +1,120 @@
+{
+  "host": "DESKTOP-730NDTB",
+  "base_024_ng48": {
+    "peec48": {
+      "dofs": 2912,
+      "nodes": 1036,
+      "dense_MB": 21.55,
+      "setup_s": 6.76,
+      "per_freq_s": 0.8201
+    },
+    "tc48": {
+      "dofs": 1036,
+      "Ly_MB": 6.74,
+      "setup_s": 2.09,
+      "per_freq_s": 0.3073
+    }
+  },
+  "same_length_ng24": [
+    {
+      "L_tot_m": 0.24,
+      "f_eval_MHz": 10.0,
+      "bridge_strips": [
+        3,
+        4,
+        19,
+        20
+      ],
+      "peec_mna_dofs": 1520,
+      "peec_nodes": 556,
+      "peec_dense_MB": 5.88,
+      "peec_setup_s": 1.79,
+      "peec_per_freq_s": 0.1403,
+      "tc_nodes": 500,
+      "tc_n_xnodes": 18,
+      "tc_Ly_MB": 1.31,
+      "tc_setup_s": 0.4,
+      "tc_per_freq_s": 0.0476,
+      "speedup_vs_peec": 2.9,
+      "agree_10MHz_NEXT_dB": 1.19,
+      "agree_10MHz_FEXT_dB": 1.2,
+      "agree_10MHz_NEXT_deg": 0.15,
+      "agree_10MHz_FEXT_deg": 0.14
+    },
+    {
+      "L_tot_m": 0.48,
+      "f_eval_MHz": 10.0,
+      "bridge_strips": [
+        3,
+        4,
+        19,
+        20
+      ],
+      "peec_mna_dofs": 3100,
+      "peec_nodes": 1116,
+      "peec_dense_MB": 24.53,
+      "peec_setup_s": 7.87,
+      "peec_per_freq_s": 0.9948,
+      "tc_nodes": 556,
+      "tc_n_xnodes": 20,
+      "tc_Ly_MB": 1.61,
+      "tc_setup_s": 0.48,
+      "tc_per_freq_s": 0.0598,
+      "speedup_vs_peec": 16.6,
+      "agree_10MHz_NEXT_dB": 0.79,
+      "agree_10MHz_FEXT_dB": 0.8,
+      "agree_10MHz_NEXT_deg": 0.15,
+      "agree_10MHz_FEXT_deg": 0.09
+    },
+    {
+      "L_tot_m": 0.96,
+      "f_eval_MHz": 10.0,
+      "bridge_strips": [
+        3,
+        4,
+        19,
+        20
+      ],
+      "peec_mna_dofs": 6260,
+      "peec_nodes": 2236,
+      "peec_dense_MB": 100.23,
+      "peec_setup_s": 37.01,
+      "peec_per_freq_s": 7.4347,
+      "tc_nodes": 556,
+      "tc_n_xnodes": 20,
+      "tc_Ly_MB": 1.61,
+      "tc_setup_s": 0.47,
+      "tc_per_freq_s": 0.0595,
+      "speedup_vs_peec": 124.9,
+      "agree_10MHz_NEXT_dB": 0.46,
+      "agree_10MHz_FEXT_dB": 0.47,
+      "agree_10MHz_NEXT_deg": 0.12,
+      "agree_10MHz_FEXT_deg": 0.02
+    },
+    {
+      "L_tot_m": 1.44,
+      "f_eval_MHz": 10.0,
+      "bridge_strips": [
+        3,
+        4,
+        19,
+        20
+      ],
+      "peec_mna_dofs": 9420,
+      "peec_nodes": 3356,
+      "peec_dense_MB": 227.13,
+      "peec_setup_s": 90.76,
+      "peec_per_freq_s": 24.4215,
+      "tc_nodes": 556,
+      "tc_n_xnodes": 20,
+      "tc_Ly_MB": 1.61,
+      "tc_setup_s": 0.48,
+      "tc_per_freq_s": 0.0592,
+      "speedup_vs_peec": 412.8,
+      "agree_10MHz_NEXT_dB": 0.32,
+      "agree_10MHz_FEXT_dB": 0.32,
+      "agree_10MHz_NEXT_deg": 0.09,
+      "agree_10MHz_FEXT_deg": 0.03
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_finite_pec_gate_20261125\run_feko_openmp_probe.py", line 87, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_finite_pec_gate_20261125\run_feko_openmp_probe.py", line 78, in main
+    results.append(future.result());save('slab_openmp_probe_results.json',results)
+  File "C:\Program Files\ANSYS Inc\v251\commonfiles\CPython\3_10\winx64\Release\python\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Program Files\ANSYS Inc\v251\commonfiles\CPython\3_10\winx64\Release\python\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Program Files\ANSYS Inc\v251\commonfiles\CPython\3_10\winx64\Release\python\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "F:\CodexResearch\heterogeneous_finite_pec_gate_20261125\run_feko_openmp_probe.py", line 63, in run_one
+    subprocess.run(['taskkill','/PID',str(proc.pid),'/T','/F'],capture_output=True);raise RuntimeError('Owned task requested credentials and was stopped')
+RuntimeError: Owned task requested credentials and was stopped

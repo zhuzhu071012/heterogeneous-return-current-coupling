@@ -1,0 +1,94 @@
+{
+  "manifest_verified": 326,
+  "bad": [],
+  "baseline_reproduction": {
+    "max_absolute": 3.665926069651437e-14
+  },
+  "numerical_complete": {
+    "rows": 300,
+    "max_residual": 8.976962126977442e-16,
+    "all_finite": true,
+    "endpoint_all_controls_pass": false,
+    "epoch": 1795414222.6713593
+  },
+  "section_checks": {
+    "4": {
+      "harmonics": 4,
+      "unknowns": 36,
+      "boundary_holdout_max_V": 0.00029881331272762314,
+      "C_relative_asymmetry": 2.349521690704203e-07,
+      "C_min_eigenvalue_F_per_m": 1.3631336904998916e-11,
+      "loss_model": "pec_lossless",
+      "epsilon_r": 1.0
+    },
+    "8": {
+      "harmonics": 8,
+      "unknowns": 68,
+      "boundary_holdout_max_V": 7.933173143275003e-07,
+      "C_relative_asymmetry": 1.8950737328281042e-11,
+      "C_min_eigenvalue_F_per_m": 1.363133721384287e-11,
+      "loss_model": "pec_lossless",
+      "epsilon_r": 1.0
+    },
+    "12": {
+      "harmonics": 12,
+      "unknowns": 100,
+      "boundary_holdout_max_V": 2.8027219434179074e-09,
+      "C_relative_asymmetry": 6.2281319450456e-16,
+      "C_min_eigenvalue_F_per_m": 1.3631337213843907e-11,
+      "loss_model": "pec_lossless",
+      "epsilon_r": 1.0
+    },
+    "C_8_vs12": 1.297297775235707e-11
+  },
+  "endpoint_checks": {
+    "base": {
+      "nodes": 32,
+      "edges": 28,
+      "quad": 40,
+      "L_min_H": 1.46534164121153e-10,
+      "C_min_F": 1.254675750645124e-14,
+      "C_symmetry": 1.1095990053573382e-16
+    },
+    "quadrature_L_relative": 6.447952997618382e-05,
+    "quadrature_C_relative": 1.3440867399558928e-08
+  },
+  "endpoint_control_summary": {
+    "quad24": {
+      "max_dB": 7.960224303212179e-05,
+      "max_phase_deg": 0.0020414885387323085,
+      "complex_relative_L2": 6.585099126969821e-06,
+      "pass": true
+    },
+    "lead1": {
+      "max_dB": 0.1890483333619061,
+      "max_phase_deg": 0.26567726330256713,
+      "complex_relative_L2": 0.0022485415912296977,
+      "pass": true
+    },
+    "lead4": {
+      "max_dB": 0.40452685036698033,
+      "max_phase_deg": 0.7137973787750906,
+      "complex_relative_L2": 0.0048455790239434636,
+      "pass": false
+    },
+    "arm2": {
+      "max_dB": 0.24122529026550352,
+      "max_phase_deg": 0.4057425755253691,
+      "complex_relative_L2": 0.00332194524987745,
+      "pass": false
+    },
+    "cut1p5625": {
+      "max_dB": 8.118173347679146,
+      "max_phase_deg": 78.12097478515285,
+      "complex_relative_L2": 0.006456087091271494,
+      "pass": false
+    },
+    "cut6p25": {
+      "max_dB": 7.793074697605228,
+      "max_phase_deg": 168.1921524042782,
+      "complex_relative_L2": 0.0035506946267091356,
+      "pass": false
+    }
+  }
+}

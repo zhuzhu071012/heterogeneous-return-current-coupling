@@ -1,0 +1,14 @@
+{
+  "contacts": [],
+  "triangles": 576,
+  "ground_labels": [
+    700,
+    701,
+    702,
+    703
+  ],
+  "source_phases_deg": [
+    180,
+    0
+  ]
+}

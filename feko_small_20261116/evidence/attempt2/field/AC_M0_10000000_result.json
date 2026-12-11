@@ -1,0 +1,11 @@
+{
+  "name": "AC_M0_10000000",
+  "kind": "AC",
+  "level": "M0",
+  "f_Hz": 10000000.0,
+  "seconds": 15.332374811172485,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "a685c6e303c8d5b1e5595efb048dc100e9caecd4dcb0550a627493dbe73c7596",
+  "warnings": []
+}

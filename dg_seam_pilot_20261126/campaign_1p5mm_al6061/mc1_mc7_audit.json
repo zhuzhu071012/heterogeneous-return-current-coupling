@@ -1,0 +1,482 @@
+{
+  "part_a_topdown_reduction": {
+    "freqs_MHz": [
+      1.0,
+      10.0,
+      30.0,
+      100.0,
+      200.0,
+      300.0
+    ],
+    "variants": {
+      "R0": {
+        "mean_vs_R0_NEXT_dB": 0.0,
+        "mean_vs_R0_FEXT_dB": 0.0,
+        "max_vs_R0_dB": 0.0,
+        "mean_vs_R0_deg": 0.0,
+        "mean_vs_FEKO_NEXT_dB": 0.908,
+        "mean_vs_FEKO_FEXT_dB": 0.853,
+        "max_vs_FEKO_dB": 1.044,
+        "mean_vs_FEKO_deg": 1.55,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -55.77,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 0.742,
+            "diff_vs_FEKO_deg": 1.45
+          },
+          "10MHz": {
+            "NEXT_dB": -39.275,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 0.991,
+            "diff_vs_FEKO_deg": 0.06
+          },
+          "30MHz": {
+            "NEXT_dB": -32.065,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 0.954,
+            "diff_vs_FEKO_deg": 0.82
+          },
+          "100MHz": {
+            "NEXT_dB": -31.538,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 0.834,
+            "diff_vs_FEKO_deg": 1.48
+          },
+          "200MHz": {
+            "NEXT_dB": -35.603,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 0.886,
+            "diff_vs_FEKO_deg": 2.05
+          },
+          "300MHz": {
+            "NEXT_dB": -38.981,
+            "diff_vs_R0_dB": 0.0,
+            "diff_vs_R0_deg": 0.0,
+            "diff_vs_FEKO_dB": 1.044,
+            "diff_vs_FEKO_deg": 3.46
+          }
+        }
+      },
+      "R1": {
+        "mean_vs_R0_NEXT_dB": 0.146,
+        "mean_vs_R0_FEXT_dB": 0.043,
+        "max_vs_R0_dB": 0.601,
+        "mean_vs_R0_deg": 0.64,
+        "mean_vs_FEKO_NEXT_dB": 1.046,
+        "mean_vs_FEKO_FEXT_dB": 0.896,
+        "max_vs_FEKO_dB": 1.645,
+        "mean_vs_FEKO_deg": 2.17,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -55.762,
+            "diff_vs_R0_dB": 0.007,
+            "diff_vs_R0_deg": 0.04,
+            "diff_vs_FEKO_dB": 0.735,
+            "diff_vs_FEKO_deg": 1.41
+          },
+          "10MHz": {
+            "NEXT_dB": -39.262,
+            "diff_vs_R0_dB": 0.013,
+            "diff_vs_R0_deg": 0.03,
+            "diff_vs_FEKO_dB": 0.978,
+            "diff_vs_FEKO_deg": 0.04
+          },
+          "30MHz": {
+            "NEXT_dB": -32.057,
+            "diff_vs_R0_dB": 0.008,
+            "diff_vs_R0_deg": 0.06,
+            "diff_vs_FEKO_dB": 0.946,
+            "diff_vs_FEKO_deg": 0.89
+          },
+          "100MHz": {
+            "NEXT_dB": -31.578,
+            "diff_vs_R0_dB": 0.041,
+            "diff_vs_R0_deg": 0.29,
+            "diff_vs_FEKO_dB": 0.875,
+            "diff_vs_FEKO_deg": 1.77
+          },
+          "200MHz": {
+            "NEXT_dB": -35.811,
+            "diff_vs_R0_dB": 0.209,
+            "diff_vs_R0_deg": 0.88,
+            "diff_vs_FEKO_dB": 1.095,
+            "diff_vs_FEKO_deg": 2.93
+          },
+          "300MHz": {
+            "NEXT_dB": -39.582,
+            "diff_vs_R0_dB": 0.601,
+            "diff_vs_R0_deg": 2.55,
+            "diff_vs_FEKO_dB": 1.645,
+            "diff_vs_FEKO_deg": 6.01
+          }
+        }
+      },
+      "R2": {
+        "mean_vs_R0_NEXT_dB": 0.495,
+        "mean_vs_R0_FEXT_dB": 0.553,
+        "max_vs_R0_dB": 0.791,
+        "mean_vs_R0_deg": 0.84,
+        "mean_vs_FEKO_NEXT_dB": 0.414,
+        "mean_vs_FEKO_FEXT_dB": 0.3,
+        "max_vs_FEKO_dB": 0.97,
+        "mean_vs_FEKO_deg": 1.4,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -55.286,
+            "diff_vs_R0_dB": 0.484,
+            "diff_vs_R0_deg": 2.44,
+            "diff_vs_FEKO_dB": 0.259,
+            "diff_vs_FEKO_deg": 0.99
+          },
+          "10MHz": {
+            "NEXT_dB": -38.485,
+            "diff_vs_R0_dB": 0.791,
+            "diff_vs_R0_deg": 0.02,
+            "diff_vs_FEKO_dB": 0.2,
+            "diff_vs_FEKO_deg": 0.08
+          },
+          "30MHz": {
+            "NEXT_dB": -31.34,
+            "diff_vs_R0_dB": 0.725,
+            "diff_vs_R0_deg": 0.7,
+            "diff_vs_FEKO_dB": 0.228,
+            "diff_vs_FEKO_deg": 0.12
+          },
+          "100MHz": {
+            "NEXT_dB": -31.004,
+            "diff_vs_R0_dB": 0.534,
+            "diff_vs_R0_deg": 0.72,
+            "diff_vs_FEKO_dB": 0.3,
+            "diff_vs_FEKO_deg": 0.75
+          },
+          "200MHz": {
+            "NEXT_dB": -35.24,
+            "diff_vs_R0_dB": 0.362,
+            "diff_vs_R0_deg": 0.1,
+            "diff_vs_FEKO_dB": 0.524,
+            "diff_vs_FEKO_deg": 1.95
+          },
+          "300MHz": {
+            "NEXT_dB": -38.907,
+            "diff_vs_R0_dB": 0.074,
+            "diff_vs_R0_deg": 1.05,
+            "diff_vs_FEKO_dB": 0.97,
+            "diff_vs_FEKO_deg": 4.51
+          }
+        }
+      },
+      "R3": {
+        "mean_vs_R0_NEXT_dB": 0.5,
+        "mean_vs_R0_FEXT_dB": 0.557,
+        "max_vs_R0_dB": 0.791,
+        "mean_vs_R0_deg": 0.84,
+        "mean_vs_FEKO_NEXT_dB": 0.408,
+        "mean_vs_FEKO_FEXT_dB": 0.296,
+        "max_vs_FEKO_dB": 0.947,
+        "mean_vs_FEKO_deg": 1.41,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -55.286,
+            "diff_vs_R0_dB": 0.484,
+            "diff_vs_R0_deg": 2.44,
+            "diff_vs_FEKO_dB": 0.259,
+            "diff_vs_FEKO_deg": 0.99
+          },
+          "10MHz": {
+            "NEXT_dB": -38.485,
+            "diff_vs_R0_dB": 0.791,
+            "diff_vs_R0_deg": 0.02,
+            "diff_vs_FEKO_dB": 0.2,
+            "diff_vs_FEKO_deg": 0.08
+          },
+          "30MHz": {
+            "NEXT_dB": -31.34,
+            "diff_vs_R0_dB": 0.725,
+            "diff_vs_R0_deg": 0.7,
+            "diff_vs_FEKO_dB": 0.228,
+            "diff_vs_FEKO_deg": 0.12
+          },
+          "100MHz": {
+            "NEXT_dB": -31.003,
+            "diff_vs_R0_dB": 0.535,
+            "diff_vs_R0_deg": 0.72,
+            "diff_vs_FEKO_dB": 0.299,
+            "diff_vs_FEKO_deg": 0.76
+          },
+          "200MHz": {
+            "NEXT_dB": -35.232,
+            "diff_vs_R0_dB": 0.371,
+            "diff_vs_R0_deg": 0.08,
+            "diff_vs_FEKO_dB": 0.516,
+            "diff_vs_FEKO_deg": 1.97
+          },
+          "300MHz": {
+            "NEXT_dB": -38.884,
+            "diff_vs_R0_dB": 0.097,
+            "diff_vs_R0_deg": 1.07,
+            "diff_vs_FEKO_dB": 0.947,
+            "diff_vs_FEKO_deg": 4.53
+          }
+        }
+      },
+      "R4a": {
+        "mean_vs_R0_NEXT_dB": 1.76,
+        "mean_vs_R0_FEXT_dB": 1.64,
+        "max_vs_R0_dB": 2.369,
+        "mean_vs_R0_deg": 2.17,
+        "mean_vs_FEKO_NEXT_dB": 0.913,
+        "mean_vs_FEKO_FEXT_dB": 0.853,
+        "max_vs_FEKO_dB": 1.325,
+        "mean_vs_FEKO_deg": 1.64,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -55.214,
+            "diff_vs_R0_dB": 0.556,
+            "diff_vs_R0_deg": 6.31,
+            "diff_vs_FEKO_dB": 0.187,
+            "diff_vs_FEKO_deg": 4.86
+          },
+          "10MHz": {
+            "NEXT_dB": -37.413,
+            "diff_vs_R0_dB": 1.862,
+            "diff_vs_R0_deg": 1.8,
+            "diff_vs_FEKO_dB": 0.871,
+            "diff_vs_FEKO_deg": 1.74
+          },
+          "30MHz": {
+            "NEXT_dB": -30.163,
+            "diff_vs_R0_dB": 1.902,
+            "diff_vs_R0_deg": 0.16,
+            "diff_vs_FEKO_dB": 0.948,
+            "diff_vs_FEKO_deg": 0.98
+          },
+          "100MHz": {
+            "NEXT_dB": -29.679,
+            "diff_vs_R0_dB": 1.859,
+            "diff_vs_R0_deg": 0.77,
+            "diff_vs_FEKO_dB": 1.025,
+            "diff_vs_FEKO_deg": 0.71
+          },
+          "200MHz": {
+            "NEXT_dB": -33.592,
+            "diff_vs_R0_dB": 2.011,
+            "diff_vs_R0_deg": 1.26,
+            "diff_vs_FEKO_dB": 1.124,
+            "diff_vs_FEKO_deg": 0.78
+          },
+          "300MHz": {
+            "NEXT_dB": -36.612,
+            "diff_vs_R0_dB": 2.369,
+            "diff_vs_R0_deg": 2.72,
+            "diff_vs_FEKO_dB": 1.325,
+            "diff_vs_FEKO_deg": 0.74
+          }
+        }
+      },
+      "R4b": {
+        "mean_vs_R0_NEXT_dB": 0.106,
+        "mean_vs_R0_FEXT_dB": 0.106,
+        "max_vs_R0_dB": 0.351,
+        "mean_vs_R0_deg": 0.44,
+        "mean_vs_FEKO_NEXT_dB": 1.006,
+        "mean_vs_FEKO_FEXT_dB": 0.958,
+        "max_vs_FEKO_dB": 1.174,
+        "mean_vs_FEKO_deg": 1.97,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -56.116,
+            "diff_vs_R0_dB": 0.346,
+            "diff_vs_R0_deg": 0.28,
+            "diff_vs_FEKO_dB": 1.089,
+            "diff_vs_FEKO_deg": 1.73
+          },
+          "10MHz": {
+            "NEXT_dB": -39.426,
+            "diff_vs_R0_dB": 0.151,
+            "diff_vs_R0_deg": 0.65,
+            "diff_vs_FEKO_dB": 1.141,
+            "diff_vs_FEKO_deg": 0.59
+          },
+          "30MHz": {
+            "NEXT_dB": -32.155,
+            "diff_vs_R0_dB": 0.09,
+            "diff_vs_R0_deg": 0.57,
+            "diff_vs_FEKO_dB": 1.044,
+            "diff_vs_FEKO_deg": 1.39
+          },
+          "100MHz": {
+            "NEXT_dB": -31.561,
+            "diff_vs_R0_dB": 0.023,
+            "diff_vs_R0_deg": 0.44,
+            "diff_vs_FEKO_dB": 0.857,
+            "diff_vs_FEKO_deg": 1.92
+          },
+          "200MHz": {
+            "NEXT_dB": -35.599,
+            "diff_vs_R0_dB": 0.003,
+            "diff_vs_R0_deg": 0.36,
+            "diff_vs_FEKO_dB": 0.883,
+            "diff_vs_FEKO_deg": 2.41
+          },
+          "300MHz": {
+            "NEXT_dB": -38.96,
+            "diff_vs_R0_dB": 0.021,
+            "diff_vs_R0_deg": 0.35,
+            "diff_vs_FEKO_dB": 1.023,
+            "diff_vs_FEKO_deg": 3.81
+          }
+        }
+      },
+      "R4c": {
+        "mean_vs_R0_NEXT_dB": 2.298,
+        "mean_vs_R0_FEXT_dB": 2.113,
+        "max_vs_R0_dB": 3.066,
+        "mean_vs_R0_deg": 2.89,
+        "mean_vs_FEKO_NEXT_dB": 3.206,
+        "mean_vs_FEKO_FEXT_dB": 2.966,
+        "max_vs_FEKO_dB": 4.11,
+        "mean_vs_FEKO_deg": 4.44,
+        "per_freq": {
+          "1MHz": {
+            "NEXT_dB": -56.806,
+            "diff_vs_R0_dB": 1.036,
+            "diff_vs_R0_deg": 7.12,
+            "diff_vs_FEKO_dB": 1.779,
+            "diff_vs_FEKO_deg": 8.57
+          },
+          "10MHz": {
+            "NEXT_dB": -41.674,
+            "diff_vs_R0_dB": 2.399,
+            "diff_vs_R0_deg": 1.57,
+            "diff_vs_FEKO_dB": 3.389,
+            "diff_vs_FEKO_deg": 1.63
+          },
+          "30MHz": {
+            "NEXT_dB": -34.466,
+            "diff_vs_R0_dB": 2.401,
+            "diff_vs_R0_deg": 0.2,
+            "diff_vs_FEKO_dB": 3.355,
+            "diff_vs_FEKO_deg": 1.03
+          },
+          "100MHz": {
+            "NEXT_dB": -33.87,
+            "diff_vs_R0_dB": 2.333,
+            "diff_vs_R0_deg": 1.29,
+            "diff_vs_FEKO_dB": 3.167,
+            "diff_vs_FEKO_deg": 2.77
+          },
+          "200MHz": {
+            "NEXT_dB": -38.152,
+            "diff_vs_R0_dB": 2.55,
+            "diff_vs_R0_deg": 2.17,
+            "diff_vs_FEKO_dB": 3.436,
+            "diff_vs_FEKO_deg": 4.22
+          },
+          "300MHz": {
+            "NEXT_dB": -42.047,
+            "diff_vs_R0_dB": 3.066,
+            "diff_vs_R0_deg": 4.97,
+            "diff_vs_FEKO_dB": 4.11,
+            "diff_vs_FEKO_deg": 8.43
+          }
+        }
+      }
+    }
+  },
+  "part_b_harmonic_convergence": {
+    "PWR_healthy4": {
+      "10": {
+        "f_max_MHz": 47.5,
+        "peak_V": 1.1687,
+        "peak_diff_vs_60_pct": -2.08,
+        "rel_L2_vs_60_pct": 12.19
+      },
+      "15": {
+        "f_max_MHz": 72.5,
+        "peak_V": 1.2127,
+        "peak_diff_vs_60_pct": 1.6,
+        "rel_L2_vs_60_pct": 9.29
+      },
+      "20": {
+        "f_max_MHz": 97.5,
+        "peak_V": 1.1773,
+        "peak_diff_vs_60_pct": -1.36,
+        "rel_L2_vs_60_pct": 5.25
+      },
+      "25": {
+        "f_max_MHz": 122.5,
+        "peak_V": 1.202,
+        "peak_diff_vs_60_pct": 0.7,
+        "rel_L2_vs_60_pct": 2.46
+      },
+      "35": {
+        "f_max_MHz": 172.5,
+        "peak_V": 1.1928,
+        "peak_diff_vs_60_pct": -0.06,
+        "rel_L2_vs_60_pct": 1.11
+      },
+      "45": {
+        "f_max_MHz": 222.5,
+        "peak_V": 1.194,
+        "peak_diff_vs_60_pct": 0.03,
+        "rel_L2_vs_60_pct": 0.59
+      },
+      "60": {
+        "f_max_MHz": 297.5,
+        "peak_V": 1.1936,
+        "peak_diff_vs_60_pct": 0.0,
+        "rel_L2_vs_60_pct": 0.0
+      }
+    },
+    "PWR_fault_open": {
+      "10": {
+        "f_max_MHz": 47.5,
+        "peak_V": 1.5418,
+        "peak_diff_vs_60_pct": -2.87,
+        "rel_L2_vs_60_pct": 11.42
+      },
+      "15": {
+        "f_max_MHz": 72.5,
+        "peak_V": 1.5971,
+        "peak_diff_vs_60_pct": 0.62,
+        "rel_L2_vs_60_pct": 8.66
+      },
+      "20": {
+        "f_max_MHz": 97.5,
+        "peak_V": 1.5599,
+        "peak_diff_vs_60_pct": -1.73,
+        "rel_L2_vs_60_pct": 4.9
+      },
+      "25": {
+        "f_max_MHz": 122.5,
+        "peak_V": 1.5937,
+        "peak_diff_vs_60_pct": 0.41,
+        "rel_L2_vs_60_pct": 2.32
+      },
+      "35": {
+        "f_max_MHz": 172.5,
+        "peak_V": 1.5847,
+        "peak_diff_vs_60_pct": -0.17,
+        "rel_L2_vs_60_pct": 1.07
+      },
+      "45": {
+        "f_max_MHz": 222.5,
+        "peak_V": 1.587,
+        "peak_diff_vs_60_pct": -0.02,
+        "rel_L2_vs_60_pct": 0.59
+      },
+      "60": {
+        "f_max_MHz": 297.5,
+        "peak_V": 1.5873,
+        "peak_diff_vs_60_pct": 0.0,
+        "rel_L2_vs_60_pct": 0.0
+      }
+    }
+  }
+}

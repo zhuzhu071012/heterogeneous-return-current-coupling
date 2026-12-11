@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "case": "M0",
+      "f_Hz": 3018059416.24,
+      "convergence": [
+        {
+          "pass_number": 1,
+          "solved_elements": 65060,
+          "delta_s": null
+        },
+        {
+          "pass_number": 2,
+          "solved_elements": 78147,
+          "delta_s": 0.84998
+        },
+        {
+          "pass_number": 3,
+          "solved_elements": 93867,
+          "delta_s": 1.0465
+        },
+        {
+          "pass_number": 4,
+          "solved_elements": 113431,
+          "delta_s": 0.42161
+        }
+      ],
+      "solver_converged": false,
+      "reciprocity_relative": 9.423512929251012e-16,
+      "max_singular_value": 0.874847205780611,
+      "S21_dB": -2.6638036901468536,
+      "S21_phase_relative_MTL_deg": -146.61288634975648,
+      "last_pass_complex_change": [
+        0.21555789416142948,
+        0.41406213419325993,
+        0.005554598973704384,
+        0.009028035967175515
+      ],
+      "S21_last_pass_phase_change_deg": 34.110910639196305,
+      "S21_last_pass_magnitude_change_dB": 2.1353479609458836,
+      "physical_validation": false
+    }
+  ],
+  "input_hashes": {
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\hfss_same_case_20261113\\evidence\\M0\\pass_01.s4p": "33b505ccb2f1c9fa11a0a81bb16a3d35d227d720fe17df25b5da135450419702",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\hfss_same_case_20261113\\evidence\\M0\\pass_02.s4p": "d78bb1de0a2e11c0578c75b318dd9471428a97df5a00b9d2fef1368b3dcb706c",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\hfss_same_case_20261113\\evidence\\M0\\pass_03.s4p": "dc22c90915cf6a1b96fe16ed595a75b3c7144d4ca9d40eb8bf0eef005622a3cb",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\hfss_same_case_20261113\\evidence\\M0\\pass_04.s4p": "66ffac043656d8e1dbc6ff848d28e3693c3d17db6b6d6f0c8358eb00b80d559c",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\hfss_same_case_20261113\\evidence\\M0\\network.s4p": "78a7e7ee46b58031c9edb85c4d6292df108d05a5ce8d7b15c3fa8aacf8ce373e",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\gassab_riser_20261113\\field\\copper_161_b7_loads.csv": "559c998a6a06a3de5d967590fc0e238113a4c47c5225b3b4065ef3679b133c98",
+    "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\\u590d\u6742\u5bfc\u7535\u7ed3\u6784\u73af\u5883\u4e0b\u6df7\u5408\u7535\u6e90\u2013\u4fe1\u53f7\u7ebf\u675f\u7684\u5bbd\u9891\u7535\u78c1\u5efa\u6a21\u4e0e\u5feb\u901f\u6c42\u89e3\\nonideal_ground_rotgerink2021\\gassab_skin_proximity_20261113\\S_comparison.npz": "20f44244dbbbb6c0b6278fbc20c949b39f79143bccc1563adbea52cd820002af"
+  }
+}

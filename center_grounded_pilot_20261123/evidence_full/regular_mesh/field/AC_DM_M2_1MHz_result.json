@@ -1,0 +1,12 @@
+{
+  "name": "AC_DM_M2_1MHz",
+  "kind": "AC",
+  "mode": "DM",
+  "level": "M2",
+  "f_Hz": 1000000.0,
+  "seconds": 264.3111102581024,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "df36453caaae2be1fcdf9ca0505f69ab3fb0dd16656a4f8f16779e232cc7e6f9",
+  "warnings": []
+}

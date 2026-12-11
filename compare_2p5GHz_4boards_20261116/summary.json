@@ -1,0 +1,203 @@
+{
+  "errors": [
+    {
+      "kind": "AA",
+      "method": "DG-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 5.047312182433299,
+      "max_absolute_magnitude_error_dB": 41.0192555790849,
+      "mean_absolute_phase_error_deg": 17.33180083533546,
+      "max_absolute_phase_error_deg": 171.12342141496794,
+      "normalized_complex_L2_error": 0.5202765683661749,
+      "pass_1dB_10deg_count": 11
+    },
+    {
+      "kind": "AA",
+      "method": "DG-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 5.2331271895213956,
+      "max_absolute_magnitude_error_dB": 46.78888860529302,
+      "mean_absolute_phase_error_deg": 37.93629362987101,
+      "max_absolute_phase_error_deg": 179.07948250333783,
+      "normalized_complex_L2_error": 0.6732066731751687,
+      "pass_1dB_10deg_count": 6
+    },
+    {
+      "kind": "AA",
+      "method": "GI-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 4.708971203364246,
+      "max_absolute_magnitude_error_dB": 43.55496009155843,
+      "mean_absolute_phase_error_deg": 17.48304781929614,
+      "max_absolute_phase_error_deg": 171.63779447289036,
+      "normalized_complex_L2_error": 0.4789857708160984,
+      "pass_1dB_10deg_count": 20
+    },
+    {
+      "kind": "AA",
+      "method": "GI-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 5.126028536831488,
+      "max_absolute_magnitude_error_dB": 46.23371516762035,
+      "mean_absolute_phase_error_deg": 38.87083974459878,
+      "max_absolute_phase_error_deg": 178.59236913069512,
+      "normalized_complex_L2_error": 0.6584945930437833,
+      "pass_1dB_10deg_count": 21
+    },
+    {
+      "kind": "CC",
+      "method": "DG-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 5.035219478083269,
+      "max_absolute_magnitude_error_dB": 28.389897574679463,
+      "mean_absolute_phase_error_deg": 18.2827517763491,
+      "max_absolute_phase_error_deg": 173.07117191938158,
+      "normalized_complex_L2_error": 0.5263309590166797,
+      "pass_1dB_10deg_count": 14
+    },
+    {
+      "kind": "CC",
+      "method": "DG-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.105866363043461,
+      "max_absolute_magnitude_error_dB": 35.11780547578665,
+      "mean_absolute_phase_error_deg": 33.2139563736969,
+      "max_absolute_phase_error_deg": 174.32628149796568,
+      "normalized_complex_L2_error": 0.5947077306099209,
+      "pass_1dB_10deg_count": 14
+    },
+    {
+      "kind": "CC",
+      "method": "GI-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 4.745965545133916,
+      "max_absolute_magnitude_error_dB": 27.582673613931522,
+      "mean_absolute_phase_error_deg": 20.487809171446287,
+      "max_absolute_phase_error_deg": 179.73058040592292,
+      "normalized_complex_L2_error": 0.507553797516164,
+      "pass_1dB_10deg_count": 19
+    },
+    {
+      "kind": "CC",
+      "method": "GI-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.021627645806378,
+      "max_absolute_magnitude_error_dB": 14.02974449301096,
+      "mean_absolute_phase_error_deg": 39.77200617192457,
+      "max_absolute_phase_error_deg": 174.8772905343101,
+      "normalized_complex_L2_error": 0.7151025403903436,
+      "pass_1dB_10deg_count": 21
+    },
+    {
+      "kind": "AC",
+      "method": "DG-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 4.985269525645034,
+      "max_absolute_magnitude_error_dB": 29.587573159532916,
+      "mean_absolute_phase_error_deg": 16.336773729258802,
+      "max_absolute_phase_error_deg": 169.42205179097357,
+      "normalized_complex_L2_error": 0.519966828844065,
+      "pass_1dB_10deg_count": 13
+    },
+    {
+      "kind": "AC",
+      "method": "DG-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.686319510558089,
+      "max_absolute_magnitude_error_dB": 31.953991262297954,
+      "mean_absolute_phase_error_deg": 35.76555096929139,
+      "max_absolute_phase_error_deg": 179.53722673446686,
+      "normalized_complex_L2_error": 0.6354030678043452,
+      "pass_1dB_10deg_count": 9
+    },
+    {
+      "kind": "AC",
+      "method": "GI-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 4.70418501700964,
+      "max_absolute_magnitude_error_dB": 25.391083396245875,
+      "mean_absolute_phase_error_deg": 18.36501180224202,
+      "max_absolute_phase_error_deg": 179.35623535236314,
+      "normalized_complex_L2_error": 0.49327691094137976,
+      "pass_1dB_10deg_count": 20
+    },
+    {
+      "kind": "AC",
+      "method": "GI-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.518891573971963,
+      "max_absolute_magnitude_error_dB": 18.180508994430966,
+      "mean_absolute_phase_error_deg": 40.82381067306165,
+      "max_absolute_phase_error_deg": 176.23918544085063,
+      "normalized_complex_L2_error": 0.6901718714182778,
+      "pass_1dB_10deg_count": 21
+    },
+    {
+      "kind": "CA",
+      "method": "DG-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 5.009448330740717,
+      "max_absolute_magnitude_error_dB": 29.374917420545348,
+      "mean_absolute_phase_error_deg": 17.797472167252472,
+      "max_absolute_phase_error_deg": 169.4084364145053,
+      "normalized_complex_L2_error": 0.5241103277877167,
+      "pass_1dB_10deg_count": 11
+    },
+    {
+      "kind": "CA",
+      "method": "DG-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.685593120743045,
+      "max_absolute_magnitude_error_dB": 31.9509449214262,
+      "mean_absolute_phase_error_deg": 35.762703998884284,
+      "max_absolute_phase_error_deg": 179.5378248357945,
+      "normalized_complex_L2_error": 0.6353840373082135,
+      "pass_1dB_10deg_count": 9
+    },
+    {
+      "kind": "CA",
+      "method": "GI-MTL",
+      "channel": "NEXT",
+      "mean_absolute_magnitude_error_dB": 4.641835439700544,
+      "max_absolute_magnitude_error_dB": 24.73189913396667,
+      "mean_absolute_phase_error_deg": 19.586138665159577,
+      "max_absolute_phase_error_deg": 174.65744035765238,
+      "normalized_complex_L2_error": 0.4917331958429579,
+      "pass_1dB_10deg_count": 20
+    },
+    {
+      "kind": "CA",
+      "method": "GI-MTL",
+      "channel": "FEXT",
+      "mean_absolute_magnitude_error_dB": 4.518922432131939,
+      "max_absolute_magnitude_error_dB": 18.182123313327857,
+      "mean_absolute_phase_error_deg": 40.823571426070465,
+      "max_absolute_phase_error_deg": 176.23334482251582,
+      "normalized_complex_L2_error": 0.6901709061548901,
+      "pass_1dB_10deg_count": 21
+    }
+  ],
+  "diagnostics": {
+    "main_rows": 1200,
+    "feko_main_points": 400,
+    "feko_controls": 12,
+    "hash_verified_files": 5000,
+    "feko_native_warning_count": 0,
+    "all_feko_completed": true,
+    "mesh_passes": 24,
+    "mesh_checks": 24,
+    "max_mesh_magnitude_change_dB": 0.12130020143890116,
+    "max_mesh_phase_change_deg": 1.042554642462759,
+    "mtl_audit": {
+      "phasor_rows": 800,
+      "all_phasors_finite": true,
+      "all_checks_finite": true,
+      "max_V_crosscheck": 9.926444543271766e-10,
+      "max_I_crosscheck": 1.2135215070834464e-12,
+      "tanh_audit_points": 1000,
+      "tanh_warning_count": 390,
+      "max_surface_decay_relative_difference": 0.0,
+      "explanation": "Large-real-part complex tanh saturation evaluated against its stable limit. Original completed responses retained."
+    }
+  }
+}

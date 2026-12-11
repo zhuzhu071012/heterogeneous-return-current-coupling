@@ -1,0 +1,12 @@
+{
+  "name": "AA_M0_i099",
+  "kind": "AA",
+  "level": "M0",
+  "index": 99,
+  "f_Hz": 2500000000.0,
+  "seconds": 17.54906463623047,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "327eb63a9100155b393bad898deff768131eaf90afbbde424671fb72c858d69b",
+  "warnings": []
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_four_board_unified_20261125\run_four_boards_r1.py", line 94, in <module>
+    main()
+  File "F:\CodexResearch\heterogeneous_four_board_unified_20261125\run_four_boards_r1.py", line 73, in main
+    B=np.block([[Zg+R,J,-J],[-J,Y,O],[-J,O,Y0]]);b=np.r_[e,np.zeros(16)];x,ar=scaled(B,b);v=e-50*x[:8]
+ValueError: operands could not be broadcast together with shapes (8,) (8,24) 

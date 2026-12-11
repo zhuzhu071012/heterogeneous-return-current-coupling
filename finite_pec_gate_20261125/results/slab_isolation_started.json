@@ -1,0 +1,95 @@
+{
+  "epoch": 1795615172.5299532,
+  "jobs": [
+    {
+      "name": "PEC_isolate_M2fixedW_i0",
+      "case": "M2fixedW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M2",
+      "index": 0,
+      "f_Hz": 1000000.0,
+      "main_segments": 96,
+      "ground_segments": 6
+    },
+    {
+      "name": "PEC_isolate_M2fixedW_i1",
+      "case": "M2fixedW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M2",
+      "index": 1,
+      "f_Hz": 100000000.0,
+      "main_segments": 96,
+      "ground_segments": 6
+    },
+    {
+      "name": "PEC_isolate_M2fixedW_i2",
+      "case": "M2fixedW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M2",
+      "index": 2,
+      "f_Hz": 1500000000.0,
+      "main_segments": 96,
+      "ground_segments": 6
+    },
+    {
+      "name": "PEC_isolate_M2fixedW_i3",
+      "case": "M2fixedW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M2",
+      "index": 3,
+      "f_Hz": 2500000000.0,
+      "main_segments": 96,
+      "ground_segments": 6
+    },
+    {
+      "name": "PEC_isolate_M3fineW_i0",
+      "case": "M3fineW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M3",
+      "index": 0,
+      "f_Hz": 1000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    },
+    {
+      "name": "PEC_isolate_M3fineW_i1",
+      "case": "M3fineW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M3",
+      "index": 1,
+      "f_Hz": 100000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    },
+    {
+      "name": "PEC_isolate_M3fineW_i2",
+      "case": "M3fineW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M3",
+      "index": 2,
+      "f_Hz": 1500000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    },
+    {
+      "name": "PEC_isolate_M3fineW_i3",
+      "case": "M3fineW",
+      "kind": "AA",
+      "mode": "DM",
+      "level": "M3",
+      "index": 3,
+      "f_Hz": 2500000000.0,
+      "main_segments": 108,
+      "ground_segments": 12
+    }
+  ],
+  "workers": 4,
+  "geometry": "closed PEC slab .24x.12x.0013 m; original wire/loads"
+}

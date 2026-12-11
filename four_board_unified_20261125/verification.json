@@ -1,0 +1,30 @@
+{
+  "archive_hashes_verified": 50,
+  "bad_hashes": [],
+  "frozen_cores_and_dependencies_match": true,
+  "inputs_match_previous_sources": true,
+  "CC_rows_preserved": 400,
+  "FEKO_fields_reused": 400,
+  "new_FEKO_fields": 0,
+  "complete_response_rows": 2400,
+  "finite_response_values": true,
+  "report_links_exist": true,
+  "implementation_checks_passed": true,
+  "tanh_equivalence_passed": true,
+  "tanh_max_port_relative": 4.758821448849707e-13,
+  "owned_remaining_processes": 0,
+  "zip_sha256": "1423204f357bffcd85899b00d199023dafd93355fd3b995ad1af7cd34ec69661",
+  "scope": "Four-board comparison against reused M2 reference, not new finite-plate convergence or interface mechanism validation",
+  "core_provenance": [
+    {
+      "path": "mtl.py",
+      "source": "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\Heterogeneous Material Interface Return-Current Coupling\\pec_cfrp_validation_20261125\\mtl.py",
+      "sha256": "e05f00e928f8f6ec91801a97e6fca0cb7b2f485cf350eb12b3a092094c45a0c1"
+    },
+    {
+      "path": "wire_reaction.py",
+      "source": "E:\\Document_E\\\u6211\u7684\u8bba\u6587\\Heterogeneous Material Interface Return-Current Coupling\\pec_cfrp_validation_20261125\\wire_reaction.py",
+      "sha256": "a6bf7ff145bca6f8b2935bd52b9841e2500d8ec2e7880f0fc9d4e80e74aaf2e2"
+    }
+  ]
+}

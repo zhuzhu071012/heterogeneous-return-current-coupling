@@ -1,0 +1,13 @@
+{
+  "pid": 34600,
+  "epoch": 1795437546.5241408,
+  "job": {
+    "name": "AA_CM_i000_g3",
+    "kind": "AA",
+    "mode": "CM",
+    "level": "M2",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "ground_segments": 3
+  }
+}

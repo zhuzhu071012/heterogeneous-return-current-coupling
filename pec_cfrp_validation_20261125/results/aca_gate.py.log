@@ -1,0 +1,94 @@
+{
+  "passed": false,
+  "same_mesh_LU_control": true,
+  "tests": [
+    {
+      "boundary": "finite_PEC",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.4311803981598416,
+      "max_abs_dB": 40.51354413124183,
+      "max_abs_phase_deg": 15.935414787281049,
+      "median_abs_dB": 0.2285438044491643,
+      "median_abs_phase_deg": 0.5973004404989555
+    },
+    {
+      "boundary": "finite_PEC",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.4694368714084422,
+      "max_abs_dB": 41.18883075306755,
+      "max_abs_phase_deg": 23.130668970724006,
+      "median_abs_dB": 0.24105868927371443,
+      "median_abs_phase_deg": 0.5237015958991431
+    },
+    {
+      "boundary": "finite_PEC",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 63.897681076840605,
+      "max_abs_dB": 88.43894180156411,
+      "max_abs_phase_deg": 67.40964484822194,
+      "median_abs_dB": 0.09625831651677826,
+      "median_abs_phase_deg": 0.14815888092501575
+    },
+    {
+      "boundary": "finite_PEC",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 108.8691743028966,
+      "max_abs_dB": 94.83868135323347,
+      "max_abs_phase_deg": 67.87729670984976,
+      "median_abs_dB": 0.1529246265126759,
+      "median_abs_phase_deg": 0.4702703787646639
+    },
+    {
+      "boundary": "finite_CFRP",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": false,
+      "relative_complex_L2": 1.84857017342757,
+      "max_abs_dB": 39.44285660928408,
+      "max_abs_phase_deg": 5.329851672367573,
+      "median_abs_dB": 0.25652444639273225,
+      "median_abs_phase_deg": 0.5091369993011066
+    },
+    {
+      "boundary": "finite_CFRP",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": false,
+      "relative_complex_L2": 2.029139524178324,
+      "max_abs_dB": 39.45276838936251,
+      "max_abs_phase_deg": 5.867540877862252,
+      "median_abs_dB": 0.24048839943506983,
+      "median_abs_phase_deg": 0.5491995738080476
+    },
+    {
+      "boundary": "finite_CFRP",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 249.63952403369328,
+      "max_abs_dB": 93.02836707792395,
+      "max_abs_phase_deg": 17.337299398576636,
+      "median_abs_dB": 0.09704449459313155,
+      "median_abs_phase_deg": 0.1913408940265217
+    },
+    {
+      "boundary": "finite_CFRP",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 434.0081329100363,
+      "max_abs_dB": 95.189729039256,
+      "max_abs_phase_deg": 12.229458276243122,
+      "median_abs_dB": 0.12427304678893286,
+      "median_abs_phase_deg": 0.4466732191217609
+    }
+  ]
+}

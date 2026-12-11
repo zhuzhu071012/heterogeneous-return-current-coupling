@@ -1,0 +1,13 @@
+{
+  "name": "CC_M2_i019",
+  "kind": "CC",
+  "level": "M2",
+  "mode": "DM",
+  "index": 19,
+  "f_Hz": 480606060.6060606,
+  "seconds": 276.5045368671417,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "dbcda785da7649421f82bcce3aa7e3f82f4cce60eeaf5b014dc0ba0402c5108a",
+  "warnings": []
+}

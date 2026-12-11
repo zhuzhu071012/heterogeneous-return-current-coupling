@@ -1,0 +1,12 @@
+[
+  {
+    "mode": "DM",
+    "max_absolute_port_V": 1.525531019433009e-16,
+    "relative_port_L2": 4.698770428291122e-16
+  },
+  {
+    "mode": "CM",
+    "max_absolute_port_V": 2.095468591469604e-16,
+    "relative_port_L2": 5.392344230158331e-16
+  }
+]

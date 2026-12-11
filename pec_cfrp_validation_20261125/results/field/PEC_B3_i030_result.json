@@ -1,0 +1,17 @@
+{
+  "name": "PEC_B3_i030",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "B3",
+  "index": 30,
+  "f_Hz": 758272727.2727273,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "boundary": "finite_PEC",
+  "processes": 1,
+  "seconds": 1661.527352809906,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "1c228e47d770d76df3619cb6ad9b138577b20b7f79d211d69ac66c9439dcd6e3"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 0,
+    "port_relative": 8.16552146526315e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 0,
+    "port_relative": 1.4852552758818628e-13
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 0,
+    "port_relative": 2.340547747428485e-13
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 0,
+    "port_relative": 1.2960445299532966e-13
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 0,
+    "port_relative": 1.4747150343296944e-13
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 0,
+    "port_relative": 1.1557396509206582e-13
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 0,
+    "port_relative": 1.1976440056071564e-13
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 0,
+    "port_relative": 9.972900265729425e-14
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 49,
+    "port_relative": 3.640543145647162e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 49,
+    "port_relative": 1.1712557500100379e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 49,
+    "port_relative": 8.771208137974662e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 49,
+    "port_relative": 9.589622372903958e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 49,
+    "port_relative": 1.8209390360474425e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 49,
+    "port_relative": 1.1520376573640863e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 49,
+    "port_relative": 1.7511190406022512e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 49,
+    "port_relative": 1.0471106127862751e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 99,
+    "port_relative": 4.83597107226076e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 99,
+    "port_relative": 3.6670866825491914e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 99,
+    "port_relative": 6.675276741746541e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 99,
+    "port_relative": 3.5344765070201324e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 99,
+    "port_relative": 2.542604091593675e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 99,
+    "port_relative": 8.497000800737163e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 99,
+    "port_relative": 1.825385993325843e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 99,
+    "port_relative": 7.961819754319004e-16
+  }
+]

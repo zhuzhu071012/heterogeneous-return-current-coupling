@@ -1,0 +1,10 @@
+name,wire_continuity_relative,wire_current_native_roundoff_relative,PF_vertex_mean_vs_native_centre_relative,global_charge_balance_relative,triangle_vertex_coordinate_order_assumed,surface_metric_source
+AA_CM_i030_g3,4.3582161397442074e-13,9.336797197318346e-05,2.913451778672144,1.2171707034385463e-16,False,"native centre values, centroid-area quadrature"
+AA_CM_i026_g3,4.814053557173036e-13,8.457482876423715e-05,3.0956688786808138,1.773466696368676e-16,False,"native centre values, centroid-area quadrature"
+AA_CM_i054_g3,2.640787382703297e-13,8.846595308034407e-05,3.035970318566557,1.035178712676131e-16,False,"native centre values, centroid-area quadrature"
+AA_CM_i027_g3,4.126455231472359e-13,8.585741795728016e-05,3.0655306250645524,4.15961294406514e-17,False,"native centre values, centroid-area quadrature"
+AA_CM_i082_g3,1.7901695295916633e-13,8.913743004442615e-05,3.017401246316637,1.038296915525175e-16,False,"native centre values, centroid-area quadrature"
+AA_CM_i082_g6,1.760913548623913e-13,8.404745492988259e-05,3.017324526258374,2.2143289583252528e-17,False,"native centre values, centroid-area quadrature"
+AA_CM_i026_g6,4.881970672324676e-13,8.700742012605945e-05,3.0958042897524867,8.863983212653768e-17,False,"native centre values, centroid-area quadrature"
+AA_CM_i000_g3,5.789369754914474e-10,9.084797953408522e-05,2.2185127910800766,4.082186916563388e-14,False,"native centre values, centroid-area quadrature"
+AA_CM_i099_g3,2.545853881688797e-13,0.00015217976916752542,2.1731199833839434,0.0,False,"native centre values, centroid-area quadrature"

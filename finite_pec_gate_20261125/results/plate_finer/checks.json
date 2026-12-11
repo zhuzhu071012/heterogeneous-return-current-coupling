@@ -1,0 +1,28 @@
+[
+  {
+    "f_Hz": 1500000000.0,
+    "field": {
+      "reciprocity_relative": 2.057840436120445e-16,
+      "weak_vs_farfield_radiation_relative": 0.003450919270376107
+    },
+    "solve": {
+      "residual": 3.379133139803218e-14,
+      "reciprocity_relative": 2.057840436120445e-16,
+      "max_S_singular": 0.9999999232302285,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  },
+  {
+    "f_Hz": 2500000000.0,
+    "field": {
+      "reciprocity_relative": 2.1895697945663812e-16,
+      "weak_vs_farfield_radiation_relative": 0.007198372934661599
+    },
+    "solve": {
+      "residual": 1.1243587300380388e-14,
+      "reciprocity_relative": 2.1895697945663812e-16,
+      "max_S_singular": 0.9999960823006795,
+      "material_min_Hermitian_eigenvalue": 0.0
+    }
+  }
+]

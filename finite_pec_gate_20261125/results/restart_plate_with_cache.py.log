@@ -1,0 +1,26 @@
+STOPPED ONLY OWNED SLOW EVALUATION 20664
+PLATE STATIC {"blocks_done": 8, "blocks_total": 154, "seconds": 14.261866000015289}
+PLATE STATIC {"blocks_done": 16, "blocks_total": 154, "seconds": 22.401935499627143}
+PLATE STATIC {"blocks_done": 24, "blocks_total": 154, "seconds": 27.699461499694735}
+PLATE STATIC {"blocks_done": 32, "blocks_total": 154, "seconds": 34.90797369973734}
+PLATE STATIC {"blocks_done": 40, "blocks_total": 154, "seconds": 44.15177330002189}
+PLATE STATIC {"blocks_done": 48, "blocks_total": 154, "seconds": 50.0626165997237}
+PLATE STATIC {"blocks_done": 56, "blocks_total": 154, "seconds": 58.11134919989854}
+PLATE STATIC {"blocks_done": 64, "blocks_total": 154, "seconds": 67.39408009964973}
+PLATE STATIC {"blocks_done": 72, "blocks_total": 154, "seconds": 82.03597929980606}
+PLATE STATIC {"blocks_done": 80, "blocks_total": 154, "seconds": 93.07875789981335}
+PLATE STATIC {"blocks_done": 88, "blocks_total": 154, "seconds": 107.34939649980515}
+PLATE STATIC {"blocks_done": 96, "blocks_total": 154, "seconds": 123.13377519976348}
+PLATE STATIC {"blocks_done": 104, "blocks_total": 154, "seconds": 132.82508739968762}
+PLATE STATIC {"blocks_done": 112, "blocks_total": 154, "seconds": 149.1946028000675}
+PLATE STATIC {"blocks_done": 120, "blocks_total": 154, "seconds": 164.00947279995307}
+PLATE STATIC {"blocks_done": 128, "blocks_total": 154, "seconds": 174.7799236997962}
+PLATE STATIC {"blocks_done": 136, "blocks_total": 154, "seconds": 189.65044369967654}
+PLATE STATIC {"blocks_done": 144, "blocks_total": 154, "seconds": 201.2497993996367}
+PLATE STATIC {"blocks_done": 152, "blocks_total": 154, "seconds": 203.2305298000574}
+PLATE ENERGY {"charge_min": -3.0232187462524726e-11, "charge_max": 213065.8880476493, "current_min": 5.2380419168923006e-11, "current_max": 12.235767712346476}
+PLATE PEC 1000000.0 [{'mode': 'DM', 'NEXT_c_real': 3.0071376294654596e-07, 'NEXT_c_imag': 1.9933236185465215e-05, 'power_balance_relative': 9.07376566568709e-16}, {'mode': 'CM', 'NEXT_c_real': 1.339429697575895e-05, 'NEXT_c_imag': 0.0004135109165290162, 'power_balance_relative': 2.9492271540650804e-15}]
+PLATE PEC 100000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0010717930809216218, 'NEXT_c_imag': 0.0004253254690781424, 'power_balance_relative': 2.031763756174243e-15}, {'mode': 'CM', 'NEXT_c_real': 0.010364761557162849, 'NEXT_c_imag': -0.0034295341022118554, 'power_balance_relative': 3.397699251283385e-16}]
+PLATE PEC 1500000000.0 [{'mode': 'DM', 'NEXT_c_real': -0.0012841840071938543, 'NEXT_c_imag': -0.0006923392415581413, 'power_balance_relative': 2.265955943027473e-14}, {'mode': 'CM', 'NEXT_c_real': -0.0073130211660705205, 'NEXT_c_imag': -0.00014362388032038864, 'power_balance_relative': 1.0482659127391375e-14}]
+PLATE PEC 2500000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.00042607302442484936, 'NEXT_c_imag': 0.0008133932263001466, 'power_balance_relative': 7.844711876311186e-15}, {'mode': 'CM', 'NEXT_c_real': -0.0035285504285914563, 'NEXT_c_imag': 0.0033178613443578357, 'power_balance_relative': 1.5387438751528134e-14}]
+PLATE COMPLETE 513.7279858998954

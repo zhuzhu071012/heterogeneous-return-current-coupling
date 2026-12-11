@@ -1,0 +1,14 @@
+{
+  "pid": 19936,
+  "epoch": 1795576819.9072196,
+  "job": {
+    "name": "PEC_n96_g6_i084",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M2",
+    "index": 84,
+    "f_Hz": 2121363636.3636363,
+    "main_segments": 96,
+    "ground_segments": 6
+  }
+}

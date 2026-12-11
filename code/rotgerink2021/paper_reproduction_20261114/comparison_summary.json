@@ -1,0 +1,80 @@
+[
+  {
+    "figure": "fig8",
+    "model": "free",
+    "count": 60,
+    "min_MHz": 0.8181897424579199,
+    "max_MHz": 28.53235971390487,
+    "signed_median_dB": -0.027205442860740447,
+    "absolute_median_dB": 0.03556314435875407,
+    "p95_absolute_dB": 0.21535598739848094,
+    "max_absolute_dB": 0.3358011503782876,
+    "max_half_linewidth_dB": 0.790133779264214,
+    "image_segment_gate_pass": true
+  },
+  {
+    "figure": "fig8",
+    "model": "gi",
+    "count": 60,
+    "min_MHz": 0.8181897424579199,
+    "max_MHz": 28.53235971390487,
+    "signed_median_dB": -0.5715407227828706,
+    "absolute_median_dB": 0.5715407227828706,
+    "p95_absolute_dB": 0.7268019233325179,
+    "max_absolute_dB": 0.7761888480958348,
+    "max_half_linewidth_dB": 0.6145484949832776,
+    "image_segment_gate_pass": false
+  },
+  {
+    "figure": "fig7",
+    "model": "dg20",
+    "count": 65,
+    "min_MHz": 0.42196101774887096,
+    "max_MHz": 28.53235971390487,
+    "signed_median_dB": 0.1855731863209229,
+    "absolute_median_dB": 0.1855731863209229,
+    "p95_absolute_dB": 0.4184021153786318,
+    "max_absolute_dB": 0.45037995070828174,
+    "max_half_linewidth_dB": 0.3804347826086957,
+    "image_segment_gate_pass": true
+  },
+  {
+    "figure": "fig7",
+    "model": "dg150",
+    "count": 91,
+    "min_MHz": 0.1265891588656064,
+    "max_MHz": 28.53235971390487,
+    "signed_median_dB": 0.03296432246602876,
+    "absolute_median_dB": 0.03695542318713052,
+    "p95_absolute_dB": 0.13738483192708628,
+    "max_absolute_dB": 0.17343942367457998,
+    "max_half_linewidth_dB": 0.4974916387959866,
+    "image_segment_gate_pass": true
+  },
+  {
+    "figure": "fig9",
+    "model": "dg5000",
+    "count": 65,
+    "min_MHz": 0.13354627198107144,
+    "max_MHz": 17.02342459642632,
+    "signed_median_dB": -0.6322125041628794,
+    "absolute_median_dB": 0.6322125041628794,
+    "p95_absolute_dB": 1.413204702810219,
+    "max_absolute_dB": 1.5816350263618233,
+    "max_half_linewidth_dB": 0.43640897755610975,
+    "image_segment_gate_pass": false
+  },
+  {
+    "figure": "fig9",
+    "model": "dg50",
+    "count": 60,
+    "min_MHz": 0.12578793546094372,
+    "max_MHz": 6.533749123925422,
+    "signed_median_dB": -0.6552866026040718,
+    "absolute_median_dB": 0.6552866026040718,
+    "p95_absolute_dB": 1.6828233206124543,
+    "max_absolute_dB": 1.7279025816367977,
+    "max_half_linewidth_dB": 0.3782211138819618,
+    "image_segment_gate_pass": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "AC_CM_M0_1MHz",
+  "kind": "AC",
+  "mode": "CM",
+  "level": "M0",
+  "f_Hz": 1000000.0,
+  "seconds": 2.0572216510772705,
+  "returncode": 99,
+  "finished": false,
+  "pre_sha256": "c743db1bb292c44019483c070e6a7bbae38fec32f20e12da5f42644b81d96bab",
+  "warnings": []
+}

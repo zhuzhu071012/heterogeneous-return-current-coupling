@@ -1,0 +1,11 @@
+{
+  "name": "AA_M1_10000000_currents",
+  "kind": "AA",
+  "level": "M1",
+  "f_Hz": 10000000.0,
+  "seconds": 44.397172689437866,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "00852ec52a33bddea7ab577b83a425c51106c2910969b4b49dc4eee153fac8e5",
+  "warnings": []
+}

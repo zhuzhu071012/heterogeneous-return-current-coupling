@@ -1,0 +1,116 @@
+[
+  {
+    "name": "ACA_PEC_i000",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "processes": 1,
+    "seconds": 4.039255619049072,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "126a6d99db1209db1c0008cb0ecf68c686919f8a7211077004e7634aa40a4428"
+  },
+  {
+    "name": "ACA_CC_i030",
+    "kind": "CC",
+    "mode": "DM",
+    "level": "B2",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_CFRP",
+    "processes": 1,
+    "seconds": 4.039685487747192,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "1e1adf74ce7b60c1f8fa3dfc677917fd0e08e3ba3ac896613dcb498ec992d935"
+  },
+  {
+    "name": "ACA_PEC_i082",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "processes": 1,
+    "seconds": 4.040686130523682,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "e5979c4f8b55974922fd9506c08cc8b3e10cdbcd7e18da56cfca5582330d4998"
+  },
+  {
+    "name": "ACA_PEC_i030",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "processes": 1,
+    "seconds": 6.05250358581543,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "148cd167adb0da4455041845c3e82aaa3bdcaa72459f00be17013fbc78fd5d2b"
+  },
+  {
+    "name": "ACA_CC_i000",
+    "kind": "CC",
+    "mode": "DM",
+    "level": "B2",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_CFRP",
+    "processes": 1,
+    "seconds": 6.05160927772522,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "f469f2ed67fcb749d1153c7c74b49fbae9b1b5ecdb7056a5d3af805ec5f54c87"
+  },
+  {
+    "name": "ACA_CC_i082",
+    "kind": "CC",
+    "mode": "DM",
+    "level": "B2",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_CFRP",
+    "processes": 1,
+    "seconds": 6.0436506271362305,
+    "returncode": 99,
+    "finished": false,
+    "warnings": [
+      "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+    ],
+    "pre_sha256": "36fc83fc00bdde180ac14b14541d2b043d66f544f918436e54813ef63f6d9f77"
+  }
+]

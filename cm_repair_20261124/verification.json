@@ -1,0 +1,33 @@
+{
+  "raw_evidence_files": 1162,
+  "all_raw_hashes_valid": true,
+  "analysis_inputs_match_raw": true,
+  "report_links_valid": true,
+  "FEKO_controls": {
+    "epoch": 1795486484.7176661,
+    "field_solutions": 119,
+    "rows": 236,
+    "warning_cases": 0
+  },
+  "baseline_replay": {
+    "max_relative_port_difference": 1.1897866145189756e-13
+  },
+  "reference_basis": {
+    "epoch": 1795487458.3501084,
+    "rows": 800,
+    "max_physical_rotated_basis_difference": 3.6349386947968954e-11,
+    "reason": "r0 PEC reference used inconsistent K/D bases; reference fixed, all Green and FEKO solves unchanged"
+  },
+  "radiation_kernel": {
+    "epoch": 1795487925.8928819,
+    "wire_rows": 254,
+    "matched_rows": 400,
+    "eigenvalue_clipping": false,
+    "fitted": false,
+    "kernel": "1/sqrt(R0^2+a_eff^2)+(exp(-jkR0)-1)/R0, exact smooth limit at R0=0"
+  },
+  "max_S_singular": 0.9999999999998671,
+  "max_corrected_reciprocity": 1.5876227496987603e-09,
+  "fitted": false,
+  "active_task_processes_at_finish": 0
+}

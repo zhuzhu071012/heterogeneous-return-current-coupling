@@ -1,0 +1,21 @@
+{
+  "name": "AA_DM_M1_1MHz",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M1",
+  "f_Hz": 1000000.0,
+  "seconds": 58.327322006225586,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "32fdffa8aa1426cf3e4ecc579bd5d77473a83a9828bde7c5e5f835d54acdf685",
+  "warnings": [
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation"
+  ]
+}

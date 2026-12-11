@@ -1,0 +1,98 @@
+[
+  {
+    "name": "S0_free_n640_f31080000",
+    "kind": "free",
+    "level": "M1",
+    "segments": 640,
+    "f_Hz": 31080000.0,
+    "seconds": 16.14383101463318,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "bd5fd2ab32360b5f34463eff0dbb9967bfce254cb0cb1108999cab7ac916ea16"
+  },
+  {
+    "name": "S0_free_n640_f1000000",
+    "kind": "free",
+    "level": "M1",
+    "segments": 640,
+    "f_Hz": 1000000.0,
+    "seconds": 16.159831047058105,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "8c02346576f194a86731bf5c4db689a2bea3b246f1f25bead0f3ad7493d2767b"
+  },
+  {
+    "name": "S0_free_n900_f1000000",
+    "kind": "free",
+    "level": "M1",
+    "segments": 900,
+    "f_Hz": 1000000.0,
+    "seconds": 28.231440782546997,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "aa02772351b5af04a194558bb22800e6491070689e4e909872edc89f891106e8"
+  },
+  {
+    "name": "S0_free_n900_f31080000",
+    "kind": "free",
+    "level": "M1",
+    "segments": 900,
+    "f_Hz": 31080000.0,
+    "seconds": 28.24744200706482,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "93649088546bd3378f69666b8c7c644bafa06ff3428731b04746651d47a7f0cb"
+  },
+  {
+    "name": "S0_tds_n640_f1000000",
+    "kind": "tds",
+    "level": "M1",
+    "segments": 640,
+    "f_Hz": 1000000.0,
+    "seconds": 603.6558651924133,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "8c104821595a03d44431d992e26c555be324455594678183e2e1af77989a5685"
+  },
+  {
+    "name": "S0_tds_n640_f31080000",
+    "kind": "tds",
+    "level": "M1",
+    "segments": 640,
+    "f_Hz": 31080000.0,
+    "seconds": 605.5651397705078,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "3babcb6b67f437c442e3bc510956d808682a2dc748853d6ba635001809db9cc6"
+  },
+  {
+    "name": "S0_tds_n900_f1000000",
+    "kind": "tds",
+    "level": "M1",
+    "segments": 900,
+    "f_Hz": 1000000.0,
+    "seconds": 802.7831563949585,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "a200982d249b192eca4cdaeca1210e51357769c4b3f97cd5f4a76cc39a0c0bfa"
+  },
+  {
+    "name": "S0_tds_n900_f31080000",
+    "kind": "tds",
+    "level": "M1",
+    "segments": 900,
+    "f_Hz": 31080000.0,
+    "seconds": 810.8226358890533,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "56a8fbacc3c849f1e4c0ee1ecd69b6b05cee293ca12b6f95602997776fd5d474"
+  }
+]

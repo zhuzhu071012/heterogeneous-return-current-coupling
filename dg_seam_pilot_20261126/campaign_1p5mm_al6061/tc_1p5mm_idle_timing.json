@@ -1,0 +1,12 @@
+{
+  "single_ng48": {
+    "setup_s": 2.178,
+    "per_freq_s": 0.3049,
+    "Ly_MB": 6.74
+  },
+  "double_ng48": {
+    "setup_s": 2.841,
+    "per_freq_s": 0.3482,
+    "Ly_MB": 8.92
+  }
+}

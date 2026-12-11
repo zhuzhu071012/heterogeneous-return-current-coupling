@@ -1,0 +1,69 @@
+{
+  "pdf_sha256": "cec5f0a53f230af6aa093b2f508302849e30bd2089f11b578a2f201e94f1a663",
+  "figures": {
+    "fig7": {
+      "xref": 75,
+      "page": 5,
+      "path": "nonideal_ground_rotgerink2021\\paper_reproduction_20261114\\paper_images\\fig7.jpeg",
+      "width": 1768,
+      "height": 1492,
+      "sha256": "c3249ac162c3830a5a97ee8b5a31f150d92962f7bddf50a8da147605f7d02bb4",
+      "rects": [
+        [
+          320.4540100097656,
+          314.3909912109375,
+          532.614013671875,
+          493.43096923828125
+        ]
+      ]
+    },
+    "fig6": {
+      "xref": 77,
+      "page": 5,
+      "path": "nonideal_ground_rotgerink2021\\paper_reproduction_20261114\\paper_images\\fig6.jpeg",
+      "width": 1768,
+      "height": 1492,
+      "sha256": "79aec68169ea2e60746bcd1d8d149a001857f41ee21921730a1aa9a5f9fcc05c",
+      "rects": [
+        [
+          320.4540100097656,
+          66.47703552246094,
+          532.614013671875,
+          245.51702880859375
+        ]
+      ]
+    },
+    "fig9": {
+      "xref": 83,
+      "page": 6,
+      "path": "nonideal_ground_rotgerink2021\\paper_reproduction_20261114\\paper_images\\fig9.jpeg",
+      "width": 1777,
+      "height": 1500,
+      "sha256": "ea81d23f3e15866363cd88e57fe62094d9ca2c0d80c3a85a386c1a6d5de8af87",
+      "rects": [
+        [
+          61.145999908447266,
+          317.5979919433594,
+          274.3860168457031,
+          497.5979919433594
+        ]
+      ]
+    },
+    "fig8": {
+      "xref": 84,
+      "page": 6,
+      "path": "nonideal_ground_rotgerink2021\\paper_reproduction_20261114\\paper_images\\fig8.jpeg",
+      "width": 1768,
+      "height": 1492,
+      "sha256": "24ce0ae165ff61e2295df0d2bae8465affe2d2d0b28548b690ac3ce3c53eb7fa",
+      "rects": [
+        [
+          61.650001525878906,
+          66.47703552246094,
+          273.80999755859375,
+          245.51702880859375
+        ]
+      ]
+    }
+  }
+}

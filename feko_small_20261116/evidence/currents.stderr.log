@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_plate_small_20261116\currents.py", line 23, in <module>
+    c.export(results, 'currents')
+  File "F:\CodexResearch\heterogeneous_plate_small_20261116\campaign.py", line 155, in export
+    subprocess.run([POST, '--non-interactive', '--run-script', str(script)], cwd=ROOT,
+  File "C:\Program Files\ANSYS Inc\v251\commonfiles\CPython\3_10\winx64\Release\python\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['E:/software/Altair/2020/feko/bin/postfeko.exe', '--non-interactive', '--run-script', 'F:\\CodexResearch\\heterogeneous_plate_small_20261116\\currents\\export_currents.lua']' returned non-zero exit status 1.

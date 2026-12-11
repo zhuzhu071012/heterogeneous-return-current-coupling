@@ -1,0 +1,15 @@
+{
+  "name": "PEC_n108_g9_i029",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 29,
+  "f_Hz": 733030303.030303,
+  "main_segments": 108,
+  "ground_segments": 9,
+  "seconds": 4.28494119644165,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "d03f4895a1233554aaadd217cb35ac02ea6fee4308e908765e74b4af222e950a",
+  "warnings": []
+}

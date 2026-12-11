@@ -1,0 +1,38 @@
+{
+  "quad24": {
+    "max_dB": 7.960224303212179e-05,
+    "max_phase_deg": 0.0020414885387323085,
+    "complex_relative_L2": 6.585099126969821e-06,
+    "pass": true
+  },
+  "lead1": {
+    "max_dB": 0.1890483333619061,
+    "max_phase_deg": 0.26567726330256713,
+    "complex_relative_L2": 0.0022485415912296977,
+    "pass": true
+  },
+  "lead4": {
+    "max_dB": 0.40452685036698033,
+    "max_phase_deg": 0.7137973787750906,
+    "complex_relative_L2": 0.0048455790239434636,
+    "pass": false
+  },
+  "arm2": {
+    "max_dB": 0.24122529026550352,
+    "max_phase_deg": 0.4057425755253691,
+    "complex_relative_L2": 0.00332194524987745,
+    "pass": false
+  },
+  "cut1p5625": {
+    "max_dB": 8.118173347679146,
+    "max_phase_deg": 78.12097478515285,
+    "complex_relative_L2": 0.006456087091271494,
+    "pass": false
+  },
+  "cut6p25": {
+    "max_dB": 7.793074697605228,
+    "max_phase_deg": 168.1921524042782,
+    "complex_relative_L2": 0.0035506946267091356,
+    "pass": false
+  }
+}

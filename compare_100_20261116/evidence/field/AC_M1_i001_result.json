@@ -1,0 +1,12 @@
+{
+  "name": "AC_M1_i001",
+  "kind": "AC",
+  "level": "M1",
+  "index": 1,
+  "f_Hz": 3515151.515151515,
+  "seconds": 44.6112961769104,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "3e50dc05d2403a19bfd0645b321f9242630c719d7b48a8787ebc521cdf2c4b9c",
+  "warnings": []
+}

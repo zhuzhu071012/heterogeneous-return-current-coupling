@@ -1,0 +1,3 @@
+FIELD {"name": "AA_M1_10000000_currents", "kind": "AA", "level": "M1", "f_Hz": 10000000.0, "seconds": 44.397172689437866, "returncode": 0, "finished": true, "pre_sha256": "00852ec52a33bddea7ab577b83a425c51106c2910969b4b49dc4eee153fac8e5", "warnings": []}
+FIELD {"name": "CC_M1_10000000_currents", "kind": "CC", "level": "M1", "f_Hz": 10000000.0, "seconds": 44.18539500236511, "returncode": 0, "finished": true, "pre_sha256": "c4944fc5a129dd9b643f2c2368a926b75bb8edd436eb238ed807c8f3ea51ab14", "warnings": []}
+FIELD {"name": "AC_M1_10000000_currents", "kind": "AC", "level": "M1", "f_Hz": 10000000.0, "seconds": 44.619163274765015, "returncode": 0, "finished": true, "pre_sha256": "d90814a5e3c96f83dc45551bbea0fcd800e2dc5850e348e06713fd52d5e5ff4b", "warnings": []}

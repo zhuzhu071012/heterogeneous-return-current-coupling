@@ -1,0 +1,14 @@
+{
+  "name": "infinite_PEC_M2_i038",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 38,
+  "f_Hz": 960212121.2121212,
+  "plane": "infinite_PEC",
+  "seconds": 5.125555753707886,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "4af67494202074b2b533d75472602a6bbf60c86b4708dad6b715505d569a75de",
+  "warnings": []
+}

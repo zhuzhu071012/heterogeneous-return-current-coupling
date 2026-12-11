@@ -1,0 +1,12 @@
+# Finite CFRP FEKO 200-point sweep, authorized 2026-11-16
+
+User explicitly requests removing runtime limits and obtaining complete200-point results to10GHz. This supersedes the previous no-auto-retry and three-hour limits for this new campaign only.
+
+- Frequencies:200 logarithmic points,0.1MHz–10GHz, exactly the grid of the already-completed free-space comparison. New finiteCFRP direct field solves; reuse frozen GI/DG50/free MTL203-point arrays at matching indices. No fitting and no new MTL solve.
+- Geometry/material/terminations: frozen paper reconstruction, not the old infinite-ground20GHz example. FourPEC main wires1.8m/radius0.55mm, intrapair2.2mm, paircentres20mm, height4mm, backgroundεr2.5. Three-segment55µm bridges,1V source/100Ω differential terminations. Finite1.8m×1m isotropicCFRP sheet1.3mm/16500S/m, nativeDI/DL/SKtype4.
+- Preserve the frequency-adaptive physical mesh rule from the previous10GHz extension. At10GHz copy the exact521472-triangle CFM and physical PRE of the strict recovery run. Other frequencies use the frozen server geometry generator, max triangle-coordinate incrementλ/(5√2), main-wire segmentsmax(320,ceil(10L/λ)). This is not a new spatial-convergence study.
+- Doubleprecision, strict residual1e-6. DirectMoM below the frozen15000-triangle threshold; MLFMM0.35λ boxes above it. Increase native maximumiterations500→5000 to avoid the previous500-iteration cap becoming an immediate replacement for the removed time cap. Native iteration failure is still a failure; never relax residual tolerance to fill a missing frequency.
+- **No wall-clock timeout** for field solves or POSTFEKO exports. Two lower-frequency and six higher-frequency single-core workers, at most8field jobs. Keep per-job150GiB and emergency memory/disk guards; these are resource-failure checks, not elapsed-time cutoffs. Do not touch unrelatedANSYS processes.
+- Preserve all nativePRE/CFM/OUT/BOF/STR/logs and per-job input/launch/result records. Export four complexload responses as they complete. NEXT/FEXT use victim near/far DM voltage divided by driven near actual DM voltage; no interpolation of missing field points.
+- A completed native solution and iteration residual acceptance are not proof of mesh convergence or SK high-frequency applicability.200frequency samples also do not guarantee all narrow resonances are resolved.
+- Existing free-space200-point results and the previous default-tolerance10GHz sample remain historical evidence. The loose10GHz sample is not reused as a strict accepted sample.

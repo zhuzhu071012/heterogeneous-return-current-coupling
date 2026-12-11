@@ -1,0 +1,12 @@
+{
+  "name": "AC_M0_control_i075",
+  "kind": "AC",
+  "level": "M0",
+  "index": 75,
+  "f_Hz": 189636363.63636363,
+  "seconds": 15.040721893310547,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "275eb632cd0095856a8f88951a4f2565d5fea315471d31bf0e2e8a9da1fea24e",
+  "warnings": []
+}

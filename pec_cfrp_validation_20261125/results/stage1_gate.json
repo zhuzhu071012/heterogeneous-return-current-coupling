@@ -1,0 +1,183 @@
+{
+  "passed": false,
+  "scope": "CM, infinite PEC, fixed load support, allowed thin-wire meshes; not solid conductor validation",
+  "warning_cases": 0,
+  "tests": [
+    {
+      "test": "FEKO_64_to_96",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.004156783446603834,
+      "max_abs_dB": 0.16784894519741964,
+      "max_abs_phase_deg": 0.6369773275302182,
+      "median_abs_dB": 0.054321077684699105,
+      "median_abs_phase_deg": 0.15642739164475591
+    },
+    {
+      "test": "FEKO_64_to_96",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.0036575438482028375,
+      "max_abs_dB": 0.054036730569357976,
+      "max_abs_phase_deg": 0.29540937149733726,
+      "median_abs_dB": 0.04079157249110381,
+      "median_abs_phase_deg": 0.08644944225434505
+    },
+    {
+      "test": "FEKO_96_to_108",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.005664502275647489,
+      "max_abs_dB": 0.10079129863267897,
+      "max_abs_phase_deg": 0.5518931806068438,
+      "median_abs_dB": 0.022966766336417616,
+      "median_abs_phase_deg": 0.07472496878251776
+    },
+    {
+      "test": "FEKO_96_to_108",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.005758730741408775,
+      "max_abs_dB": 0.05209941194190302,
+      "max_abs_phase_deg": 0.4618031420641749,
+      "median_abs_dB": 0.0167190901625686,
+      "median_abs_phase_deg": 0.04197570965448929
+    },
+    {
+      "test": "Green_10coarse_to_14fine",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.01790704627061052,
+      "max_abs_dB": 0.15529529671524578,
+      "max_abs_phase_deg": 1.3280420743186985,
+      "median_abs_dB": 0.05840182635427009,
+      "median_abs_phase_deg": 0.16272503608901306
+    },
+    {
+      "test": "Green_10coarse_to_14fine",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.017781360053592172,
+      "max_abs_dB": 0.21244549724572073,
+      "max_abs_phase_deg": 1.379024458962526,
+      "median_abs_dB": 0.05727462728931773,
+      "median_abs_phase_deg": 0.14098309301341505
+    },
+    {
+      "test": "Green_fine_vs_FEKO108",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.03906515334345616,
+      "max_abs_dB": 0.7012842583653185,
+      "max_abs_phase_deg": 3.226468305055077,
+      "median_abs_dB": 0.21969737049598115,
+      "median_abs_phase_deg": 0.7065357428053252
+    },
+    {
+      "test": "Green_fine_vs_FEKO108",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.037944027589129056,
+      "max_abs_dB": 0.3053842502813855,
+      "max_abs_phase_deg": 2.7302888223255577,
+      "median_abs_dB": 0.1987568178015589,
+      "median_abs_phase_deg": 0.3796997873287066
+    },
+    {
+      "test": "FEKO_64_to_96",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.018278205845019206,
+      "max_abs_dB": 0.20943677253273812,
+      "max_abs_phase_deg": 0.6265457026949826,
+      "median_abs_dB": 0.1433711908604497,
+      "median_abs_phase_deg": 0.3464021420277249
+    },
+    {
+      "test": "FEKO_64_to_96",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.009829137601700068,
+      "max_abs_dB": 0.2303494176812182,
+      "max_abs_phase_deg": 1.921083052308398,
+      "median_abs_dB": 0.03753134255444787,
+      "median_abs_phase_deg": 0.3524313347098087
+    },
+    {
+      "test": "FEKO_96_to_108",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.005764493490667923,
+      "max_abs_dB": 0.06524723990928154,
+      "max_abs_phase_deg": 0.20330804018543092,
+      "median_abs_dB": 0.04445547028749917,
+      "median_abs_phase_deg": 0.10355858489858993
+    },
+    {
+      "test": "FEKO_96_to_108",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.003182374789403327,
+      "max_abs_dB": 0.06822666936295325,
+      "max_abs_phase_deg": 0.519065370912126,
+      "median_abs_dB": 0.012175078366568802,
+      "median_abs_phase_deg": 0.10958599854177481
+    },
+    {
+      "test": "Green_10coarse_to_14fine",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.023908989188725707,
+      "max_abs_dB": 0.3146471766128174,
+      "max_abs_phase_deg": 2.567115097935009,
+      "median_abs_dB": 0.19484647399492638,
+      "median_abs_phase_deg": 0.41218892617771347
+    },
+    {
+      "test": "Green_10coarse_to_14fine",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.015488014730589535,
+      "max_abs_dB": 0.21877432144472703,
+      "max_abs_phase_deg": 1.3788369970548404,
+      "median_abs_dB": 0.05624730122171347,
+      "median_abs_phase_deg": 0.4006336967138334
+    },
+    {
+      "test": "Green_fine_vs_FEKO108",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.08390847487473876,
+      "max_abs_dB": 1.1743275263653377,
+      "max_abs_phase_deg": 3.7226803039998995,
+      "median_abs_dB": 0.686402598088553,
+      "median_abs_phase_deg": 1.6139606893025142
+    },
+    {
+      "test": "Green_fine_vs_FEKO108",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.04738589625330516,
+      "max_abs_dB": 1.5424506969702512,
+      "max_abs_phase_deg": 13.110631485326016,
+      "median_abs_dB": 0.14876667918408495,
+      "median_abs_phase_deg": 2.018035124988934
+    }
+  ]
+}

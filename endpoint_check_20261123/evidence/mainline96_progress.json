@@ -1,0 +1,64 @@
+[
+  {
+    "name": "B3r55_N96_786000000",
+    "variant": "B3r55",
+    "f_Hz": 786000000.0,
+    "kind": "AA",
+    "level": "M1",
+    "main_segments": 96,
+    "seconds": 52.54590630531311,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "fc0c88a72f07db9385917f6ec02e2b350b671a73e2795d73b47f95afe12a5ee3",
+    "warnings": []
+  },
+  {
+    "name": "B3r220_N96_2500000000",
+    "variant": "B3r220",
+    "f_Hz": 2500000000.0,
+    "kind": "AA",
+    "level": "M1",
+    "main_segments": 96,
+    "seconds": 52.65190863609314,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "5112b105486a866ddffd4adab021505f6e68b2856ebd792982ed865b2895949a",
+    "warnings": [
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large"
+    ]
+  },
+  {
+    "name": "B3r220_N96_786000000",
+    "variant": "B3r220",
+    "f_Hz": 786000000.0,
+    "kind": "AA",
+    "level": "M1",
+    "main_segments": 96,
+    "seconds": 52.65890645980835,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "07b31afd0123ad9b35e2c9ce4c7b9400b3679fbb4a95f478574fb0bee71756b6",
+    "warnings": [
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large",
+      "WARNING   117: The ratio of the segment radius to length is too large"
+    ]
+  },
+  {
+    "name": "B3r55_N96_2500000000",
+    "variant": "B3r55",
+    "f_Hz": 2500000000.0,
+    "kind": "AA",
+    "level": "M1",
+    "main_segments": 96,
+    "seconds": 52.983906984329224,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "ca0a88260b26c82129940c8881650f19d4bca675c960953deec9c7cae26fa882",
+    "warnings": []
+  }
+]

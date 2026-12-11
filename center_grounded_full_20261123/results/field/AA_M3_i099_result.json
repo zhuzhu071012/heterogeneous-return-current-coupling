@@ -1,0 +1,13 @@
+{
+  "name": "AA_M3_i099",
+  "kind": "AA",
+  "level": "M3",
+  "mode": "DM",
+  "index": 99,
+  "f_Hz": 2500000000.0,
+  "seconds": 1727.4670865535736,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "67f6e6c1c76e469a0ada77bae19dfb80228f37d6c4433d8cd44b7ce324eca7b3",
+  "warnings": []
+}

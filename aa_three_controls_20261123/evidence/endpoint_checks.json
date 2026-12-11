@@ -1,0 +1,12 @@
+{
+  "base": {
+    "nodes": 32,
+    "edges": 28,
+    "quad": 40,
+    "L_min_H": 1.46534164121153e-10,
+    "C_min_F": 1.254675750645124e-14,
+    "C_symmetry": 1.1095990053573382e-16
+  },
+  "quadrature_L_relative": 6.447952997618382e-05,
+  "quadrature_C_relative": 1.3440867399558928e-08
+}

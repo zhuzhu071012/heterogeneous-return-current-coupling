@@ -1,0 +1,15 @@
+{
+  "name": "finite_PEC_M2_i058",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 58,
+  "f_Hz": 1465060606.060606,
+  "plane": "finite_PEC",
+  "ground_segments": 3,
+  "seconds": 264.376825094223,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "5e77f7ffe1b35bf71ccf8d9023176343452d8b8768aee16259b19b3d7775342e",
+  "warnings": []
+}

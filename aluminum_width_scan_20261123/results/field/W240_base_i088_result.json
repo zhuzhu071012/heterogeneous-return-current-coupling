@@ -1,0 +1,14 @@
+{
+  "name": "W240_base_i088",
+  "kind": "AA",
+  "level": "W240_base",
+  "mode": "DM",
+  "width_mm": 240,
+  "index": 88,
+  "f_Hz": 2222333333.3333335,
+  "seconds": 740.8643081188202,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "a67d5e7442427e0875d5b531fb0aefb9b4fa0d0c49e097375787c610462b84ac",
+  "warnings": []
+}

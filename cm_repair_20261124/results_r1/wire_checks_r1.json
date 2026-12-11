@@ -1,0 +1,1272 @@
+[
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "reciprocity_relative": 3.8436251097268605e-16,
+    "port_reciprocity_relative": 8.773629634290121e-17,
+    "S_max_singular": 1.0000000000000344,
+    "minimum_radiation_eigenvalue_ohm": -1.0951539640032061e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.5456466218733384e-06
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 1,
+    "f_Hz": 26242424.242424242,
+    "reciprocity_relative": 2.903110279272452e-16,
+    "port_reciprocity_relative": 2.2222603332363773e-16,
+    "S_max_singular": 1.0,
+    "minimum_radiation_eigenvalue_ohm": -1.2781626321405356e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.00243847224981803
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 2,
+    "f_Hz": 51484848.484848484,
+    "reciprocity_relative": 2.6245179797477335e-16,
+    "port_reciprocity_relative": 5.191176137489766e-17,
+    "S_max_singular": 1.0000000000000004,
+    "minimum_radiation_eigenvalue_ohm": -1.268351806769532e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.009349713552447821
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 3,
+    "f_Hz": 76727272.72727272,
+    "reciprocity_relative": 2.6604431607335367e-16,
+    "port_reciprocity_relative": 1.0859447812271975e-16,
+    "S_max_singular": 0.9999999999999998,
+    "minimum_radiation_eigenvalue_ohm": -1.5450547756669724e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.02063402555706556
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 4,
+    "f_Hz": 101969696.96969697,
+    "reciprocity_relative": 2.992826507180463e-16,
+    "port_reciprocity_relative": 5.027281651369286e-17,
+    "S_max_singular": 0.9999999999999986,
+    "minimum_radiation_eigenvalue_ohm": -1.0228551208760994e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.03612335011689019
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 5,
+    "f_Hz": 127212121.21212122,
+    "reciprocity_relative": 2.875627305801504e-16,
+    "port_reciprocity_relative": 1.2487878748141968e-16,
+    "S_max_singular": 0.9999999999999888,
+    "minimum_radiation_eigenvalue_ohm": -1.801808391545137e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.05558807739316608
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 6,
+    "f_Hz": 152454545.45454544,
+    "reciprocity_relative": 2.9370984835038636e-16,
+    "port_reciprocity_relative": 1.4411725033603768e-16,
+    "S_max_singular": 0.9999999999999524,
+    "minimum_radiation_eigenvalue_ohm": -1.0883037761075265e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.07874151786571278
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 7,
+    "f_Hz": 177696969.6969697,
+    "reciprocity_relative": 2.5704417138921987e-16,
+    "port_reciprocity_relative": 2.2211359037273744e-16,
+    "S_max_singular": 0.9999999999998379,
+    "minimum_radiation_eigenvalue_ohm": -1.4416375684798152e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.105245510846889
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 8,
+    "f_Hz": 202939393.93939394,
+    "reciprocity_relative": 2.8551235579828804e-16,
+    "port_reciprocity_relative": 4.65221659453738e-16,
+    "S_max_singular": 0.9999999999995314,
+    "minimum_radiation_eigenvalue_ohm": -8.239582887264348e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.13471707727374369
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 9,
+    "f_Hz": 228181818.1818182,
+    "reciprocity_relative": 2.1687416224278636e-16,
+    "port_reciprocity_relative": 2.2611953881883625e-16,
+    "S_max_singular": 0.9999999999988056,
+    "minimum_radiation_eigenvalue_ohm": -1.860718128654487e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.16673600644249165
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 10,
+    "f_Hz": 253424242.42424244,
+    "reciprocity_relative": 3.0731381494002316e-16,
+    "port_reciprocity_relative": 1.146605688791347e-16,
+    "S_max_singular": 0.9999999999972409,
+    "minimum_radiation_eigenvalue_ohm": -1.6610461652613887e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.2008532495182523
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 11,
+    "f_Hz": 278666666.6666667,
+    "reciprocity_relative": 2.237913163554577e-16,
+    "port_reciprocity_relative": 2.650905073782788e-16,
+    "S_max_singular": 0.9999999999941224,
+    "minimum_radiation_eigenvalue_ohm": -3.361520398148894e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.23659997731067234
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 12,
+    "f_Hz": 303909090.9090909,
+    "reciprocity_relative": 3.0610480148333905e-16,
+    "port_reciprocity_relative": 1.6395480927874482e-16,
+    "S_max_singular": 0.9999999999882886,
+    "minimum_radiation_eigenvalue_ohm": -5.94895321295152e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.2734971461609145
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 13,
+    "f_Hz": 329151515.1515151,
+    "reciprocity_relative": 2.8643400183668416e-16,
+    "port_reciprocity_relative": 2.895254280258823e-16,
+    "S_max_singular": 0.9999999999779539,
+    "minimum_radiation_eigenvalue_ohm": -1.3394959298144548e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.3110654040545869
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 14,
+    "f_Hz": 354393939.3939394,
+    "reciprocity_relative": 2.85906075302076e-16,
+    "port_reciprocity_relative": 2.4550903338449515e-16,
+    "S_max_singular": 0.9999999999604772,
+    "minimum_radiation_eigenvalue_ohm": -1.0342033628213427e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.3488351594978637
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 15,
+    "f_Hz": 379636363.6363636,
+    "reciprocity_relative": 2.9202803862890856e-16,
+    "port_reciprocity_relative": 1.8900227141629812e-16,
+    "S_max_singular": 0.9999999999321172,
+    "minimum_radiation_eigenvalue_ohm": -7.351015240276839e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.3863566285531736
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 16,
+    "f_Hz": 404878787.8787879,
+    "reciprocity_relative": 2.704707318374098e-16,
+    "port_reciprocity_relative": 3.5369311041189743e-16,
+    "S_max_singular": 0.9999999998877624,
+    "minimum_radiation_eigenvalue_ohm": -1.294555388142477e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.42320967108321617
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 17,
+    "f_Hz": 430121212.1212121,
+    "reciprocity_relative": 2.3447661081118363e-16,
+    "port_reciprocity_relative": 1.8038577680634554e-16,
+    "S_max_singular": 0.9999999998207031,
+    "minimum_radiation_eigenvalue_ohm": -1.4812497092145157e-13,
+    "maximum_radiation_eigenvalue_ohm": 0.5273548872663222
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 18,
+    "f_Hz": 455363636.3636364,
+    "reciprocity_relative": 2.4059209505405926e-16,
+    "port_reciprocity_relative": 3.733231243256996e-16,
+    "S_max_singular": 0.9999999997224776,
+    "minimum_radiation_eigenvalue_ohm": -6.29350460156923e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.6564355467598296
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 19,
+    "f_Hz": 480606060.6060606,
+    "reciprocity_relative": 2.901050799804299e-16,
+    "port_reciprocity_relative": 3.966754825124267e-16,
+    "S_max_singular": 0.9999999996105802,
+    "minimum_radiation_eigenvalue_ohm": -9.391214517206517e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.8067629779446668
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 20,
+    "f_Hz": 505848484.8484849,
+    "reciprocity_relative": 2.7141124823237115e-16,
+    "port_reciprocity_relative": 5.871102443872929e-16,
+    "S_max_singular": 0.9999999994759845,
+    "minimum_radiation_eigenvalue_ohm": -5.450576317383189e-14,
+    "maximum_radiation_eigenvalue_ohm": 0.9802082359767506
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 21,
+    "f_Hz": 531090909.09090906,
+    "reciprocity_relative": 2.858622863413327e-16,
+    "port_reciprocity_relative": 4.642235316929814e-16,
+    "S_max_singular": 0.9999999993104047,
+    "minimum_radiation_eigenvalue_ohm": -1.196470662629877e-13,
+    "maximum_radiation_eigenvalue_ohm": 1.1786455728292262
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 22,
+    "f_Hz": 556333333.3333334,
+    "reciprocity_relative": 2.4169924936258466e-16,
+    "port_reciprocity_relative": 5.037733582726183e-16,
+    "S_max_singular": 0.9999999991111762,
+    "minimum_radiation_eigenvalue_ohm": -1.5771011820317998e-13,
+    "maximum_radiation_eigenvalue_ohm": 1.4039436135380006
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 23,
+    "f_Hz": 581575757.5757576,
+    "reciprocity_relative": 2.572157377144109e-16,
+    "port_reciprocity_relative": 5.091276591484702e-16,
+    "S_max_singular": 0.9999999988766101,
+    "minimum_radiation_eigenvalue_ohm": -1.0458635075773018e-13,
+    "maximum_radiation_eigenvalue_ohm": 1.6579573556550251
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 24,
+    "f_Hz": 606818181.8181818,
+    "reciprocity_relative": 3.1643737800894263e-16,
+    "port_reciprocity_relative": 5.66242435065666e-16,
+    "S_max_singular": 0.9999999986063058,
+    "minimum_radiation_eigenvalue_ohm": -1.0812510840213881e-13,
+    "maximum_radiation_eigenvalue_ohm": 1.9425210608569543
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 25,
+    "f_Hz": 632060606.060606,
+    "reciprocity_relative": 2.845624299570718e-16,
+    "port_reciprocity_relative": 5.50815744297656e-16,
+    "S_max_singular": 0.9999999983013759,
+    "minimum_radiation_eigenvalue_ohm": -5.890555497007643e-14,
+    "maximum_radiation_eigenvalue_ohm": 2.259442089842163
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 26,
+    "f_Hz": 657303030.3030303,
+    "reciprocity_relative": 2.7070914923584826e-16,
+    "port_reciprocity_relative": 4.805256277325725e-16,
+    "S_max_singular": 0.9999999979644648,
+    "minimum_radiation_eigenvalue_ohm": -6.398533099048638e-14,
+    "maximum_radiation_eigenvalue_ohm": 2.6104957133521953
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "reciprocity_relative": 2.8571342306369844e-16,
+    "port_reciprocity_relative": 2.009033645074747e-15,
+    "S_max_singular": 0.9999999975994056,
+    "minimum_radiation_eigenvalue_ohm": -8.549747018299281e-14,
+    "maximum_radiation_eigenvalue_ohm": 2.9974209137941683
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 28,
+    "f_Hz": 707787878.7878788,
+    "reciprocity_relative": 2.6130627731258295e-16,
+    "port_reciprocity_relative": 1.8559604323475426e-15,
+    "S_max_singular": 0.9999999972103114,
+    "minimum_radiation_eigenvalue_ohm": -1.3313192853370423e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.421917173941732
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 29,
+    "f_Hz": 733030303.030303,
+    "reciprocity_relative": 2.293687639165723e-16,
+    "port_reciprocity_relative": 5.039409986150207e-15,
+    "S_max_singular": 0.9999999993016565,
+    "minimum_radiation_eigenvalue_ohm": -1.0179434718695892e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.8856422319712953
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "reciprocity_relative": 2.413252437168145e-16,
+    "port_reciprocity_relative": 5.004163986162284e-15,
+    "S_max_singular": 0.9999999980214136,
+    "minimum_radiation_eigenvalue_ohm": -6.343683558372675e-14,
+    "maximum_radiation_eigenvalue_ohm": 4.390210766040026
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 31,
+    "f_Hz": 783515151.5151515,
+    "reciprocity_relative": 2.767250590531635e-16,
+    "port_reciprocity_relative": 1.4421480711793288e-15,
+    "S_max_singular": 0.9999999959025947,
+    "minimum_radiation_eigenvalue_ohm": -5.754926927729288e-14,
+    "maximum_radiation_eigenvalue_ohm": 4.9371939570922425
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 32,
+    "f_Hz": 808757575.7575758,
+    "reciprocity_relative": 3.2283497321256923e-16,
+    "port_reciprocity_relative": 1.2961653310806345e-15,
+    "S_max_singular": 0.9999999953869616,
+    "minimum_radiation_eigenvalue_ohm": -1.4993570348691485e-13,
+    "maximum_radiation_eigenvalue_ohm": 5.528119865900548
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 33,
+    "f_Hz": 834000000.0,
+    "reciprocity_relative": 2.5593424059539555e-16,
+    "port_reciprocity_relative": 2.9069294639863104e-15,
+    "S_max_singular": 0.9999999947846842,
+    "minimum_radiation_eigenvalue_ohm": -7.703009981920302e-14,
+    "maximum_radiation_eigenvalue_ohm": 6.164474549756896
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 34,
+    "f_Hz": 859242424.2424242,
+    "reciprocity_relative": 2.900228651090777e-16,
+    "port_reciprocity_relative": 1.5422905621871105e-15,
+    "S_max_singular": 0.9999999940423859,
+    "minimum_radiation_eigenvalue_ohm": -9.061024987029343e-14,
+    "maximum_radiation_eigenvalue_ohm": 6.847703835906206
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 35,
+    "f_Hz": 884484848.4848485,
+    "reciprocity_relative": 2.8700644327272855e-16,
+    "port_reciprocity_relative": 1.484401619204284e-15,
+    "S_max_singular": 0.9999999930875677,
+    "minimum_radiation_eigenvalue_ohm": -1.3122034585526818e-13,
+    "maximum_radiation_eigenvalue_ohm": 7.57921566286311
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 36,
+    "f_Hz": 909727272.7272727,
+    "reciprocity_relative": 2.7843955485230037e-16,
+    "port_reciprocity_relative": 1.395914322415483e-15,
+    "S_max_singular": 0.9999999918297531,
+    "minimum_radiation_eigenvalue_ohm": -9.652533327437291e-14,
+    "maximum_radiation_eigenvalue_ohm": 8.360382897193137
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 37,
+    "f_Hz": 934969696.969697,
+    "reciprocity_relative": 2.732453582346663e-16,
+    "port_reciprocity_relative": 1.711115919138974e-15,
+    "S_max_singular": 0.9999999901635167,
+    "minimum_radiation_eigenvalue_ohm": -5.3503495475952734e-14,
+    "maximum_radiation_eigenvalue_ohm": 9.19254653211475
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 38,
+    "f_Hz": 960212121.2121212,
+    "reciprocity_relative": 2.8227847684271616e-16,
+    "port_reciprocity_relative": 1.9080050147516572e-15,
+    "S_max_singular": 0.9999999879725093,
+    "minimum_radiation_eigenvalue_ohm": -9.026964970721313e-14,
+    "maximum_radiation_eigenvalue_ohm": 10.077019175252609
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 39,
+    "f_Hz": 985454545.4545455,
+    "reciprocity_relative": 3.4448655431909336e-16,
+    "port_reciprocity_relative": 2.712070873017928e-15,
+    "S_max_singular": 0.9999999851333489,
+    "minimum_radiation_eigenvalue_ohm": -2.021100775599278e-14,
+    "maximum_radiation_eigenvalue_ohm": 11.015088735844198
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 40,
+    "f_Hz": 1010696969.6969697,
+    "reciprocity_relative": 2.8211764299248623e-16,
+    "port_reciprocity_relative": 1.7967056798289473e-15,
+    "S_max_singular": 0.999999981518539,
+    "minimum_radiation_eigenvalue_ohm": -7.852381332266581e-14,
+    "maximum_radiation_eigenvalue_ohm": 12.008022226408583
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 41,
+    "f_Hz": 1035939393.9393939,
+    "reciprocity_relative": 3.4976229989568534e-16,
+    "port_reciprocity_relative": 1.3533845581036885e-15,
+    "S_max_singular": 0.9999999769981847,
+    "minimum_radiation_eigenvalue_ohm": -7.465189345297372e-14,
+    "maximum_radiation_eigenvalue_ohm": 13.057069600025688
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 42,
+    "f_Hz": 1061181818.1818181,
+    "reciprocity_relative": 2.626977809000438e-16,
+    "port_reciprocity_relative": 1.9479190451871467e-15,
+    "S_max_singular": 0.9999999714409363,
+    "minimum_radiation_eigenvalue_ohm": -8.233919849765305e-14,
+    "maximum_radiation_eigenvalue_ohm": 14.163467551612808
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 43,
+    "f_Hz": 1086424242.4242425,
+    "reciprocity_relative": 2.469244430358028e-16,
+    "port_reciprocity_relative": 1.57596747616895e-15,
+    "S_max_singular": 0.9999999647150777,
+    "minimum_radiation_eigenvalue_ohm": -8.043069932487812e-14,
+    "maximum_radiation_eigenvalue_ohm": 15.328443219579441
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 44,
+    "f_Hz": 1111666666.6666667,
+    "reciprocity_relative": 2.7562274364338286e-16,
+    "port_reciprocity_relative": 2.1213129808905482e-15,
+    "S_max_singular": 0.9999999566909308,
+    "minimum_radiation_eigenvalue_ohm": -6.997285724074082e-14,
+    "maximum_radiation_eigenvalue_ohm": 16.553217732649948
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 45,
+    "f_Hz": 1136909090.909091,
+    "reciprocity_relative": 2.9701253240137607e-16,
+    "port_reciprocity_relative": 1.7387099602707751e-15,
+    "S_max_singular": 0.9999999472457312,
+    "minimum_radiation_eigenvalue_ohm": -7.833006243659149e-14,
+    "maximum_radiation_eigenvalue_ohm": 17.83900955514602
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 46,
+    "f_Hz": 1162151515.1515152,
+    "reciprocity_relative": 3.5490496809839197e-16,
+    "port_reciprocity_relative": 1.2731043612587488e-15,
+    "S_max_singular": 0.9999999362719989,
+    "minimum_radiation_eigenvalue_ohm": -5.0021439030078696e-14,
+    "maximum_radiation_eigenvalue_ohm": 19.187037592327215
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 47,
+    "f_Hz": 1187393939.3939395,
+    "reciprocity_relative": 2.6983996850031203e-16,
+    "port_reciprocity_relative": 1.8582503962006172e-15,
+    "S_max_singular": 0.9999999259921779,
+    "minimum_radiation_eigenvalue_ohm": -9.79082158033912e-14,
+    "maximum_radiation_eigenvalue_ohm": 20.598524025249766
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 48,
+    "f_Hz": 1212636363.6363635,
+    "reciprocity_relative": 3.011013969444911e-16,
+    "port_reciprocity_relative": 1.5678015905252477e-15,
+    "S_max_singular": 0.9999999213644759,
+    "minimum_radiation_eigenvalue_ohm": -6.864306560358164e-14,
+    "maximum_radiation_eigenvalue_ohm": 22.07469685182624
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "reciprocity_relative": 3.038926203942073e-16,
+    "port_reciprocity_relative": 1.0982297213541874e-15,
+    "S_max_singular": 0.9999999168925399,
+    "minimum_radiation_eigenvalue_ohm": -9.856301458730688e-14,
+    "maximum_radiation_eigenvalue_ohm": 23.61679211720155
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 50,
+    "f_Hz": 1263121212.121212,
+    "reciprocity_relative": 2.2927404378207177e-16,
+    "port_reciprocity_relative": 1.3951865615246574e-15,
+    "S_max_singular": 0.9999999125810514,
+    "minimum_radiation_eigenvalue_ohm": -4.1376892757060724e-14,
+    "maximum_radiation_eigenvalue_ohm": 25.226055822118784
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 51,
+    "f_Hz": 1288363636.3636363,
+    "reciprocity_relative": 2.284265500915641e-16,
+    "port_reciprocity_relative": 1.167566146387346e-15,
+    "S_max_singular": 0.9999999084298676,
+    "minimum_radiation_eigenvalue_ohm": -6.68631178750228e-14,
+    "maximum_radiation_eigenvalue_ohm": 26.90374550258999
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 52,
+    "f_Hz": 1313606060.6060605,
+    "reciprocity_relative": 3.5123884846658636e-16,
+    "port_reciprocity_relative": 1.5500786638368628e-15,
+    "S_max_singular": 0.9999999044289671,
+    "minimum_radiation_eigenvalue_ohm": -7.318845132160454e-14,
+    "maximum_radiation_eigenvalue_ohm": 28.65113147792229
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 53,
+    "f_Hz": 1338848484.8484848,
+    "reciprocity_relative": 2.972183730094759e-16,
+    "port_reciprocity_relative": 1.1369032658478111e-15,
+    "S_max_singular": 0.999999900549857,
+    "minimum_radiation_eigenvalue_ohm": -6.564526396432292e-14,
+    "maximum_radiation_eigenvalue_ohm": 30.469497767031335
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 54,
+    "f_Hz": 1364090909.090909,
+    "reciprocity_relative": 3.027879729452687e-16,
+    "port_reciprocity_relative": 2.001134666427873e-15,
+    "S_max_singular": 0.9999998967329348,
+    "minimum_radiation_eigenvalue_ohm": -6.248175258192656e-14,
+    "maximum_radiation_eigenvalue_ohm": 32.360142675087985
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 55,
+    "f_Hz": 1389333333.3333333,
+    "reciprocity_relative": 2.1140565322588682e-16,
+    "port_reciprocity_relative": 1.1497710057208914e-15,
+    "S_max_singular": 0.9999998928704766,
+    "minimum_radiation_eigenvalue_ohm": -6.197807569975903e-14,
+    "maximum_radiation_eigenvalue_ohm": 34.3243790540028
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 56,
+    "f_Hz": 1414575757.5757575,
+    "reciprocity_relative": 2.5353225523117597e-16,
+    "port_reciprocity_relative": 1.6039647227536528e-15,
+    "S_max_singular": 0.9999998887853604,
+    "minimum_radiation_eigenvalue_ohm": -8.02520796241607e-14,
+    "maximum_radiation_eigenvalue_ohm": 36.36353424119089
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 57,
+    "f_Hz": 1439818181.8181818,
+    "reciprocity_relative": 2.632056745933532e-16,
+    "port_reciprocity_relative": 5.3021425189975765e-15,
+    "S_max_singular": 0.9999998842063399,
+    "minimum_radiation_eigenvalue_ohm": -6.711466144833954e-14,
+    "maximum_radiation_eigenvalue_ohm": 38.47894968161576
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 58,
+    "f_Hz": 1465060606.060606,
+    "reciprocity_relative": 2.9993096066624796e-16,
+    "port_reciprocity_relative": 6.948776713971498e-15,
+    "S_max_singular": 0.9999999352022857,
+    "minimum_radiation_eigenvalue_ohm": -4.9032702432071714e-14,
+    "maximum_radiation_eigenvalue_ohm": 40.67198023843714
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 59,
+    "f_Hz": 1490303030.3030303,
+    "reciprocity_relative": 2.698224274556116e-16,
+    "port_reciprocity_relative": 8.108217807432128e-14,
+    "S_max_singular": 0.9999999942073102,
+    "minimum_radiation_eigenvalue_ohm": -1.0645900695697548e-13,
+    "maximum_radiation_eigenvalue_ohm": 42.943993197825165
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 60,
+    "f_Hz": 1515545454.5454545,
+    "reciprocity_relative": 2.712771842019242e-16,
+    "port_reciprocity_relative": 6.971624376363391e-15,
+    "S_max_singular": 0.9999998628428926,
+    "minimum_radiation_eigenvalue_ohm": -9.629056113461115e-14,
+    "maximum_radiation_eigenvalue_ohm": 45.296366973788054
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 61,
+    "f_Hz": 1540787878.7878788,
+    "reciprocity_relative": 2.761744079527725e-16,
+    "port_reciprocity_relative": 2.3489423885597414e-15,
+    "S_max_singular": 0.9999998508320012,
+    "minimum_radiation_eigenvalue_ohm": -6.775163735998553e-14,
+    "maximum_radiation_eigenvalue_ohm": 47.73048951932073
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 62,
+    "f_Hz": 1566030303.030303,
+    "reciprocity_relative": 2.9108580649567247e-16,
+    "port_reciprocity_relative": 4.042307552418368e-15,
+    "S_max_singular": 0.9999998347788681,
+    "minimum_radiation_eigenvalue_ohm": -4.1894248141785395e-14,
+    "maximum_radiation_eigenvalue_ohm": 50.24775645091789
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 63,
+    "f_Hz": 1591272727.2727273,
+    "reciprocity_relative": 3.0269529694699206e-16,
+    "port_reciprocity_relative": 3.2030001592351912e-15,
+    "S_max_singular": 0.999999813495357,
+    "minimum_radiation_eigenvalue_ohm": -3.582757118855241e-14,
+    "maximum_radiation_eigenvalue_ohm": 52.84956889460416
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 64,
+    "f_Hz": 1616515151.5151515,
+    "reciprocity_relative": 2.8660418402162335e-16,
+    "port_reciprocity_relative": 3.6496506353052374e-15,
+    "S_max_singular": 0.999999785686747,
+    "minimum_radiation_eigenvalue_ohm": -3.905039657987905e-14,
+    "maximum_radiation_eigenvalue_ohm": 55.53733106317485
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 65,
+    "f_Hz": 1641757575.7575758,
+    "reciprocity_relative": 3.811672236597399e-16,
+    "port_reciprocity_relative": 1.6907481595086985e-15,
+    "S_max_singular": 0.9999997500021394,
+    "minimum_radiation_eigenvalue_ohm": -7.746606278074938e-14,
+    "maximum_radiation_eigenvalue_ohm": 58.312447576362146
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 66,
+    "f_Hz": 1667000000.0,
+    "reciprocity_relative": 3.700684404483383e-16,
+    "port_reciprocity_relative": 1.920570460601051e-15,
+    "S_max_singular": 0.9999997050895288,
+    "minimum_radiation_eigenvalue_ohm": -3.810620296916444e-14,
+    "maximum_radiation_eigenvalue_ohm": 61.17632053816271
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 67,
+    "f_Hz": 1692242424.2424242,
+    "reciprocity_relative": 2.7374947848180263e-16,
+    "port_reciprocity_relative": 2.6174200834443716e-15,
+    "S_max_singular": 0.9999996496477366,
+    "minimum_radiation_eigenvalue_ohm": -9.748077097197199e-14,
+    "maximum_radiation_eigenvalue_ohm": 64.13034638857437
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 68,
+    "f_Hz": 1717484848.4848485,
+    "reciprocity_relative": 3.117875038881811e-16,
+    "port_reciprocity_relative": 1.5973912245403295e-15,
+    "S_max_singular": 0.9999995824692407,
+    "minimum_radiation_eigenvalue_ohm": -5.851123612420766e-14,
+    "maximum_radiation_eigenvalue_ohm": 67.1759125504648
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 69,
+    "f_Hz": 1742727272.7272727,
+    "reciprocity_relative": 2.259715657861239e-16,
+    "port_reciprocity_relative": 2.7760202346742928e-15,
+    "S_max_singular": 0.9999995024719446,
+    "minimum_radiation_eigenvalue_ohm": -8.727562513250256e-14,
+    "maximum_radiation_eigenvalue_ohm": 70.31439389617611
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 70,
+    "f_Hz": 1767969696.969697,
+    "reciprocity_relative": 2.6715263270043134e-16,
+    "port_reciprocity_relative": 3.148290442234972e-15,
+    "S_max_singular": 0.9999994087227879,
+    "minimum_radiation_eigenvalue_ohm": -7.197893339594144e-14,
+    "maximum_radiation_eigenvalue_ohm": 73.54714906267208
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 71,
+    "f_Hz": 1793212121.2121212,
+    "reciprocity_relative": 2.5460959327038286e-16,
+    "port_reciprocity_relative": 2.372272230234743e-15,
+    "S_max_singular": 0.9999993004604699,
+    "minimum_radiation_eigenvalue_ohm": -7.772189529634954e-14,
+    "maximum_radiation_eigenvalue_ohm": 76.87551664846075
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 72,
+    "f_Hz": 1818454545.4545455,
+    "reciprocity_relative": 2.539157505858472e-16,
+    "port_reciprocity_relative": 1.7300386340929414e-15,
+    "S_max_singular": 0.9999991771272787,
+    "minimum_radiation_eigenvalue_ohm": -1.1706022456587463e-13,
+    "maximum_radiation_eigenvalue_ohm": 80.30081133004308
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 73,
+    "f_Hz": 1843696969.6969697,
+    "reciprocity_relative": 2.524161043412514e-16,
+    "port_reciprocity_relative": 2.14148273386577e-15,
+    "S_max_singular": 0.9999990384207453,
+    "minimum_radiation_eigenvalue_ohm": -8.477835752171431e-14,
+    "maximum_radiation_eigenvalue_ohm": 83.8243199401038
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 74,
+    "f_Hz": 1868939393.939394,
+    "reciprocity_relative": 2.5102237975224936e-16,
+    "port_reciprocity_relative": 1.4644604260787413e-15,
+    "S_max_singular": 0.9999988843744058,
+    "minimum_radiation_eigenvalue_ohm": -9.304420746910536e-14,
+    "maximum_radiation_eigenvalue_ohm": 87.44729755391808
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 75,
+    "f_Hz": 1894181818.1818182,
+    "reciprocity_relative": 2.3265119246208086e-16,
+    "port_reciprocity_relative": 2.753677474195926e-15,
+    "S_max_singular": 0.9999988345360041,
+    "minimum_radiation_eigenvalue_ohm": -1.0728072301784078e-13,
+    "maximum_radiation_eigenvalue_ohm": 91.17096363431554
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 76,
+    "f_Hz": 1919424242.4242425,
+    "reciprocity_relative": 2.5358704013437386e-16,
+    "port_reciprocity_relative": 3.648479641387713e-15,
+    "S_max_singular": 0.999998803901902,
+    "minimum_radiation_eigenvalue_ohm": -4.8332657065804955e-14,
+    "maximum_radiation_eigenvalue_ohm": 94.99649828885921
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 77,
+    "f_Hz": 1944666666.6666667,
+    "reciprocity_relative": 3.551599134901949e-16,
+    "port_reciprocity_relative": 1.8128315507649348e-15,
+    "S_max_singular": 0.9999987807419567,
+    "minimum_radiation_eigenvalue_ohm": -7.835215097907556e-14,
+    "maximum_radiation_eigenvalue_ohm": 98.9250386954646
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 78,
+    "f_Hz": 1969909090.909091,
+    "reciprocity_relative": 2.702307051939806e-16,
+    "port_reciprocity_relative": 2.0032516764355238e-15,
+    "S_max_singular": 0.9999987645347007,
+    "minimum_radiation_eigenvalue_ohm": -6.933787713554581e-14,
+    "maximum_radiation_eigenvalue_ohm": 102.95767575435437
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 79,
+    "f_Hz": 1995151515.1515152,
+    "reciprocity_relative": 2.825975357941281e-16,
+    "port_reciprocity_relative": 2.378828042645659e-15,
+    "S_max_singular": 0.9999987545557666,
+    "minimum_radiation_eigenvalue_ohm": -1.0286840320585012e-13,
+    "maximum_radiation_eigenvalue_ohm": 107.09545102484049
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 80,
+    "f_Hz": 2020393939.3939395,
+    "reciprocity_relative": 3.282403592114938e-16,
+    "port_reciprocity_relative": 1.2494601607281515e-15,
+    "S_max_singular": 0.9999987498756877,
+    "minimum_radiation_eigenvalue_ohm": -1.009612932147847e-13,
+    "maximum_radiation_eigenvalue_ohm": 111.33935400483097
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 81,
+    "f_Hz": 2045636363.6363635,
+    "reciprocity_relative": 2.779742623318358e-16,
+    "port_reciprocity_relative": 2.030861055965951e-15,
+    "S_max_singular": 0.9999987493304969,
+    "minimum_radiation_eigenvalue_ohm": -7.705666009274601e-14,
+    "maximum_radiation_eigenvalue_ohm": 115.6903198090516
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "reciprocity_relative": 2.6920069477302474e-16,
+    "port_reciprocity_relative": 1.5951666675529088e-15,
+    "S_max_singular": 0.9999987514666662,
+    "minimum_radiation_eigenvalue_ohm": -7.597971365285233e-14,
+    "maximum_radiation_eigenvalue_ohm": 120.14922729869491
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 83,
+    "f_Hz": 2096121212.121212,
+    "reciprocity_relative": 3.1739941863400165e-16,
+    "port_reciprocity_relative": 2.265388431292586e-15,
+    "S_max_singular": 0.9999987544640594,
+    "minimum_radiation_eigenvalue_ohm": -9.350796002112752e-14,
+    "maximum_radiation_eigenvalue_ohm": 124.71689771052047
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 84,
+    "f_Hz": 2121363636.3636363,
+    "reciprocity_relative": 3.0325383585573476e-16,
+    "port_reciprocity_relative": 1.752053286167877e-15,
+    "S_max_singular": 0.9999987560428324,
+    "minimum_radiation_eigenvalue_ohm": -9.276841425862368e-14,
+    "maximum_radiation_eigenvalue_ohm": 129.394093827351
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 85,
+    "f_Hz": 2146606060.6060605,
+    "reciprocity_relative": 2.5522315308928364e-16,
+    "port_reciprocity_relative": 2.0646061138190316e-15,
+    "S_max_singular": 0.9999987533629526,
+    "minimum_radiation_eigenvalue_ohm": -7.45002310336681e-14,
+    "maximum_radiation_eigenvalue_ohm": 134.18151972450147
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 86,
+    "f_Hz": 2171848484.848485,
+    "reciprocity_relative": 3.4129276264305526e-16,
+    "port_reciprocity_relative": 1.0976303392028766e-15,
+    "S_max_singular": 0.99999874292808,
+    "minimum_radiation_eigenvalue_ohm": -8.904173685025593e-14,
+    "maximum_radiation_eigenvalue_ohm": 139.07982111805325
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 87,
+    "f_Hz": 2197090909.090909,
+    "reciprocity_relative": 2.881250071025588e-16,
+    "port_reciprocity_relative": 5.920416589786267e-15,
+    "S_max_singular": 0.9999992129744737,
+    "minimum_radiation_eigenvalue_ohm": -9.158581500607653e-14,
+    "maximum_radiation_eigenvalue_ohm": 144.08958633120375
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 88,
+    "f_Hz": 2222333333.3333335,
+    "reciprocity_relative": 3.729570299999464e-16,
+    "port_reciprocity_relative": 9.271054871362e-15,
+    "S_max_singular": 0.99999993510439,
+    "minimum_radiation_eigenvalue_ohm": -6.674295645770016e-14,
+    "maximum_radiation_eigenvalue_ohm": 149.21134788438206
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 89,
+    "f_Hz": 2247575757.5757575,
+    "reciprocity_relative": 4.1773417503036604e-16,
+    "port_reciprocity_relative": 2.006416202510237e-14,
+    "S_max_singular": 0.9999996749122714,
+    "minimum_radiation_eigenvalue_ohm": -7.787941233326206e-14,
+    "maximum_radiation_eigenvalue_ohm": 154.4455847036778
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 90,
+    "f_Hz": 2272818181.818182,
+    "reciprocity_relative": 3.055743630405549e-16,
+    "port_reciprocity_relative": 4.0700107019975496e-15,
+    "S_max_singular": 0.9999985275596472,
+    "minimum_radiation_eigenvalue_ohm": -7.329462170119494e-14,
+    "maximum_radiation_eigenvalue_ohm": 159.7927249306366
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 91,
+    "f_Hz": 2298060606.060606,
+    "reciprocity_relative": 3.054085841585529e-16,
+    "port_reciprocity_relative": 5.042149647361075e-15,
+    "S_max_singular": 0.9999983999776786,
+    "minimum_radiation_eigenvalue_ohm": -1.0488129287407048e-13,
+    "maximum_radiation_eigenvalue_ohm": 165.2531493049412
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 92,
+    "f_Hz": 2323303030.3030305,
+    "reciprocity_relative": 3.4041988013985655e-16,
+    "port_reciprocity_relative": 1.918284647209151e-15,
+    "S_max_singular": 0.9999982288660122,
+    "minimum_radiation_eigenvalue_ohm": -5.461689759425516e-14,
+    "maximum_radiation_eigenvalue_ohm": 170.8271950802271
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 93,
+    "f_Hz": 2348545454.5454545,
+    "reciprocity_relative": 2.9402277631083975e-16,
+    "port_reciprocity_relative": 1.9746880711349595e-15,
+    "S_max_singular": 0.999998006832105,
+    "minimum_radiation_eigenvalue_ohm": -7.271669920930692e-14,
+    "maximum_radiation_eigenvalue_ohm": 176.51516042255253
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 94,
+    "f_Hz": 2373787878.787879,
+    "reciprocity_relative": 3.5117422637788167e-16,
+    "port_reciprocity_relative": 2.9891559363886955e-15,
+    "S_max_singular": 0.9999977266947048,
+    "minimum_radiation_eigenvalue_ohm": -4.2965995654658973e-14,
+    "maximum_radiation_eigenvalue_ohm": 182.31730923120347
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 95,
+    "f_Hz": 2399030303.030303,
+    "reciprocity_relative": 3.285203142658064e-16,
+    "port_reciprocity_relative": 3.877746148105173e-15,
+    "S_max_singular": 0.9999973817542469,
+    "minimum_radiation_eigenvalue_ohm": -5.7217093771808e-14,
+    "maximum_radiation_eigenvalue_ohm": 188.23387631275256
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 96,
+    "f_Hz": 2424272727.272727,
+    "reciprocity_relative": 3.183651531132683e-16,
+    "port_reciprocity_relative": 2.867336771012497e-15,
+    "S_max_singular": 0.9999969660273803,
+    "minimum_radiation_eigenvalue_ohm": -5.350537903788452e-14,
+    "maximum_radiation_eigenvalue_ohm": 194.2650728319329
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 97,
+    "f_Hz": 2449515151.5151515,
+    "reciprocity_relative": 3.8733116727125357e-16,
+    "port_reciprocity_relative": 4.156458807154782e-15,
+    "S_max_singular": 0.9999964744324481,
+    "minimum_radiation_eigenvalue_ohm": -6.442630640663301e-14,
+    "maximum_radiation_eigenvalue_ohm": 200.41109195703677
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 98,
+    "f_Hz": 2474757575.7575755,
+    "reciprocity_relative": 2.86708742127814e-16,
+    "port_reciprocity_relative": 3.954721988027562e-15,
+    "S_max_singular": 0.9999959029311025,
+    "minimum_radiation_eigenvalue_ohm": -3.962471307517404e-14,
+    "maximum_radiation_eigenvalue_ohm": 206.6721146134292
+  },
+  {
+    "variant": "dynamic_r1_m10",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "reciprocity_relative": 3.3195721657290585e-16,
+    "port_reciprocity_relative": 2.6108371290270353e-15,
+    "S_max_singular": 0.9999952486506732,
+    "minimum_radiation_eigenvalue_ohm": -4.249270791221362e-14,
+    "maximum_radiation_eigenvalue_ohm": 213.04831525640435
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "reciprocity_relative": 3.687863973892599e-16,
+    "port_reciprocity_relative": 8.778794168355208e-17,
+    "S_max_singular": 1.0000000000000426,
+    "minimum_radiation_eigenvalue_ohm": -3.056556174286701e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.5456466218733448e-06
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 26,
+    "f_Hz": 657303030.3030303,
+    "reciprocity_relative": 3.5912341487148606e-16,
+    "port_reciprocity_relative": 6.070787563671097e-16,
+    "S_max_singular": 0.9999999979437729,
+    "minimum_radiation_eigenvalue_ohm": -1.8724730615004122e-13,
+    "maximum_radiation_eigenvalue_ohm": 2.6159186883469507
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "reciprocity_relative": 4.30137548452911e-16,
+    "port_reciprocity_relative": 2.803383432387817e-15,
+    "S_max_singular": 0.9999999975754628,
+    "minimum_radiation_eigenvalue_ohm": -1.4035587781416764e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.003614976915909
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "reciprocity_relative": 3.098319139729425e-16,
+    "port_reciprocity_relative": 4.5315581795716195e-15,
+    "S_max_singular": 0.9999999979732308,
+    "minimum_radiation_eigenvalue_ohm": -2.05454843005852e-13,
+    "maximum_radiation_eigenvalue_ohm": 4.399122793029951
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 54,
+    "f_Hz": 1364090909.090909,
+    "reciprocity_relative": 3.64278674091949e-16,
+    "port_reciprocity_relative": 2.4491357334942047e-15,
+    "S_max_singular": 0.9999998962938715,
+    "minimum_radiation_eigenvalue_ohm": -1.308254007094167e-13,
+    "maximum_radiation_eigenvalue_ohm": 32.41138461693956
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 58,
+    "f_Hz": 1465060606.060606,
+    "reciprocity_relative": 3.4025714904633486e-16,
+    "port_reciprocity_relative": 6.764004568512721e-15,
+    "S_max_singular": 0.9999999372018531,
+    "minimum_radiation_eigenvalue_ohm": -1.6789301002513814e-13,
+    "maximum_radiation_eigenvalue_ohm": 40.733140618779444
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "reciprocity_relative": 3.450571829496373e-16,
+    "port_reciprocity_relative": 1.5301848162654296e-15,
+    "S_max_singular": 0.9999987499273842,
+    "minimum_radiation_eigenvalue_ohm": -1.595034813621207e-13,
+    "maximum_radiation_eigenvalue_ohm": 120.29104310122315
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 86,
+    "f_Hz": 2171848484.848485,
+    "reciprocity_relative": 3.4791875732281944e-16,
+    "port_reciprocity_relative": 1.2880350321424368e-15,
+    "S_max_singular": 0.9999987417770011,
+    "minimum_radiation_eigenvalue_ohm": -1.3512420498645363e-13,
+    "maximum_radiation_eigenvalue_ohm": 139.24009509516162
+  },
+  {
+    "variant": "dynamic_r1_m14",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "reciprocity_relative": 3.916232838892727e-16,
+    "port_reciprocity_relative": 3.1792385934864984e-15,
+    "S_max_singular": 0.9999952441755967,
+    "minimum_radiation_eigenvalue_ohm": -1.9307185031147986e-13,
+    "maximum_radiation_eigenvalue_ohm": 213.27994950543
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "reciprocity_relative": 3.6817272340486165e-16,
+    "port_reciprocity_relative": 8.79604706433441e-17,
+    "S_max_singular": 1.0000000000000204,
+    "minimum_radiation_eigenvalue_ohm": -1.6641929754563414e-13,
+    "maximum_radiation_eigenvalue_ohm": 3.5456466228049578e-06
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 26,
+    "f_Hz": 657303030.3030303,
+    "reciprocity_relative": 4.1750383778901096e-16,
+    "port_reciprocity_relative": 1.0147649340363676e-15,
+    "S_max_singular": 0.9999999978948538,
+    "minimum_radiation_eigenvalue_ohm": -9.830943899552925e-14,
+    "maximum_radiation_eigenvalue_ohm": 2.6159186883469507
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "reciprocity_relative": 3.4293273131409666e-16,
+    "port_reciprocity_relative": 9.314238968019407e-16,
+    "S_max_singular": 0.9999999975173555,
+    "minimum_radiation_eigenvalue_ohm": -7.622071347498291e-14,
+    "maximum_radiation_eigenvalue_ohm": 3.003614976915901
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "reciprocity_relative": 3.851500752998021e-16,
+    "port_reciprocity_relative": 3.497781584758639e-15,
+    "S_max_singular": 0.9999999979200122,
+    "minimum_radiation_eigenvalue_ohm": -1.5002091549012107e-13,
+    "maximum_radiation_eigenvalue_ohm": 4.399122793029954
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 54,
+    "f_Hz": 1364090909.090909,
+    "reciprocity_relative": 3.9206979944696084e-16,
+    "port_reciprocity_relative": 1.1893598560512215e-15,
+    "S_max_singular": 0.9999998939929201,
+    "minimum_radiation_eigenvalue_ohm": -1.3152170917482874e-13,
+    "maximum_radiation_eigenvalue_ohm": 32.41138461693954
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 58,
+    "f_Hz": 1465060606.060606,
+    "reciprocity_relative": 3.4465419890138056e-16,
+    "port_reciprocity_relative": 2.588641579678152e-15,
+    "S_max_singular": 0.9999999363399495,
+    "minimum_radiation_eigenvalue_ohm": -2.092082376079586e-13,
+    "maximum_radiation_eigenvalue_ohm": 40.73314061877946
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "reciprocity_relative": 4.237984798758142e-16,
+    "port_reciprocity_relative": 1.4057172949825746e-15,
+    "S_max_singular": 0.9999987238493081,
+    "minimum_radiation_eigenvalue_ohm": -1.4878096436402152e-13,
+    "maximum_radiation_eigenvalue_ohm": 120.29104310122315
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 86,
+    "f_Hz": 2171848484.848485,
+    "reciprocity_relative": 3.706517336408638e-16,
+    "port_reciprocity_relative": 8.548732203722782e-16,
+    "S_max_singular": 0.9999987140941432,
+    "minimum_radiation_eigenvalue_ohm": -1.5110144371646345e-13,
+    "maximum_radiation_eigenvalue_ohm": 139.24009509516173
+  },
+  {
+    "variant": "dynamic_r1_m14_fine",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "reciprocity_relative": 4.163971140126679e-16,
+    "port_reciprocity_relative": 3.1855867367171612e-15,
+    "S_max_singular": 0.999995147170637,
+    "minimum_radiation_eigenvalue_ohm": -1.7813488155257297e-13,
+    "maximum_radiation_eigenvalue_ohm": 213.27994950543
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "reciprocity_relative": 5.523993212870739e-16,
+    "port_reciprocity_relative": 8.728756913686183e-17,
+    "S_max_singular": 1.0000000000000921,
+    "minimum_radiation_eigenvalue_ohm": -1.0935368010286123e-13,
+    "maximum_radiation_eigenvalue_ohm": 2.2474334584200346e-06
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 26,
+    "f_Hz": 657303030.3030303,
+    "reciprocity_relative": 3.6059082055261157e-16,
+    "port_reciprocity_relative": 4.676914352939935e-16,
+    "S_max_singular": 0.9999999979158162,
+    "minimum_radiation_eigenvalue_ohm": -6.338552255634198e-14,
+    "maximum_radiation_eigenvalue_ohm": 1.9372639626821626
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "reciprocity_relative": 3.9990157551121333e-16,
+    "port_reciprocity_relative": 1.8149018677932417e-15,
+    "S_max_singular": 0.9999999975418609,
+    "minimum_radiation_eigenvalue_ohm": -8.445860674522169e-14,
+    "maximum_radiation_eigenvalue_ohm": 2.221727943020957
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "reciprocity_relative": 3.3703397081072966e-16,
+    "port_reciprocity_relative": 4.962004418005857e-15,
+    "S_max_singular": 0.9999999979154716,
+    "minimum_radiation_eigenvalue_ohm": -6.319702127079152e-14,
+    "maximum_radiation_eigenvalue_ohm": 3.241215703039405
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 54,
+    "f_Hz": 1364090909.090909,
+    "reciprocity_relative": 4.2217090615343026e-16,
+    "port_reciprocity_relative": 2.296956162271104e-15,
+    "S_max_singular": 0.9999998956721612,
+    "minimum_radiation_eigenvalue_ohm": -6.130013355940508e-14,
+    "maximum_radiation_eigenvalue_ohm": 22.900191481921247
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 58,
+    "f_Hz": 1465060606.060606,
+    "reciprocity_relative": 4.1971379305217904e-16,
+    "port_reciprocity_relative": 5.6726282390227405e-15,
+    "S_max_singular": 0.9999999382198902,
+    "minimum_radiation_eigenvalue_ohm": -4.2071070279288164e-14,
+    "maximum_radiation_eigenvalue_ohm": 28.60350630027657
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "reciprocity_relative": 3.562106261616843e-16,
+    "port_reciprocity_relative": 1.4755126847319601e-15,
+    "S_max_singular": 0.99999874844415,
+    "minimum_radiation_eigenvalue_ohm": -5.168831492094257e-15,
+    "maximum_radiation_eigenvalue_ohm": 83.05715180939833
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 86,
+    "f_Hz": 2171848484.848485,
+    "reciprocity_relative": 4.9053235204941e-16,
+    "port_reciprocity_relative": 1.1741311403675467e-15,
+    "S_max_singular": 0.9999987409913959,
+    "minimum_radiation_eigenvalue_ohm": -1.6268328522865554e-14,
+    "maximum_radiation_eigenvalue_ohm": 96.08009529961251
+  },
+  {
+    "variant": "dynamic_r1_no_end_charge",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "reciprocity_relative": 4.673829375767118e-16,
+    "port_reciprocity_relative": 2.59275459784061e-15,
+    "S_max_singular": 0.9999952665712609,
+    "minimum_radiation_eigenvalue_ohm": 4.575488548715901e-14,
+    "maximum_radiation_eigenvalue_ohm": 146.84542874182085
+  }
+]

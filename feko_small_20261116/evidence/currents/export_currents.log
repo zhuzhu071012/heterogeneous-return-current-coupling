@@ -1,0 +1,3 @@
+------ Lua 5.1 ------
+Running 'F:/CodexResearch/heterogeneous_plate_small_20261116/currents/export_currents.lua'
+[string "F:/CodexResearch/heterogeneous_plate_small_20261116/currents/export_currents.lua"]:17: 1 is an invalid sample count. The least number of samples allowed is 2.

@@ -1,0 +1,52 @@
+
+Altair Feko - RUNFEKO Version 2020-6 from 2020-04-21
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+NOTE: Running PREFEKO since option --execute-prefeko is used
+
+Altair Feko - PREFEKO Version 2020-30 from 2020-04-22
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+
+Creating file PEC_n108_g9_i038.fek, please be patient ...
+File PEC_n108_g9_i038.fek has been created:
+    492 metallic wire segments in free space
+
+Altair Feko - Solver (seq) Version 2020-444 from 2020-05-13
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+File:     PEC_n108_g9_i038
+Memory:   Unlimited, system allows maximum usage of 1023.569 GByte
+          (installed memory 1023.764 GByte, thereof free 970.114 GByte)
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+    See also message in the output file PEC_n108_g9_i038.out
+
+
+
+ Processing the geometrical data for wire segments
+ Checking the geometrical input data
+ --- Processing frequency 1 of 1 ( 9.60212E+08 Hz)
+ Checking the geometrical input data (frequency dependent)
+ Storing the matrix in main memory (storage scheme 1)
+ --> Currently a memory of 3.950 MByte has been allocated
+     (peak memory usage of 3.950 MByte so far)
+ Calculation of the elements of MoM submatrices
+   Efficient precalculation of wire segment integrals
+    0%   38%   76%  100%  
+   Calculation of submatrices A2x (100% of the full matrix)
+  100%  
+ Calculation of the elements of right-hand side vector
+ Solution of the linear set of equations with LAPAGAU
+   LU decomposition of the matrix
+  100%  
+   Estimating condition number
+   Backward substitution
+ Determination of the impedances and powers
+ Calculation of the elements of right-hand side vector
+ Solution of the linear set of equations with LAPAGAU
+   Backward substitution
+ Determination of the impedances and powers
+
+Finished

@@ -1,0 +1,12 @@
+{
+  "name": "CC_M1_i021",
+  "kind": "CC",
+  "level": "M1",
+  "index": 21,
+  "f_Hz": 531090909.09090906,
+  "seconds": 44.65150022506714,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "42b0b3ac670ac4566765a784ce213c6bfc16e7487af118705e10c90366d21f3e",
+  "warnings": []
+}

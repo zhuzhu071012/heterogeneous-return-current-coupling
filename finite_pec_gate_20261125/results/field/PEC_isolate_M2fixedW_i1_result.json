@@ -1,0 +1,16 @@
+{
+  "name": "PEC_isolate_M2fixedW_i1",
+  "case": "M2fixedW",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 1,
+  "f_Hz": 100000000.0,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "seconds": 18.108258962631226,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "36a477814f87b27e19f518f98620ba8a4e1fd09fd170485b03241281b6731e3b"
+}

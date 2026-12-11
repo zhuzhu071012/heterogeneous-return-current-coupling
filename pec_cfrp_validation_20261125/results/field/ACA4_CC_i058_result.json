@@ -1,0 +1,17 @@
+{
+  "name": "ACA4_CC_i058",
+  "kind": "CC",
+  "mode": "DM",
+  "level": "B2",
+  "index": 58,
+  "f_Hz": 1465060606.060606,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_CFRP",
+  "processes": 1,
+  "seconds": 122.53832578659058,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "1748933e274c2a591af5fc6a18f899d2d1322c212b4635b2ff55921af54d4f6a"
+}

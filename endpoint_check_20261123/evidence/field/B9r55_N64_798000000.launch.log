@@ -1,0 +1,63 @@
+
+Altair Feko - RUNFEKO Version 2020-6 from 2020-04-21
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+NOTE: Running PREFEKO since option --execute-prefeko is used
+
+Altair Feko - PREFEKO Version 2020-30 from 2020-04-22
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+
+
+Creating file B9r55_N64_798000000.fek, please be patient ...
+File B9r55_N64_798000000.fek has been created:
+    292 metallic wire segments in free space
+   3200 metallic triangles in free space
+
+Altair Feko - Solver (seq) Version 2020-444 from 2020-05-13
+          Copyright (c) 1999-2014 Altair Development S.A. (Pty) Ltd
+          Copyright (c) 2014-2020 Altair Engineering, Inc.
+File:     B9r55_N64_798000000
+Memory:   Unlimited, system allows maximum usage of 1023.569 GByte
+          (installed memory 1023.764 GByte, thereof free 931.491 GByte)
+ NOTE    35127: You are running a sequential version of Altair Feko, but it was detected that your machine has more than one core. For best performance, it would be recommended to run the parallel Feko Solver
+    See also message in the output file B9r55_N64_798000000.out
+
+
+
+ Processing the geometrical data for triangles
+   Searching for duplicate triangles
+    0%  100%  
+   Creating edge interconnectivity data for triangles
+  100%  
+ Processing the geometrical data for wire segments
+ Processing the geometrical data for connection points
+ Checking the geometrical input data
+   Checking the geometrical input data for triangles
+  100%  
+ --- Processing frequency 1 of 1 ( 7.98000E+08 Hz)
+ Checking the geometrical input data (frequency dependent)
+ Storing the matrix in main memory (storage scheme 1)
+ --> Currently a memory of 385.646 MByte has been allocated
+     (peak memory usage of 385.646 MByte so far)
+ Calculation of the elements of MoM submatrices
+   Efficient precalculation of wire segment integrals
+    2%  100%  
+   Efficient precalculation of triangle integrals
+    1%    4%    7%    9%   12%   14%   17%   19%   22%   25%   27%   29%   32%   34%   37%   39%   42%   45%   47%   50%   52%   55%   57%   60%   63%   65%   68%   70%   73%   76%   78%   81%   83%   86%   88%   91%   94%   96%   99%  100%  
+   Calculation of submatrices A1x (94% of the full matrix)
+    7%   21%   34%   47%   61%   74%   87%   89%   90%   91%   92%   93%   94%   94%  
+   Calculation of submatrices A2x (6% of the full matrix)
+   94%   95%   96%   97%   98%   99%  100%  100%  
+ Calculation of the elements of right-hand side vector
+ Solution of the linear set of equations with LAPAGAU
+   LU decomposition of the matrix
+    1%   16%   24%   33%   37%   52%   59%   65%   79%   85%   95%   97%  100%  
+   Estimating condition number
+   Backward substitution
+ Determination of the impedances and powers
+    0%  100%  
+ Determination of wire and surface currents
+
+Finished

@@ -1,0 +1,62 @@
+{
+  "repaired_static_potential.npy": {
+    "bytes": 16588928,
+    "sha256": "8fe89073a902fbe746ea328d6b96a523a292b97483d0260b97d6d53441b04096"
+  },
+  "boundary_layers\\state_0.npz": {
+    "bytes": 4360774,
+    "sha256": "3259e77677e92c6972d0a054dc8907096e005c714a054aa734bd56e2c8fd50bc"
+  },
+  "boundary_layers\\state_1.npz": {
+    "bytes": 4454270,
+    "sha256": "70888d55122b33e6aac6f1a2ad7c6b31dc9f88b6bce80ef2b6ad167c7a73c82d"
+  },
+  "boundary_layers\\state_2.npz": {
+    "bytes": 4367433,
+    "sha256": "9da1638e0f8ec17898a10cbe0629f8db0cb1d213c78f6e63c45e35f579ec5b7e"
+  },
+  "boundary_layers\\state_3.npz": {
+    "bytes": 4392544,
+    "sha256": "b05eff23ffdb0cf28ec53ccba6df3c82b2b839b06f8d5e5ebd91910c4647fa12"
+  },
+  "plate_cached\\state_0.npz": {
+    "bytes": 46840599,
+    "sha256": "591160e361bc5c47cc6aa41fec0fd4912a4f697cc98e1fb78b88e523546967ca"
+  },
+  "plate_cached\\state_1.npz": {
+    "bytes": 49810383,
+    "sha256": "7b75b70c7028449b453c1363e5bb392b30b0e58ba4f27f54c10aeba23404532f"
+  },
+  "plate_cached\\state_2.npz": {
+    "bytes": 50237267,
+    "sha256": "91d104b851ac34add03a30ffcfbb4f7c3469fe88e87166c90b9f7e4bbd37e446"
+  },
+  "plate_cached\\state_3.npz": {
+    "bytes": 50478812,
+    "sha256": "1040b4a4c36ecc918771e86b71ccca7b629ef072b41bf3c5be7f9d067ba9dd60"
+  },
+  "plate_finer\\state_0.npz": {
+    "bytes": 237832899,
+    "sha256": "efb9bcbb3c34aad59745318ddf2d45f6190872aebb4834c89ece09fc866a3c22"
+  },
+  "plate_finer\\state_1.npz": {
+    "bytes": 239697795,
+    "sha256": "b3221bf1d8aa5d2fd5b112c2d391b0bf9e05bff96c5ada46d6ba589d73211184"
+  },
+  "wire_refined\\state_0.npz": {
+    "bytes": 2414425,
+    "sha256": "5a756bbd3d4b9b38f57bfc8c4a99ad29ee46e5d49be0110ffa91ffa895c03172"
+  },
+  "wire_refined\\state_1.npz": {
+    "bytes": 2413808,
+    "sha256": "6b1db4b0649921b02c4956270cbcf876e12c87268a380d48a2c84a2039a91f8e"
+  },
+  "wire_refined\\state_2.npz": {
+    "bytes": 2342113,
+    "sha256": "9a7e1763efd4ac18be791700b176e216bcd17fe27f6780d5a8adc15a3d45e6f6"
+  },
+  "wire_refined\\state_3.npz": {
+    "bytes": 2349407,
+    "sha256": "4d1b89f819455efd683baa8e93ac0777b29bf8f0124f949c6fa4fe1912dec5e4"
+  }
+}

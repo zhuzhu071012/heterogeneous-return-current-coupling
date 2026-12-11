@@ -1,0 +1,15 @@
+{
+  "name": "PEC_slab_M3_i0",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M3",
+  "index": 0,
+  "f_Hz": 1000000.0,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "seconds": 126.77238726615906,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "70ab2661f4e3ff2e85dc85310ec6d1eadb79d025e4b8fdc7b638e317d2ef74e7"
+}

@@ -1,0 +1,198 @@
+{
+  "root_status": "running",
+  "B3_jobs": 24,
+  "jobs": [
+    {
+      "job": "CC_B3_i000",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1578,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i013",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1578,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i026",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1579,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i027",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1581,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i030",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1580,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i041",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1580,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i054",
+      "elapsed_s": 1585,
+      "child_cpu_s": 1577,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i058",
+      "elapsed_s": 1585,
+      "child_cpu_s": 1577,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i069",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1579,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i082",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1578,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i086",
+      "elapsed_s": 1585,
+      "child_cpu_s": 1578,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "CC_B3_i099",
+      "elapsed_s": 1585,
+      "child_cpu_s": 1577,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i000",
+      "elapsed_s": 1587,
+      "child_cpu_s": 1571,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i013",
+      "elapsed_s": 1587,
+      "child_cpu_s": 1584,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i026",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1583,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i027",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1580,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i030",
+      "elapsed_s": 1587,
+      "child_cpu_s": 1574,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i041",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1582,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i054",
+      "elapsed_s": 1587,
+      "child_cpu_s": 1583,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i058",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1582,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i069",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1577,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i082",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1582,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i086",
+      "elapsed_s": 1586,
+      "child_cpu_s": 1580,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    },
+    {
+      "job": "PEC_B3_i099",
+      "elapsed_s": 1587,
+      "child_cpu_s": 1583,
+      "children": 3,
+      "rss_GiB": 7.18,
+      "finished": false
+    }
+  ]
+}

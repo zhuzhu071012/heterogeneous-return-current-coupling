@@ -1,0 +1,14 @@
+{
+  "name": "W240_outerfine_i030",
+  "kind": "AA",
+  "level": "W240_outerfine",
+  "mode": "DM",
+  "width_mm": 240,
+  "index": 30,
+  "f_Hz": 758272727.2727273,
+  "seconds": 1615.3158991336823,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "47d2cab1dfea0d2ab9901ee1421bb44f7cf299e4703fc2b6c3affd53a5ef4c08",
+  "warnings": []
+}

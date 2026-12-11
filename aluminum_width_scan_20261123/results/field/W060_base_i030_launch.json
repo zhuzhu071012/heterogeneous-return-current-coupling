@@ -1,0 +1,13 @@
+{
+  "pid": 21244,
+  "epoch": 1795434057.7270048,
+  "job": {
+    "name": "W060_base_i030",
+    "kind": "AA",
+    "level": "W060_base",
+    "mode": "DM",
+    "width_mm": 60,
+    "index": 30,
+    "f_Hz": 758272727.2727273
+  }
+}

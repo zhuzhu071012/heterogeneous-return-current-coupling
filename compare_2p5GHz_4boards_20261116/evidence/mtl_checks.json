@@ -1,0 +1,7202 @@
+[
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 0,
+    "V_relative": 9.926444543271766e-10,
+    "I_relative": 4.2123959258983113e-13,
+    "NEXT_cross": 1.1107506323731073e-13,
+    "FEXT_cross": 1.110776503200515e-13
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 0,
+    "V_relative": 4.579521238372338e-12,
+    "I_relative": 9.25703145148077e-14,
+    "NEXT_cross": 1.956030786794699e-14,
+    "FEXT_cross": 1.955844435108848e-14
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 0,
+    "V_relative": 5.269610022401514e-10,
+    "I_relative": 2.110390357864159e-13,
+    "NEXT_cross": 7.587043862696247e-14,
+    "FEXT_cross": 7.587473141150116e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 0,
+    "V_relative": 6.152140534815931e-12,
+    "I_relative": 1.4011638329980586e-13,
+    "NEXT_cross": 6.53487583467775e-14,
+    "FEXT_cross": 6.534651175771667e-14
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 0,
+    "V_relative": 5.7826366799951e-10,
+    "I_relative": 3.81909623008905e-13,
+    "NEXT_cross": 9.273183300422758e-14,
+    "FEXT_cross": 9.277104055369664e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 0,
+    "V_relative": 3.3246393668588713e-12,
+    "I_relative": 1.5319305159610918e-13,
+    "NEXT_cross": 2.286708458225619e-14,
+    "FEXT_cross": 2.2867364255749762e-14
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 0,
+    "V_relative": 5.64083803929133e-10,
+    "I_relative": 3.9273018257723057e-13,
+    "NEXT_cross": 9.317092898158497e-14,
+    "FEXT_cross": 9.313684153427708e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 0,
+    "V_relative": 3.344648914140505e-12,
+    "I_relative": 1.1211651534867571e-13,
+    "NEXT_cross": 2.3174303121934024e-14,
+    "FEXT_cross": 2.3172623309200745e-14
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 1,
+    "V_relative": 4.066730183489466e-12,
+    "I_relative": 2.0837436963040923e-14,
+    "NEXT_cross": 6.215368750952265e-15,
+    "FEXT_cross": 6.410130137022755e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 1,
+    "V_relative": 3.913917808120088e-15,
+    "I_relative": 1.4121634458855063e-15,
+    "NEXT_cross": 7.437627614461864e-16,
+    "FEXT_cross": 7.080170070089338e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 1,
+    "V_relative": 3.93940070176967e-13,
+    "I_relative": 2.5243229226217124e-14,
+    "NEXT_cross": 1.699286659323712e-14,
+    "FEXT_cross": 1.7026966470209338e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 1,
+    "V_relative": 7.29287527048885e-15,
+    "I_relative": 3.2790370580820222e-15,
+    "NEXT_cross": 3.4798248529312187e-15,
+    "FEXT_cross": 3.441507141847634e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 1,
+    "V_relative": 2.0999489604205232e-12,
+    "I_relative": 2.0006855490611406e-14,
+    "NEXT_cross": 7.9210841761185e-15,
+    "FEXT_cross": 8.551887788941147e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 1,
+    "V_relative": 3.0123984683601204e-15,
+    "I_relative": 2.8151671932620393e-15,
+    "NEXT_cross": 1.3736324421097434e-15,
+    "FEXT_cross": 1.3685715893458816e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 1,
+    "V_relative": 1.95451081950526e-12,
+    "I_relative": 2.1801769714754223e-14,
+    "NEXT_cross": 9.084189951425871e-15,
+    "FEXT_cross": 8.551989607777935e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 1,
+    "V_relative": 2.4104562327158765e-15,
+    "I_relative": 2.253359056832338e-15,
+    "NEXT_cross": 1.3901000127199285e-15,
+    "FEXT_cross": 1.3677980183093942e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 2,
+    "V_relative": 8.690232705702675e-13,
+    "I_relative": 4.506884031089677e-14,
+    "NEXT_cross": 3.0213943290563894e-15,
+    "FEXT_cross": 3.1334142455542842e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 2,
+    "V_relative": 3.4175613956773112e-15,
+    "I_relative": 2.6179305801747846e-15,
+    "NEXT_cross": 2.7163127114055467e-15,
+    "FEXT_cross": 2.8083785367754174e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 2,
+    "V_relative": 2.798914098005255e-13,
+    "I_relative": 6.464311141128469e-15,
+    "NEXT_cross": 3.7294590672401715e-15,
+    "FEXT_cross": 3.917913566826633e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 2,
+    "V_relative": 2.6280298646427023e-15,
+    "I_relative": 2.3485796686125448e-15,
+    "NEXT_cross": 3.3413012930792606e-16,
+    "FEXT_cross": 3.1498711894134516e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 2,
+    "V_relative": 4.900604561426114e-13,
+    "I_relative": 1.7468530337838007e-14,
+    "NEXT_cross": 1.9469205226544803e-15,
+    "FEXT_cross": 1.4893044594780162e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 2,
+    "V_relative": 2.4371589710631677e-15,
+    "I_relative": 1.7409677653748578e-15,
+    "NEXT_cross": 1.5713242536206393e-15,
+    "FEXT_cross": 1.5381760046462316e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 2,
+    "V_relative": 4.870289766175594e-13,
+    "I_relative": 1.6598794679363262e-14,
+    "NEXT_cross": 9.613462336602864e-16,
+    "FEXT_cross": 1.4967844749805223e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 2,
+    "V_relative": 2.391474877824987e-15,
+    "I_relative": 2.1642912394886813e-15,
+    "NEXT_cross": 1.470442525577179e-15,
+    "FEXT_cross": 1.53905188864439e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 3,
+    "V_relative": 1.314030797348069e-13,
+    "I_relative": 9.861800636789228e-15,
+    "NEXT_cross": 1.1439128637347692e-15,
+    "FEXT_cross": 1.136269686406147e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 3,
+    "V_relative": 1.3279589942079893e-15,
+    "I_relative": 6.139528507299973e-16,
+    "NEXT_cross": 6.700064267853869e-16,
+    "FEXT_cross": 6.567452441770195e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 3,
+    "V_relative": 1.3439835680770668e-13,
+    "I_relative": 7.985076895616297e-15,
+    "NEXT_cross": 3.7967621140247013e-16,
+    "FEXT_cross": 3.842329535053045e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 3,
+    "V_relative": 1.9613731394140586e-15,
+    "I_relative": 1.3219337383011457e-15,
+    "NEXT_cross": 9.061294298516568e-16,
+    "FEXT_cross": 8.226537226335096e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 3,
+    "V_relative": 1.3305782420160377e-13,
+    "I_relative": 7.1468721669969e-15,
+    "NEXT_cross": 6.234739095694791e-16,
+    "FEXT_cross": 6.224794841068144e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 3,
+    "V_relative": 6.82496812560126e-16,
+    "I_relative": 1.1037941561655104e-15,
+    "NEXT_cross": 1.5333953773055057e-16,
+    "FEXT_cross": 1.2556535990650303e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 3,
+    "V_relative": 1.257819594639774e-13,
+    "I_relative": 7.0555206717146e-15,
+    "NEXT_cross": 7.413186984234953e-16,
+    "FEXT_cross": 6.2462403299529e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 3,
+    "V_relative": 8.739344942094122e-16,
+    "I_relative": 1.06622259507975e-15,
+    "NEXT_cross": 3.042915576542434e-16,
+    "FEXT_cross": 1.2592303458949227e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 4,
+    "V_relative": 1.1664825373307255e-13,
+    "I_relative": 1.2953541513598032e-14,
+    "NEXT_cross": 3.568912939256987e-16,
+    "FEXT_cross": 4.038375265241305e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 4,
+    "V_relative": 1.7208257549550917e-15,
+    "I_relative": 1.2486233653198249e-15,
+    "NEXT_cross": 4.0886063555243716e-16,
+    "FEXT_cross": 4.837250471947046e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 4,
+    "V_relative": 1.2621873150364197e-13,
+    "I_relative": 7.544907457031296e-15,
+    "NEXT_cross": 1.9699789381139656e-15,
+    "FEXT_cross": 2.161566899576337e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 4,
+    "V_relative": 1.7984718434974577e-15,
+    "I_relative": 1.3190889630332703e-15,
+    "NEXT_cross": 3.366878081726634e-16,
+    "FEXT_cross": 4.897542501662894e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 4,
+    "V_relative": 3.970526194618939e-14,
+    "I_relative": 7.738359130764681e-15,
+    "NEXT_cross": 1.1115642957771214e-15,
+    "FEXT_cross": 1.278821198928349e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 4,
+    "V_relative": 1.0975258612971978e-15,
+    "I_relative": 2.023134554466224e-15,
+    "NEXT_cross": 2.0259889291428005e-16,
+    "FEXT_cross": 8.999187040271733e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 4,
+    "V_relative": 1.575919813801727e-14,
+    "I_relative": 7.357449743534491e-15,
+    "NEXT_cross": 1.2737204630577146e-15,
+    "FEXT_cross": 1.2755728110483019e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 4,
+    "V_relative": 5.545810176537377e-16,
+    "I_relative": 1.7534902733972805e-15,
+    "NEXT_cross": 6.354833019913922e-17,
+    "FEXT_cross": 9.0373307726968e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 5,
+    "V_relative": 6.75772696824794e-14,
+    "I_relative": 9.11865827292578e-15,
+    "NEXT_cross": 4.72335921074843e-16,
+    "FEXT_cross": 6.132699555281874e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 5,
+    "V_relative": 4.215548050017897e-16,
+    "I_relative": 6.296022036822641e-16,
+    "NEXT_cross": 1.6512384849230794e-16,
+    "FEXT_cross": 8.169346459184789e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 5,
+    "V_relative": 8.671934906169505e-14,
+    "I_relative": 8.4016816206063e-15,
+    "NEXT_cross": 3.013272679220892e-16,
+    "FEXT_cross": 4.0402084503104557e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 5,
+    "V_relative": 1.0035130525370353e-15,
+    "I_relative": 7.462889879750517e-16,
+    "NEXT_cross": 2.0714164162438458e-16,
+    "FEXT_cross": 3.5993827409997844e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 5,
+    "V_relative": 5.79180711873295e-14,
+    "I_relative": 6.210872371781499e-15,
+    "NEXT_cross": 4.2818279049869433e-16,
+    "FEXT_cross": 4.645836673699179e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 5,
+    "V_relative": 7.97885495156321e-16,
+    "I_relative": 1.028937397121812e-15,
+    "NEXT_cross": 7.725273340875878e-18,
+    "FEXT_cross": 1.481005341363997e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 5,
+    "V_relative": 6.892902207981743e-14,
+    "I_relative": 6.106506816469114e-15,
+    "NEXT_cross": 2.752193345901428e-16,
+    "FEXT_cross": 4.652427450306306e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 5,
+    "V_relative": 6.142876788285293e-16,
+    "I_relative": 5.428001173024114e-16,
+    "NEXT_cross": 1.5227340643480074e-16,
+    "FEXT_cross": 1.4829761607619683e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 6,
+    "V_relative": 4.344949419365461e-14,
+    "I_relative": 7.704974831643202e-15,
+    "NEXT_cross": 2.1962277999283793e-16,
+    "FEXT_cross": 4.248517180399082e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 6,
+    "V_relative": 1.4947775307484393e-15,
+    "I_relative": 1.7273687681773169e-15,
+    "NEXT_cross": 5.235478279448992e-16,
+    "FEXT_cross": 6.04504271797583e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 6,
+    "V_relative": 2.3036460750749014e-14,
+    "I_relative": 8.14482508191882e-15,
+    "NEXT_cross": 1.5043792537938977e-16,
+    "FEXT_cross": 2.578145970769752e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 6,
+    "V_relative": 1.4078281726423657e-15,
+    "I_relative": 8.094052117132932e-16,
+    "NEXT_cross": 2.1392438096113029e-16,
+    "FEXT_cross": 2.8468131570562226e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 6,
+    "V_relative": 2.376329929934741e-14,
+    "I_relative": 6.840016007077494e-15,
+    "NEXT_cross": 1.5931416653660824e-16,
+    "FEXT_cross": 3.40700898241428e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 6,
+    "V_relative": 6.196509744647584e-16,
+    "I_relative": 9.802910094250638e-16,
+    "NEXT_cross": 2.6154453302908356e-16,
+    "FEXT_cross": 1.5909115574602204e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 6,
+    "V_relative": 2.4327162953152206e-14,
+    "I_relative": 6.161971201064209e-15,
+    "NEXT_cross": 1.8458461586670042e-16,
+    "FEXT_cross": 3.3944473220666955e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 6,
+    "V_relative": 3.8069512938563433e-16,
+    "I_relative": 1.0102672260093945e-15,
+    "NEXT_cross": 2.157426657503015e-16,
+    "FEXT_cross": 1.5979474519610235e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 7,
+    "V_relative": 4.939374871154667e-14,
+    "I_relative": 2.442101212549489e-14,
+    "NEXT_cross": 1.1142834751532258e-16,
+    "FEXT_cross": 6.854932139506792e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 7,
+    "V_relative": 5.431495544847463e-16,
+    "I_relative": 3.792050164051183e-16,
+    "NEXT_cross": 2.1740630021226935e-16,
+    "FEXT_cross": 2.3925946991881923e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 7,
+    "V_relative": 5.6389961165447754e-14,
+    "I_relative": 1.0756142587520946e-14,
+    "NEXT_cross": 1.5200653656176504e-16,
+    "FEXT_cross": 2.225203989941958e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 7,
+    "V_relative": 3.152206386260477e-16,
+    "I_relative": 3.7929870174354225e-16,
+    "NEXT_cross": 1.3154393112782492e-16,
+    "FEXT_cross": 2.3275273013797265e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 7,
+    "V_relative": 1.8556976058444834e-14,
+    "I_relative": 1.1829088473525861e-14,
+    "NEXT_cross": 6.435459153596262e-17,
+    "FEXT_cross": 1.436794929357382e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 7,
+    "V_relative": 2.9482342481989753e-16,
+    "I_relative": 4.2564834052239003e-16,
+    "NEXT_cross": 9.335106627848155e-17,
+    "FEXT_cross": 2.343264321413097e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 7,
+    "V_relative": 3.633691822748726e-14,
+    "I_relative": 1.098869146434419e-14,
+    "NEXT_cross": 1.5097149304861075e-16,
+    "FEXT_cross": 1.4485319458060328e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 7,
+    "V_relative": 3.802409235175346e-16,
+    "I_relative": 4.3676871256407195e-16,
+    "NEXT_cross": 1.807140703939158e-16,
+    "FEXT_cross": 2.340731478904642e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 8,
+    "V_relative": 3.7986656924135455e-14,
+    "I_relative": 6.664786697429006e-15,
+    "NEXT_cross": 5.864130735956548e-17,
+    "FEXT_cross": 6.561602386312091e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 8,
+    "V_relative": 1.0217324414257922e-15,
+    "I_relative": 1.0600189979871401e-15,
+    "NEXT_cross": 1.6750759530274053e-16,
+    "FEXT_cross": 2.5899049031766537e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 8,
+    "V_relative": 4.131548156835903e-14,
+    "I_relative": 7.634354169923233e-15,
+    "NEXT_cross": 4.248712378462821e-16,
+    "FEXT_cross": 5.378185948959144e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 8,
+    "V_relative": 8.741388688751448e-16,
+    "I_relative": 8.599880087447732e-16,
+    "NEXT_cross": 1.1679022832837456e-16,
+    "FEXT_cross": 2.441070356528542e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 8,
+    "V_relative": 1.2509739182928141e-14,
+    "I_relative": 6.098257539255194e-15,
+    "NEXT_cross": 2.1762117916577112e-16,
+    "FEXT_cross": 3.005564135264075e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 8,
+    "V_relative": 6.270344577998007e-16,
+    "I_relative": 7.76470233876524e-16,
+    "NEXT_cross": 1.5269805015090438e-16,
+    "FEXT_cross": 2.5055333973947503e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 8,
+    "V_relative": 1.4779385092615774e-14,
+    "I_relative": 5.810735148352365e-15,
+    "NEXT_cross": 3.1792009852097936e-16,
+    "FEXT_cross": 2.9961232728236913e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 8,
+    "V_relative": 6.989499194714405e-16,
+    "I_relative": 6.603887408646927e-16,
+    "NEXT_cross": 1.2600206576002444e-16,
+    "FEXT_cross": 2.5075553033530555e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 9,
+    "V_relative": 8.030526328523795e-15,
+    "I_relative": 6.9450562826902034e-15,
+    "NEXT_cross": 3.0777595699696734e-16,
+    "FEXT_cross": 2.5833494386181773e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 9,
+    "V_relative": 5.292938217389718e-16,
+    "I_relative": 7.669520546198558e-16,
+    "NEXT_cross": 6.779222803811468e-17,
+    "FEXT_cross": 1.1456858545497239e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 9,
+    "V_relative": 1.970930876488319e-14,
+    "I_relative": 6.4940702687577565e-15,
+    "NEXT_cross": 1.8530103897414902e-16,
+    "FEXT_cross": 2.1403361927495177e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 9,
+    "V_relative": 8.064595555920958e-16,
+    "I_relative": 1.066759485418128e-15,
+    "NEXT_cross": 1.3560006087443298e-16,
+    "FEXT_cross": 1.5385705562273021e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 9,
+    "V_relative": 5.303488908174841e-15,
+    "I_relative": 5.7755987251516684e-15,
+    "NEXT_cross": 3.086581011282378e-16,
+    "FEXT_cross": 1.6457464018222855e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 9,
+    "V_relative": 4.597129775729138e-16,
+    "I_relative": 6.34416194392345e-16,
+    "NEXT_cross": 8.096544235732717e-17,
+    "FEXT_cross": 9.747081548373725e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 9,
+    "V_relative": 1.1037563645277034e-14,
+    "I_relative": 5.268596077701923e-15,
+    "NEXT_cross": 1.119579837993064e-16,
+    "FEXT_cross": 1.6569100438159365e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 9,
+    "V_relative": 3.5616777917771573e-16,
+    "I_relative": 5.119895701226831e-16,
+    "NEXT_cross": 5.241489593334794e-17,
+    "FEXT_cross": 9.897947899305984e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 10,
+    "V_relative": 2.7358197882533066e-14,
+    "I_relative": 1.0262278310865412e-14,
+    "NEXT_cross": 2.7980668216866275e-16,
+    "FEXT_cross": 2.5072001765779566e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 10,
+    "V_relative": 5.759850881789976e-16,
+    "I_relative": 8.050667273930008e-16,
+    "NEXT_cross": 1.3518425395526058e-16,
+    "FEXT_cross": 6.073516318902814e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 10,
+    "V_relative": 2.7910043949235478e-14,
+    "I_relative": 6.610284385613242e-15,
+    "NEXT_cross": 1.6673524512133212e-16,
+    "FEXT_cross": 1.633346254746768e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 10,
+    "V_relative": 8.831508153068709e-16,
+    "I_relative": 1.0444604841268455e-15,
+    "NEXT_cross": 1.7566789672817614e-16,
+    "FEXT_cross": 3.0545149317762525e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 10,
+    "V_relative": 2.333071033226821e-14,
+    "I_relative": 6.6404398458735044e-15,
+    "NEXT_cross": 1.8068274745458888e-16,
+    "FEXT_cross": 1.1542107439572218e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 10,
+    "V_relative": 8.156942309293408e-16,
+    "I_relative": 9.726460610444308e-16,
+    "NEXT_cross": 5.1170961476079395e-17,
+    "FEXT_cross": 1.5641341195491313e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 10,
+    "V_relative": 1.2478178309780125e-14,
+    "I_relative": 5.8444866159388536e-15,
+    "NEXT_cross": 1.5220410698683776e-16,
+    "FEXT_cross": 1.1575301588245775e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 10,
+    "V_relative": 8.441590855146691e-16,
+    "I_relative": 9.1700033467341e-16,
+    "NEXT_cross": 2.0152031867653192e-16,
+    "FEXT_cross": 1.5767296890846802e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 11,
+    "V_relative": 3.9454197311952205e-14,
+    "I_relative": 1.105403389081022e-14,
+    "NEXT_cross": 4.587299366922533e-16,
+    "FEXT_cross": 5.04462167528795e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 11,
+    "V_relative": 6.107960042265413e-16,
+    "I_relative": 6.443678070979545e-16,
+    "NEXT_cross": 1.3998946064938725e-16,
+    "FEXT_cross": 3.0886136957801336e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 11,
+    "V_relative": 7.197461331216439e-15,
+    "I_relative": 6.780027399195778e-15,
+    "NEXT_cross": 1.4122587782320939e-16,
+    "FEXT_cross": 1.4099168650093208e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 11,
+    "V_relative": 3.5298886616957435e-16,
+    "I_relative": 3.968412712344952e-16,
+    "NEXT_cross": 1.8699017903009394e-16,
+    "FEXT_cross": 2.538252112774553e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 11,
+    "V_relative": 2.75810075732978e-14,
+    "I_relative": 6.883483772777844e-15,
+    "NEXT_cross": 4.0998540773614795e-16,
+    "FEXT_cross": 3.196701664233992e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 11,
+    "V_relative": 4.525544193563234e-16,
+    "I_relative": 3.8558504259664737e-16,
+    "NEXT_cross": 1.050493473375774e-16,
+    "FEXT_cross": 4.187077336490371e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 11,
+    "V_relative": 2.171703633811121e-14,
+    "I_relative": 6.467478450482421e-15,
+    "NEXT_cross": 1.9539886829324329e-16,
+    "FEXT_cross": 3.184692920246967e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 11,
+    "V_relative": 5.618289486970056e-16,
+    "I_relative": 4.913895303523981e-16,
+    "NEXT_cross": 1.8194401717551557e-16,
+    "FEXT_cross": 4.278524022819562e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 12,
+    "V_relative": 1.0422051403157092e-14,
+    "I_relative": 1.2813990235087475e-14,
+    "NEXT_cross": 1.4135857539154567e-16,
+    "FEXT_cross": 1.9492566782328943e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 12,
+    "V_relative": 6.3811429209102635e-16,
+    "I_relative": 9.324084756313589e-16,
+    "NEXT_cross": 1.2076810480241873e-16,
+    "FEXT_cross": 2.434868391760654e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 12,
+    "V_relative": 1.0629913547330308e-14,
+    "I_relative": 7.60473586773696e-15,
+    "NEXT_cross": 2.428238543492519e-16,
+    "FEXT_cross": 3.910362692060199e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 12,
+    "V_relative": 8.947891453140657e-16,
+    "I_relative": 9.85758558634184e-16,
+    "NEXT_cross": 9.495763719996315e-17,
+    "FEXT_cross": 1.1481419458696014e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 12,
+    "V_relative": 4.78952191397585e-15,
+    "I_relative": 8.506608378506377e-15,
+    "NEXT_cross": 1.8773561723962876e-16,
+    "FEXT_cross": 1.2455255854924647e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 12,
+    "V_relative": 4.732354776129866e-16,
+    "I_relative": 7.017993334118041e-16,
+    "NEXT_cross": 8.441017112620914e-17,
+    "FEXT_cross": 1.2688503302282729e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 12,
+    "V_relative": 5.9065968733319764e-15,
+    "I_relative": 7.49510766631036e-15,
+    "NEXT_cross": 1.7129681516132679e-16,
+    "FEXT_cross": 1.2345817564784635e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 12,
+    "V_relative": 1.0544151985524696e-15,
+    "I_relative": 7.600428571218784e-16,
+    "NEXT_cross": 1.0843017196977769e-16,
+    "FEXT_cross": 1.2591390052221677e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 13,
+    "V_relative": 2.9022647869187685e-14,
+    "I_relative": 1.365205291628954e-14,
+    "NEXT_cross": 7.443861342092899e-17,
+    "FEXT_cross": 2.7700583109358542e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 13,
+    "V_relative": 1.6985792268460432e-15,
+    "I_relative": 1.9050181888876744e-15,
+    "NEXT_cross": 1.312299714188356e-16,
+    "FEXT_cross": 2.1582429920058684e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 13,
+    "V_relative": 2.0708192725971385e-14,
+    "I_relative": 1.222726880075439e-14,
+    "NEXT_cross": 1.8814066298896423e-16,
+    "FEXT_cross": 3.4474349473192245e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 13,
+    "V_relative": 6.125099225030486e-16,
+    "I_relative": 5.018211250382782e-16,
+    "NEXT_cross": 2.0205436148232553e-16,
+    "FEXT_cross": 1.8610370557427184e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 13,
+    "V_relative": 2.6638571871447847e-14,
+    "I_relative": 1.1667156556236362e-14,
+    "NEXT_cross": 1.300376280233576e-16,
+    "FEXT_cross": 1.7938196412835155e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 13,
+    "V_relative": 1.6643603089097122e-15,
+    "I_relative": 1.8950535761707055e-15,
+    "NEXT_cross": 7.528056192469353e-17,
+    "FEXT_cross": 1.9351749339879163e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 13,
+    "V_relative": 2.3149042249847874e-14,
+    "I_relative": 1.0584145973177785e-14,
+    "NEXT_cross": 1.447032715254194e-16,
+    "FEXT_cross": 1.809012220012177e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 13,
+    "V_relative": 1.2886299523188176e-15,
+    "I_relative": 1.5117301224919753e-15,
+    "NEXT_cross": 2.1592168380682016e-16,
+    "FEXT_cross": 1.9366464000719355e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 14,
+    "V_relative": 1.1175401346476768e-14,
+    "I_relative": 2.394855426103096e-14,
+    "NEXT_cross": 2.5203702051932083e-16,
+    "FEXT_cross": 4.953268139984489e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 14,
+    "V_relative": 6.039008654596436e-16,
+    "I_relative": 9.150933956600717e-16,
+    "NEXT_cross": 1.3050836804384226e-16,
+    "FEXT_cross": 6.386137169230105e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 14,
+    "V_relative": 2.3064509901328682e-14,
+    "I_relative": 1.34970723166921e-14,
+    "NEXT_cross": 1.900689633994647e-16,
+    "FEXT_cross": 2.026218388289054e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 14,
+    "V_relative": 6.657584957863271e-16,
+    "I_relative": 6.193410217372755e-16,
+    "NEXT_cross": 2.188339982644101e-16,
+    "FEXT_cross": 3.19188684842078e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 14,
+    "V_relative": 1.3433769515821654e-14,
+    "I_relative": 1.683809407977489e-14,
+    "NEXT_cross": 3.3873297558207915e-16,
+    "FEXT_cross": 2.536341843141561e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 14,
+    "V_relative": 4.0121631002253077e-16,
+    "I_relative": 7.644984196066852e-16,
+    "NEXT_cross": 1.621275357425686e-16,
+    "FEXT_cross": 1.4332198270720178e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 14,
+    "V_relative": 1.317104013554205e-14,
+    "I_relative": 1.448361952199138e-14,
+    "NEXT_cross": 8.072068145987771e-17,
+    "FEXT_cross": 2.5424913708790833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 14,
+    "V_relative": 3.344985695059677e-16,
+    "I_relative": 6.684398361922961e-16,
+    "NEXT_cross": 1.4762646090515452e-16,
+    "FEXT_cross": 1.4313337738299445e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 15,
+    "V_relative": 1.709190296392845e-14,
+    "I_relative": 3.436508577090052e-14,
+    "NEXT_cross": 4.947546898854742e-16,
+    "FEXT_cross": 3.1665033968813367e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 15,
+    "V_relative": 1.2579437995369544e-15,
+    "I_relative": 1.1791137902171098e-15,
+    "NEXT_cross": 3.298545976297336e-17,
+    "FEXT_cross": 3.077380569552339e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 15,
+    "V_relative": 4.345143523881878e-14,
+    "I_relative": 2.698867601048411e-14,
+    "NEXT_cross": 2.4790771982926507e-15,
+    "FEXT_cross": 1.051527901577307e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 15,
+    "V_relative": 7.198221748334451e-16,
+    "I_relative": 9.383390362037544e-16,
+    "NEXT_cross": 7.60723235345826e-17,
+    "FEXT_cross": 1.236788451937969e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 15,
+    "V_relative": 3.091939555226239e-14,
+    "I_relative": 3.248277949332884e-14,
+    "NEXT_cross": 1.1561577245103898e-15,
+    "FEXT_cross": 5.434499580801833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 15,
+    "V_relative": 6.754685718879374e-16,
+    "I_relative": 8.84092980589106e-16,
+    "NEXT_cross": 5.5404206671619935e-17,
+    "FEXT_cross": 7.752206188360545e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 15,
+    "V_relative": 3.185132087009644e-14,
+    "I_relative": 2.388082393034444e-14,
+    "NEXT_cross": 2.091534570713403e-15,
+    "FEXT_cross": 5.428103295505533e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 15,
+    "V_relative": 3.293375243181108e-16,
+    "I_relative": 6.409445589903866e-16,
+    "NEXT_cross": 4.3261087966575746e-17,
+    "FEXT_cross": 7.753445758571918e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 16,
+    "V_relative": 1.7506699855148764e-14,
+    "I_relative": 3.0823860872448614e-14,
+    "NEXT_cross": 6.030392607251123e-16,
+    "FEXT_cross": 8.471742239291567e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 16,
+    "V_relative": 1.4846495783266277e-15,
+    "I_relative": 1.4510659288162884e-15,
+    "NEXT_cross": 5.188982656407943e-16,
+    "FEXT_cross": 5.57297394924805e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 16,
+    "V_relative": 1.8531598233210278e-14,
+    "I_relative": 1.0342971538646772e-14,
+    "NEXT_cross": 8.25348291381461e-16,
+    "FEXT_cross": 1.3337967665425795e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 16,
+    "V_relative": 7.042372969935348e-16,
+    "I_relative": 8.869438659472862e-16,
+    "NEXT_cross": 8.38142726549943e-17,
+    "FEXT_cross": 1.6036410290330036e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 16,
+    "V_relative": 1.3197384441686816e-14,
+    "I_relative": 2.2729354086399338e-14,
+    "NEXT_cross": 5.864028127153606e-16,
+    "FEXT_cross": 2.517427384548179e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 16,
+    "V_relative": 8.821872874039935e-16,
+    "I_relative": 1.274746902554421e-15,
+    "NEXT_cross": 4.442232294894531e-16,
+    "FEXT_cross": 3.457648739483719e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 16,
+    "V_relative": 1.5590266827356846e-14,
+    "I_relative": 1.733472390510759e-14,
+    "NEXT_cross": 9.354388707423669e-16,
+    "FEXT_cross": 2.5365189621601577e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 16,
+    "V_relative": 8.155201387769251e-16,
+    "I_relative": 9.76831938480758e-16,
+    "NEXT_cross": 2.670337230850067e-16,
+    "FEXT_cross": 3.4567939430860093e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 17,
+    "V_relative": 3.644380790491076e-15,
+    "I_relative": 1.3888955154766012e-14,
+    "NEXT_cross": 1.9517918854875083e-16,
+    "FEXT_cross": 1.0445060255390935e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 17,
+    "V_relative": 1.4141471060543053e-16,
+    "I_relative": 3.265129908788914e-16,
+    "NEXT_cross": 4.326866892025917e-17,
+    "FEXT_cross": 6.698608791539634e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 17,
+    "V_relative": 6.9680382739442444e-15,
+    "I_relative": 7.138664374429319e-15,
+    "NEXT_cross": 1.1886511787245615e-16,
+    "FEXT_cross": 1.3944395599294887e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 17,
+    "V_relative": 4.876703824217134e-16,
+    "I_relative": 4.1950355905043286e-16,
+    "NEXT_cross": 4.077133584184263e-17,
+    "FEXT_cross": 3.442482755671748e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 17,
+    "V_relative": 4.496930933857025e-15,
+    "I_relative": 1.1941831947738314e-14,
+    "NEXT_cross": 1.7538595163485865e-16,
+    "FEXT_cross": 8.177802865431017e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 17,
+    "V_relative": 3.241881297862781e-16,
+    "I_relative": 3.16419539244523e-16,
+    "NEXT_cross": 3.8356153959259806e-17,
+    "FEXT_cross": 4.4450016486394216e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 17,
+    "V_relative": 5.345498986356883e-15,
+    "I_relative": 9.01309385386247e-15,
+    "NEXT_cross": 1.0964414941335026e-16,
+    "FEXT_cross": 8.10029639081893e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 17,
+    "V_relative": 3.0229414892893423e-16,
+    "I_relative": 2.8174410695831675e-16,
+    "NEXT_cross": 4.184396255911991e-17,
+    "FEXT_cross": 4.4737078945787545e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 18,
+    "V_relative": 1.0424522768330218e-14,
+    "I_relative": 1.2107544233759134e-14,
+    "NEXT_cross": 4.342440859609252e-16,
+    "FEXT_cross": 3.3435361494548443e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 18,
+    "V_relative": 3.446838281245315e-16,
+    "I_relative": 3.119035034524941e-16,
+    "NEXT_cross": 1.3749851994206875e-16,
+    "FEXT_cross": 1.6780757512815245e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 18,
+    "V_relative": 7.266335344774248e-15,
+    "I_relative": 1.2880192096368409e-14,
+    "NEXT_cross": 5.17727326946795e-17,
+    "FEXT_cross": 3.4435136609983073e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 18,
+    "V_relative": 5.256530182186383e-16,
+    "I_relative": 5.064982041018629e-16,
+    "NEXT_cross": 1.3201385851531065e-16,
+    "FEXT_cross": 1.9044664856352731e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 18,
+    "V_relative": 6.646383863580951e-15,
+    "I_relative": 1.238545833805218e-14,
+    "NEXT_cross": 3.58849038873727e-16,
+    "FEXT_cross": 3.3325569370368174e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 18,
+    "V_relative": 4.773595982517682e-16,
+    "I_relative": 6.063511656805143e-16,
+    "NEXT_cross": 1.0352285736225984e-16,
+    "FEXT_cross": 1.6818579396381278e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 18,
+    "V_relative": 9.65247026389837e-15,
+    "I_relative": 1.252054020676403e-14,
+    "NEXT_cross": 3.0382104708714953e-16,
+    "FEXT_cross": 3.3479610535429774e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 18,
+    "V_relative": 3.2256336306619604e-16,
+    "I_relative": 5.69515880948506e-16,
+    "NEXT_cross": 1.6621014015658886e-16,
+    "FEXT_cross": 1.684959883404851e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 19,
+    "V_relative": 1.3697888375098044e-14,
+    "I_relative": 2.0141122016050217e-14,
+    "NEXT_cross": 3.214570080344135e-16,
+    "FEXT_cross": 5.074533447277185e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 19,
+    "V_relative": 5.497579039023584e-16,
+    "I_relative": 6.353285622151198e-16,
+    "NEXT_cross": 2.8011552455169007e-16,
+    "FEXT_cross": 3.9030562930657566e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 19,
+    "V_relative": 1.2941200594993401e-14,
+    "I_relative": 1.8989451227291717e-14,
+    "NEXT_cross": 1.6535514082046815e-16,
+    "FEXT_cross": 4.8191498983477e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 19,
+    "V_relative": 8.964508266084488e-16,
+    "I_relative": 1.0316686030822562e-15,
+    "NEXT_cross": 2.279405565627125e-16,
+    "FEXT_cross": 2.952975439825635e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 19,
+    "V_relative": 1.7381869448636107e-14,
+    "I_relative": 2.31560113116691e-14,
+    "NEXT_cross": 2.45431116632383e-16,
+    "FEXT_cross": 7.558080970642535e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 19,
+    "V_relative": 8.90008577461116e-16,
+    "I_relative": 8.67272354458803e-16,
+    "NEXT_cross": 3.2245816848432146e-16,
+    "FEXT_cross": 3.4314709723009587e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 19,
+    "V_relative": 9.717512282026027e-15,
+    "I_relative": 1.9364614154165782e-14,
+    "NEXT_cross": 9.372825881882857e-17,
+    "FEXT_cross": 7.760907422089317e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 19,
+    "V_relative": 8.109660390575703e-16,
+    "I_relative": 1.0058642188508444e-15,
+    "NEXT_cross": 1.8865776917670667e-16,
+    "FEXT_cross": 3.4209456453561856e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 20,
+    "V_relative": 7.721327467992207e-15,
+    "I_relative": 1.3918106375500258e-14,
+    "NEXT_cross": 1.3440595938650335e-16,
+    "FEXT_cross": 5.681946104544865e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 20,
+    "V_relative": 7.629440979299968e-16,
+    "I_relative": 8.356130557067269e-16,
+    "NEXT_cross": 1.219365025743989e-16,
+    "FEXT_cross": 1.1851417121390642e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 20,
+    "V_relative": 3.6386440675612944e-15,
+    "I_relative": 6.135169310729356e-15,
+    "NEXT_cross": 1.7907724976887161e-16,
+    "FEXT_cross": 8.802815310401816e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 20,
+    "V_relative": 1.0873347306578319e-15,
+    "I_relative": 9.968985595468635e-16,
+    "NEXT_cross": 2.788062303949171e-16,
+    "FEXT_cross": 3.946769480699049e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 20,
+    "V_relative": 7.575208815673393e-15,
+    "I_relative": 1.505400638555626e-14,
+    "NEXT_cross": 2.227259043057275e-16,
+    "FEXT_cross": 5.913013415062196e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 20,
+    "V_relative": 5.741042299683456e-16,
+    "I_relative": 6.180417449767317e-16,
+    "NEXT_cross": 2.2079282119011103e-16,
+    "FEXT_cross": 2.470375824811777e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 20,
+    "V_relative": 9.5175909515426e-15,
+    "I_relative": 1.0152352035186594e-14,
+    "NEXT_cross": 7.056190648686033e-17,
+    "FEXT_cross": 5.915477994769813e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 20,
+    "V_relative": 1.030528495320448e-15,
+    "I_relative": 7.766077760615505e-16,
+    "NEXT_cross": 2.0278019197061926e-16,
+    "FEXT_cross": 2.4716144134497973e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 21,
+    "V_relative": 4.291725457595074e-14,
+    "I_relative": 3.510090072411902e-14,
+    "NEXT_cross": 2.6861480999676398e-15,
+    "FEXT_cross": 3.840723135804212e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 21,
+    "V_relative": 6.435718571058504e-16,
+    "I_relative": 7.074570392208673e-16,
+    "NEXT_cross": 3.0818530189630165e-16,
+    "FEXT_cross": 4.755398636828248e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 21,
+    "V_relative": 1.3941224806964879e-14,
+    "I_relative": 2.6501068505875336e-14,
+    "NEXT_cross": 5.75708579271062e-16,
+    "FEXT_cross": 6.46259620551267e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 21,
+    "V_relative": 7.023348028196843e-16,
+    "I_relative": 7.305290960370256e-16,
+    "NEXT_cross": 2.4208183034546127e-16,
+    "FEXT_cross": 3.2555575064768723e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 21,
+    "V_relative": 3.6904229257494835e-14,
+    "I_relative": 3.974400855076891e-14,
+    "NEXT_cross": 3.5291207064755828e-15,
+    "FEXT_cross": 2.1589450088929085e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 21,
+    "V_relative": 3.257985997117853e-16,
+    "I_relative": 4.766783152100236e-16,
+    "NEXT_cross": 2.6889615544015987e-16,
+    "FEXT_cross": 7.726193867156874e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 21,
+    "V_relative": 3.9454263180968e-14,
+    "I_relative": 3.815107410045959e-14,
+    "NEXT_cross": 1.2828780422964457e-15,
+    "FEXT_cross": 2.1571250240074052e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 21,
+    "V_relative": 5.626357282892595e-16,
+    "I_relative": 6.683355186548465e-16,
+    "NEXT_cross": 2.2140523331415386e-16,
+    "FEXT_cross": 7.873375847685577e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 22,
+    "V_relative": 1.1072081812331363e-14,
+    "I_relative": 9.075616980815639e-15,
+    "NEXT_cross": 1.2849712397234505e-16,
+    "FEXT_cross": 1.984794230299409e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 22,
+    "V_relative": 6.942453686672845e-16,
+    "I_relative": 5.402835163119004e-16,
+    "NEXT_cross": 2.292400317811545e-16,
+    "FEXT_cross": 2.8421086740422403e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 22,
+    "V_relative": 9.407739416684898e-15,
+    "I_relative": 1.778925817859874e-14,
+    "NEXT_cross": 6.096066516945e-16,
+    "FEXT_cross": 6.6193266676543e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 22,
+    "V_relative": 8.28202635054157e-16,
+    "I_relative": 1.012377250317883e-15,
+    "NEXT_cross": 1.3162218839385837e-16,
+    "FEXT_cross": 1.9067868416040623e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 22,
+    "V_relative": 1.190103451456494e-14,
+    "I_relative": 2.004567522854614e-14,
+    "NEXT_cross": 4.92377322000377e-16,
+    "FEXT_cross": 2.3467251880102674e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 22,
+    "V_relative": 5.854879678658694e-16,
+    "I_relative": 6.088865903722247e-16,
+    "NEXT_cross": 2.6079479828866395e-16,
+    "FEXT_cross": 1.0666140570577929e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 22,
+    "V_relative": 1.573466661382933e-14,
+    "I_relative": 1.8464651942132243e-14,
+    "NEXT_cross": 6.145523889388196e-16,
+    "FEXT_cross": 2.340009730892619e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 22,
+    "V_relative": 9.168288465133553e-16,
+    "I_relative": 7.082598981821987e-16,
+    "NEXT_cross": 2.1814365950807634e-17,
+    "FEXT_cross": 1.0830888028198043e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 23,
+    "V_relative": 1.0094222435749332e-14,
+    "I_relative": 1.517418813967266e-14,
+    "NEXT_cross": 4.522034659187829e-16,
+    "FEXT_cross": 8.175892760501063e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 23,
+    "V_relative": 6.693501527672601e-16,
+    "I_relative": 5.698521874243998e-16,
+    "NEXT_cross": 2.149326896035877e-16,
+    "FEXT_cross": 2.0557593959486344e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 23,
+    "V_relative": 1.5875105957725302e-14,
+    "I_relative": 1.699309022598499e-14,
+    "NEXT_cross": 3.6788323357253907e-16,
+    "FEXT_cross": 6.567789042215069e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 23,
+    "V_relative": 1.461774265219038e-15,
+    "I_relative": 1.3846884574619137e-15,
+    "NEXT_cross": 1.4711377034764264e-16,
+    "FEXT_cross": 4.1263167555067274e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 23,
+    "V_relative": 2.7190336889979145e-14,
+    "I_relative": 2.6018452377807718e-14,
+    "NEXT_cross": 4.144285902549173e-16,
+    "FEXT_cross": 6.655313781729458e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 23,
+    "V_relative": 1.0869612088712375e-15,
+    "I_relative": 1.009415375539274e-15,
+    "NEXT_cross": 3.092472889897059e-16,
+    "FEXT_cross": 2.990194702844768e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 23,
+    "V_relative": 1.6883936314384905e-14,
+    "I_relative": 2.087356587810351e-14,
+    "NEXT_cross": 4.1415515406608265e-16,
+    "FEXT_cross": 6.640455544952477e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 23,
+    "V_relative": 1.09101873978734e-15,
+    "I_relative": 1.0196927713347113e-15,
+    "NEXT_cross": 2.5175826382099915e-16,
+    "FEXT_cross": 2.9776202485207464e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 24,
+    "V_relative": 1.1429065957074023e-14,
+    "I_relative": 1.4840111654912347e-14,
+    "NEXT_cross": 9.851725148749562e-16,
+    "FEXT_cross": 1.755505855461582e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 24,
+    "V_relative": 7.489051956196768e-16,
+    "I_relative": 5.702894453612549e-16,
+    "NEXT_cross": 1.9234239283300163e-16,
+    "FEXT_cross": 3.8582958412080577e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 24,
+    "V_relative": 1.0843620698320268e-14,
+    "I_relative": 2.2549966509485376e-14,
+    "NEXT_cross": 1.6482183922281495e-16,
+    "FEXT_cross": 2.7040885744303694e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 24,
+    "V_relative": 1.2607416516962724e-15,
+    "I_relative": 7.251687619166724e-16,
+    "NEXT_cross": 3.3446809362277605e-16,
+    "FEXT_cross": 5.747527399338514e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 24,
+    "V_relative": 1.5186413301562786e-14,
+    "I_relative": 3.938676940059786e-14,
+    "NEXT_cross": 8.556850571858652e-16,
+    "FEXT_cross": 7.476437675194702e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 24,
+    "V_relative": 1.008093355757777e-15,
+    "I_relative": 8.428625805031547e-16,
+    "NEXT_cross": 3.9363999510975123e-16,
+    "FEXT_cross": 3.5496601636333984e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 24,
+    "V_relative": 1.9715230227206778e-14,
+    "I_relative": 3.420489881539455e-14,
+    "NEXT_cross": 3.579349426497905e-16,
+    "FEXT_cross": 7.471198898832067e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 24,
+    "V_relative": 1.2125393860899114e-15,
+    "I_relative": 6.735080773056938e-16,
+    "NEXT_cross": 2.34491331336053e-16,
+    "FEXT_cross": 3.5479418661204794e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 25,
+    "V_relative": 1.1955114567388445e-14,
+    "I_relative": 2.558365495347289e-14,
+    "NEXT_cross": 8.159383135509769e-17,
+    "FEXT_cross": 2.072500327350369e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 25,
+    "V_relative": 1.1398603474040653e-15,
+    "I_relative": 9.884911487066773e-16,
+    "NEXT_cross": 3.0875087415757897e-16,
+    "FEXT_cross": 5.661494172367209e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 25,
+    "V_relative": 2.0881729601506064e-14,
+    "I_relative": 2.3366945560325995e-14,
+    "NEXT_cross": 2.924895547179214e-16,
+    "FEXT_cross": 5.36539862502265e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 25,
+    "V_relative": 1.4386789979002179e-15,
+    "I_relative": 1.1009334597652584e-15,
+    "NEXT_cross": 4.768983512234419e-16,
+    "FEXT_cross": 7.982383383304942e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 25,
+    "V_relative": 2.6694400171011237e-14,
+    "I_relative": 6.747781698483601e-14,
+    "NEXT_cross": 1.7228409198325498e-16,
+    "FEXT_cross": 1.8522939334248413e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 25,
+    "V_relative": 7.793215215891015e-16,
+    "I_relative": 1.0207438946613126e-15,
+    "NEXT_cross": 6.178096597126948e-16,
+    "FEXT_cross": 5.5720221162246665e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 25,
+    "V_relative": 2.064601895694933e-14,
+    "I_relative": 4.6843906845303066e-14,
+    "NEXT_cross": 9.469281748258391e-17,
+    "FEXT_cross": 1.8876839091779066e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 25,
+    "V_relative": 6.486913309337071e-16,
+    "I_relative": 8.984996013863398e-16,
+    "NEXT_cross": 1.6035639688864208e-16,
+    "FEXT_cross": 5.567587498403217e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 26,
+    "V_relative": 1.494933280370707e-14,
+    "I_relative": 1.6424630418381823e-14,
+    "NEXT_cross": 6.985764987502528e-17,
+    "FEXT_cross": 1.5877116593229401e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 26,
+    "V_relative": 1.7037079117830949e-15,
+    "I_relative": 1.2982814357006379e-15,
+    "NEXT_cross": 7.010354748274153e-16,
+    "FEXT_cross": 1.2725533716919003e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 26,
+    "V_relative": 1.3568793071276586e-14,
+    "I_relative": 1.2389585324881443e-14,
+    "NEXT_cross": 3.705896321912936e-16,
+    "FEXT_cross": 6.787021188206577e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 26,
+    "V_relative": 1.0988311894120952e-15,
+    "I_relative": 8.875288199831792e-16,
+    "NEXT_cross": 5.009658473829641e-16,
+    "FEXT_cross": 8.748351799818161e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 26,
+    "V_relative": 4.214596179783258e-14,
+    "I_relative": 4.6063594745763785e-14,
+    "NEXT_cross": 1.3844846776505997e-16,
+    "FEXT_cross": 3.5926795637821094e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 26,
+    "V_relative": 1.5589609829989476e-15,
+    "I_relative": 1.227312801914809e-15,
+    "NEXT_cross": 4.714704601808272e-16,
+    "FEXT_cross": 1.0650429221030905e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 26,
+    "V_relative": 3.113832753863779e-14,
+    "I_relative": 3.442806705322372e-14,
+    "NEXT_cross": 3.566876725680188e-16,
+    "FEXT_cross": 3.578087586053243e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 26,
+    "V_relative": 1.6232050873227574e-15,
+    "I_relative": 1.2190986922102692e-15,
+    "NEXT_cross": 7.275252717651604e-16,
+    "FEXT_cross": 1.0633469386761373e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 27,
+    "V_relative": 4.600295175786542e-14,
+    "I_relative": 1.685714135546597e-14,
+    "NEXT_cross": 1.7418429169003644e-16,
+    "FEXT_cross": 3.7792112513716943e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 27,
+    "V_relative": 1.3404252861843808e-15,
+    "I_relative": 1.0210107145123913e-15,
+    "NEXT_cross": 8.702583702161642e-17,
+    "FEXT_cross": 2.130353208502838e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 27,
+    "V_relative": 2.4733893986297885e-14,
+    "I_relative": 1.8009250656047295e-14,
+    "NEXT_cross": 2.4664811279874145e-16,
+    "FEXT_cross": 2.8640110158571694e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 27,
+    "V_relative": 3.152925303243554e-15,
+    "I_relative": 1.7641693062913347e-15,
+    "NEXT_cross": 5.176028551136412e-16,
+    "FEXT_cross": 1.0277451583655122e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 27,
+    "V_relative": 5.8553921125678e-14,
+    "I_relative": 5.916553801537042e-14,
+    "NEXT_cross": 7.236340248120187e-16,
+    "FEXT_cross": 1.9011815499723771e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 27,
+    "V_relative": 2.0903203476900685e-15,
+    "I_relative": 1.1732166915130445e-15,
+    "NEXT_cross": 3.393932422601822e-16,
+    "FEXT_cross": 6.197726322016949e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 27,
+    "V_relative": 3.152227309833947e-14,
+    "I_relative": 4.681573906184089e-14,
+    "NEXT_cross": 6.26650625172168e-16,
+    "FEXT_cross": 1.927466083817316e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 27,
+    "V_relative": 2.7224107049210053e-15,
+    "I_relative": 1.37938099093922e-15,
+    "NEXT_cross": 4.627889064838563e-16,
+    "FEXT_cross": 6.184525530917351e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 28,
+    "V_relative": 5.010768479605481e-14,
+    "I_relative": 3.0074275008595345e-14,
+    "NEXT_cross": 3.6201918274657653e-16,
+    "FEXT_cross": 7.205085838993111e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 28,
+    "V_relative": 1.3247839703200948e-15,
+    "I_relative": 1.1354597093665764e-15,
+    "NEXT_cross": 1.8745977105474454e-16,
+    "FEXT_cross": 3.597906871132355e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 28,
+    "V_relative": 4.09862555296702e-14,
+    "I_relative": 1.8143809692357693e-14,
+    "NEXT_cross": 3.950743493486211e-16,
+    "FEXT_cross": 7.945721223632007e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 28,
+    "V_relative": 1.7322877535294944e-15,
+    "I_relative": 8.07350858943847e-16,
+    "NEXT_cross": 1.6153956161987473e-16,
+    "FEXT_cross": 3.2315356911171854e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 28,
+    "V_relative": 9.334949216441148e-14,
+    "I_relative": 9.755184830931191e-14,
+    "NEXT_cross": 1.4845917600589496e-16,
+    "FEXT_cross": 7.008364171527425e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 28,
+    "V_relative": 1.1451528088817518e-15,
+    "I_relative": 9.081604085293859e-16,
+    "NEXT_cross": 3.213561567808981e-16,
+    "FEXT_cross": 3.311812984203042e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 28,
+    "V_relative": 8.550933637999844e-14,
+    "I_relative": 7.083678059973099e-14,
+    "NEXT_cross": 6.553838670792777e-16,
+    "FEXT_cross": 6.982218940618969e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 28,
+    "V_relative": 1.318657106927542e-15,
+    "I_relative": 5.679315949704492e-16,
+    "NEXT_cross": 3.231137351729906e-17,
+    "FEXT_cross": 3.322825315201526e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 29,
+    "V_relative": 7.987326744733133e-14,
+    "I_relative": 7.005566595111776e-14,
+    "NEXT_cross": 1.2632853683906558e-16,
+    "FEXT_cross": 2.8818563110881347e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 29,
+    "V_relative": 4.187978191253053e-15,
+    "I_relative": 1.3702922434415763e-15,
+    "NEXT_cross": 2.4178639632967183e-16,
+    "FEXT_cross": 5.223781149925373e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 29,
+    "V_relative": 1.3652223727295264e-13,
+    "I_relative": 1.8356657215732628e-14,
+    "NEXT_cross": 7.663096458504904e-17,
+    "FEXT_cross": 1.3220476504129858e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 29,
+    "V_relative": 5.314925116778409e-15,
+    "I_relative": 1.690337937082139e-15,
+    "NEXT_cross": 1.9688701784507872e-16,
+    "FEXT_cross": 4.208742996839856e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 29,
+    "V_relative": 1.4457843723590122e-13,
+    "I_relative": 6.366226800905457e-14,
+    "NEXT_cross": 5.286293704943085e-16,
+    "FEXT_cross": 1.9476835078546662e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 29,
+    "V_relative": 5.106934873880556e-15,
+    "I_relative": 1.6230269805911205e-15,
+    "NEXT_cross": 5.628472715805726e-17,
+    "FEXT_cross": 3.4401160702050387e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 29,
+    "V_relative": 6.390723822615945e-14,
+    "I_relative": 5.6274453335509235e-14,
+    "NEXT_cross": 5.400471243734714e-16,
+    "FEXT_cross": 1.707892441727159e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 29,
+    "V_relative": 4.363409744023403e-15,
+    "I_relative": 1.4752985375019037e-15,
+    "NEXT_cross": 3.7690969334529325e-16,
+    "FEXT_cross": 3.424310684525183e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 30,
+    "V_relative": 1.2632131657826438e-13,
+    "I_relative": 7.940126438399229e-14,
+    "NEXT_cross": 5.031025768526743e-16,
+    "FEXT_cross": 1.1102063375219118e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 30,
+    "V_relative": 8.811850222948834e-15,
+    "I_relative": 2.462644560115803e-15,
+    "NEXT_cross": 2.2123515306828305e-16,
+    "FEXT_cross": 4.910379159848872e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 30,
+    "V_relative": 2.898551436554713e-13,
+    "I_relative": 1.2067723797996633e-14,
+    "NEXT_cross": 3.422601971412624e-16,
+    "FEXT_cross": 6.837141767659203e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 30,
+    "V_relative": 4.459673149082768e-15,
+    "I_relative": 1.5314685249934736e-15,
+    "NEXT_cross": 2.83292428206293e-16,
+    "FEXT_cross": 6.395248116825296e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 30,
+    "V_relative": 7.582543539702349e-13,
+    "I_relative": 5.793196064194566e-14,
+    "NEXT_cross": 4.455438860015925e-16,
+    "FEXT_cross": 7.786893215606374e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 30,
+    "V_relative": 4.2538484156346865e-15,
+    "I_relative": 1.4978332605787089e-15,
+    "NEXT_cross": 1.9229884555249012e-16,
+    "FEXT_cross": 3.619756463219119e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 30,
+    "V_relative": 7.31887655037146e-13,
+    "I_relative": 4.801557536984177e-14,
+    "NEXT_cross": 2.52116112062446e-16,
+    "FEXT_cross": 7.683938175733083e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 30,
+    "V_relative": 8.327640320080945e-15,
+    "I_relative": 2.353026997601491e-15,
+    "NEXT_cross": 3.723849527767096e-16,
+    "FEXT_cross": 3.621099439810047e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 31,
+    "V_relative": 9.241261106733828e-14,
+    "I_relative": 2.6208885089333782e-14,
+    "NEXT_cross": 1.2816925227443923e-16,
+    "FEXT_cross": 3.505067925383324e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 31,
+    "V_relative": 5.140325459752684e-15,
+    "I_relative": 1.5801585130123862e-15,
+    "NEXT_cross": 2.7252303738806787e-16,
+    "FEXT_cross": 6.41948720032985e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 31,
+    "V_relative": 3.549939917614946e-14,
+    "I_relative": 9.817759449692846e-15,
+    "NEXT_cross": 6.994188550838587e-16,
+    "FEXT_cross": 1.6977571309100241e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 31,
+    "V_relative": 2.422675282360749e-15,
+    "I_relative": 7.771944234086911e-16,
+    "NEXT_cross": 1.2785333447246735e-16,
+    "FEXT_cross": 2.5561987067583614e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 31,
+    "V_relative": 8.901001668912698e-14,
+    "I_relative": 2.0111383552568907e-14,
+    "NEXT_cross": 8.357891650564136e-16,
+    "FEXT_cross": 7.209088351589439e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 31,
+    "V_relative": 2.6409908592455257e-15,
+    "I_relative": 8.523612907993133e-16,
+    "NEXT_cross": 2.5835841793473095e-16,
+    "FEXT_cross": 4.3560226585054663e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 31,
+    "V_relative": 1.3830115679870238e-13,
+    "I_relative": 1.7880930179565282e-14,
+    "NEXT_cross": 7.220884901959398e-16,
+    "FEXT_cross": 7.183896091193291e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 31,
+    "V_relative": 4.684950025482855e-15,
+    "I_relative": 1.2492070912791967e-15,
+    "NEXT_cross": 3.2518197235047623e-16,
+    "FEXT_cross": 4.3625068177494297e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 32,
+    "V_relative": 3.880817820592944e-14,
+    "I_relative": 1.839382622207802e-14,
+    "NEXT_cross": 3.162888927052883e-16,
+    "FEXT_cross": 8.24472362492948e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 32,
+    "V_relative": 2.676996688784055e-15,
+    "I_relative": 1.4846888177147815e-15,
+    "NEXT_cross": 3.388151055235029e-16,
+    "FEXT_cross": 8.011269469095037e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 32,
+    "V_relative": 1.1283161839353564e-14,
+    "I_relative": 8.458688134799045e-15,
+    "NEXT_cross": 4.428216963660109e-16,
+    "FEXT_cross": 1.0881585111748334e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 32,
+    "V_relative": 1.6912806195674778e-15,
+    "I_relative": 8.661779547519162e-16,
+    "NEXT_cross": 1.6586466647547464e-16,
+    "FEXT_cross": 5.822435227848044e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 32,
+    "V_relative": 1.6220549698689912e-14,
+    "I_relative": 1.788428545662379e-14,
+    "NEXT_cross": 4.851864988602332e-16,
+    "FEXT_cross": 9.117801016013975e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 32,
+    "V_relative": 1.6712501706587322e-15,
+    "I_relative": 1.2845110649335931e-15,
+    "NEXT_cross": 5.537950438069515e-16,
+    "FEXT_cross": 4.321104633183091e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 32,
+    "V_relative": 4.540904583958626e-14,
+    "I_relative": 1.3795588397570439e-14,
+    "NEXT_cross": 2.460735427193759e-16,
+    "FEXT_cross": 8.983587837057016e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 32,
+    "V_relative": 2.1657709271938178e-15,
+    "I_relative": 9.99611890916582e-16,
+    "NEXT_cross": 7.882499472172634e-16,
+    "FEXT_cross": 4.31310335678358e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 33,
+    "V_relative": 2.0420816544896218e-14,
+    "I_relative": 1.4032169499062564e-14,
+    "NEXT_cross": 2.1625506968912812e-16,
+    "FEXT_cross": 4.900422258728243e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 33,
+    "V_relative": 1.3343526775065935e-15,
+    "I_relative": 1.1029305657050863e-15,
+    "NEXT_cross": 3.2847358229759346e-16,
+    "FEXT_cross": 6.567621314658246e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 33,
+    "V_relative": 2.7432455297671525e-14,
+    "I_relative": 1.2481203010978969e-14,
+    "NEXT_cross": 1.0766774758152933e-15,
+    "FEXT_cross": 2.78646711571413e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 33,
+    "V_relative": 7.098381520079031e-16,
+    "I_relative": 6.534917456152587e-16,
+    "NEXT_cross": 2.3183731739002744e-16,
+    "FEXT_cross": 7.766878467644654e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 33,
+    "V_relative": 3.5484681804580366e-14,
+    "I_relative": 2.2270048503393386e-14,
+    "NEXT_cross": 5.534353292587363e-16,
+    "FEXT_cross": 1.2694533893101931e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 33,
+    "V_relative": 1.084402411581547e-15,
+    "I_relative": 8.381454006213143e-16,
+    "NEXT_cross": 3.800934527474302e-16,
+    "FEXT_cross": 2.969020888114821e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 33,
+    "V_relative": 3.0186510158529796e-14,
+    "I_relative": 1.6901238501692766e-14,
+    "NEXT_cross": 9.054685931475688e-16,
+    "FEXT_cross": 1.264718046694295e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 33,
+    "V_relative": 7.848802388698519e-16,
+    "I_relative": 9.568005761177157e-16,
+    "NEXT_cross": 1.574963478606013e-16,
+    "FEXT_cross": 2.962980045493536e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 34,
+    "V_relative": 2.178010725521276e-14,
+    "I_relative": 1.1846385181808784e-14,
+    "NEXT_cross": 4.85800615039817e-16,
+    "FEXT_cross": 1.3757909251461635e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 34,
+    "V_relative": 2.094200876626408e-15,
+    "I_relative": 1.9400305749997917e-15,
+    "NEXT_cross": 4.545058916408524e-16,
+    "FEXT_cross": 1.0055450046898803e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 34,
+    "V_relative": 1.1444093822239399e-14,
+    "I_relative": 1.1108784187487356e-14,
+    "NEXT_cross": 1.3173881791247154e-16,
+    "FEXT_cross": 6.392631642348735e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 34,
+    "V_relative": 1.3525945876666e-15,
+    "I_relative": 1.198868420405789e-15,
+    "NEXT_cross": 1.9192525298227617e-16,
+    "FEXT_cross": 5.195998093060349e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 34,
+    "V_relative": 1.3723584435205466e-14,
+    "I_relative": 1.50730741572576e-14,
+    "NEXT_cross": 8.755276526894518e-16,
+    "FEXT_cross": 4.594285341637852e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 34,
+    "V_relative": 1.278234294648918e-15,
+    "I_relative": 1.2700812812250869e-15,
+    "NEXT_cross": 3.5030946343104605e-16,
+    "FEXT_cross": 7.26064482195773e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 34,
+    "V_relative": 1.7647672793442488e-14,
+    "I_relative": 1.270420797758041e-14,
+    "NEXT_cross": 8.1905119355033245e-16,
+    "FEXT_cross": 4.617335906284111e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 34,
+    "V_relative": 1.4300935737330755e-15,
+    "I_relative": 1.226101856206168e-15,
+    "NEXT_cross": 2.8206573380375884e-16,
+    "FEXT_cross": 7.256939137680387e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 35,
+    "V_relative": 1.6286482851270687e-14,
+    "I_relative": 1.932711006988576e-14,
+    "NEXT_cross": 1.6353341636476173e-16,
+    "FEXT_cross": 2.5652134365732495e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 35,
+    "V_relative": 1.6332611639635666e-15,
+    "I_relative": 1.3596565487681656e-15,
+    "NEXT_cross": 2.4877715217515683e-16,
+    "FEXT_cross": 7.899392394298243e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 35,
+    "V_relative": 9.882088801687612e-15,
+    "I_relative": 8.554667784656499e-15,
+    "NEXT_cross": 2.4564992357016325e-16,
+    "FEXT_cross": 6.777844990024178e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 35,
+    "V_relative": 8.025514399156621e-16,
+    "I_relative": 4.0416293589487416e-16,
+    "NEXT_cross": 7.627431635071566e-17,
+    "FEXT_cross": 1.7648317972844817e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 35,
+    "V_relative": 1.5850587007250346e-14,
+    "I_relative": 1.968247256802302e-14,
+    "NEXT_cross": 6.3046852282987455e-16,
+    "FEXT_cross": 2.881309671728759e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 35,
+    "V_relative": 1.2717061952478747e-15,
+    "I_relative": 1.0323907107216948e-15,
+    "NEXT_cross": 6.807080256418564e-17,
+    "FEXT_cross": 4.769952819789816e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 35,
+    "V_relative": 1.5916728431653806e-14,
+    "I_relative": 1.629170202523794e-14,
+    "NEXT_cross": 5.054030261055786e-16,
+    "FEXT_cross": 2.8721389652097616e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 35,
+    "V_relative": 1.165444610006135e-15,
+    "I_relative": 6.66165905800743e-16,
+    "NEXT_cross": 1.4867781247161405e-16,
+    "FEXT_cross": 4.777464862219628e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 36,
+    "V_relative": 2.1070154619793394e-14,
+    "I_relative": 1.0856696526224738e-14,
+    "NEXT_cross": 1.2565398018674236e-16,
+    "FEXT_cross": 3.3894489064083766e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 36,
+    "V_relative": 9.982170836567129e-16,
+    "I_relative": 6.949563363154949e-16,
+    "NEXT_cross": 1.8082496622952217e-16,
+    "FEXT_cross": 2.9382984780471193e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 36,
+    "V_relative": 8.862655873043614e-15,
+    "I_relative": 1.9960406444398613e-14,
+    "NEXT_cross": 3.2646074571879083e-16,
+    "FEXT_cross": 8.049032037961283e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 36,
+    "V_relative": 1.190030211958534e-15,
+    "I_relative": 9.346138189809602e-16,
+    "NEXT_cross": 2.7872643323621257e-16,
+    "FEXT_cross": 7.543037177651572e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 36,
+    "V_relative": 2.1052734138857618e-14,
+    "I_relative": 2.1410290991174033e-14,
+    "NEXT_cross": 3.1760582614058106e-16,
+    "FEXT_cross": 5.053277536393969e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 36,
+    "V_relative": 1.0121282644555801e-15,
+    "I_relative": 8.77013657780868e-16,
+    "NEXT_cross": 4.610004433587575e-16,
+    "FEXT_cross": 2.328120194099955e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 36,
+    "V_relative": 2.6376621854581162e-14,
+    "I_relative": 1.7373765283254004e-14,
+    "NEXT_cross": 1.3382946475554521e-16,
+    "FEXT_cross": 5.055905541078162e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 36,
+    "V_relative": 8.360960582777556e-16,
+    "I_relative": 8.125335051805723e-16,
+    "NEXT_cross": 3.606348204763169e-16,
+    "FEXT_cross": 2.333669404455428e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 37,
+    "V_relative": 1.2600174007525086e-14,
+    "I_relative": 1.0929468374921206e-14,
+    "NEXT_cross": 5.196130985997669e-16,
+    "FEXT_cross": 1.3697162086043682e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 37,
+    "V_relative": 5.747161070013582e-16,
+    "I_relative": 4.701849023792349e-16,
+    "NEXT_cross": 1.3148619102228688e-16,
+    "FEXT_cross": 1.114363523557006e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 37,
+    "V_relative": 1.9716743681190422e-14,
+    "I_relative": 1.667883338260804e-14,
+    "NEXT_cross": 4.242957880387162e-16,
+    "FEXT_cross": 1.2627620703308761e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 37,
+    "V_relative": 1.5777102563375824e-15,
+    "I_relative": 8.949156775876566e-16,
+    "NEXT_cross": 2.34755615749158e-16,
+    "FEXT_cross": 6.478783105105848e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 37,
+    "V_relative": 1.982998581422657e-14,
+    "I_relative": 1.8218085878136677e-14,
+    "NEXT_cross": 1.364164612570905e-16,
+    "FEXT_cross": 1.2005088856015586e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 37,
+    "V_relative": 9.862253299220812e-16,
+    "I_relative": 6.585895830684744e-16,
+    "NEXT_cross": 2.0807975921894188e-16,
+    "FEXT_cross": 3.5598232255262377e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 37,
+    "V_relative": 1.796473263892392e-14,
+    "I_relative": 1.376294851401052e-14,
+    "NEXT_cross": 8.354160754011823e-16,
+    "FEXT_cross": 1.1971428124906345e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 37,
+    "V_relative": 1.0232978939070842e-15,
+    "I_relative": 7.921071073678931e-16,
+    "NEXT_cross": 1.7795638816291167e-16,
+    "FEXT_cross": 3.5555059410721813e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 38,
+    "V_relative": 6.685079506752224e-15,
+    "I_relative": 1.7178574692665313e-14,
+    "NEXT_cross": 3.0978007391937407e-16,
+    "FEXT_cross": 7.747671140218364e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 38,
+    "V_relative": 1.1751056361395112e-15,
+    "I_relative": 7.309476267706686e-16,
+    "NEXT_cross": 1.4034602424131774e-16,
+    "FEXT_cross": 3.5199838811232093e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 38,
+    "V_relative": 1.030803091567606e-14,
+    "I_relative": 1.1002830323023416e-14,
+    "NEXT_cross": 4.273379802657911e-16,
+    "FEXT_cross": 7.537604820466215e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 38,
+    "V_relative": 8.844859103051259e-16,
+    "I_relative": 1.2785861025786925e-15,
+    "NEXT_cross": 1.7903721203269076e-16,
+    "FEXT_cross": 5.791810897569774e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 38,
+    "V_relative": 1.0065959273003088e-14,
+    "I_relative": 1.7261412000235795e-14,
+    "NEXT_cross": 1.5913008733333402e-16,
+    "FEXT_cross": 1.6254447053858658e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 38,
+    "V_relative": 1.1191039926690374e-15,
+    "I_relative": 1.1867307535172094e-15,
+    "NEXT_cross": 4.429841775572828e-16,
+    "FEXT_cross": 2.1671077427987578e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 38,
+    "V_relative": 6.7015311155028275e-15,
+    "I_relative": 1.421788191469857e-14,
+    "NEXT_cross": 1.162058388533134e-16,
+    "FEXT_cross": 1.6382309177039526e-17
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 38,
+    "V_relative": 1.0548067101880734e-15,
+    "I_relative": 8.215222351659705e-16,
+    "NEXT_cross": 3.7485875794080573e-16,
+    "FEXT_cross": 2.1730208425071927e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 39,
+    "V_relative": 2.1223279067882232e-14,
+    "I_relative": 1.4137609822536743e-14,
+    "NEXT_cross": 3.0488147276873944e-16,
+    "FEXT_cross": 9.471032625479871e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 39,
+    "V_relative": 1.2532881421927557e-15,
+    "I_relative": 9.739794033437305e-16,
+    "NEXT_cross": 1.3155408441958077e-16,
+    "FEXT_cross": 4.2212038732601764e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 39,
+    "V_relative": 1.0338311918685514e-14,
+    "I_relative": 1.244124160053526e-14,
+    "NEXT_cross": 4.515352077026484e-16,
+    "FEXT_cross": 5.959099469563058e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 39,
+    "V_relative": 1.9101712335305574e-15,
+    "I_relative": 2.316552364999288e-15,
+    "NEXT_cross": 3.9287767837163856e-16,
+    "FEXT_cross": 7.207028739449649e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 39,
+    "V_relative": 1.1549053372854942e-14,
+    "I_relative": 1.4473901262116314e-14,
+    "NEXT_cross": 6.513962174260101e-16,
+    "FEXT_cross": 7.679613194708336e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 39,
+    "V_relative": 1.0227326945019782e-15,
+    "I_relative": 1.3021946890495643e-15,
+    "NEXT_cross": 5.494668151818635e-16,
+    "FEXT_cross": 3.8714678437829816e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 39,
+    "V_relative": 1.1572194263699831e-14,
+    "I_relative": 1.0989042749990992e-14,
+    "NEXT_cross": 4.465211718734595e-16,
+    "FEXT_cross": 7.70229192350414e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 39,
+    "V_relative": 1.7593830076991054e-15,
+    "I_relative": 1.5925657293165496e-15,
+    "NEXT_cross": 2.8559326364907063e-17,
+    "FEXT_cross": 3.863731550316038e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 40,
+    "V_relative": 6.624178586953959e-15,
+    "I_relative": 1.1300166720896875e-14,
+    "NEXT_cross": 1.5122246727534163e-16,
+    "FEXT_cross": 1.9008835462326384e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 40,
+    "V_relative": 1.277302012661312e-15,
+    "I_relative": 1.1450694964893147e-15,
+    "NEXT_cross": 5.560383058941847e-17,
+    "FEXT_cross": 3.3399722084073454e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 40,
+    "V_relative": 1.616941785286149e-14,
+    "I_relative": 1.4387649989730782e-14,
+    "NEXT_cross": 1.1242534823685666e-16,
+    "FEXT_cross": 6.578249528613865e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 40,
+    "V_relative": 7.538339195963367e-16,
+    "I_relative": 1.0082617196492312e-15,
+    "NEXT_cross": 2.1775253252641668e-16,
+    "FEXT_cross": 4.844226590313914e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 40,
+    "V_relative": 9.876115988608151e-15,
+    "I_relative": 1.2811816919444483e-14,
+    "NEXT_cross": 2.830286876469161e-16,
+    "FEXT_cross": 3.2731695929766064e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 40,
+    "V_relative": 9.424455375606115e-16,
+    "I_relative": 1.0949659510901325e-15,
+    "NEXT_cross": 1.0111272308868041e-16,
+    "FEXT_cross": 2.1564805740183648e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 40,
+    "V_relative": 1.3875868702313958e-14,
+    "I_relative": 1.1549687394905393e-14,
+    "NEXT_cross": 3.019318625746145e-16,
+    "FEXT_cross": 3.265709992088349e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 40,
+    "V_relative": 1.0893755755394509e-15,
+    "I_relative": 1.0982389628958223e-15,
+    "NEXT_cross": 2.592306535566925e-16,
+    "FEXT_cross": 2.1689816735348387e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 41,
+    "V_relative": 9.180682272786828e-15,
+    "I_relative": 2.671243327772657e-14,
+    "NEXT_cross": 2.2239048084972134e-16,
+    "FEXT_cross": 3.560686695952005e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 41,
+    "V_relative": 2.0976478578087015e-15,
+    "I_relative": 2.5282260748706134e-15,
+    "NEXT_cross": 6.273976048233715e-16,
+    "FEXT_cross": 1.2129208418102944e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 41,
+    "V_relative": 1.2415884090700965e-14,
+    "I_relative": 1.7922404717173247e-14,
+    "NEXT_cross": 2.261880192664662e-16,
+    "FEXT_cross": 4.615187491292714e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 41,
+    "V_relative": 1.5209515260035937e-15,
+    "I_relative": 2.0410593896125326e-15,
+    "NEXT_cross": 4.3513736968215634e-16,
+    "FEXT_cross": 1.1754554310168397e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 41,
+    "V_relative": 9.250229101901923e-15,
+    "I_relative": 2.4503645869433577e-14,
+    "NEXT_cross": 2.1243344704681655e-16,
+    "FEXT_cross": 2.493158964717708e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 41,
+    "V_relative": 1.6095821983030478e-15,
+    "I_relative": 2.3403621987802526e-15,
+    "NEXT_cross": 6.686454167964628e-16,
+    "FEXT_cross": 1.186218040872249e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 41,
+    "V_relative": 1.1324965011087946e-14,
+    "I_relative": 1.8798691103034623e-14,
+    "NEXT_cross": 2.387138686275211e-16,
+    "FEXT_cross": 2.4987106243608266e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 41,
+    "V_relative": 1.8375097375567777e-15,
+    "I_relative": 2.161490857893475e-15,
+    "NEXT_cross": 4.041931582524992e-16,
+    "FEXT_cross": 1.1870431503082986e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 42,
+    "V_relative": 5.877224570720732e-15,
+    "I_relative": 1.1533554841285206e-14,
+    "NEXT_cross": 3.212044457010931e-16,
+    "FEXT_cross": 4.2428568006951874e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 42,
+    "V_relative": 2.5033069526007882e-15,
+    "I_relative": 2.165812800147762e-15,
+    "NEXT_cross": 3.4737250917487324e-16,
+    "FEXT_cross": 5.0795085626935445e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 42,
+    "V_relative": 2.1603189901850444e-14,
+    "I_relative": 1.0737594130542449e-14,
+    "NEXT_cross": 2.3506790960610522e-17,
+    "FEXT_cross": 4.554951271584027e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 42,
+    "V_relative": 1.350220690755699e-15,
+    "I_relative": 1.2617335608222031e-15,
+    "NEXT_cross": 1.9775963582005587e-16,
+    "FEXT_cross": 3.8172467177474127e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 42,
+    "V_relative": 1.0902459757562993e-14,
+    "I_relative": 1.0616744572827848e-14,
+    "NEXT_cross": 1.6326540637420627e-16,
+    "FEXT_cross": 1.6576715739287227e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 42,
+    "V_relative": 1.7694106895949428e-15,
+    "I_relative": 1.276739818874876e-15,
+    "NEXT_cross": 5.062190913816454e-17,
+    "FEXT_cross": 4.3543862710748735e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 42,
+    "V_relative": 1.0516780809455207e-14,
+    "I_relative": 9.234317756424369e-15,
+    "NEXT_cross": 2.0025344780327804e-16,
+    "FEXT_cross": 1.673269119516933e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 42,
+    "V_relative": 1.776902219120903e-15,
+    "I_relative": 1.1840981360986547e-15,
+    "NEXT_cross": 4.475794777746498e-16,
+    "FEXT_cross": 4.3523917561813587e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 43,
+    "V_relative": 1.0042484393256334e-14,
+    "I_relative": 1.0307969000142458e-14,
+    "NEXT_cross": 5.056529532431029e-16,
+    "FEXT_cross": 8.974661534419929e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 43,
+    "V_relative": 1.3536794893060119e-15,
+    "I_relative": 1.5042311274581927e-15,
+    "NEXT_cross": 3.0535070611325603e-16,
+    "FEXT_cross": 3.666014020374037e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 43,
+    "V_relative": 9.830402330277721e-15,
+    "I_relative": 1.093609419425542e-14,
+    "NEXT_cross": 3.0120902758399998e-16,
+    "FEXT_cross": 5.107242251956544e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 43,
+    "V_relative": 1.0985244400422862e-15,
+    "I_relative": 1.5780419962316073e-15,
+    "NEXT_cross": 3.7814186008653565e-16,
+    "FEXT_cross": 8.574184257879444e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 43,
+    "V_relative": 6.909627306652587e-15,
+    "I_relative": 9.598967680910853e-15,
+    "NEXT_cross": 3.3257859917518156e-16,
+    "FEXT_cross": 5.641074736650777e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 43,
+    "V_relative": 7.571233617148771e-16,
+    "I_relative": 1.174474933907414e-15,
+    "NEXT_cross": 1.493507898904508e-16,
+    "FEXT_cross": 3.0417783227242037e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 43,
+    "V_relative": 7.77192631880362e-15,
+    "I_relative": 9.22036518765476e-15,
+    "NEXT_cross": 3.5377388243054584e-16,
+    "FEXT_cross": 5.637881327420442e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 43,
+    "V_relative": 1.094400165099462e-15,
+    "I_relative": 9.876721193660266e-16,
+    "NEXT_cross": 9.00345515721035e-17,
+    "FEXT_cross": 3.0265172173015033e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 44,
+    "V_relative": 8.769083536254515e-15,
+    "I_relative": 1.7072286675254183e-14,
+    "NEXT_cross": 1.4377144733833962e-16,
+    "FEXT_cross": 9.222851450015984e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 44,
+    "V_relative": 1.0548572842065677e-15,
+    "I_relative": 1.517734613266449e-15,
+    "NEXT_cross": 4.080399447361875e-16,
+    "FEXT_cross": 6.284206239815556e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 44,
+    "V_relative": 1.0878698847117688e-14,
+    "I_relative": 1.8789085841512687e-14,
+    "NEXT_cross": 5.408431760056326e-16,
+    "FEXT_cross": 4.1263703059882967e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 44,
+    "V_relative": 1.0862807835858572e-15,
+    "I_relative": 1.007837450135527e-15,
+    "NEXT_cross": 2.040913525069317e-16,
+    "FEXT_cross": 5.177681347227935e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 44,
+    "V_relative": 7.396794234944501e-15,
+    "I_relative": 1.6146621202091253e-14,
+    "NEXT_cross": 4.1523053201568274e-16,
+    "FEXT_cross": 6.603798274424021e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 44,
+    "V_relative": 1.0829726725067513e-15,
+    "I_relative": 1.0332144275692948e-15,
+    "NEXT_cross": 4.499849364952704e-16,
+    "FEXT_cross": 5.263306714291046e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 44,
+    "V_relative": 1.0750199413666812e-14,
+    "I_relative": 1.2786515584830299e-14,
+    "NEXT_cross": 3.141453475534605e-16,
+    "FEXT_cross": 6.606684615217034e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 44,
+    "V_relative": 9.436485182364669e-16,
+    "I_relative": 1.0617902508896722e-15,
+    "NEXT_cross": 1.3071678084493503e-16,
+    "FEXT_cross": 5.267877291260108e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 45,
+    "V_relative": 1.0192548037660902e-14,
+    "I_relative": 1.127736847613489e-14,
+    "NEXT_cross": 6.864405838043743e-16,
+    "FEXT_cross": 1.315972147919058e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 45,
+    "V_relative": 1.1852221573551113e-15,
+    "I_relative": 1.2401404221696077e-15,
+    "NEXT_cross": 4.113598756466125e-16,
+    "FEXT_cross": 7.931007470418289e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 45,
+    "V_relative": 2.076554320061738e-14,
+    "I_relative": 1.942051189555636e-14,
+    "NEXT_cross": 1.0883218710539962e-15,
+    "FEXT_cross": 7.636297220981299e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 45,
+    "V_relative": 6.54023828041275e-16,
+    "I_relative": 8.680236190553206e-16,
+    "NEXT_cross": 4.45945465628539e-16,
+    "FEXT_cross": 3.317446764145644e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 45,
+    "V_relative": 8.197196116006495e-15,
+    "I_relative": 1.2506303687752344e-14,
+    "NEXT_cross": 5.420584447682874e-16,
+    "FEXT_cross": 8.533576658934745e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 45,
+    "V_relative": 8.80328371765697e-16,
+    "I_relative": 8.423618425298665e-16,
+    "NEXT_cross": 3.8422245245998065e-16,
+    "FEXT_cross": 5.576983378912124e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 45,
+    "V_relative": 1.4618857517583008e-14,
+    "I_relative": 1.1559020694103488e-14,
+    "NEXT_cross": 1.313597345641301e-15,
+    "FEXT_cross": 8.522097140205323e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 45,
+    "V_relative": 1.0392307548240134e-15,
+    "I_relative": 1.2461619249872115e-15,
+    "NEXT_cross": 4.813506740108959e-16,
+    "FEXT_cross": 5.578124204239795e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 46,
+    "V_relative": 2.420751188003497e-14,
+    "I_relative": 1.489652516149545e-14,
+    "NEXT_cross": 5.344501450688152e-16,
+    "FEXT_cross": 3.778359025892201e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 46,
+    "V_relative": 7.528040769740177e-16,
+    "I_relative": 9.600021206428386e-16,
+    "NEXT_cross": 4.160699192630569e-16,
+    "FEXT_cross": 5.219849670008115e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 46,
+    "V_relative": 2.0762640793190757e-14,
+    "I_relative": 1.2999272218720622e-14,
+    "NEXT_cross": 3.1737254301765477e-16,
+    "FEXT_cross": 5.245502260316467e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 46,
+    "V_relative": 1.7986531826254864e-15,
+    "I_relative": 2.4846019865154592e-15,
+    "NEXT_cross": 6.158904512111838e-16,
+    "FEXT_cross": 1.0167047305777993e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 46,
+    "V_relative": 1.850607170812427e-14,
+    "I_relative": 1.0458682618844004e-14,
+    "NEXT_cross": 5.312755658463484e-16,
+    "FEXT_cross": 1.1868821398993248e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 46,
+    "V_relative": 1.0738018497990644e-15,
+    "I_relative": 1.5115787271913485e-15,
+    "NEXT_cross": 5.017914380533249e-16,
+    "FEXT_cross": 6.997792460988278e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 46,
+    "V_relative": 2.206184265282044e-14,
+    "I_relative": 1.1013220622127683e-14,
+    "NEXT_cross": 3.1408176740560377e-16,
+    "FEXT_cross": 1.2095543552901447e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 46,
+    "V_relative": 1.2618878567358516e-15,
+    "I_relative": 1.9115337599654237e-15,
+    "NEXT_cross": 4.794688869690841e-16,
+    "FEXT_cross": 7.003216614367401e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 47,
+    "V_relative": 1.8291795890979305e-14,
+    "I_relative": 1.2029000446238188e-14,
+    "NEXT_cross": 4.2564082695930335e-16,
+    "FEXT_cross": 6.959778703455649e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 47,
+    "V_relative": 1.3875950862553668e-15,
+    "I_relative": 1.6004915021269367e-15,
+    "NEXT_cross": 6.597050275570551e-16,
+    "FEXT_cross": 9.309622397377278e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 47,
+    "V_relative": 1.0010648576738748e-14,
+    "I_relative": 1.583023025117341e-14,
+    "NEXT_cross": 2.9446500374498057e-16,
+    "FEXT_cross": 1.8061794776181632e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 47,
+    "V_relative": 1.5725593991520327e-15,
+    "I_relative": 1.716551518158327e-15,
+    "NEXT_cross": 2.9252359431005704e-16,
+    "FEXT_cross": 1.3427775240649328e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 47,
+    "V_relative": 1.1538954137512264e-14,
+    "I_relative": 1.1356512395341398e-14,
+    "NEXT_cross": 2.6619496730379835e-16,
+    "FEXT_cross": 3.1447571485937106e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 47,
+    "V_relative": 1.0295645726264529e-15,
+    "I_relative": 1.2058745463808805e-15,
+    "NEXT_cross": 9.442165496011135e-17,
+    "FEXT_cross": 4.843715865136658e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 47,
+    "V_relative": 1.2464815361863489e-14,
+    "I_relative": 1.0375966828116264e-14,
+    "NEXT_cross": 4.1898159898352853e-16,
+    "FEXT_cross": 3.160400980355926e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 47,
+    "V_relative": 1.1344762458921969e-15,
+    "I_relative": 1.2022870504478263e-15,
+    "NEXT_cross": 5.542919488759475e-16,
+    "FEXT_cross": 4.838771498169531e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 48,
+    "V_relative": 3.3115311667576135e-14,
+    "I_relative": 9.774383464103992e-15,
+    "NEXT_cross": 2.8972555024534505e-16,
+    "FEXT_cross": 3.360431638644048e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 48,
+    "V_relative": 1.1221841141091024e-15,
+    "I_relative": 1.2120182546527129e-15,
+    "NEXT_cross": 3.4181051713351586e-16,
+    "FEXT_cross": 6.67405629427209e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 48,
+    "V_relative": 2.9197332078358714e-14,
+    "I_relative": 2.0218315170203747e-14,
+    "NEXT_cross": 6.394050875348606e-16,
+    "FEXT_cross": 7.176963907419542e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 48,
+    "V_relative": 1.7051724096845255e-15,
+    "I_relative": 2.423586040293925e-15,
+    "NEXT_cross": 4.069365719816372e-16,
+    "FEXT_cross": 7.634351395471413e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 48,
+    "V_relative": 3.4377851048319715e-14,
+    "I_relative": 1.3317132197210975e-14,
+    "NEXT_cross": 3.203793020466573e-16,
+    "FEXT_cross": 2.7538158925916505e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 48,
+    "V_relative": 9.212239928490556e-16,
+    "I_relative": 1.6646869869722467e-15,
+    "NEXT_cross": 3.438218648948088e-16,
+    "FEXT_cross": 7.139186419220606e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 48,
+    "V_relative": 3.158021010275272e-14,
+    "I_relative": 1.2956089354877276e-14,
+    "NEXT_cross": 3.056423145749397e-16,
+    "FEXT_cross": 2.758262373556689e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 48,
+    "V_relative": 1.207806781679241e-15,
+    "I_relative": 1.5918632067401469e-15,
+    "NEXT_cross": 3.960499603635711e-16,
+    "FEXT_cross": 7.145390185042643e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 49,
+    "V_relative": 4.386814717166002e-14,
+    "I_relative": 1.7964101833825286e-14,
+    "NEXT_cross": 3.275541922349506e-16,
+    "FEXT_cross": 5.134092885057095e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 49,
+    "V_relative": 1.251102184157038e-15,
+    "I_relative": 1.8697757920959854e-15,
+    "NEXT_cross": 2.4143805942005736e-16,
+    "FEXT_cross": 3.4275458264994235e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 49,
+    "V_relative": 3.349668795900545e-14,
+    "I_relative": 1.6010355101247118e-14,
+    "NEXT_cross": 9.887757154215872e-16,
+    "FEXT_cross": 1.7345781393636362e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 49,
+    "V_relative": 1.104345058955551e-15,
+    "I_relative": 1.2702194798040699e-15,
+    "NEXT_cross": 3.055384554581992e-16,
+    "FEXT_cross": 2.258869918315187e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 49,
+    "V_relative": 4.181392002919003e-14,
+    "I_relative": 1.4673217926464747e-14,
+    "NEXT_cross": 5.07318077404371e-16,
+    "FEXT_cross": 6.113011930822925e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 49,
+    "V_relative": 1.2498422851027947e-15,
+    "I_relative": 1.6069242239968031e-15,
+    "NEXT_cross": 2.7128987808494927e-16,
+    "FEXT_cross": 2.767744119802e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 49,
+    "V_relative": 3.3690561231330507e-14,
+    "I_relative": 1.3996656559897708e-14,
+    "NEXT_cross": 2.9252176967239124e-16,
+    "FEXT_cross": 6.108305290315301e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 49,
+    "V_relative": 9.936636798984024e-16,
+    "I_relative": 1.2899684356090673e-15,
+    "NEXT_cross": 2.734163182124887e-16,
+    "FEXT_cross": 2.758167761737276e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 50,
+    "V_relative": 4.4540631643535806e-14,
+    "I_relative": 4.2368740621708146e-14,
+    "NEXT_cross": 3.2056285802359907e-15,
+    "FEXT_cross": 4.508859255315559e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 50,
+    "V_relative": 9.995212662380098e-16,
+    "I_relative": 1.5121212702441958e-15,
+    "NEXT_cross": 5.475208116263425e-16,
+    "FEXT_cross": 7.526465280268331e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 50,
+    "V_relative": 1.5312153690151084e-14,
+    "I_relative": 1.196496703318322e-14,
+    "NEXT_cross": 5.268517138273452e-16,
+    "FEXT_cross": 9.40003483628357e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 50,
+    "V_relative": 6.598067152667467e-16,
+    "I_relative": 6.534424037765729e-16,
+    "NEXT_cross": 3.244609187654376e-16,
+    "FEXT_cross": 2.4567433307356574e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 50,
+    "V_relative": 2.6261592117334875e-14,
+    "I_relative": 2.8399837278550558e-14,
+    "NEXT_cross": 2.6402208164555616e-15,
+    "FEXT_cross": 2.6096373625535984e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 50,
+    "V_relative": 9.878724132316314e-16,
+    "I_relative": 7.515633150971997e-16,
+    "NEXT_cross": 1.070538200014754e-16,
+    "FEXT_cross": 4.796830741194218e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 50,
+    "V_relative": 1.702459181448358e-14,
+    "I_relative": 2.6926959298317376e-14,
+    "NEXT_cross": 1.2470273048424909e-15,
+    "FEXT_cross": 2.6108186880290775e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 50,
+    "V_relative": 8.010310684507229e-16,
+    "I_relative": 1.1512852319464653e-15,
+    "NEXT_cross": 4.993182930110107e-16,
+    "FEXT_cross": 4.78859909335301e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 51,
+    "V_relative": 7.305191842032085e-14,
+    "I_relative": 3.5772189137129205e-14,
+    "NEXT_cross": 2.841751512682303e-15,
+    "FEXT_cross": 1.117571540379447e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 51,
+    "V_relative": 2.61967371413549e-15,
+    "I_relative": 3.561447699747808e-15,
+    "NEXT_cross": 4.3722384365060173e-16,
+    "FEXT_cross": 1.203128942097142e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 51,
+    "V_relative": 8.04134628154474e-14,
+    "I_relative": 2.8982192846574515e-14,
+    "NEXT_cross": 8.178032921385724e-16,
+    "FEXT_cross": 5.094324429535456e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 51,
+    "V_relative": 1.3975973059578572e-15,
+    "I_relative": 1.0085857359479354e-15,
+    "NEXT_cross": 4.033066132637443e-16,
+    "FEXT_cross": 6.801451289712463e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 51,
+    "V_relative": 2.045471440439267e-14,
+    "I_relative": 2.722808885431958e-14,
+    "NEXT_cross": 1.6829244422367864e-15,
+    "FEXT_cross": 6.985571542737106e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 51,
+    "V_relative": 1.783069453536948e-15,
+    "I_relative": 1.8189494054240737e-15,
+    "NEXT_cross": 1.2291357642813809e-16,
+    "FEXT_cross": 2.833583120056108e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 51,
+    "V_relative": 5.108656462182582e-14,
+    "I_relative": 2.871182270582948e-14,
+    "NEXT_cross": 1.9497928825565388e-15,
+    "FEXT_cross": 6.998361782297813e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 51,
+    "V_relative": 1.565291124522698e-15,
+    "I_relative": 1.8468330987280745e-15,
+    "NEXT_cross": 8.495331139107243e-17,
+    "FEXT_cross": 2.832179978386313e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 52,
+    "V_relative": 6.089083962855041e-14,
+    "I_relative": 1.354383210681708e-14,
+    "NEXT_cross": 5.896259548733887e-16,
+    "FEXT_cross": 6.984586262201156e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 52,
+    "V_relative": 1.7897338174924925e-15,
+    "I_relative": 1.6607032404782755e-15,
+    "NEXT_cross": 8.141976453582769e-16,
+    "FEXT_cross": 1.2846115350143952e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 52,
+    "V_relative": 4.9432179276744866e-14,
+    "I_relative": 2.2470414329377277e-14,
+    "NEXT_cross": 9.213175023284385e-16,
+    "FEXT_cross": 1.1798220306178719e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 52,
+    "V_relative": 9.047126823575206e-16,
+    "I_relative": 1.3231505406609764e-15,
+    "NEXT_cross": 2.641571541939488e-16,
+    "FEXT_cross": 6.378612459220035e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 52,
+    "V_relative": 4.548626215021038e-14,
+    "I_relative": 1.5070713572644292e-14,
+    "NEXT_cross": 1.0244511527270353e-16,
+    "FEXT_cross": 3.3456105729411496e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 52,
+    "V_relative": 1.0011971271908286e-15,
+    "I_relative": 1.53729827574101e-15,
+    "NEXT_cross": 5.873720805144978e-16,
+    "FEXT_cross": 9.402905469744219e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 52,
+    "V_relative": 5.6192629139451857e-14,
+    "I_relative": 1.498725091737998e-14,
+    "NEXT_cross": 3.5745145923876555e-16,
+    "FEXT_cross": 3.288821506446312e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 52,
+    "V_relative": 1.2063520816518394e-15,
+    "I_relative": 1.1598860820318447e-15,
+    "NEXT_cross": 3.8309429219217883e-16,
+    "FEXT_cross": 9.413318819294012e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 53,
+    "V_relative": 9.735334527378919e-14,
+    "I_relative": 2.084157272948076e-14,
+    "NEXT_cross": 6.476598359386684e-16,
+    "FEXT_cross": 1.6165692596006503e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 53,
+    "V_relative": 1.4530419701462446e-15,
+    "I_relative": 1.2380649858207744e-15,
+    "NEXT_cross": 2.36109711951584e-16,
+    "FEXT_cross": 5.203268775011655e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 53,
+    "V_relative": 6.828036327318902e-14,
+    "I_relative": 1.7363882947120447e-14,
+    "NEXT_cross": 5.549372079179881e-16,
+    "FEXT_cross": 7.731185474722499e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 53,
+    "V_relative": 1.447903188632679e-15,
+    "I_relative": 1.2581844068882666e-15,
+    "NEXT_cross": 3.53753088746345e-16,
+    "FEXT_cross": 4.1941498257813153e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 53,
+    "V_relative": 6.441458499942783e-14,
+    "I_relative": 1.3892346331997715e-14,
+    "NEXT_cross": 4.703329507238591e-16,
+    "FEXT_cross": 4.383380086832648e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 53,
+    "V_relative": 1.0093313207595292e-15,
+    "I_relative": 9.935782658033333e-16,
+    "NEXT_cross": 2.5753015199492514e-16,
+    "FEXT_cross": 4.694445874800755e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 53,
+    "V_relative": 8.421220256948877e-14,
+    "I_relative": 1.5247995719405157e-14,
+    "NEXT_cross": 6.818817430481318e-16,
+    "FEXT_cross": 4.3931163464242004e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 53,
+    "V_relative": 1.0209576453695e-15,
+    "I_relative": 1.1776992744085595e-15,
+    "NEXT_cross": 3.1969105689043755e-16,
+    "FEXT_cross": 4.693923822106412e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 54,
+    "V_relative": 8.106937754413851e-14,
+    "I_relative": 2.539401760223996e-14,
+    "NEXT_cross": 1.0215830231461954e-15,
+    "FEXT_cross": 6.895209584122853e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 54,
+    "V_relative": 3.143274876578259e-15,
+    "I_relative": 1.869408018130924e-15,
+    "NEXT_cross": 8.815993146307867e-16,
+    "FEXT_cross": 9.491192829758325e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 54,
+    "V_relative": 5.189154888889288e-14,
+    "I_relative": 1.4622295648681703e-14,
+    "NEXT_cross": 6.450327587871622e-16,
+    "FEXT_cross": 1.9373071358144457e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 54,
+    "V_relative": 2.2943526230031168e-15,
+    "I_relative": 1.4093392010412953e-15,
+    "NEXT_cross": 4.779480610971122e-16,
+    "FEXT_cross": 1.4592685331467942e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 54,
+    "V_relative": 7.221547194034366e-14,
+    "I_relative": 1.8714738726401517e-14,
+    "NEXT_cross": 7.196514570474242e-16,
+    "FEXT_cross": 8.667358941150811e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 54,
+    "V_relative": 2.402806961350023e-15,
+    "I_relative": 1.0196431990894117e-15,
+    "NEXT_cross": 2.6386558626830906e-16,
+    "FEXT_cross": 5.373366840093678e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 54,
+    "V_relative": 5.882354350549006e-14,
+    "I_relative": 1.8687897639612272e-14,
+    "NEXT_cross": 6.936740835634178e-16,
+    "FEXT_cross": 8.679463206788036e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 54,
+    "V_relative": 2.797469808993729e-15,
+    "I_relative": 1.7670072167552565e-15,
+    "NEXT_cross": 2.521856350754055e-16,
+    "FEXT_cross": 5.388113900222161e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 55,
+    "V_relative": 9.213758694333135e-14,
+    "I_relative": 2.519191156463161e-14,
+    "NEXT_cross": 4.468907884531528e-16,
+    "FEXT_cross": 6.330583325676466e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 55,
+    "V_relative": 2.770314757239858e-15,
+    "I_relative": 1.8663089937228617e-15,
+    "NEXT_cross": 3.7276133679038813e-16,
+    "FEXT_cross": 8.830145082131265e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 55,
+    "V_relative": 1.3599770489637041e-13,
+    "I_relative": 2.2920423668899706e-14,
+    "NEXT_cross": 1.375491369335078e-15,
+    "FEXT_cross": 1.6712070840766568e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 55,
+    "V_relative": 1.8664857774817667e-15,
+    "I_relative": 1.5341005030686166e-15,
+    "NEXT_cross": 1.0206530912863528e-15,
+    "FEXT_cross": 1.1554951330887551e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 55,
+    "V_relative": 9.681074467743171e-14,
+    "I_relative": 2.2046881519052273e-14,
+    "NEXT_cross": 6.385108044652475e-16,
+    "FEXT_cross": 9.68585558291938e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 55,
+    "V_relative": 1.4341106992816767e-15,
+    "I_relative": 1.7701035445894415e-15,
+    "NEXT_cross": 3.8964898708285165e-16,
+    "FEXT_cross": 1.401768644558992e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 55,
+    "V_relative": 1.1766126617978055e-13,
+    "I_relative": 2.3055474079476136e-14,
+    "NEXT_cross": 6.313027813304024e-16,
+    "FEXT_cross": 9.709110002546321e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 55,
+    "V_relative": 1.6753835907835753e-15,
+    "I_relative": 1.5388973245442692e-15,
+    "NEXT_cross": 5.543385462801542e-16,
+    "FEXT_cross": 1.3726318793237444e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 56,
+    "V_relative": 2.135014928335656e-13,
+    "I_relative": 3.47252368010145e-14,
+    "NEXT_cross": 4.973873034678668e-16,
+    "FEXT_cross": 1.7066017508982119e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 56,
+    "V_relative": 3.6229737968061585e-15,
+    "I_relative": 2.6763360724321934e-15,
+    "NEXT_cross": 1.2140698229391633e-15,
+    "FEXT_cross": 1.0012828655643823e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 56,
+    "V_relative": 3.358458591201546e-13,
+    "I_relative": 1.640806079519257e-14,
+    "NEXT_cross": 2.720157810169387e-16,
+    "FEXT_cross": 5.104990977587677e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 56,
+    "V_relative": 3.0818910871289075e-15,
+    "I_relative": 1.3708719519406526e-15,
+    "NEXT_cross": 2.401151687645458e-16,
+    "FEXT_cross": 3.7732773003043014e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 56,
+    "V_relative": 2.6122304743332557e-13,
+    "I_relative": 1.9796197167202286e-14,
+    "NEXT_cross": 2.705443117568861e-16,
+    "FEXT_cross": 1.0927311554692094e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 56,
+    "V_relative": 3.029697540637579e-15,
+    "I_relative": 1.869926878549459e-15,
+    "NEXT_cross": 6.19546420687518e-16,
+    "FEXT_cross": 3.5879854421690266e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 56,
+    "V_relative": 2.5241343531577355e-13,
+    "I_relative": 2.3200969861147178e-14,
+    "NEXT_cross": 7.188988074088211e-17,
+    "FEXT_cross": 1.0910851365420466e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 56,
+    "V_relative": 3.384955425196833e-15,
+    "I_relative": 1.2282960014170557e-15,
+    "NEXT_cross": 6.89905219490287e-16,
+    "FEXT_cross": 3.605807716420055e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 57,
+    "V_relative": 3.8484975905853837e-13,
+    "I_relative": 4.26082818235537e-14,
+    "NEXT_cross": 5.156380985079229e-16,
+    "FEXT_cross": 2.831668866744707e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 57,
+    "V_relative": 3.3413972008932997e-15,
+    "I_relative": 2.8537528787341793e-15,
+    "NEXT_cross": 2.488208590919066e-15,
+    "FEXT_cross": 9.024348315911392e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 57,
+    "V_relative": 2.656936182724678e-13,
+    "I_relative": 1.8404281661067876e-14,
+    "NEXT_cross": 1.1949207055753856e-15,
+    "FEXT_cross": 2.5519694195031297e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 57,
+    "V_relative": 4.629538623026218e-15,
+    "I_relative": 2.352611454267804e-15,
+    "NEXT_cross": 7.092994531444928e-16,
+    "FEXT_cross": 1.069912732468546e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 57,
+    "V_relative": 1.9189359879884026e-13,
+    "I_relative": 2.4229362190337952e-14,
+    "NEXT_cross": 5.189870830300267e-16,
+    "FEXT_cross": 1.4683593230929438e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 57,
+    "V_relative": 3.2100062512982045e-15,
+    "I_relative": 1.865151180860799e-15,
+    "NEXT_cross": 1.2175636041669165e-15,
+    "FEXT_cross": 5.608818342655523e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 57,
+    "V_relative": 2.0237457158347807e-13,
+    "I_relative": 2.4202279210922704e-14,
+    "NEXT_cross": 7.632987349507633e-16,
+    "FEXT_cross": 1.457081929999884e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 57,
+    "V_relative": 3.024218457931167e-15,
+    "I_relative": 1.4147967166719114e-15,
+    "NEXT_cross": 1.1017482712967934e-15,
+    "FEXT_cross": 5.63048272251017e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 58,
+    "V_relative": 9.49704990691016e-13,
+    "I_relative": 6.997006479634056e-14,
+    "NEXT_cross": 9.885343042411274e-16,
+    "FEXT_cross": 1.4095667835434038e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 58,
+    "V_relative": 5.6449084032691815e-15,
+    "I_relative": 4.419760711942754e-15,
+    "NEXT_cross": 3.260442165730262e-16,
+    "FEXT_cross": 4.149129179147232e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 58,
+    "V_relative": 2.4741013185429975e-12,
+    "I_relative": 2.5217011208860855e-14,
+    "NEXT_cross": 7.040169469642675e-16,
+    "FEXT_cross": 1.399761428795484e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 58,
+    "V_relative": 7.176582022216943e-15,
+    "I_relative": 2.993981773855429e-15,
+    "NEXT_cross": 1.5490284883919377e-15,
+    "FEXT_cross": 8.357008649886218e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 58,
+    "V_relative": 8.605047892189574e-13,
+    "I_relative": 2.978606144477643e-14,
+    "NEXT_cross": 7.889523013189669e-16,
+    "FEXT_cross": 1.2776030395646035e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 58,
+    "V_relative": 6.011649004673688e-15,
+    "I_relative": 3.705804401228256e-15,
+    "NEXT_cross": 6.270282130745538e-16,
+    "FEXT_cross": 4.453420974844167e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 58,
+    "V_relative": 9.828697803826847e-13,
+    "I_relative": 3.0791235041931434e-14,
+    "NEXT_cross": 7.931672403396723e-16,
+    "FEXT_cross": 1.2720572445299092e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 58,
+    "V_relative": 5.979561345706164e-15,
+    "I_relative": 3.1589169950403642e-15,
+    "NEXT_cross": 6.101008031535078e-16,
+    "FEXT_cross": 4.442274691447499e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 59,
+    "V_relative": 2.0760198115505674e-11,
+    "I_relative": 2.6023634020613543e-13,
+    "NEXT_cross": 4.945856923437643e-15,
+    "FEXT_cross": 5.906117426617372e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 59,
+    "V_relative": 7.774145048497097e-14,
+    "I_relative": 1.3309048824849784e-14,
+    "NEXT_cross": 1.0096565127938432e-15,
+    "FEXT_cross": 1.3568818250876412e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 59,
+    "V_relative": 2.1640189758181505e-11,
+    "I_relative": 8.157132562609117e-14,
+    "NEXT_cross": 1.0517607023939634e-14,
+    "FEXT_cross": 8.110281145503639e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 59,
+    "V_relative": 1.4785281975320616e-13,
+    "I_relative": 1.2452733512311678e-14,
+    "NEXT_cross": 5.694727485420425e-17,
+    "FEXT_cross": 2.6772826130903133e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 59,
+    "V_relative": 1.89066855730583e-11,
+    "I_relative": 6.808468359480451e-14,
+    "NEXT_cross": 7.155179161555936e-15,
+    "FEXT_cross": 6.778154790383099e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 59,
+    "V_relative": 6.598733288244079e-14,
+    "I_relative": 1.0786582494421086e-14,
+    "NEXT_cross": 4.9829443032984e-16,
+    "FEXT_cross": 5.947700255678188e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 59,
+    "V_relative": 2.32391738320787e-11,
+    "I_relative": 6.836173358153691e-14,
+    "NEXT_cross": 7.294469306282318e-15,
+    "FEXT_cross": 6.7700998848030926e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 59,
+    "V_relative": 7.135716179112129e-14,
+    "I_relative": 1.2266549576538283e-14,
+    "NEXT_cross": 4.935321877282722e-16,
+    "FEXT_cross": 5.7866710594518545e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 60,
+    "V_relative": 2.490930881775422e-12,
+    "I_relative": 1.0624431290647951e-13,
+    "NEXT_cross": 7.67953150469789e-16,
+    "FEXT_cross": 2.3263686514735498e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 60,
+    "V_relative": 1.8839567051437477e-14,
+    "I_relative": 1.0249379423205623e-14,
+    "NEXT_cross": 6.447479458700471e-15,
+    "FEXT_cross": 3.610833885225771e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 60,
+    "V_relative": 7.33942491337418e-12,
+    "I_relative": 3.99402705804809e-14,
+    "NEXT_cross": 1.8483008953702664e-15,
+    "FEXT_cross": 2.0288154637611505e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 60,
+    "V_relative": 9.90042609535527e-15,
+    "I_relative": 4.310729782726177e-15,
+    "NEXT_cross": 5.825842376008842e-16,
+    "FEXT_cross": 2.189114015515726e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 60,
+    "V_relative": 2.563557800093539e-12,
+    "I_relative": 4.3325841954465226e-14,
+    "NEXT_cross": 8.305977752127421e-16,
+    "FEXT_cross": 1.976947173036935e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 60,
+    "V_relative": 1.4936626034674475e-14,
+    "I_relative": 8.892894391617889e-15,
+    "NEXT_cross": 3.4067086077292185e-15,
+    "FEXT_cross": 1.3770662994492638e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 60,
+    "V_relative": 3.013462313933564e-12,
+    "I_relative": 4.273387816130508e-14,
+    "NEXT_cross": 8.987505443114642e-16,
+    "FEXT_cross": 1.966750069309322e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 60,
+    "V_relative": 1.4975398491357276e-14,
+    "I_relative": 6.769133158944063e-15,
+    "NEXT_cross": 3.3970828737578437e-15,
+    "FEXT_cross": 1.3830084325938682e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 61,
+    "V_relative": 2.9789538784858596e-12,
+    "I_relative": 5.813345834461675e-14,
+    "NEXT_cross": 3.719064832629777e-15,
+    "FEXT_cross": 2.978236705393681e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 61,
+    "V_relative": 4.4165763084017366e-15,
+    "I_relative": 2.976386852958436e-15,
+    "NEXT_cross": 1.5342504721444217e-15,
+    "FEXT_cross": 3.237663417997433e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 61,
+    "V_relative": 3.226650861136106e-13,
+    "I_relative": 1.8525431633233362e-14,
+    "NEXT_cross": 5.95600039322567e-16,
+    "FEXT_cross": 1.4767826851235228e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 61,
+    "V_relative": 6.4172313147496575e-15,
+    "I_relative": 2.9545489660858265e-15,
+    "NEXT_cross": 3.77090732429807e-15,
+    "FEXT_cross": 1.950973723871436e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 61,
+    "V_relative": 1.563694592858033e-12,
+    "I_relative": 2.0045978550764227e-14,
+    "NEXT_cross": 2.1255271701866865e-15,
+    "FEXT_cross": 1.8405815764456627e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 61,
+    "V_relative": 4.5834656812589355e-15,
+    "I_relative": 2.924842134086446e-15,
+    "NEXT_cross": 1.1446789156122145e-15,
+    "FEXT_cross": 2.567688273998138e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 61,
+    "V_relative": 1.501813855613995e-12,
+    "I_relative": 2.1645042464573848e-14,
+    "NEXT_cross": 2.1672134080867734e-15,
+    "FEXT_cross": 1.8362290652346585e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 61,
+    "V_relative": 4.60230872957764e-15,
+    "I_relative": 4.576207191209454e-15,
+    "NEXT_cross": 1.2336053631746291e-15,
+    "FEXT_cross": 2.568656854678719e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 62,
+    "V_relative": 1.5312373647645948e-13,
+    "I_relative": 3.548157924083314e-14,
+    "NEXT_cross": 5.376595002993642e-16,
+    "FEXT_cross": 1.6167652210477662e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 62,
+    "V_relative": 5.204550825573125e-15,
+    "I_relative": 2.3026188082982706e-15,
+    "NEXT_cross": 7.1419036369966595e-16,
+    "FEXT_cross": 1.2145515654897443e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 62,
+    "V_relative": 1.168109968603139e-12,
+    "I_relative": 1.936539080497554e-14,
+    "NEXT_cross": 5.68527709767611e-16,
+    "FEXT_cross": 1.2206914419626053e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 62,
+    "V_relative": 5.340825648771919e-15,
+    "I_relative": 2.613666301893374e-15,
+    "NEXT_cross": 9.719752263993027e-16,
+    "FEXT_cross": 4.0161602146254746e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 62,
+    "V_relative": 6.295224552335007e-13,
+    "I_relative": 1.839190273656571e-14,
+    "NEXT_cross": 9.801452989361375e-17,
+    "FEXT_cross": 1.112319466818081e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 62,
+    "V_relative": 2.045246343050898e-15,
+    "I_relative": 1.4612861199989903e-15,
+    "NEXT_cross": 1.2896297723189584e-16,
+    "FEXT_cross": 5.343849398826517e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 62,
+    "V_relative": 6.260054821563911e-13,
+    "I_relative": 1.8466294976971775e-14,
+    "NEXT_cross": 1.9083954049007902e-16,
+    "FEXT_cross": 1.109172477053322e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 62,
+    "V_relative": 2.4255088208103184e-15,
+    "I_relative": 1.6271695114130543e-15,
+    "NEXT_cross": 2.0904938974823125e-16,
+    "FEXT_cross": 5.313160159606479e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 63,
+    "V_relative": 1.1665560489958266e-13,
+    "I_relative": 2.6398626271444536e-14,
+    "NEXT_cross": 1.2053207808929323e-15,
+    "FEXT_cross": 3.662227729679134e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 63,
+    "V_relative": 4.465577853663033e-15,
+    "I_relative": 2.175345300813144e-15,
+    "NEXT_cross": 1.0951706252808458e-15,
+    "FEXT_cross": 1.629581332616699e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 63,
+    "V_relative": 1.6867613611719084e-13,
+    "I_relative": 1.1133734836019361e-14,
+    "NEXT_cross": 4.268945549158159e-16,
+    "FEXT_cross": 2.6970183759983982e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 63,
+    "V_relative": 5.107772658222341e-15,
+    "I_relative": 3.785849359567243e-15,
+    "NEXT_cross": 3.55138568329392e-16,
+    "FEXT_cross": 6.9428140350115e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 63,
+    "V_relative": 3.613262377101091e-14,
+    "I_relative": 1.0710060358173447e-14,
+    "NEXT_cross": 6.528201232477239e-16,
+    "FEXT_cross": 3.0478924187062017e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 63,
+    "V_relative": 1.5311806112216523e-15,
+    "I_relative": 1.9466746890300297e-15,
+    "NEXT_cross": 7.103450703330061e-16,
+    "FEXT_cross": 5.9391792254837115e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 63,
+    "V_relative": 5.116914152066827e-14,
+    "I_relative": 1.1061544209600202e-14,
+    "NEXT_cross": 5.878951090884064e-16,
+    "FEXT_cross": 3.0443312710722285e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 63,
+    "V_relative": 2.5404743713905784e-15,
+    "I_relative": 2.475808392872701e-15,
+    "NEXT_cross": 6.587208599958285e-16,
+    "FEXT_cross": 5.930835324033167e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 64,
+    "V_relative": 2.663743606226163e-13,
+    "I_relative": 3.052339094353406e-14,
+    "NEXT_cross": 2.5078305564650175e-15,
+    "FEXT_cross": 1.0588452764815314e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 64,
+    "V_relative": 2.289331749020221e-15,
+    "I_relative": 1.8802189411296277e-15,
+    "NEXT_cross": 1.022053068783157e-15,
+    "FEXT_cross": 1.3749967407137446e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 64,
+    "V_relative": 5.111761430697598e-13,
+    "I_relative": 1.2911387724143045e-14,
+    "NEXT_cross": 1.9977481398459257e-15,
+    "FEXT_cross": 8.184200369420133e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 64,
+    "V_relative": 1.778645257533716e-15,
+    "I_relative": 1.1491460049336377e-15,
+    "NEXT_cross": 1.9420267325970916e-16,
+    "FEXT_cross": 9.722861528112272e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 64,
+    "V_relative": 3.741097292792183e-13,
+    "I_relative": 1.2228753192971138e-14,
+    "NEXT_cross": 1.327727676751976e-15,
+    "FEXT_cross": 4.624913873632151e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 64,
+    "V_relative": 1.0337534043176267e-15,
+    "I_relative": 7.51325295359364e-16,
+    "NEXT_cross": 5.211389482575242e-16,
+    "FEXT_cross": 6.695167885624687e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 64,
+    "V_relative": 3.6430259051336626e-13,
+    "I_relative": 1.2752345253595517e-14,
+    "NEXT_cross": 2.329439843802749e-16,
+    "FEXT_cross": 4.6273327257760006e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 64,
+    "V_relative": 1.1506931697587486e-15,
+    "I_relative": 1.4773032430735486e-15,
+    "NEXT_cross": 5.701383280408781e-16,
+    "FEXT_cross": 6.646476014442382e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 65,
+    "V_relative": 3.2401575098542333e-14,
+    "I_relative": 1.923729421956946e-14,
+    "NEXT_cross": 4.795204607860984e-16,
+    "FEXT_cross": 1.4802431251757103e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 65,
+    "V_relative": 2.489089172512866e-15,
+    "I_relative": 1.7685002762112592e-15,
+    "NEXT_cross": 3.9002543804109637e-17,
+    "FEXT_cross": 4.170541358180382e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 65,
+    "V_relative": 6.310340951555138e-14,
+    "I_relative": 1.4191302740155945e-14,
+    "NEXT_cross": 3.145386357769434e-16,
+    "FEXT_cross": 6.47305828017145e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 65,
+    "V_relative": 2.455731932613264e-15,
+    "I_relative": 2.2627687926026057e-15,
+    "NEXT_cross": 5.098092846474539e-16,
+    "FEXT_cross": 1.1933234488241484e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 65,
+    "V_relative": 2.5237144934712472e-14,
+    "I_relative": 1.3295462772678098e-14,
+    "NEXT_cross": 3.6544698446517533e-16,
+    "FEXT_cross": 9.200443369554579e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 65,
+    "V_relative": 2.3129327035690065e-15,
+    "I_relative": 1.6731978905963432e-15,
+    "NEXT_cross": 1.826902939730845e-16,
+    "FEXT_cross": 5.738289202173751e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 65,
+    "V_relative": 2.2769864381046796e-14,
+    "I_relative": 1.2757344706834299e-14,
+    "NEXT_cross": 4.3446793608713174e-16,
+    "FEXT_cross": 9.171541942013406e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 65,
+    "V_relative": 2.208156498842369e-15,
+    "I_relative": 1.8534557543206645e-15,
+    "NEXT_cross": 3.8534990612466485e-16,
+    "FEXT_cross": 5.731257905781113e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 66,
+    "V_relative": 8.301590725538794e-14,
+    "I_relative": 1.439050629777836e-14,
+    "NEXT_cross": 5.387167014161368e-16,
+    "FEXT_cross": 1.2092284890648565e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 66,
+    "V_relative": 2.2456245528380844e-15,
+    "I_relative": 2.4187354976955795e-15,
+    "NEXT_cross": 2.811104842946835e-16,
+    "FEXT_cross": 2.3305511848924484e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 66,
+    "V_relative": 4.9934086054152005e-14,
+    "I_relative": 9.416166083191024e-15,
+    "NEXT_cross": 7.123262008694116e-16,
+    "FEXT_cross": 1.922063879843533e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 66,
+    "V_relative": 2.350749657176537e-15,
+    "I_relative": 2.413292851166002e-15,
+    "NEXT_cross": 1.0807367241198903e-15,
+    "FEXT_cross": 2.4266598420040892e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 66,
+    "V_relative": 7.227453934017285e-14,
+    "I_relative": 8.484097341545724e-15,
+    "NEXT_cross": 6.603740061700782e-16,
+    "FEXT_cross": 1.5356460299138987e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 66,
+    "V_relative": 2.388468763077387e-15,
+    "I_relative": 2.3328357850592346e-15,
+    "NEXT_cross": 7.536104698876995e-16,
+    "FEXT_cross": 2.1351323699752507e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 66,
+    "V_relative": 6.842175454885139e-14,
+    "I_relative": 8.23486569821024e-15,
+    "NEXT_cross": 5.922590300280603e-16,
+    "FEXT_cross": 1.5387009556023864e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 66,
+    "V_relative": 2.1988159979234085e-15,
+    "I_relative": 2.3568715753389287e-15,
+    "NEXT_cross": 5.98816503194572e-16,
+    "FEXT_cross": 2.1353414346087568e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 67,
+    "V_relative": 1.9724934175528605e-14,
+    "I_relative": 1.543499686843519e-14,
+    "NEXT_cross": 4.966520454840275e-16,
+    "FEXT_cross": 1.8513878656897972e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 67,
+    "V_relative": 1.2619114629198412e-15,
+    "I_relative": 9.898099131622695e-16,
+    "NEXT_cross": 8.961808178478361e-17,
+    "FEXT_cross": 2.2141105349611406e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 67,
+    "V_relative": 3.844583291481734e-14,
+    "I_relative": 9.198655560579161e-15,
+    "NEXT_cross": 1.6490205367940376e-16,
+    "FEXT_cross": 5.411294751153028e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 67,
+    "V_relative": 2.4383125256097882e-15,
+    "I_relative": 2.1251269071883377e-15,
+    "NEXT_cross": 1.0592948313601806e-15,
+    "FEXT_cross": 1.4870836293557718e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 67,
+    "V_relative": 2.25765492934232e-14,
+    "I_relative": 8.943524617037733e-15,
+    "NEXT_cross": 2.3895558234598137e-16,
+    "FEXT_cross": 1.1773511014970066e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 67,
+    "V_relative": 1.5166260115451857e-15,
+    "I_relative": 1.0570720996466336e-15,
+    "NEXT_cross": 4.712222540082226e-16,
+    "FEXT_cross": 6.355294848824681e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 67,
+    "V_relative": 3.316579785338159e-14,
+    "I_relative": 9.065973559138084e-15,
+    "NEXT_cross": 2.9422957823412927e-16,
+    "FEXT_cross": 1.1795199947224189e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 67,
+    "V_relative": 1.5376101183981003e-15,
+    "I_relative": 1.842505693527441e-15,
+    "NEXT_cross": 5.230490107004645e-16,
+    "FEXT_cross": 6.360982568759899e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 68,
+    "V_relative": 1.2257557034737036e-13,
+    "I_relative": 1.676551960321337e-14,
+    "NEXT_cross": 4.536752883962676e-16,
+    "FEXT_cross": 1.2507261396092524e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 68,
+    "V_relative": 2.4864508444099236e-15,
+    "I_relative": 3.0254106556050858e-15,
+    "NEXT_cross": 4.032915734311479e-16,
+    "FEXT_cross": 9.62211836358067e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 68,
+    "V_relative": 3.351226574118227e-14,
+    "I_relative": 9.58299437003046e-15,
+    "NEXT_cross": 1.0468659152245569e-15,
+    "FEXT_cross": 1.3070460892120085e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 68,
+    "V_relative": 2.2175696225472077e-15,
+    "I_relative": 2.536488824966369e-15,
+    "NEXT_cross": 5.717557529304382e-16,
+    "FEXT_cross": 1.256086399626604e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 68,
+    "V_relative": 6.171020929718394e-14,
+    "I_relative": 9.982743733129203e-15,
+    "NEXT_cross": 6.563079044571391e-16,
+    "FEXT_cross": 4.556826341780754e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 68,
+    "V_relative": 2.6253749591122883e-15,
+    "I_relative": 2.421434846297531e-15,
+    "NEXT_cross": 4.969144110515482e-16,
+    "FEXT_cross": 1.109183050766504e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 68,
+    "V_relative": 5.766840277578975e-14,
+    "I_relative": 8.776634451660475e-15,
+    "NEXT_cross": 9.248726133949989e-16,
+    "FEXT_cross": 4.560113512155986e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 68,
+    "V_relative": 1.978732934866729e-15,
+    "I_relative": 2.3714652803805157e-15,
+    "NEXT_cross": 1.7942497752734296e-16,
+    "FEXT_cross": 1.1095249095440901e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 69,
+    "V_relative": 3.8280631720174933e-14,
+    "I_relative": 1.902026836482038e-14,
+    "NEXT_cross": 1.9052816314733734e-15,
+    "FEXT_cross": 2.5324363994273115e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 69,
+    "V_relative": 1.7378844072018135e-15,
+    "I_relative": 1.7289174690394656e-15,
+    "NEXT_cross": 3.710470682147286e-16,
+    "FEXT_cross": 6.721612451337609e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 69,
+    "V_relative": 4.1875258949090725e-14,
+    "I_relative": 1.1263749094695563e-14,
+    "NEXT_cross": 7.521936998377976e-16,
+    "FEXT_cross": 8.015372931291729e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 69,
+    "V_relative": 2.7741300775845426e-15,
+    "I_relative": 2.647489198410699e-15,
+    "NEXT_cross": 7.391703981946824e-16,
+    "FEXT_cross": 1.641035546932694e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 69,
+    "V_relative": 4.091811291176674e-14,
+    "I_relative": 1.0942985052266873e-14,
+    "NEXT_cross": 1.0400299519818224e-15,
+    "FEXT_cross": 1.5414390597649672e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 69,
+    "V_relative": 1.296304447509497e-15,
+    "I_relative": 1.306696566065187e-15,
+    "NEXT_cross": 5.321474228702697e-16,
+    "FEXT_cross": 1.149301460825987e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 69,
+    "V_relative": 3.5339546582881924e-14,
+    "I_relative": 1.1036809213813454e-14,
+    "NEXT_cross": 1.1401798157664882e-15,
+    "FEXT_cross": 1.5427912299249286e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 69,
+    "V_relative": 1.8557318115333227e-15,
+    "I_relative": 1.8965072530408133e-15,
+    "NEXT_cross": 3.8423507112756046e-16,
+    "FEXT_cross": 1.1478096799639345e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 70,
+    "V_relative": 1.8930926110679282e-14,
+    "I_relative": 1.8959092342430684e-14,
+    "NEXT_cross": 2.267794628557253e-16,
+    "FEXT_cross": 1.1238031402822308e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 70,
+    "V_relative": 1.5633253863682843e-15,
+    "I_relative": 1.55509866774118e-15,
+    "NEXT_cross": 4.279088857059955e-16,
+    "FEXT_cross": 8.212345608708755e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 70,
+    "V_relative": 1.923599165412367e-14,
+    "I_relative": 2.087024453409136e-14,
+    "NEXT_cross": 5.059507822104717e-16,
+    "FEXT_cross": 1.8435599607203404e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 70,
+    "V_relative": 2.8988644916155756e-15,
+    "I_relative": 3.228135335550843e-15,
+    "NEXT_cross": 1.188404407024448e-15,
+    "FEXT_cross": 2.4363294012043934e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 70,
+    "V_relative": 1.0597826855951877e-14,
+    "I_relative": 1.7998404156131675e-14,
+    "NEXT_cross": 6.079892022599569e-16,
+    "FEXT_cross": 4.1287025170912626e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 70,
+    "V_relative": 1.662184962823215e-15,
+    "I_relative": 1.7438542548673272e-15,
+    "NEXT_cross": 5.79393046311502e-16,
+    "FEXT_cross": 1.2811399400688947e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 70,
+    "V_relative": 1.471606609329189e-14,
+    "I_relative": 1.6364860203353604e-14,
+    "NEXT_cross": 2.2490556300339394e-16,
+    "FEXT_cross": 4.136214982338291e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 70,
+    "V_relative": 2.0863666017945267e-15,
+    "I_relative": 2.0284842247413564e-15,
+    "NEXT_cross": 7.26078789412129e-16,
+    "FEXT_cross": 1.279826317003932e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 71,
+    "V_relative": 2.7040980449310525e-14,
+    "I_relative": 2.1603484503088792e-14,
+    "NEXT_cross": 9.190137185192746e-16,
+    "FEXT_cross": 3.8919672451730197e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 71,
+    "V_relative": 2.074470143906395e-15,
+    "I_relative": 1.6458647190834878e-15,
+    "NEXT_cross": 1.6568958547609731e-16,
+    "FEXT_cross": 4.819827380851461e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 71,
+    "V_relative": 6.094917295064844e-14,
+    "I_relative": 3.526354181666111e-14,
+    "NEXT_cross": 2.490375122535714e-15,
+    "FEXT_cross": 2.6159310642794285e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 71,
+    "V_relative": 1.458002443002751e-15,
+    "I_relative": 1.1201929060778093e-15,
+    "NEXT_cross": 4.896772542899111e-16,
+    "FEXT_cross": 7.289828766056281e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 71,
+    "V_relative": 4.091711699652941e-14,
+    "I_relative": 2.8810413275741224e-14,
+    "NEXT_cross": 1.6318502773384658e-15,
+    "FEXT_cross": 1.4620230077078212e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 71,
+    "V_relative": 1.3366318202428712e-15,
+    "I_relative": 1.7642634085798675e-15,
+    "NEXT_cross": 2.275528313487916e-16,
+    "FEXT_cross": 6.005758479168267e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 71,
+    "V_relative": 3.5571933729434914e-14,
+    "I_relative": 2.5221398519438984e-14,
+    "NEXT_cross": 1.5757069607147893e-15,
+    "FEXT_cross": 1.4619843479506807e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 71,
+    "V_relative": 1.2995660465991345e-15,
+    "I_relative": 1.376295553461819e-15,
+    "NEXT_cross": 4.319848966003719e-16,
+    "FEXT_cross": 6.013243537705642e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 72,
+    "V_relative": 1.7471618221117197e-14,
+    "I_relative": 1.189366168072609e-14,
+    "NEXT_cross": 2.971401963554556e-16,
+    "FEXT_cross": 4.666056248101153e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 72,
+    "V_relative": 7.551078016159127e-16,
+    "I_relative": 5.420681832871198e-16,
+    "NEXT_cross": 1.0019252804877631e-16,
+    "FEXT_cross": 2.5846786862190543e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 72,
+    "V_relative": 2.222558365971209e-14,
+    "I_relative": 1.1369054962876284e-14,
+    "NEXT_cross": 4.128845022273093e-16,
+    "FEXT_cross": 1.4415082430564794e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 72,
+    "V_relative": 2.0635971968976676e-15,
+    "I_relative": 2.462394152604984e-15,
+    "NEXT_cross": 1.0613634754582845e-15,
+    "FEXT_cross": 1.9588306981577213e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 72,
+    "V_relative": 1.0975936876642498e-14,
+    "I_relative": 1.0860304046532604e-14,
+    "NEXT_cross": 2.8448473340407855e-16,
+    "FEXT_cross": 7.662685207170455e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 72,
+    "V_relative": 1.0017973196128818e-15,
+    "I_relative": 1.296329861893343e-15,
+    "NEXT_cross": 2.636019933148973e-16,
+    "FEXT_cross": 8.50109443405419e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 72,
+    "V_relative": 1.0620875355589253e-14,
+    "I_relative": 9.782898597069311e-15,
+    "NEXT_cross": 1.977828385675187e-16,
+    "FEXT_cross": 7.685967246602746e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 72,
+    "V_relative": 1.3565462003747906e-15,
+    "I_relative": 1.6367648059803988e-15,
+    "NEXT_cross": 7.794462747078193e-16,
+    "FEXT_cross": 8.508986431337527e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 73,
+    "V_relative": 9.220621018853325e-15,
+    "I_relative": 1.666459266333214e-14,
+    "NEXT_cross": 7.369887923607652e-16,
+    "FEXT_cross": 1.8711018428657337e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 73,
+    "V_relative": 1.8410221793976985e-15,
+    "I_relative": 1.3073765805564769e-15,
+    "NEXT_cross": 1.7633519315352038e-16,
+    "FEXT_cross": 5.062347914768577e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 73,
+    "V_relative": 3.1115023882063203e-14,
+    "I_relative": 2.2446327808797655e-14,
+    "NEXT_cross": 1.2156097716807509e-15,
+    "FEXT_cross": 1.3256275538090796e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 73,
+    "V_relative": 2.3421165978696623e-15,
+    "I_relative": 2.4367128523294538e-15,
+    "NEXT_cross": 6.216511471890627e-16,
+    "FEXT_cross": 1.134690101166411e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 73,
+    "V_relative": 1.767789100813264e-14,
+    "I_relative": 2.0394672278834685e-14,
+    "NEXT_cross": 1.0837197267241685e-15,
+    "FEXT_cross": 5.112623034692111e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 73,
+    "V_relative": 1.655348306911237e-15,
+    "I_relative": 1.7039961482161182e-15,
+    "NEXT_cross": 2.0471518066397683e-16,
+    "FEXT_cross": 5.280557250169507e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 73,
+    "V_relative": 2.060834670347529e-14,
+    "I_relative": 1.7293570456951443e-14,
+    "NEXT_cross": 9.403545476656002e-16,
+    "FEXT_cross": 5.077252218915955e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 73,
+    "V_relative": 1.9327060192929922e-15,
+    "I_relative": 2.115590710452887e-15,
+    "NEXT_cross": 4.254965027769384e-16,
+    "FEXT_cross": 5.264557114620717e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 74,
+    "V_relative": 2.9990215940985454e-14,
+    "I_relative": 1.1764184856356994e-14,
+    "NEXT_cross": 6.234829378285327e-16,
+    "FEXT_cross": 6.023558945781152e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 74,
+    "V_relative": 1.2167873538581436e-15,
+    "I_relative": 1.7515050779956335e-15,
+    "NEXT_cross": 2.880173943142343e-16,
+    "FEXT_cross": 7.364868301187184e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 74,
+    "V_relative": 1.5897875180123654e-14,
+    "I_relative": 1.3480102049973149e-14,
+    "NEXT_cross": 1.3188059311157613e-15,
+    "FEXT_cross": 2.1925092848630036e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 74,
+    "V_relative": 1.1979954481773465e-15,
+    "I_relative": 1.6278982841965308e-15,
+    "NEXT_cross": 4.43721236649778e-16,
+    "FEXT_cross": 6.595076297760279e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 74,
+    "V_relative": 2.2730694040046574e-14,
+    "I_relative": 1.1616753475010773e-14,
+    "NEXT_cross": 9.41172123829338e-16,
+    "FEXT_cross": 1.3350940996835956e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 74,
+    "V_relative": 1.0723449616046692e-15,
+    "I_relative": 1.102235247424789e-15,
+    "NEXT_cross": 3.3722069781409715e-16,
+    "FEXT_cross": 6.962117514442396e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 74,
+    "V_relative": 2.3478643662621072e-14,
+    "I_relative": 1.125964110788139e-14,
+    "NEXT_cross": 8.782128794797245e-16,
+    "FEXT_cross": 1.3374042456135634e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 74,
+    "V_relative": 1.4463095456663539e-15,
+    "I_relative": 1.4302816396420606e-15,
+    "NEXT_cross": 4.023478449359587e-16,
+    "FEXT_cross": 6.960257778691167e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 75,
+    "V_relative": 2.0364692494875312e-14,
+    "I_relative": 1.9497806415404557e-14,
+    "NEXT_cross": 9.305545021146758e-16,
+    "FEXT_cross": 2.0744229291871354e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 75,
+    "V_relative": 1.1631763524048438e-15,
+    "I_relative": 1.2557612376173173e-15,
+    "NEXT_cross": 2.7805942612224026e-16,
+    "FEXT_cross": 3.7932131293794464e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 75,
+    "V_relative": 2.3764635510076622e-14,
+    "I_relative": 1.1226857346217115e-14,
+    "NEXT_cross": 4.349904462400122e-16,
+    "FEXT_cross": 8.000306496221695e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 75,
+    "V_relative": 1.375400961942317e-15,
+    "I_relative": 1.4736675637418386e-15,
+    "NEXT_cross": 4.2734824382959464e-16,
+    "FEXT_cross": 8.193463178808448e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 75,
+    "V_relative": 8.696146394137146e-15,
+    "I_relative": 1.5664432622545484e-14,
+    "NEXT_cross": 8.511390685312652e-16,
+    "FEXT_cross": 1.2463700110365821e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 75,
+    "V_relative": 1.031746712133762e-15,
+    "I_relative": 1.1452135902796175e-15,
+    "NEXT_cross": 2.5594600833417394e-16,
+    "FEXT_cross": 5.979209940407995e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 75,
+    "V_relative": 1.761557010129917e-14,
+    "I_relative": 1.2577201542031592e-14,
+    "NEXT_cross": 4.3824857692168364e-16,
+    "FEXT_cross": 1.2494308280001429e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 75,
+    "V_relative": 1.1294052994647597e-15,
+    "I_relative": 1.335028524142414e-15,
+    "NEXT_cross": 4.3346553665920146e-16,
+    "FEXT_cross": 5.977194340784712e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 76,
+    "V_relative": 9.507212610326893e-15,
+    "I_relative": 1.3970798570360004e-14,
+    "NEXT_cross": 1.810353050405461e-16,
+    "FEXT_cross": 4.1644714940859464e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 76,
+    "V_relative": 2.1513252493308356e-15,
+    "I_relative": 1.9073607494291114e-15,
+    "NEXT_cross": 4.752037654412673e-16,
+    "FEXT_cross": 8.999557869291062e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 76,
+    "V_relative": 1.8747650322657713e-14,
+    "I_relative": 1.638794404500308e-14,
+    "NEXT_cross": 1.7707919509786864e-15,
+    "FEXT_cross": 3.3040703925927945e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 76,
+    "V_relative": 2.09391943430673e-15,
+    "I_relative": 1.920404860141641e-15,
+    "NEXT_cross": 1.3737581773467085e-16,
+    "FEXT_cross": 4.003891914861546e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 76,
+    "V_relative": 6.818339107890011e-15,
+    "I_relative": 1.546907500594186e-14,
+    "NEXT_cross": 7.2461172438516e-16,
+    "FEXT_cross": 1.709848984529567e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 76,
+    "V_relative": 1.8253333185845467e-15,
+    "I_relative": 1.9539522475704087e-15,
+    "NEXT_cross": 4.3860226782155056e-16,
+    "FEXT_cross": 5.43514803139406e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 76,
+    "V_relative": 1.102744576337301e-14,
+    "I_relative": 1.4541734109670148e-14,
+    "NEXT_cross": 1.1265954361391722e-15,
+    "FEXT_cross": 1.707872126992789e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 76,
+    "V_relative": 1.8402198472126256e-15,
+    "I_relative": 1.4203195996085081e-15,
+    "NEXT_cross": 1.7930604766127773e-16,
+    "FEXT_cross": 5.426997394435517e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 77,
+    "V_relative": 2.2854087572571175e-14,
+    "I_relative": 2.2926705850067332e-14,
+    "NEXT_cross": 5.486321991259265e-16,
+    "FEXT_cross": 9.826459963883891e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 77,
+    "V_relative": 1.0488915744490732e-15,
+    "I_relative": 1.0919011348536993e-15,
+    "NEXT_cross": 2.5822548235556083e-16,
+    "FEXT_cross": 4.636581748920986e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 77,
+    "V_relative": 7.153017801279041e-14,
+    "I_relative": 4.9983272686812366e-14,
+    "NEXT_cross": 3.314757620503631e-15,
+    "FEXT_cross": 3.78221239850245e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 77,
+    "V_relative": 1.7972984540997272e-15,
+    "I_relative": 8.98361142243991e-16,
+    "NEXT_cross": 1.2213503787182925e-16,
+    "FEXT_cross": 2.6460346626171914e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 77,
+    "V_relative": 4.264471183641771e-14,
+    "I_relative": 4.800198303599989e-14,
+    "NEXT_cross": 1.4945853230974102e-15,
+    "FEXT_cross": 2.237619382702211e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 77,
+    "V_relative": 7.93302296119867e-16,
+    "I_relative": 9.784769805754137e-16,
+    "NEXT_cross": 3.510143097737055e-16,
+    "FEXT_cross": 2.9568452533103964e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 77,
+    "V_relative": 5.178574378049386e-14,
+    "I_relative": 4.670265615270661e-14,
+    "NEXT_cross": 2.5466146974883053e-15,
+    "FEXT_cross": 2.2397029370696874e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 77,
+    "V_relative": 9.295779772767693e-16,
+    "I_relative": 9.062162431424022e-16,
+    "NEXT_cross": 1.1460823419146273e-17,
+    "FEXT_cross": 2.9644235324087756e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 78,
+    "V_relative": 1.170382878476367e-14,
+    "I_relative": 1.6735770444927176e-14,
+    "NEXT_cross": 3.3687852251138546e-16,
+    "FEXT_cross": 5.391452910379062e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 78,
+    "V_relative": 1.4966584353238142e-15,
+    "I_relative": 1.340504479862757e-15,
+    "NEXT_cross": 6.144698003546641e-16,
+    "FEXT_cross": 9.833692501514345e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 78,
+    "V_relative": 2.6322459409535786e-14,
+    "I_relative": 1.4659684663011935e-14,
+    "NEXT_cross": 7.298921498219862e-16,
+    "FEXT_cross": 1.308255062797606e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 78,
+    "V_relative": 3.4127199616524904e-15,
+    "I_relative": 3.2302290254870086e-15,
+    "NEXT_cross": 5.448340978437512e-16,
+    "FEXT_cross": 8.320722909814643e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 78,
+    "V_relative": 1.1395056242763062e-14,
+    "I_relative": 1.724584466403366e-14,
+    "NEXT_cross": 4.0294962659337053e-16,
+    "FEXT_cross": 6.415865110304592e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 78,
+    "V_relative": 1.906388274022987e-15,
+    "I_relative": 1.5125452381045108e-15,
+    "NEXT_cross": 2.298857620672616e-16,
+    "FEXT_cross": 1.5229738364762706e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 78,
+    "V_relative": 1.3329959171225388e-14,
+    "I_relative": 1.522678169864929e-14,
+    "NEXT_cross": 3.1020105235415594e-16,
+    "FEXT_cross": 6.416129005792736e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 78,
+    "V_relative": 1.8201746832361927e-15,
+    "I_relative": 2.163201366171414e-15,
+    "NEXT_cross": 4.102310704786239e-16,
+    "FEXT_cross": 1.530228558260949e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 79,
+    "V_relative": 2.9176435184717864e-14,
+    "I_relative": 2.790545355110987e-14,
+    "NEXT_cross": 1.319196301463813e-15,
+    "FEXT_cross": 2.5905634398755105e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 79,
+    "V_relative": 2.0612772843712975e-15,
+    "I_relative": 2.3321729799446737e-15,
+    "NEXT_cross": 4.56729305986214e-16,
+    "FEXT_cross": 7.303324918969416e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 79,
+    "V_relative": 3.953654182769889e-14,
+    "I_relative": 2.670138491609746e-14,
+    "NEXT_cross": 4.332610795819899e-16,
+    "FEXT_cross": 7.686377971217239e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 79,
+    "V_relative": 1.8965153637913814e-15,
+    "I_relative": 1.9898524199288394e-15,
+    "NEXT_cross": 2.853031201967783e-16,
+    "FEXT_cross": 5.619298976320863e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 79,
+    "V_relative": 3.311783420606998e-14,
+    "I_relative": 3.673013094828349e-14,
+    "NEXT_cross": 6.312226188838863e-16,
+    "FEXT_cross": 1.0545738272454713e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 79,
+    "V_relative": 1.2357892114596193e-15,
+    "I_relative": 1.5347808489609064e-15,
+    "NEXT_cross": 4.108890219872948e-16,
+    "FEXT_cross": 1.5227353187873596e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 79,
+    "V_relative": 3.3164438444637445e-14,
+    "I_relative": 3.351974676331675e-14,
+    "NEXT_cross": 4.724451491831396e-16,
+    "FEXT_cross": 1.0471829039685066e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 79,
+    "V_relative": 7.953755063295815e-16,
+    "I_relative": 1.2958985488023871e-15,
+    "NEXT_cross": 2.677905841198336e-16,
+    "FEXT_cross": 1.5351832819408793e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 80,
+    "V_relative": 3.1115109141730147e-14,
+    "I_relative": 1.917317826147377e-14,
+    "NEXT_cross": 3.256158637745733e-16,
+    "FEXT_cross": 6.97565232100245e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 80,
+    "V_relative": 1.3536268468148947e-15,
+    "I_relative": 1.6259837728727304e-15,
+    "NEXT_cross": 8.727963854486435e-17,
+    "FEXT_cross": 2.653444996800187e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 80,
+    "V_relative": 1.8214764442336145e-14,
+    "I_relative": 2.203599223568603e-14,
+    "NEXT_cross": 5.490365224214971e-16,
+    "FEXT_cross": 1.015429425731235e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 80,
+    "V_relative": 1.5147634643328899e-15,
+    "I_relative": 1.6003357530597385e-15,
+    "NEXT_cross": 6.098925177529783e-16,
+    "FEXT_cross": 1.1226171073132654e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 80,
+    "V_relative": 1.5521855562461338e-14,
+    "I_relative": 2.965413393734538e-14,
+    "NEXT_cross": 2.5849583120764213e-16,
+    "FEXT_cross": 3.505594662211833e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 80,
+    "V_relative": 1.2314502755418613e-15,
+    "I_relative": 1.3409609969708568e-15,
+    "NEXT_cross": 3.243785639829787e-16,
+    "FEXT_cross": 5.345707518404011e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 80,
+    "V_relative": 1.7463681280495697e-14,
+    "I_relative": 2.8335453736426066e-14,
+    "NEXT_cross": 3.390594201542051e-16,
+    "FEXT_cross": 3.5011591415501658e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 80,
+    "V_relative": 1.2930491356126035e-15,
+    "I_relative": 1.224913689863498e-15,
+    "NEXT_cross": 3.470005948666074e-16,
+    "FEXT_cross": 5.346434991509816e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 81,
+    "V_relative": 6.918857240426504e-15,
+    "I_relative": 2.4793935826924264e-14,
+    "NEXT_cross": 5.335631201243795e-16,
+    "FEXT_cross": 1.0444046021048725e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 81,
+    "V_relative": 3.418323846940683e-15,
+    "I_relative": 3.189725397944002e-15,
+    "NEXT_cross": 1.0768181751585825e-15,
+    "FEXT_cross": 2.108902768335645e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 81,
+    "V_relative": 1.6476256470395535e-14,
+    "I_relative": 2.152006110290194e-14,
+    "NEXT_cross": 3.3937824489911043e-16,
+    "FEXT_cross": 6.181368442186779e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 81,
+    "V_relative": 1.8331907940950132e-15,
+    "I_relative": 1.8760144044345507e-15,
+    "NEXT_cross": 8.213572777665385e-16,
+    "FEXT_cross": 1.57864181719262e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 81,
+    "V_relative": 1.4918044528584592e-14,
+    "I_relative": 3.711264215970802e-14,
+    "NEXT_cross": 5.25359291779966e-16,
+    "FEXT_cross": 8.100597236379221e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 81,
+    "V_relative": 2.582863579375177e-15,
+    "I_relative": 2.535270638092103e-15,
+    "NEXT_cross": 1.0007128611479566e-15,
+    "FEXT_cross": 1.8224721567824665e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 81,
+    "V_relative": 1.1430086476580911e-14,
+    "I_relative": 3.3083197152501014e-14,
+    "NEXT_cross": 3.372485928226315e-16,
+    "FEXT_cross": 8.171928892090873e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 81,
+    "V_relative": 2.165960152103691e-15,
+    "I_relative": 2.629617835303541e-15,
+    "NEXT_cross": 8.765585966990121e-16,
+    "FEXT_cross": 1.821095002094563e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 82,
+    "V_relative": 3.7487620862641424e-14,
+    "I_relative": 2.2904345095592933e-14,
+    "NEXT_cross": 1.3039615702447103e-15,
+    "FEXT_cross": 2.406923115931185e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 82,
+    "V_relative": 3.832404734989694e-15,
+    "I_relative": 3.9783048379652476e-15,
+    "NEXT_cross": 1.3667357806490548e-15,
+    "FEXT_cross": 2.483540611341572e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 82,
+    "V_relative": 1.2919228358523114e-14,
+    "I_relative": 1.9346674491536933e-14,
+    "NEXT_cross": 9.216574069196997e-16,
+    "FEXT_cross": 1.786661915115372e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 82,
+    "V_relative": 3.1993022215472337e-15,
+    "I_relative": 2.010634168452734e-15,
+    "NEXT_cross": 5.347286873339213e-16,
+    "FEXT_cross": 9.74925113531124e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 82,
+    "V_relative": 2.883353867412953e-14,
+    "I_relative": 3.713199358061687e-14,
+    "NEXT_cross": 9.228763091884574e-16,
+    "FEXT_cross": 1.657568946855444e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 82,
+    "V_relative": 3.692734468950662e-15,
+    "I_relative": 3.4270570883928208e-15,
+    "NEXT_cross": 1.2802491473063711e-15,
+    "FEXT_cross": 1.5766294731098152e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 82,
+    "V_relative": 2.010633431581516e-14,
+    "I_relative": 2.7977092264556966e-14,
+    "NEXT_cross": 1.0476890581629891e-15,
+    "FEXT_cross": 1.656504636880343e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 82,
+    "V_relative": 2.840183290959117e-15,
+    "I_relative": 2.4129972868740906e-15,
+    "NEXT_cross": 4.3049822469934304e-16,
+    "FEXT_cross": 1.57643361932353e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 83,
+    "V_relative": 1.369083452123042e-14,
+    "I_relative": 2.5876523825663725e-14,
+    "NEXT_cross": 1.2144643340598492e-15,
+    "FEXT_cross": 2.391364151448952e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 83,
+    "V_relative": 2.8850256698373963e-15,
+    "I_relative": 2.986446053704152e-15,
+    "NEXT_cross": 1.4353024223962179e-15,
+    "FEXT_cross": 2.8328361524310745e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 83,
+    "V_relative": 1.972328740160731e-14,
+    "I_relative": 2.5909107911861193e-14,
+    "NEXT_cross": 8.679313059979913e-16,
+    "FEXT_cross": 1.344420812079437e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 83,
+    "V_relative": 4.535754882446575e-15,
+    "I_relative": 4.36492141105243e-15,
+    "NEXT_cross": 5.945118511895751e-16,
+    "FEXT_cross": 1.1861496837367925e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 83,
+    "V_relative": 2.581413441697745e-14,
+    "I_relative": 5.4381582685185766e-14,
+    "NEXT_cross": 1.4552104045058397e-15,
+    "FEXT_cross": 7.687452237444344e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 83,
+    "V_relative": 2.8723271538923032e-15,
+    "I_relative": 3.0153208268036426e-15,
+    "NEXT_cross": 9.778389114919079e-16,
+    "FEXT_cross": 1.435332273210479e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 83,
+    "V_relative": 1.322389546002791e-14,
+    "I_relative": 4.590364050868508e-14,
+    "NEXT_cross": 7.210933367234978e-16,
+    "FEXT_cross": 7.675775215475781e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 83,
+    "V_relative": 3.510179311229288e-15,
+    "I_relative": 3.573830655499613e-15,
+    "NEXT_cross": 4.965468077276596e-16,
+    "FEXT_cross": 1.434170958198275e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 84,
+    "V_relative": 1.3991927557118767e-14,
+    "I_relative": 2.3435935231942738e-14,
+    "NEXT_cross": 9.564055804882015e-16,
+    "FEXT_cross": 1.8439497378822386e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 84,
+    "V_relative": 4.540895086287342e-15,
+    "I_relative": 2.6134744381891894e-15,
+    "NEXT_cross": 6.484296680812997e-16,
+    "FEXT_cross": 1.2718038524454694e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 84,
+    "V_relative": 3.761352472725375e-14,
+    "I_relative": 2.0209341111878003e-14,
+    "NEXT_cross": 1.1743973885727942e-15,
+    "FEXT_cross": 2.2991154160862625e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 84,
+    "V_relative": 2.520032910477078e-15,
+    "I_relative": 2.4853795002603583e-15,
+    "NEXT_cross": 4.359413837067152e-16,
+    "FEXT_cross": 8.654577021239588e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 84,
+    "V_relative": 1.3684117649288083e-14,
+    "I_relative": 3.7172271148366115e-14,
+    "NEXT_cross": 3.044483909829113e-16,
+    "FEXT_cross": 1.2155056560056098e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 84,
+    "V_relative": 2.4620057372287103e-15,
+    "I_relative": 1.863763915665549e-15,
+    "NEXT_cross": 5.244693729100537e-16,
+    "FEXT_cross": 9.237201893284052e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 84,
+    "V_relative": 3.3566681976804795e-14,
+    "I_relative": 3.569503384978825e-14,
+    "NEXT_cross": 9.973284664088585e-16,
+    "FEXT_cross": 1.220126376726444e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 84,
+    "V_relative": 2.1225589736928745e-15,
+    "I_relative": 1.5487870083841999e-15,
+    "NEXT_cross": 4.893422403807347e-16,
+    "FEXT_cross": 9.246777347169018e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 85,
+    "V_relative": 6.902512154397803e-14,
+    "I_relative": 3.3019307652407166e-14,
+    "NEXT_cross": 1.2352317825388185e-15,
+    "FEXT_cross": 2.5107981210922296e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 85,
+    "V_relative": 2.7972052233477064e-15,
+    "I_relative": 2.26768488363471e-15,
+    "NEXT_cross": 1.3557314017379333e-15,
+    "FEXT_cross": 2.674095334443294e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 85,
+    "V_relative": 2.511298865369934e-14,
+    "I_relative": 2.2470542817826118e-14,
+    "NEXT_cross": 9.681287120485772e-16,
+    "FEXT_cross": 1.9623445046420073e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 85,
+    "V_relative": 2.5420755244758695e-15,
+    "I_relative": 2.0450064010295182e-15,
+    "NEXT_cross": 6.082908051647864e-17,
+    "FEXT_cross": 7.192323807525976e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 85,
+    "V_relative": 5.743366409664227e-14,
+    "I_relative": 3.688245188655569e-14,
+    "NEXT_cross": 1.0697277369531846e-15,
+    "FEXT_cross": 1.5959345394769486e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 85,
+    "V_relative": 1.893197635765453e-15,
+    "I_relative": 1.921763050052503e-15,
+    "NEXT_cross": 8.993232204486942e-16,
+    "FEXT_cross": 1.3271660287895684e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 85,
+    "V_relative": 3.9608532600094266e-14,
+    "I_relative": 3.167728660170867e-14,
+    "NEXT_cross": 5.15715405505737e-16,
+    "FEXT_cross": 1.6011869063445387e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 85,
+    "V_relative": 1.893609951976648e-15,
+    "I_relative": 1.813571826321416e-15,
+    "NEXT_cross": 6.105612120615036e-16,
+    "FEXT_cross": 1.3257654123679527e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 86,
+    "V_relative": 4.478378504698886e-14,
+    "I_relative": 4.09936942669228e-14,
+    "NEXT_cross": 1.2584759446208433e-15,
+    "FEXT_cross": 2.9020527235308765e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 86,
+    "V_relative": 3.425200102893377e-15,
+    "I_relative": 2.6812948864291424e-15,
+    "NEXT_cross": 1.1227939541069211e-16,
+    "FEXT_cross": 2.0167997384192087e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 86,
+    "V_relative": 3.867822169322351e-14,
+    "I_relative": 2.254248992493305e-14,
+    "NEXT_cross": 1.7120799777232281e-15,
+    "FEXT_cross": 3.4943893800315415e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 86,
+    "V_relative": 4.710377275406178e-15,
+    "I_relative": 3.97926378713184e-15,
+    "NEXT_cross": 1.1335789071694704e-15,
+    "FEXT_cross": 2.375968944016005e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 86,
+    "V_relative": 3.223943331911558e-14,
+    "I_relative": 4.9758173133132e-14,
+    "NEXT_cross": 2.509790334192737e-16,
+    "FEXT_cross": 8.619304804169437e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 86,
+    "V_relative": 4.068417329307288e-15,
+    "I_relative": 3.4333706135351617e-15,
+    "NEXT_cross": 6.395496352606392e-16,
+    "FEXT_cross": 1.1695336806076696e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 86,
+    "V_relative": 4.8791367168998044e-14,
+    "I_relative": 3.9805762952673674e-14,
+    "NEXT_cross": 5.936577310765522e-16,
+    "FEXT_cross": 8.666802359594382e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 86,
+    "V_relative": 4.008541682610382e-15,
+    "I_relative": 3.2254859982214455e-15,
+    "NEXT_cross": 5.610237115884241e-16,
+    "FEXT_cross": 1.1701871306862606e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 87,
+    "V_relative": 4.540464439795891e-14,
+    "I_relative": 5.205141471333381e-14,
+    "NEXT_cross": 2.8392823203922367e-16,
+    "FEXT_cross": 6.80011248752089e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 87,
+    "V_relative": 7.13389858424951e-15,
+    "I_relative": 5.852979253310952e-15,
+    "NEXT_cross": 2.2493753187434293e-15,
+    "FEXT_cross": 4.887631055451562e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 87,
+    "V_relative": 7.116619348198773e-14,
+    "I_relative": 2.052842656708894e-14,
+    "NEXT_cross": 9.334270551636693e-16,
+    "FEXT_cross": 2.309008824702785e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 87,
+    "V_relative": 5.175001165881152e-15,
+    "I_relative": 2.2622594383695727e-15,
+    "NEXT_cross": 5.66968246098074e-16,
+    "FEXT_cross": 1.1336252246336979e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 87,
+    "V_relative": 5.971313313636261e-14,
+    "I_relative": 3.3175856298708075e-14,
+    "NEXT_cross": 3.175718897679434e-16,
+    "FEXT_cross": 1.0927991552338407e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 87,
+    "V_relative": 3.407217434618594e-15,
+    "I_relative": 3.4975415908890413e-15,
+    "NEXT_cross": 1.2390793645074965e-15,
+    "FEXT_cross": 1.917663393788502e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 87,
+    "V_relative": 4.377635665206659e-14,
+    "I_relative": 3.145896629420806e-14,
+    "NEXT_cross": 6.41922433561233e-16,
+    "FEXT_cross": 1.0723769002284603e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 87,
+    "V_relative": 3.243948592082131e-15,
+    "I_relative": 3.011534577744174e-15,
+    "NEXT_cross": 8.148313028548558e-16,
+    "FEXT_cross": 1.915370840892939e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 88,
+    "V_relative": 1.8862096124207436e-13,
+    "I_relative": 1.6412691705732317e-13,
+    "NEXT_cross": 4.885309127752217e-16,
+    "FEXT_cross": 1.0805092070871497e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 88,
+    "V_relative": 1.0483829924435178e-14,
+    "I_relative": 3.0268642041267997e-15,
+    "NEXT_cross": 3.985093102388459e-16,
+    "FEXT_cross": 8.850369131246198e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 88,
+    "V_relative": 1.0284752419704141e-13,
+    "I_relative": 2.8406024016861575e-14,
+    "NEXT_cross": 1.6602703489555947e-15,
+    "FEXT_cross": 3.600391207052549e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 88,
+    "V_relative": 3.81751706097762e-15,
+    "I_relative": 2.7714210985395473e-15,
+    "NEXT_cross": 7.366288992239828e-16,
+    "FEXT_cross": 1.6027596513925135e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 88,
+    "V_relative": 9.746025732460483e-14,
+    "I_relative": 5.349913687984659e-14,
+    "NEXT_cross": 7.423801564004676e-16,
+    "FEXT_cross": 1.971038628051032e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 88,
+    "V_relative": 5.1463599565357886e-15,
+    "I_relative": 2.0324970757731148e-15,
+    "NEXT_cross": 3.893588021359467e-16,
+    "FEXT_cross": 5.166076360595574e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 88,
+    "V_relative": 1.4130442493190057e-13,
+    "I_relative": 4.7469691076729235e-14,
+    "NEXT_cross": 1.2423567696999839e-15,
+    "FEXT_cross": 1.9938557996230972e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 88,
+    "V_relative": 6.388477650519889e-15,
+    "I_relative": 2.8487053935357745e-15,
+    "NEXT_cross": 1.7635571775714701e-16,
+    "FEXT_cross": 5.147698325049214e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 89,
+    "V_relative": 7.32576885024759e-12,
+    "I_relative": 1.2135215070834464e-12,
+    "NEXT_cross": 7.560810498230974e-16,
+    "FEXT_cross": 1.6147592836643894e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 89,
+    "V_relative": 1.3414669959188868e-13,
+    "I_relative": 3.596187951863111e-14,
+    "NEXT_cross": 7.999146226997144e-16,
+    "FEXT_cross": 1.7891946853966777e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 89,
+    "V_relative": 1.0244754438406033e-11,
+    "I_relative": 1.6796802965913651e-13,
+    "NEXT_cross": 1.2507254911175107e-15,
+    "FEXT_cross": 2.5090489620607285e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 89,
+    "V_relative": 5.4911216272852755e-14,
+    "I_relative": 1.5121760079112448e-14,
+    "NEXT_cross": 8.466007227795647e-16,
+    "FEXT_cross": 1.9162412956826746e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 89,
+    "V_relative": 6.590126323980526e-12,
+    "I_relative": 2.685671372156405e-13,
+    "NEXT_cross": 9.327935994180045e-16,
+    "FEXT_cross": 1.9185169362535497e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 89,
+    "V_relative": 7.204546008195109e-14,
+    "I_relative": 1.9463950150399454e-14,
+    "NEXT_cross": 3.823310573515294e-16,
+    "FEXT_cross": 7.512174726782624e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 89,
+    "V_relative": 7.252139790430554e-12,
+    "I_relative": 4.65212309796455e-13,
+    "NEXT_cross": 9.371579411143585e-16,
+    "FEXT_cross": 2.008190114328151e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 89,
+    "V_relative": 5.160484599147282e-14,
+    "I_relative": 1.4329526210981014e-14,
+    "NEXT_cross": 4.1438460543476047e-16,
+    "FEXT_cross": 6.932988100398577e-17
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 90,
+    "V_relative": 3.05575522614894e-13,
+    "I_relative": 1.1151454482752876e-13,
+    "NEXT_cross": 1.12069829645844e-15,
+    "FEXT_cross": 2.5267467047827454e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 90,
+    "V_relative": 9.062467617526476e-15,
+    "I_relative": 2.6743521642839452e-15,
+    "NEXT_cross": 5.687401930881824e-16,
+    "FEXT_cross": 1.345497997788668e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 90,
+    "V_relative": 8.606761629179159e-14,
+    "I_relative": 1.7157510427729054e-14,
+    "NEXT_cross": 4.691693932963546e-16,
+    "FEXT_cross": 1.1131157992617027e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 90,
+    "V_relative": 9.999165104281672e-15,
+    "I_relative": 6.3087689793500444e-15,
+    "NEXT_cross": 2.4095148882782538e-15,
+    "FEXT_cross": 5.48411070893334e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 90,
+    "V_relative": 9.102188198847424e-14,
+    "I_relative": 2.606637491715473e-14,
+    "NEXT_cross": 9.707298764543033e-16,
+    "FEXT_cross": 1.7586113361939857e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 90,
+    "V_relative": 3.0561526540678706e-15,
+    "I_relative": 3.057185331065374e-15,
+    "NEXT_cross": 1.1205170774040998e-15,
+    "FEXT_cross": 2.1746673883601136e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 90,
+    "V_relative": 2.662742944387857e-13,
+    "I_relative": 2.411300587385209e-14,
+    "NEXT_cross": 6.00850000709661e-16,
+    "FEXT_cross": 1.774888796640229e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 90,
+    "V_relative": 5.101527437400929e-15,
+    "I_relative": 3.630792979270577e-15,
+    "NEXT_cross": 1.2617861003701154e-15,
+    "FEXT_cross": 2.1733826795201534e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 91,
+    "V_relative": 4.357480221398834e-14,
+    "I_relative": 6.809671296692987e-14,
+    "NEXT_cross": 1.5310060609624392e-15,
+    "FEXT_cross": 3.6417830415492384e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 91,
+    "V_relative": 3.510852117763208e-15,
+    "I_relative": 1.488541341807302e-15,
+    "NEXT_cross": 7.629614829694156e-16,
+    "FEXT_cross": 1.6466421878368957e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 91,
+    "V_relative": 1.0286330945609404e-13,
+    "I_relative": 2.1079421699282222e-14,
+    "NEXT_cross": 1.7537726727499427e-15,
+    "FEXT_cross": 3.820587498111032e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 91,
+    "V_relative": 4.893777993131839e-15,
+    "I_relative": 3.123900661839437e-15,
+    "NEXT_cross": 9.208798710185235e-16,
+    "FEXT_cross": 2.0972705518403768e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 91,
+    "V_relative": 1.3614148737412066e-13,
+    "I_relative": 6.538011889157925e-14,
+    "NEXT_cross": 1.0618508188080903e-15,
+    "FEXT_cross": 3.456669900769951e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 91,
+    "V_relative": 1.8034465899442315e-15,
+    "I_relative": 1.4986357287483063e-15,
+    "NEXT_cross": 1.0548054733470579e-16,
+    "FEXT_cross": 2.330576298218923e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 91,
+    "V_relative": 2.060647351698667e-13,
+    "I_relative": 4.628059098809545e-14,
+    "NEXT_cross": 2.1834626684598908e-15,
+    "FEXT_cross": 3.4598519229417973e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 91,
+    "V_relative": 3.3851726110023654e-15,
+    "I_relative": 2.2479104688903123e-15,
+    "NEXT_cross": 6.276662126982587e-17,
+    "FEXT_cross": 2.3223601202248482e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 92,
+    "V_relative": 3.086635891521825e-14,
+    "I_relative": 4.338719494374039e-14,
+    "NEXT_cross": 2.73929552560684e-16,
+    "FEXT_cross": 6.893553263934785e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 92,
+    "V_relative": 3.28157481995113e-15,
+    "I_relative": 2.8688799099646778e-15,
+    "NEXT_cross": 5.247049172980698e-16,
+    "FEXT_cross": 1.1638620867109093e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 92,
+    "V_relative": 1.5608026191670613e-13,
+    "I_relative": 4.974638158655206e-14,
+    "NEXT_cross": 5.777029300526907e-15,
+    "FEXT_cross": 1.306779732785877e-14
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 92,
+    "V_relative": 1.8653140024815036e-15,
+    "I_relative": 1.3619997929331944e-15,
+    "NEXT_cross": 5.812281167989997e-16,
+    "FEXT_cross": 1.3542543668947099e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 92,
+    "V_relative": 5.070796935087267e-14,
+    "I_relative": 5.982053338255492e-14,
+    "NEXT_cross": 4.211132568205414e-15,
+    "FEXT_cross": 6.722940151962644e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 92,
+    "V_relative": 1.993333511821819e-15,
+    "I_relative": 2.1189811051183403e-15,
+    "NEXT_cross": 1.5438434580632913e-16,
+    "FEXT_cross": 4.3428738210581506e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 92,
+    "V_relative": 1.4745814582620317e-13,
+    "I_relative": 4.712008029075602e-14,
+    "NEXT_cross": 1.8657435365703093e-15,
+    "FEXT_cross": 6.728410532922672e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 92,
+    "V_relative": 1.0636359769691049e-15,
+    "I_relative": 1.3478652562761983e-15,
+    "NEXT_cross": 2.6281597948402914e-16,
+    "FEXT_cross": 4.3481500648884464e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 93,
+    "V_relative": 7.680620787663724e-14,
+    "I_relative": 2.705473880635199e-14,
+    "NEXT_cross": 4.7873168836513575e-16,
+    "FEXT_cross": 1.0832965209942433e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 93,
+    "V_relative": 6.193689234688092e-15,
+    "I_relative": 3.917842937956347e-15,
+    "NEXT_cross": 3.4084557838238077e-16,
+    "FEXT_cross": 9.066622001772699e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 93,
+    "V_relative": 5.073546559792706e-14,
+    "I_relative": 1.4205524000326096e-14,
+    "NEXT_cross": 6.480363544999472e-16,
+    "FEXT_cross": 1.844262704587941e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 93,
+    "V_relative": 2.805957161053563e-15,
+    "I_relative": 1.2349416188960665e-15,
+    "NEXT_cross": 4.57919436213254e-16,
+    "FEXT_cross": 1.0586913181798127e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 93,
+    "V_relative": 1.5517448404935592e-14,
+    "I_relative": 1.9747269519472148e-14,
+    "NEXT_cross": 3.1667509497987763e-16,
+    "FEXT_cross": 1.183379045953406e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 93,
+    "V_relative": 4.571645184191619e-15,
+    "I_relative": 2.242138253986234e-15,
+    "NEXT_cross": 3.5688091860668214e-16,
+    "FEXT_cross": 9.558588375839067e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 93,
+    "V_relative": 2.0125656945194076e-14,
+    "I_relative": 1.7130034542838248e-14,
+    "NEXT_cross": 9.20530487945943e-16,
+    "FEXT_cross": 1.1843942393596985e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 93,
+    "V_relative": 4.271027999112179e-15,
+    "I_relative": 2.9309118755991645e-15,
+    "NEXT_cross": 4.504280867619717e-16,
+    "FEXT_cross": 9.559431693618761e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 94,
+    "V_relative": 2.8367323506078753e-14,
+    "I_relative": 2.88420828014913e-14,
+    "NEXT_cross": 1.0044213825335875e-15,
+    "FEXT_cross": 2.3217622079919543e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 94,
+    "V_relative": 2.2091938046705788e-15,
+    "I_relative": 2.1681229861128544e-15,
+    "NEXT_cross": 7.194729182361752e-16,
+    "FEXT_cross": 1.7798774892114145e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 94,
+    "V_relative": 3.117584335800956e-14,
+    "I_relative": 1.2951692786158777e-14,
+    "NEXT_cross": 4.672162801468732e-16,
+    "FEXT_cross": 1.0769400222230022e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 94,
+    "V_relative": 3.1705889958463356e-15,
+    "I_relative": 2.7969224836208365e-15,
+    "NEXT_cross": 6.226255647210099e-16,
+    "FEXT_cross": 1.7029659478682727e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 94,
+    "V_relative": 3.866884454867284e-14,
+    "I_relative": 2.0622565627463738e-14,
+    "NEXT_cross": 6.919311499915389e-16,
+    "FEXT_cross": 1.0218534387570648e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 94,
+    "V_relative": 2.0219216828591775e-15,
+    "I_relative": 1.6114785992009762e-15,
+    "NEXT_cross": 2.4670924545603655e-16,
+    "FEXT_cross": 7.801429229033103e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 94,
+    "V_relative": 1.597859281921585e-14,
+    "I_relative": 1.8525266055344267e-14,
+    "NEXT_cross": 3.137659358097809e-16,
+    "FEXT_cross": 1.02161965239064e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 94,
+    "V_relative": 2.0955410331309794e-15,
+    "I_relative": 2.0562697534507508e-15,
+    "NEXT_cross": 8.564018612118468e-16,
+    "FEXT_cross": 7.821141215411612e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 95,
+    "V_relative": 4.7734366994333945e-14,
+    "I_relative": 2.7637004574404956e-14,
+    "NEXT_cross": 1.748160267023591e-16,
+    "FEXT_cross": 4.448462402299011e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 95,
+    "V_relative": 3.3226708834539536e-15,
+    "I_relative": 1.7783808620845955e-15,
+    "NEXT_cross": 1.7535032880383396e-16,
+    "FEXT_cross": 8.920408631505194e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 95,
+    "V_relative": 2.5536937589603886e-14,
+    "I_relative": 1.0402050530362529e-14,
+    "NEXT_cross": 4.1466033204578425e-16,
+    "FEXT_cross": 9.271490603817257e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 95,
+    "V_relative": 4.02247121960795e-15,
+    "I_relative": 4.00549171193119e-15,
+    "NEXT_cross": 8.072814811241976e-16,
+    "FEXT_cross": 1.9382169504659244e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 95,
+    "V_relative": 3.8659475463513365e-14,
+    "I_relative": 1.6316232690982307e-14,
+    "NEXT_cross": 4.3015338270852925e-16,
+    "FEXT_cross": 2.704469005010859e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 95,
+    "V_relative": 2.920772191629543e-15,
+    "I_relative": 2.8320154177678402e-15,
+    "NEXT_cross": 4.56929104574414e-16,
+    "FEXT_cross": 1.3383462860134498e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 95,
+    "V_relative": 3.212354032904282e-14,
+    "I_relative": 1.5909940184792674e-14,
+    "NEXT_cross": 2.0472702852632526e-16,
+    "FEXT_cross": 2.682497957368748e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 95,
+    "V_relative": 2.4988712706407914e-15,
+    "I_relative": 2.6735171961609143e-15,
+    "NEXT_cross": 5.066100556098473e-16,
+    "FEXT_cross": 1.3387974773298e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 96,
+    "V_relative": 1.2314544357128837e-14,
+    "I_relative": 1.9949988554634548e-14,
+    "NEXT_cross": 6.468314382823068e-16,
+    "FEXT_cross": 1.3276530923286807e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 96,
+    "V_relative": 2.2533642451477687e-15,
+    "I_relative": 2.3847584157387576e-15,
+    "NEXT_cross": 7.455514583585181e-16,
+    "FEXT_cross": 1.5687762003097398e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 96,
+    "V_relative": 3.1127094610279774e-14,
+    "I_relative": 1.5427868823115274e-14,
+    "NEXT_cross": 4.97301226201241e-16,
+    "FEXT_cross": 1.0148117429026373e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 96,
+    "V_relative": 3.355558961148216e-15,
+    "I_relative": 3.0959074412887533e-15,
+    "NEXT_cross": 3.413102190981681e-17,
+    "FEXT_cross": 2.3306589519046535e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 96,
+    "V_relative": 1.5626295488980493e-14,
+    "I_relative": 1.588766239961083e-14,
+    "NEXT_cross": 5.502116791730034e-16,
+    "FEXT_cross": 1.0096508462928154e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 96,
+    "V_relative": 1.636618953074666e-15,
+    "I_relative": 2.469059025621775e-15,
+    "NEXT_cross": 4.3897570945303636e-16,
+    "FEXT_cross": 6.837196584770132e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 96,
+    "V_relative": 1.5355728873276484e-14,
+    "I_relative": 1.5317224581475784e-14,
+    "NEXT_cross": 4.735649385097603e-16,
+    "FEXT_cross": 1.0138031905990253e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 96,
+    "V_relative": 2.1538683261571516e-15,
+    "I_relative": 1.8529670316083382e-15,
+    "NEXT_cross": 2.9658798294984943e-16,
+    "FEXT_cross": 6.848837555049232e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 97,
+    "V_relative": 2.1808019648102688e-14,
+    "I_relative": 2.2464206741751296e-14,
+    "NEXT_cross": 5.006831105663494e-16,
+    "FEXT_cross": 1.2861355994190945e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 97,
+    "V_relative": 1.794761481166614e-15,
+    "I_relative": 2.1150415649356335e-15,
+    "NEXT_cross": 6.133150667289122e-16,
+    "FEXT_cross": 1.2773689770401598e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 97,
+    "V_relative": 3.504831676679944e-14,
+    "I_relative": 4.341941506852195e-14,
+    "NEXT_cross": 6.705295296629145e-16,
+    "FEXT_cross": 1.2669631800128653e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 97,
+    "V_relative": 3.90669016257291e-15,
+    "I_relative": 3.964583505031691e-15,
+    "NEXT_cross": 1.4766047282931796e-15,
+    "FEXT_cross": 3.809483224805617e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 97,
+    "V_relative": 2.4432855264538983e-14,
+    "I_relative": 3.6781049256294846e-14,
+    "NEXT_cross": 2.945332983674623e-16,
+    "FEXT_cross": 1.0984747274517661e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 97,
+    "V_relative": 1.9328091782268916e-15,
+    "I_relative": 2.4425142827384474e-15,
+    "NEXT_cross": 8.549861959443281e-16,
+    "FEXT_cross": 1.5168077670929745e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 97,
+    "V_relative": 2.1021327852989856e-14,
+    "I_relative": 2.8475036544906736e-14,
+    "NEXT_cross": 1.1992421994723808e-15,
+    "FEXT_cross": 1.092035094202053e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 97,
+    "V_relative": 2.3356932295207722e-15,
+    "I_relative": 2.228780954952523e-15,
+    "NEXT_cross": 5.23684374499434e-16,
+    "FEXT_cross": 1.5181210710196135e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 98,
+    "V_relative": 2.367490095303581e-14,
+    "I_relative": 4.373689174125431e-14,
+    "NEXT_cross": 5.258932472678767e-16,
+    "FEXT_cross": 8.339871173737982e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 98,
+    "V_relative": 4.973870133689333e-15,
+    "I_relative": 5.457882765619293e-15,
+    "NEXT_cross": 9.35770925559863e-16,
+    "FEXT_cross": 2.1241876015333385e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 98,
+    "V_relative": 1.5626676234801392e-14,
+    "I_relative": 2.921682537308138e-14,
+    "NEXT_cross": 2.2300660991886676e-16,
+    "FEXT_cross": 6.44481932694487e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 98,
+    "V_relative": 1.4915694252785847e-15,
+    "I_relative": 1.8745367154455365e-15,
+    "NEXT_cross": 3.0524943434012006e-16,
+    "FEXT_cross": 7.991576034544729e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 98,
+    "V_relative": 2.359034785900954e-14,
+    "I_relative": 4.0560208079005625e-14,
+    "NEXT_cross": 3.699151361299155e-16,
+    "FEXT_cross": 7.180152380340327e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 98,
+    "V_relative": 3.0331318012619977e-15,
+    "I_relative": 3.9472112061792495e-15,
+    "NEXT_cross": 5.843662561135002e-16,
+    "FEXT_cross": 1.445619059865554e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 98,
+    "V_relative": 1.9510382281179417e-14,
+    "I_relative": 3.5004182271340554e-14,
+    "NEXT_cross": 4.784351150513028e-16,
+    "FEXT_cross": 7.217011143690927e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 98,
+    "V_relative": 2.8740440597929908e-15,
+    "I_relative": 3.2407294585347155e-15,
+    "NEXT_cross": 6.520715369241197e-16,
+    "FEXT_cross": 1.4451077660457804e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AA",
+    "index": 99,
+    "V_relative": 1.7879799012221718e-14,
+    "I_relative": 1.8124964855123838e-14,
+    "NEXT_cross": 3.896980108235477e-16,
+    "FEXT_cross": 1.0175931525974189e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AA",
+    "index": 99,
+    "V_relative": 5.278548816039323e-15,
+    "I_relative": 5.461020067719543e-15,
+    "NEXT_cross": 5.192711149523518e-16,
+    "FEXT_cross": 1.2191385415516943e-15
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CC",
+    "index": 99,
+    "V_relative": 2.2027868351764914e-14,
+    "I_relative": 1.6526056651294415e-14,
+    "NEXT_cross": 9.661765420600567e-16,
+    "FEXT_cross": 2.77028575602796e-15
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CC",
+    "index": 99,
+    "V_relative": 4.032783537331404e-15,
+    "I_relative": 4.5866305064730755e-15,
+    "NEXT_cross": 1.7161810810978091e-16,
+    "FEXT_cross": 3.2401425913159676e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "AC",
+    "index": 99,
+    "V_relative": 1.876359410225794e-14,
+    "I_relative": 1.3539663722007293e-14,
+    "NEXT_cross": 1.152983472199032e-15,
+    "FEXT_cross": 8.878591119457732e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "AC",
+    "index": 99,
+    "V_relative": 2.3769815175168843e-15,
+    "I_relative": 3.0256546413753874e-15,
+    "NEXT_cross": 2.1213406724369903e-16,
+    "FEXT_cross": 4.480573962290208e-16
+  },
+  {
+    "method": "DG-MTL",
+    "kind": "CA",
+    "index": 99,
+    "V_relative": 1.1231650666897278e-14,
+    "I_relative": 1.3343952681093113e-14,
+    "NEXT_cross": 5.5713811980419e-16,
+    "FEXT_cross": 8.862751156648373e-16
+  },
+  {
+    "method": "GI-MTL",
+    "kind": "CA",
+    "index": 99,
+    "V_relative": 2.1082263846659555e-15,
+    "I_relative": 3.0858850360593174e-15,
+    "NEXT_cross": 4.942661762909948e-16,
+    "FEXT_cross": 4.483076378420891e-16
+  }
+]

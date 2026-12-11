@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "scope": "CM, infinite PEC, fixed load support, allowed thin-wire meshes; not solid conductor validation",
+  "original_failed_gate_preserved": true,
+  "thresholds_unchanged": true,
+  "tests": [
+    {
+      "test": "Green_14fine_to_18finer",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.0005957133580838985,
+      "max_abs_dB": 0.02607304882857072,
+      "max_abs_phase_deg": 0.21242519368317866,
+      "median_abs_dB": 0.002229551720181595,
+      "median_abs_phase_deg": 0.010879650606539441
+    },
+    {
+      "test": "Green_14fine_to_18finer",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.0005895585558938211,
+      "max_abs_dB": 0.06771960526306962,
+      "max_abs_phase_deg": 0.38274235732819833,
+      "median_abs_dB": 0.0010135817896032556,
+      "median_abs_phase_deg": 0.005648281164203055
+    },
+    {
+      "test": "Green_18_vs_FEKO108",
+      "mode": "CM",
+      "channel": "NEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.03923176067449957,
+      "max_abs_dB": 0.6752112095367475,
+      "max_abs_phase_deg": 3.0140431113718966,
+      "median_abs_dB": 0.21910584582505843,
+      "median_abs_phase_deg": 0.7167612287270482
+    },
+    {
+      "test": "Green_18_vs_FEKO108",
+      "mode": "CM",
+      "channel": "FEXT_c",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.038108491643315416,
+      "max_abs_dB": 0.30442569934925995,
+      "max_abs_phase_deg": 2.747254538217489,
+      "median_abs_dB": 0.20013615258729006,
+      "median_abs_phase_deg": 0.395487738188796
+    },
+    {
+      "test": "Green_14fine_to_18finer",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.0015794029197603433,
+      "max_abs_dB": 0.0923152822389195,
+      "max_abs_phase_deg": 0.6131920173549359,
+      "median_abs_dB": 0.006683239990467848,
+      "median_abs_phase_deg": 0.025385946228151726
+    },
+    {
+      "test": "Green_14fine_to_18finer",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": true,
+      "relative_complex_L2": 0.002321213641344749,
+      "max_abs_dB": 0.14284864533589975,
+      "max_abs_phase_deg": 0.8795900967001447,
+      "median_abs_dB": 0.006042606584798407,
+      "median_abs_phase_deg": 0.044129540082615604
+    },
+    {
+      "test": "Green_18_vs_FEKO108",
+      "mode": "DM",
+      "channel": "NEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.0849637852487393,
+      "max_abs_dB": 1.0820122441264182,
+      "max_abs_phase_deg": 3.138806437090078,
+      "median_abs_dB": 0.6932853163753039,
+      "median_abs_phase_deg": 1.5651111572629537
+    },
+    {
+      "test": "Green_18_vs_FEKO108",
+      "mode": "DM",
+      "channel": "FEXT_d",
+      "pass_numeric": false,
+      "relative_complex_L2": 0.04725606323759053,
+      "max_abs_dB": 1.425004370540097,
+      "max_abs_phase_deg": 12.237171128711854,
+      "median_abs_dB": 0.15401895856196393,
+      "median_abs_phase_deg": 1.8663435562738364
+    }
+  ]
+}

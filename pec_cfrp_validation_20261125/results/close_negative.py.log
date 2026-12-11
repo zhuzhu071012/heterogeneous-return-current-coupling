@@ -1,0 +1,8 @@
+{
+  "epoch": 1795580546.5876036,
+  "scheduler_pid": 31164,
+  "scheduler_closed": true,
+  "B4_executed": false,
+  "reason": "Predeclared negative gate met; current CFRP material corrections not validated; no full three-level finite-plate convergence claim",
+  "B3_export_preserved": true
+}

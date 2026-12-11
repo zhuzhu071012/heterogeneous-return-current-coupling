@@ -1,0 +1,11 @@
+GI-MTL_original_100freq_DM_CM {'wall_s': 4.053806600160897, 'process_cpu_s': 4.0, 'rss_at_end_MiB': 53.21875}
+DG-MTL_original_100freq_DM_CM {'wall_s': 2.5946484999731183, 'process_cpu_s': 2.5625, 'rss_at_end_MiB': 66.890625}
+Green_geometry_setup {'wall_s': 0.2929630000144243, 'process_cpu_s': 0.296875, 'rss_at_end_MiB': 169.45703125}
+Green timing 0
+Green timing 25
+Green timing 50
+Green timing 75
+Green_PEC_100freq_DM_CM_with_checks {'wall_s': 60.12283010035753, 'process_cpu_s': 58.90625, 'rss_at_end_MiB': 170.40625}
+combine_precomputed_material_increments_100freq_both_methods {'wall_s': 0.021659899968653917, 'process_cpu_s': 0.015625, 'rss_at_end_MiB': 70.140625}
+cached_Z_100freq_DM_CM_repeated_10times {'wall_s': 0.09049279987812042, 'process_cpu_s': 0.078125, 'rss_at_end_MiB': 70.14453125}
+BENCHMARK COMPLETE

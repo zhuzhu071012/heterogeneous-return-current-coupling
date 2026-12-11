@@ -1,0 +1,297 @@
+[
+  {
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "quad": "GL4x2",
+    "field": {
+      "dynamic_audit": {
+        "points": 9808,
+        "far_subpoints": 25600,
+        "near_subpoints": 150864,
+        "far_order": [
+          2,
+          1
+        ],
+        "near_order": [
+          4,
+          2
+        ],
+        "near_factor": 1.6,
+        "near_pairs_upper": 2943812,
+        "far_seconds": 6.899360899813473,
+        "near_seconds": 35.35789750004187,
+        "total_seconds": 42.38068130007014
+      },
+      "reciprocity_weak_relative": 2.035502717923009e-16,
+      "weak_vs_raddist_relative": 2.8390730999910227e-08,
+      "weak_vs_radlegacy_relative": 2.84589112058702e-08,
+      "raddist_vs_radlegacy_relative": 1.5232195251461075e-09,
+      "C_tot_min_eig": -4.466180748472549e-11,
+      "C_tot_max_eig": 213065.88806570656,
+      "C_tot_min_over_max": -2.096150063728287e-16,
+      "L_tot_min_eig": 5.238041921453087e-11,
+      "L_tot_max_eig": 12.235761416484895,
+      "weak_real_min_eig": -2.6056206987466378e-11,
+      "weak_real_max_eig": 0.0037657577531588996,
+      "weak_real_min_over_max": -6.919246721488968e-09,
+      "raddist_min_eig": -2.5246410296365844e-18,
+      "raddist_max_eig": 0.0037657577534257686
+    },
+    "solve": {
+      "weak_pure": {
+        "residual": 9.774219095899099e-11,
+        "reciprocity_relative": 2.035502717923009e-16,
+        "max_S_singular": 1.0000000000031493,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_dist_imag_weak": {
+        "residual": 8.287075854188683e-11,
+        "reciprocity_relative": 2.0355027152808296e-16,
+        "max_S_singular": 1.0000000000031493,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_legacy_imag_weak": {
+        "residual": 8.292884532838196e-11,
+        "reciprocity_relative": 2.0355027152808296e-16,
+        "max_S_singular": 1.0000000000031493,
+        "material_min_Hermitian_eigenvalue": 0.0
+      }
+    }
+  },
+  {
+    "index": 1,
+    "f_Hz": 100000000.0,
+    "quad": "GL4x2",
+    "field": {
+      "dynamic_audit": {
+        "points": 9808,
+        "far_subpoints": 25600,
+        "near_subpoints": 150864,
+        "far_order": [
+          2,
+          1
+        ],
+        "near_order": [
+          4,
+          2
+        ],
+        "near_factor": 1.6,
+        "near_pairs_upper": 2943812,
+        "far_seconds": 6.835680200252682,
+        "near_seconds": 33.65722389984876,
+        "total_seconds": 40.616340999957174
+      },
+      "reciprocity_weak_relative": 1.9745652084662857e-16,
+      "weak_vs_raddist_relative": 6.223992573353308e-05,
+      "weak_vs_radlegacy_relative": 6.606199428526155e-05,
+      "raddist_vs_radlegacy_relative": 1.5184749792460486e-05,
+      "C_tot_min_eig": -4.644947006709278e-11,
+      "C_tot_max_eig": 213066.06978573126,
+      "C_tot_min_over_max": -2.1800500715015035e-16,
+      "L_tot_min_eig": 5.23808610104615e-11,
+      "L_tot_max_eig": 12.173122104256095,
+      "weak_real_min_eig": -3.499312869462072e-05,
+      "weak_real_max_eig": 37.52466673000206,
+      "weak_real_min_over_max": -9.325366950332618e-07,
+      "raddist_min_eig": -1.2418844259174379e-14,
+      "raddist_max_eig": 37.524879600625816
+    },
+    "solve": {
+      "weak_pure": {
+        "residual": 6.07454855258701e-13,
+        "reciprocity_relative": 1.9745652084662857e-16,
+        "max_S_singular": 0.9999999999992935,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_dist_imag_weak": {
+        "residual": 5.087651110502187e-13,
+        "reciprocity_relative": 1.974540144289862e-16,
+        "max_S_singular": 0.9999999999989087,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_legacy_imag_weak": {
+        "residual": 5.397124919122245e-13,
+        "reciprocity_relative": 1.9745401442898614e-16,
+        "max_S_singular": 0.9999999999989095,
+        "material_min_Hermitian_eigenvalue": 0.0
+      }
+    }
+  },
+  {
+    "index": 2,
+    "f_Hz": 1500000000.0,
+    "quad": "GL4x2",
+    "field": {
+      "dynamic_audit": {
+        "points": 9808,
+        "far_subpoints": 25600,
+        "near_subpoints": 150864,
+        "far_order": [
+          2,
+          1
+        ],
+        "near_order": [
+          4,
+          2
+        ],
+        "near_factor": 1.6,
+        "near_pairs_upper": 2943812,
+        "far_seconds": 6.936875000130385,
+        "near_seconds": 33.593152599874884,
+        "total_seconds": 40.654351899866015
+      },
+      "reciprocity_weak_relative": 1.941562206966364e-16,
+      "weak_vs_raddist_relative": 0.007204195385750054,
+      "weak_vs_radlegacy_relative": 0.008491524220991437,
+      "raddist_vs_radlegacy_relative": 0.002696100078257917,
+      "C_tot_min_eig": -5.0972107988010516e-11,
+      "C_tot_max_eig": 213096.05392364395,
+      "C_tot_min_over_max": -2.391978032886274e-16,
+      "L_tot_min_eig": 5.248055586765032e-11,
+      "L_tot_max_eig": 6.131940225943859,
+      "weak_real_min_eig": -2.1458050693143194,
+      "weak_real_max_eig": 4637.615811204425,
+      "weak_real_min_over_max": -0.00046269573778191797,
+      "raddist_min_eig": -2.0954648791304166e-12,
+      "raddist_max_eig": 4639.529616622914
+    },
+    "solve": {
+      "weak_pure": {
+        "residual": 3.627912939435037e-14,
+        "reciprocity_relative": 1.941562206966364e-16,
+        "max_S_singular": 0.9999984356695186,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_dist_imag_weak": {
+        "residual": 3.904540700703656e-14,
+        "reciprocity_relative": 1.938104070376387e-16,
+        "max_S_singular": 0.9999984387891409,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_legacy_imag_weak": {
+        "residual": 3.807473916903955e-14,
+        "reciprocity_relative": 1.938103873889757e-16,
+        "max_S_singular": 0.9999984525034717,
+        "material_min_Hermitian_eigenvalue": 0.0
+      }
+    }
+  },
+  {
+    "index": 3,
+    "f_Hz": 2500000000.0,
+    "quad": "GL4x2",
+    "field": {
+      "dynamic_audit": {
+        "points": 9808,
+        "far_subpoints": 25600,
+        "near_subpoints": 150864,
+        "far_order": [
+          2,
+          1
+        ],
+        "near_order": [
+          4,
+          2
+        ],
+        "near_factor": 1.6,
+        "near_pairs_upper": 2943812,
+        "far_seconds": 7.020392999984324,
+        "near_seconds": 34.27723170025274,
+        "total_seconds": 41.4201928996481
+      },
+      "reciprocity_weak_relative": 2.0446620383978641e-16,
+      "weak_vs_raddist_relative": 0.017074237858316143,
+      "weak_vs_radlegacy_relative": 0.020950100654768013,
+      "raddist_vs_radlegacy_relative": 0.0075918892874208815,
+      "C_tot_min_eig": -6.45069597550568e-11,
+      "C_tot_max_eig": 213100.75774361825,
+      "C_tot_min_over_max": -3.0270638376924584e-16,
+      "L_tot_min_eig": -0.01307145443195483,
+      "L_tot_max_eig": 4.409948337355809,
+      "weak_real_min_eig": -18.193422345949646,
+      "weak_real_max_eig": 7429.073616698692,
+      "weak_real_min_over_max": -0.0024489489921132833,
+      "raddist_min_eig": -9.361713388399698e-13,
+      "raddist_max_eig": 7432.801462860552
+    },
+    "solve": {
+      "weak_pure": {
+        "residual": 1.8008890053468495e-14,
+        "reciprocity_relative": 2.0446620383978641e-16,
+        "max_S_singular": 0.9999869391199798,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_dist_imag_weak": {
+        "residual": 1.4830230464241028e-14,
+        "reciprocity_relative": 2.0273071845194302e-16,
+        "max_S_singular": 0.9999883279101033,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_legacy_imag_weak": {
+        "residual": 1.3489318163792339e-14,
+        "reciprocity_relative": 2.0273025068544656e-16,
+        "max_S_singular": 0.9999880867816306,
+        "material_min_Hermitian_eigenvalue": 0.0
+      }
+    }
+  },
+  {
+    "index": 4,
+    "f_Hz": 2500000000.0,
+    "quad": "GL6x2_conv",
+    "field": {
+      "dynamic_audit": {
+        "points": 9808,
+        "far_subpoints": 25600,
+        "near_subpoints": 377680,
+        "far_order": [
+          2,
+          1
+        ],
+        "near_order": [
+          6,
+          2
+        ],
+        "near_factor": 1.6,
+        "near_pairs_upper": 2943812,
+        "far_seconds": 6.893868599552661,
+        "near_seconds": 75.16278559993953,
+        "total_seconds": 82.25905769970268
+      },
+      "reciprocity_weak_relative": 2.0222959620293368e-16,
+      "weak_vs_raddist_relative": 0.01707423785822815,
+      "weak_vs_radlegacy_relative": 0.020950100652919704,
+      "raddist_vs_radlegacy_relative": 0.0075918892874208815,
+      "C_tot_min_eig": -7.592119152112568e-11,
+      "C_tot_max_eig": 213100.74658201524,
+      "C_tot_min_over_max": -3.56269007682271e-16,
+      "L_tot_min_eig": -0.01309544322134006,
+      "L_tot_max_eig": 4.409902039261901,
+      "weak_real_min_eig": -18.193422350237107,
+      "weak_real_max_eig": 7429.0736167290925,
+      "weak_real_min_over_max": -0.0024489489926803813,
+      "raddist_min_eig": -9.361713388399698e-13,
+      "raddist_max_eig": 7432.801462860552
+    },
+    "solve": {
+      "weak_pure": {
+        "residual": 1.8343934294579834e-14,
+        "reciprocity_relative": 2.0222959620293368e-16,
+        "max_S_singular": 0.9999869335197282,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_dist_imag_weak": {
+        "residual": 1.8230375467065537e-14,
+        "reciprocity_relative": 2.0045723551792876e-16,
+        "max_S_singular": 0.9999883217985329,
+        "material_min_Hermitian_eigenvalue": 0.0
+      },
+      "rad_legacy_imag_weak": {
+        "residual": 1.8243662001940023e-14,
+        "reciprocity_relative": 2.004567729968063e-16,
+        "max_S_singular": 0.9999880803627558,
+        "material_min_Hermitian_eigenvalue": 0.0
+      }
+    }
+  }
+]

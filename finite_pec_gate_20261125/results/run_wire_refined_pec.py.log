@@ -1,0 +1,17 @@
+WIRE STATIC {"blocks_done": 8, "blocks_total": 88, "seconds": 11.588416100014001}
+WIRE STATIC {"blocks_done": 16, "blocks_total": 88, "seconds": 11.865768700372428}
+WIRE STATIC {"blocks_done": 24, "blocks_total": 88, "seconds": 22.871507400181144}
+WIRE STATIC {"blocks_done": 32, "blocks_total": 88, "seconds": 23.082593400031328}
+WIRE STATIC {"blocks_done": 40, "blocks_total": 88, "seconds": 34.114616699982435}
+WIRE STATIC {"blocks_done": 48, "blocks_total": 88, "seconds": 34.41159010026604}
+WIRE STATIC {"blocks_done": 56, "blocks_total": 88, "seconds": 45.38505440019071}
+WIRE STATIC {"blocks_done": 64, "blocks_total": 88, "seconds": 45.75699790008366}
+WIRE STATIC {"blocks_done": 72, "blocks_total": 88, "seconds": 131.89102960005403}
+WIRE STATIC {"blocks_done": 80, "blocks_total": 88, "seconds": 139.0394822000526}
+WIRE STATIC {"blocks_done": 88, "blocks_total": 88, "seconds": 157.75548540009186}
+WIRE ENERGY {"charge_min": -1.0112578482141633e-11, "charge_max": 57521.518927108424, "current_min": 9.40805995311682e-09, "current_max": 10.731424714616043}
+WIRE PEC 1000000.0 [{'mode': 'DM', 'NEXT_c_real': 2.764940466825967e-07, 'NEXT_c_imag': 1.9189675159670574e-05, 'power_balance_relative': 1.8120659604296474e-15}, {'mode': 'CM', 'NEXT_c_real': 1.821708003193819e-05, 'NEXT_c_imag': 0.0005134060552821002, 'power_balance_relative': 1.777316004786275e-15}]
+WIRE PEC 100000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0010578103983214851, 'NEXT_c_imag': 0.0004338048292995662, 'power_balance_relative': 1.6923307178593929e-15}, {'mode': 'CM', 'NEXT_c_real': 0.010978218966178874, 'NEXT_c_imag': -0.004630565338580097, 'power_balance_relative': 2.208811976445587e-15}]
+WIRE PEC 1500000000.0 [{'mode': 'DM', 'NEXT_c_real': -0.0017234324345695154, 'NEXT_c_imag': 0.0013744630099642684, 'power_balance_relative': 8.946337811312263e-15}, {'mode': 'CM', 'NEXT_c_real': 0.0068981459237473725, 'NEXT_c_imag': -0.009350688691746127, 'power_balance_relative': 6.3275091265708235e-15}]
+WIRE PEC 2500000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0063834076470379005, 'NEXT_c_imag': 0.008090729095655846, 'power_balance_relative': 7.662038964444125e-15}, {'mode': 'CM', 'NEXT_c_real': 0.002909983809212876, 'NEXT_c_imag': 0.033257582728611575, 'power_balance_relative': 6.402337397043482e-14}]
+WIRE COMPLETE 201.97310320008546

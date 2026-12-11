@@ -1,0 +1,343 @@
+{
+  "rows": 3200,
+  "all_finite": true,
+  "max_boundary_residual": 3.012139520446892e-12,
+  "expm_checks": [
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.2694799483482913e-13
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 1.171913531947755e-13
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 2.356237129936003e-13
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 8.080635725105918e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.5772290347311974e-13
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 7.37566248235298e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.3198608248297423e-13
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 6.602832457897066e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.4851572725882824e-13
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 5.2241634671929166e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.2963117036610702e-13
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 3.579239059666721e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 1.1556174192281307e-13
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 3.3297718571732957e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 0,
+      "relative_port_difference": 9.972588876518925e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 0,
+      "relative_port_difference": 3.421537005559121e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 3.968135094387216e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 2.869622695208044e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.1734879617730081e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 2.3587365324297993e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.908850761408709e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 9.928368162725053e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.7564289595655824e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 1.032263542535694e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.2796769965683577e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 1.2943283827430145e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.0191115552340405e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 1.4280288231972014e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.1292964281369942e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 8.307341699246784e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 49,
+      "relative_port_difference": 1.0746640913964533e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 49,
+      "relative_port_difference": 6.233210603679104e-16
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 4.690473731655934e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 1.3588265223357618e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 6.792187534036522e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 1.435448534120805e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 2.5513177816244474e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 1.461278191031525e-14
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 1.9771421795794508e-15
+    },
+    {
+      "method": "DG-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 1.2223329908194642e-14
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 3.8016357431854566e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AA",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 4.599516271510422e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 3.4575449276595436e-15
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CC",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 6.91646333641389e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 9.307678488964545e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "AC",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 2.9249852705614987e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "DM",
+      "index": 99,
+      "relative_port_difference": 8.59781966763451e-16
+    },
+    {
+      "method": "GI-MTL",
+      "kind": "CA",
+      "mode": "CM",
+      "index": 99,
+      "relative_port_difference": 2.9527140791991683e-16
+    }
+  ]
+}

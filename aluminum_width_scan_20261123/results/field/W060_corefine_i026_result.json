@@ -1,0 +1,14 @@
+{
+  "name": "W060_corefine_i026",
+  "kind": "AA",
+  "level": "W060_corefine",
+  "mode": "DM",
+  "width_mm": 60,
+  "index": 26,
+  "f_Hz": 657303030.3030303,
+  "seconds": 261.1732051372528,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "6e39bc4ef034bb960fd3fc3b867e32c0edb73a0f9012e2528e6b416680c30848",
+  "warnings": []
+}

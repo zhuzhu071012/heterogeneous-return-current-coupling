@@ -1,0 +1,13 @@
+{
+  "name": "AC_M2_i091",
+  "kind": "AC",
+  "level": "M2",
+  "mode": "DM",
+  "index": 91,
+  "f_Hz": 2298060606.060606,
+  "seconds": 267.5318794250488,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "92c50f0f768efebe8e06b1519e266fe729a8f6d6885dbcc1128aeaed700e8454",
+  "warnings": []
+}

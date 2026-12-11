@@ -1,0 +1,29 @@
+{
+  "n_freqs": 81,
+  "f_min_Hz": 100000.0,
+  "f_max_Hz": 500000000.0,
+  "rows": 1296,
+  "timings": {
+    "AC_edge2": {
+      "n_nodes": 20,
+      "setup_s": 2.297,
+      "sweep_both_s": 35.768
+    },
+    "AC_shift70_edge2": {
+      "n_nodes": 22,
+      "setup_s": 2.727,
+      "sweep_both_s": 39.522
+    },
+    "ACA_double_edge2": {
+      "n_nodes": 23,
+      "setup_s": 2.964,
+      "sweep_both_s": 41.256
+    },
+    "ACA_double_stagger": {
+      "n_nodes": 23,
+      "setup_s": 2.974,
+      "sweep_both_s": 41.392
+    }
+  },
+  "total_seconds": 169.6
+}

@@ -1,0 +1,25 @@
+{
+  "pid": 14596,
+  "epoch": 1795578476.908562,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "CC_B3_i099",
+    "--execute-prefeko",
+    "-np",
+    "1",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "CC_B3_i099",
+    "kind": "CC",
+    "mode": "DM",
+    "level": "B3",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "main_segments": 96,
+    "ground_segments": 6,
+    "boundary": "finite_CFRP",
+    "processes": 1
+  }
+}

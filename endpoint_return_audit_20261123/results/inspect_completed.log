@@ -1,0 +1,36 @@
+------ Lua 5.1 ------
+Running 'F:/CodexResearch/heterogeneous_endpoint_return_audit_20261123/inspect_completed.lua'
+RESULT	Currents1	true
+DATA	true	DataSet: 
+ Number of axes = 2
+	Frequency axis with a single value at 7.58273e+8Hz
+	MeshIndex axis spanning from 1 to 292 with 584 values
+ Number of quantities = 2
+	Current is a Complex with the unit A
+	Charge is a Complex with the unit C/m
+ MetaData
+
+AXIS_COUNT	2
+AXIS2	584	1
+QUANTITY	Current	0.00329608 - 0.00230071i
+QUANTITY	Charge	6.03138e-12 + 3.52129e-13i
+FIRST	true	nil
+RESULT	SurfaceCurrents1	true
+DATA	true	DataSet: 
+ Number of axes = 2
+	Frequency axis with a single value at 7.58273e+8Hz
+	MeshIndex axis spanning from 1 to 7200 with 21600 values
+ Number of quantities = 4
+	ElectricX is a Complex with the unit A/m
+	ElectricY is a Complex with the unit A/m
+	ElectricZ is a Complex with the unit A/m
+	Charge is a Complex with the unit C/m^2
+ MetaData
+
+AXIS_COUNT	2
+AXIS2	21600	1
+QUANTITY	Charge	-2.84184e-11 + 2.60659e-11i
+QUANTITY	ElectricX	-0.00479536 + 0.00287678i
+QUANTITY	ElectricY	0 + 0i
+QUANTITY	ElectricZ	0 + 0i
+FIRST	true	nil

@@ -1,0 +1,139 @@
+{
+  "runtime": {
+    "python": "3.10.14",
+    "numpy": "1.23.5",
+    "scipy": "1.9.3",
+    "machine": "DESKTOP-730NDTB"
+  },
+  "runs": {
+    "smoke_r1": {
+      "scope": "Coarse implementation-only run; no FEKO accuracy/convergence claim",
+      "rows": 30,
+      "seconds": 2.6305808001197875,
+      "all_finite": true,
+      "max_residual": 7.437708909707563e-10,
+      "max_S_singular": 1.0000000009773509,
+      "max_reciprocity": 8.443987830349386e-17,
+      "max_Schur_difference": 1.726334703471745e-07,
+      "max_power_balance_relative": 2.8889504110656307e-11,
+      "max_junction_flux_relative": 0.0,
+      "max_radiation_angular_change": 2.115596755346717e-16,
+      "max_weak_vs_farfield_radiation_difference": 0.1829442972671215,
+      "warnings": 0,
+      "implementation_passed": false
+    },
+    "smoke_r2": {
+      "scope": "Coarse implementation-only run; no FEKO accuracy/convergence claim",
+      "rows": 30,
+      "seconds": 68.73247839976102,
+      "all_finite": true,
+      "max_residual": 5.0404790087974446e-11,
+      "max_S_singular": 1.0000000000229772,
+      "max_reciprocity": 8.443987830349386e-17,
+      "max_Schur_difference": 9.886027626826546e-14,
+      "max_power_balance_relative": 5.7265172745273755e-12,
+      "max_junction_flux_relative": 0.0,
+      "max_radiation_angular_change": 2.115596755346717e-16,
+      "max_weak_vs_farfield_radiation_difference": 0.1829442972671215,
+      "warnings": 0,
+      "implementation_passed": true
+    },
+    "quad_q2": {
+      "scope": "Coarse implementation-only run; no FEKO accuracy/convergence claim",
+      "rows": 12,
+      "seconds": 27.679523500148207,
+      "all_finite": true,
+      "max_residual": 3.075298193323432e-11,
+      "max_S_singular": 1.000000000053129,
+      "max_reciprocity": 2.1939713694340287e-16,
+      "max_Schur_difference": 2.5314874241234414e-14,
+      "max_power_balance_relative": 6.768074012737609e-13,
+      "max_junction_flux_relative": 0.0,
+      "max_radiation_angular_change": 2.198790583234179e-16,
+      "max_weak_vs_farfield_radiation_difference": 0.03510470619788987,
+      "warnings": 0,
+      "implementation_passed": true
+    }
+  },
+  "final_api": {
+    "scope": "Coarse implementation-only run; no FEKO accuracy/convergence claim",
+    "rows": 2,
+    "seconds": 3.387315500061959,
+    "all_finite": true,
+    "max_residual": 1.5335043618456245e-13,
+    "max_S_singular": 0.9999999873096664,
+    "max_reciprocity": 2.1939713670835695e-16,
+    "max_Schur_difference": 0,
+    "max_power_balance_relative": 8.452449660486448e-15,
+    "max_junction_flux_relative": 0.0,
+    "max_radiation_angular_change": 2.198790583234179e-16,
+    "max_weak_vs_farfield_radiation_difference": 0.0014799207353711867,
+    "warnings": 0,
+    "implementation_passed": true
+  },
+  "constitutive": {
+    "passed": true,
+    "max_independent_volume_energy_relative": 9.644083428430888e-16,
+    "scalar_vs_isotropic_tensor_relative": 0.0,
+    "rotated_tensor_eigenvalues_S_m": [
+      500.0,
+      5500.000000000001,
+      16500.0
+    ],
+    "cases": [
+      {
+        "kind": "AA",
+        "quadratic_form_real": 0.9784905215667681,
+        "quadrature_relative": 9.098632193212136e-16
+      },
+      {
+        "kind": "CC",
+        "quadratic_form_real": 5484.728699845684,
+        "quadrature_relative": 4.981259862599869e-16
+      },
+      {
+        "kind": "AC",
+        "quadratic_form_real": 2832.0079653040084,
+        "quadrature_relative": 9.644083428430888e-16
+      },
+      {
+        "kind": "CA",
+        "quadratic_form_real": 2653.699225063244,
+        "quadrature_relative": 8.580903342372859e-16
+      }
+    ]
+  },
+  "final_api_shapes": {
+    "CM": {
+      "current": [
+        72,
+        3
+      ],
+      "charge": [
+        72
+      ]
+    },
+    "DM": {
+      "current": [
+        72,
+        3
+      ],
+      "charge": [
+        72
+      ]
+    }
+  },
+  "final_api_port_replay_relative": 0.0,
+  "solver_refinement_loaded_matrix_max_changes": {
+    "PEC_1_loaded_matrix": 0.0,
+    "CC_1_loaded_matrix": 0.0
+  },
+  "quadrature_max_abs_dB_change": 11.273897191653289,
+  "quadrature_max_phase_change_deg": 48.69876696720319,
+  "matched_FEKO_diagnostic_rows": 20,
+  "matched_reference_sha256": "f78f4c3d821559a22e44a4c9e45de6fff044fc8cd5440cb5758b7aae57fe91aa",
+  "physical_accuracy_validated": false,
+  "spatial_convergence_completed": false,
+  "new_FEKO_solves": 0,
+  "scope": "Code implementation with coarse finite-volume/contact approximations; no 100-point physical accuracy claim"
+}

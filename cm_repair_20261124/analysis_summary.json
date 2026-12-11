@@ -1,0 +1,240 @@
+{
+  "final_CM_metrics": [
+    {
+      "method": "DG original",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "NEXT_c",
+      "relative_complex_L2": 0.9145828317073273,
+      "median_abs_dB": 3.1279436730701837,
+      "max_abs_dB": 34.6432601522474,
+      "median_abs_phase_deg": 15.152208843005123,
+      "max_abs_phase_deg": 166.0654340770028,
+      "max_absolute_complex_error": 0.070133016022976
+    },
+    {
+      "method": "DG original",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "FEXT_c",
+      "relative_complex_L2": 0.9155008407272366,
+      "median_abs_dB": 2.6689707587144778,
+      "max_abs_dB": 36.46172352993207,
+      "median_abs_phase_deg": 2.7250681968642496,
+      "max_abs_phase_deg": 159.98557752079586,
+      "max_absolute_complex_error": 0.06876915398780767
+    },
+    {
+      "method": "GI original",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "NEXT_c",
+      "relative_complex_L2": 1.0200633315026837,
+      "median_abs_dB": 3.1339704671773116,
+      "max_abs_dB": 21.951011256430565,
+      "median_abs_phase_deg": 22.797587705483956,
+      "max_abs_phase_deg": 160.7880883152652,
+      "max_absolute_complex_error": 0.0750591416182941
+    },
+    {
+      "method": "GI original",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "FEXT_c",
+      "relative_complex_L2": 1.0179842446528924,
+      "median_abs_dB": 2.7732230869404617,
+      "max_abs_dB": 29.209432238521067,
+      "median_abs_phase_deg": 3.1683126354681304,
+      "max_abs_phase_deg": 158.11482437350642,
+      "max_absolute_complex_error": 0.07240686448120119
+    },
+    {
+      "method": "DG + dynamic Green",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "NEXT_c",
+      "relative_complex_L2": 0.135777989353904,
+      "median_abs_dB": 0.525565648873797,
+      "max_abs_dB": 4.767087638886921,
+      "median_abs_phase_deg": 4.417754018790102,
+      "max_abs_phase_deg": 30.706008341405518,
+      "max_absolute_complex_error": 0.01023782117113802
+    },
+    {
+      "method": "DG + dynamic Green",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "FEXT_c",
+      "relative_complex_L2": 0.14048247485237153,
+      "median_abs_dB": 0.32543922709840767,
+      "max_abs_dB": 9.739759905604258,
+      "median_abs_phase_deg": 2.1715300560695554,
+      "max_abs_phase_deg": 28.426476495248668,
+      "max_absolute_complex_error": 0.010276898762681614
+    },
+    {
+      "method": "GI + dynamic Green",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "NEXT_c",
+      "relative_complex_L2": 0.13452465548792786,
+      "median_abs_dB": 0.5288140408311464,
+      "max_abs_dB": 4.898342215564282,
+      "median_abs_phase_deg": 4.424354473908204,
+      "max_abs_phase_deg": 30.760241047718658,
+      "max_absolute_complex_error": 0.010112316450056773
+    },
+    {
+      "method": "GI + dynamic Green",
+      "mode": "CM",
+      "reference": "finite_Al",
+      "channel": "FEXT_c",
+      "relative_complex_L2": 0.13888098842080462,
+      "median_abs_dB": 0.3205366779377951,
+      "max_abs_dB": 10.006322127756258,
+      "median_abs_phase_deg": 2.1180635727165247,
+      "max_abs_phase_deg": 27.750186363043895,
+      "max_absolute_complex_error": 0.010155007026132284
+    }
+  ],
+  "max_wire_S_singular": 1.000000000000092,
+  "min_internal_radiation_eigenvalue_ohm": -3.0565561742867013e-13,
+  "max_internal_radiation_eigenvalue_ohm": 213.27994950543,
+  "max_corrected_S_singular": 0.9999999999998671,
+  "max_corrected_port_reciprocity": 1.5876227496987603e-09,
+  "controls": [
+    {
+      "control": "basis 10 to 14",
+      "channel": "NEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.005093207696381844,
+      "median_abs_dB": 0.016673010867889904,
+      "max_abs_dB": 0.04229605545512613,
+      "median_abs_phase_deg": 0.1133272896773568,
+      "max_abs_phase_deg": 0.4264917713471289,
+      "max_absolute_complex_error": 0.0004880160374000207
+    },
+    {
+      "control": "basis 10 to 14",
+      "channel": "FEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.00537041642511813,
+      "median_abs_dB": 0.012352020811201639,
+      "max_abs_dB": 0.045721709665154736,
+      "median_abs_phase_deg": 0.09977557298655242,
+      "max_abs_phase_deg": 0.4090172680421956,
+      "max_absolute_complex_error": 0.0004677524587212722
+    },
+    {
+      "control": "basis 10 to 14",
+      "channel": "drive_c",
+      "points": 9,
+      "relative_complex_L2": 0.0010084828914766581,
+      "median_abs_dB": 0.0013287225249310273,
+      "max_abs_dB": 0.013584479343379089,
+      "median_abs_phase_deg": 0.010325464541788731,
+      "max_abs_phase_deg": 0.05921878987557619,
+      "max_absolute_complex_error": 0.0007483809741195105
+    },
+    {
+      "control": "quadrature refinement",
+      "channel": "NEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.01519361494901541,
+      "median_abs_dB": 0.01755016434384467,
+      "max_abs_dB": 0.11738927285151099,
+      "median_abs_phase_deg": 0.38243194468513947,
+      "max_abs_phase_deg": 1.0041368713367644,
+      "max_absolute_complex_error": 0.0013936682029809817
+    },
+    {
+      "control": "quadrature refinement",
+      "channel": "FEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.015580925901654427,
+      "median_abs_dB": 0.018629389046079574,
+      "max_abs_dB": 0.08371716023042092,
+      "median_abs_phase_deg": 0.16519489057970835,
+      "max_abs_phase_deg": 1.0353871065528164,
+      "max_absolute_complex_error": 0.001318444262081086
+    },
+    {
+      "control": "quadrature refinement",
+      "channel": "drive_c",
+      "points": 9,
+      "relative_complex_L2": 0.002112109488155564,
+      "median_abs_dB": 0.005184082464786905,
+      "max_abs_dB": 0.02018319083649772,
+      "median_abs_phase_deg": 0.021624739166824388,
+      "max_abs_phase_deg": 0.32096359904139565,
+      "max_absolute_complex_error": 0.0014828900812034833
+    },
+    {
+      "control": "omit end charging modes",
+      "channel": "NEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.004034523040438262,
+      "median_abs_dB": 0.03680191617764937,
+      "max_abs_dB": 0.09116257383468905,
+      "median_abs_phase_deg": 0.1031036853270098,
+      "max_abs_phase_deg": 0.8669289344588955,
+      "max_absolute_complex_error": 0.00037038206573498423
+    },
+    {
+      "control": "omit end charging modes",
+      "channel": "FEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.004295688882226639,
+      "median_abs_dB": 0.010744563416479544,
+      "max_abs_dB": 0.06162019590188615,
+      "median_abs_phase_deg": 0.1223878540897259,
+      "max_abs_phase_deg": 0.4321236761030263,
+      "max_absolute_complex_error": 0.0003505924228686615
+    },
+    {
+      "control": "omit end charging modes",
+      "channel": "drive_c",
+      "points": 9,
+      "relative_complex_L2": 0.003902611382601371,
+      "median_abs_dB": 0.002738206102095797,
+      "max_abs_dB": 0.019934595095535534,
+      "median_abs_phase_deg": 0.15535119172738776,
+      "max_abs_phase_deg": 0.3438791058295902,
+      "max_absolute_complex_error": 0.0028747664258983348
+    },
+    {
+      "control": "FEKO wire/ground refinement",
+      "channel": "NEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.0035562366495574633,
+      "median_abs_dB": 0.021510628064247722,
+      "max_abs_dB": 0.036139662460555895,
+      "median_abs_phase_deg": 0.1501050186734011,
+      "max_abs_phase_deg": 0.387641064293125,
+      "max_absolute_complex_error": 0.00022822055305340196
+    },
+    {
+      "control": "FEKO wire/ground refinement",
+      "channel": "FEXT_c",
+      "points": 9,
+      "relative_complex_L2": 0.002862408867428945,
+      "median_abs_dB": 0.014755281467490378,
+      "max_abs_dB": 0.02285482442936986,
+      "median_abs_phase_deg": 0.12689735839350177,
+      "max_abs_phase_deg": 0.2954093714974626,
+      "max_absolute_complex_error": 0.00017385476747003214
+    },
+    {
+      "control": "FEKO wire/ground refinement",
+      "channel": "drive_c",
+      "points": 9,
+      "relative_complex_L2": 0.001068331332719512,
+      "median_abs_dB": 0.006013959646676143,
+      "max_abs_dB": 0.009540876630371165,
+      "median_abs_phase_deg": 0.051978993856513854,
+      "max_abs_phase_deg": 0.08139027457196604,
+      "max_absolute_complex_error": 0.0004400577286910189
+    }
+  ],
+  "fitted": false
+}

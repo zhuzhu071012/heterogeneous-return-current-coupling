@@ -1,0 +1,19 @@
+{
+  "name": "ACA_PEC_i082",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "B2",
+  "index": 82,
+  "f_Hz": 2070878787.8787878,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "boundary": "finite_PEC",
+  "processes": 1,
+  "seconds": 4.040686130523682,
+  "returncode": 99,
+  "finished": false,
+  "warnings": [
+    "ERROR   32945: It is highly recommended to use the conventional MoM, since the MLFMM near field matrix fill exceeds 20% of the full MoM matrix"
+  ],
+  "pre_sha256": "e5979c4f8b55974922fd9506c08cc8b3e10cdbcd7e18da56cfca5582330d4998"
+}

@@ -1,0 +1,45 @@
+{
+  "AA_edge2": {
+    "n": 4,
+    "mean_N": 2.71,
+    "mean_F": 2.45,
+    "max_dB": 3.4,
+    "phase_deg": 3.0
+  },
+  "CC_edge2": {
+    "n": 4,
+    "mean_N": 2.43,
+    "mean_F": 2.14,
+    "max_dB": 3.43,
+    "phase_deg": 5.3
+  },
+  "AC_continuous": {
+    "n": 10,
+    "mean_N": 0.35,
+    "mean_F": 0.31,
+    "max_dB": 1.05,
+    "phase_deg": 3.1
+  },
+  "AC_edge2": {
+    "n": 11,
+    "mean_N": 2.42,
+    "mean_F": 2.22,
+    "max_dB": 3.41,
+    "phase_deg": 4.3
+  },
+  "AC_center1": {
+    "n": 10,
+    "mean_N": 1.57,
+    "mean_F": 1.39,
+    "max_dB": 2.4,
+    "phase_deg": 5.1
+  },
+  "Combined_S1_S2_20pts_CM": {
+    "n": 20,
+    "mean_N": 2.07,
+    "mean_F": 1.87,
+    "max_dB": 3.41,
+    "phase_deg": 4.7
+  },
+  "seconds": 50.89
+}

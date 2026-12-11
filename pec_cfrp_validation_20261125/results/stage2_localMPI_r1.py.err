@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "F:\CodexResearch\heterogeneous_pec_cfrp_validation_20261125\stage2_localMPI_r1.py", line 100, in <module>
+    if __name__=='__main__':main()
+  File "F:\CodexResearch\heterogeneous_pec_cfrp_validation_20261125\stage2_localMPI_r1.py", line 74, in main
+    probe=run_one(pilot);save('stage2_localMPI_probe.json',probe);assert probe['finished'] and probe['returncode']==0 and not probe['warnings'],probe
+AssertionError: {'name': 'PEC_localMPI_probe', 'kind': 'AA', 'mode': 'DM', 'level': 'B2', 'index': 82, 'f_Hz': 2070878787.8787878, 'main_segments': 64, 'ground_segments': 3, 'boundary': 'finite_PEC', 'processes': 8, 'seconds': 4.024570465087891, 'returncode': 99, 'finished': False, 'warnings': [], 'pre_sha256': '753dc59755363713b78c9cf37eb8d713765d1a33712d7dca26c749aef7eb8f88'}

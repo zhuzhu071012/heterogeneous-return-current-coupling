@@ -1,0 +1,17 @@
+BOUNDARY STATIC {"blocks_done": 8, "blocks_total": 94, "seconds": 3.3915988001972437}
+BOUNDARY STATIC {"blocks_done": 16, "blocks_total": 94, "seconds": 5.919349600095302}
+BOUNDARY STATIC {"blocks_done": 24, "blocks_total": 94, "seconds": 8.213375099934638}
+BOUNDARY STATIC {"blocks_done": 32, "blocks_total": 94, "seconds": 10.416134899947792}
+BOUNDARY STATIC {"blocks_done": 40, "blocks_total": 94, "seconds": 12.590602899901569}
+BOUNDARY STATIC {"blocks_done": 48, "blocks_total": 94, "seconds": 15.039464900270104}
+BOUNDARY STATIC {"blocks_done": 56, "blocks_total": 94, "seconds": 16.425641000270844}
+BOUNDARY STATIC {"blocks_done": 64, "blocks_total": 94, "seconds": 19.045412600040436}
+BOUNDARY STATIC {"blocks_done": 72, "blocks_total": 94, "seconds": 28.644820500165224}
+BOUNDARY STATIC {"blocks_done": 80, "blocks_total": 94, "seconds": 38.30868260003626}
+BOUNDARY STATIC {"blocks_done": 88, "blocks_total": 94, "seconds": 46.22047130018473}
+BOUNDARY ENERGY {"charge_min": -3.57727724265451e-11, "charge_max": 220933.93515842472, "current_min": 9.684419681126518e-12, "current_max": 12.030357227030105}
+BOUNDARY PEC 1000000.0 [{'mode': 'DM', 'NEXT_c_real': 2.4851508200009164e-07, 'NEXT_c_imag': 1.7787378987019967e-05, 'power_balance_relative': 1.1563036664053249e-14}, {'mode': 'CM', 'NEXT_c_real': 1.6664622225727216e-05, 'NEXT_c_imag': 0.000478519609577262, 'power_balance_relative': 1.2202663205982531e-14}]
+BOUNDARY PEC 100000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0009883082193745027, 'NEXT_c_imag': 0.00043236765343758563, 'power_balance_relative': 1.0035899880401993e-15}, {'mode': 'CM', 'NEXT_c_real': 0.01055058228300685, 'NEXT_c_imag': -0.00421551048623559, 'power_balance_relative': 3.9466801753055517e-16}]
+BOUNDARY PEC 1500000000.0 [{'mode': 'DM', 'NEXT_c_real': -0.0009043476658463888, 'NEXT_c_imag': 0.0015948183188008902, 'power_balance_relative': 4.5879376561818e-15}, {'mode': 'CM', 'NEXT_c_real': 0.006889645599709829, 'NEXT_c_imag': -0.008895442758951235, 'power_balance_relative': 6.253417845266386e-15}]
+BOUNDARY PEC 2500000000.0 [{'mode': 'DM', 'NEXT_c_real': 0.0022769151260771292, 'NEXT_c_imag': 0.0005985317792359563, 'power_balance_relative': 7.730848281273055e-15}, {'mode': 'CM', 'NEXT_c_real': -0.006973748667950935, 'NEXT_c_imag': 0.00433069467673304, 'power_balance_relative': 8.822597847670984e-15}]
+BOUNDARY COMPLETE 110.24883789988235

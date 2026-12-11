@@ -1,0 +1,21 @@
+{
+  "name": "AC_CM_M1_1MHz",
+  "kind": "AC",
+  "mode": "CM",
+  "level": "M1",
+  "f_Hz": 1000000.0,
+  "seconds": 59.55942368507385,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "120d1a2a4c4fc9f6fbf03504c60dd51d00e8e13bd9cce613a5c7c29d57a393b5",
+  "warnings": [
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation",
+    "WARNING  2757: A triangle is too thick as compared to the lateral dimensions for application of the skin effect approximation"
+  ]
+}

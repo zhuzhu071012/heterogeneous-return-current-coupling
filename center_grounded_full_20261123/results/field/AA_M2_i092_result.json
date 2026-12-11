@@ -1,0 +1,13 @@
+{
+  "name": "AA_M2_i092",
+  "kind": "AA",
+  "level": "M2",
+  "mode": "DM",
+  "index": 92,
+  "f_Hz": 2323303030.3030305,
+  "seconds": 269.09453988075256,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "9c5d5995d3c3b26ae9c69bd7b1ed4c4949e9faf8c721c72eecc7017c99831714",
+  "warnings": []
+}

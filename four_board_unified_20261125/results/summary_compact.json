@@ -1,0 +1,24 @@
+{
+  "new_material_networks": 600,
+  "CC_check_networks": 6,
+  "reused_CC_rows": 400,
+  "reused_FEKO_field_solves": 400,
+  "reused_FEKO_rows": 800,
+  "new_FEKO_solves": 0,
+  "rows": 1600,
+  "seconds": 21.215756199788302,
+  "max_residual": 3.480471343445619e-13,
+  "max_port_roundtrip": 1.4075908618278907e-13,
+  "max_CC_replay": 0.0,
+  "max_expm_cross": 1.5772290347311974e-13,
+  "max_augmented_port_difference": 2.4716186325783966e-13,
+  "max_augmented_residual": 2.0430077781336005e-13,
+  "max_S_singular": 0.9999999999998652,
+  "max_reciprocity": 1.5970029077041293e-09,
+  "implementation_checks_passed": true,
+  "original_warning_count": 334908,
+  "warning_groups": {
+    "overflow encountered in tanh": 334908
+  },
+  "tanh_equivalence_audit": true
+}

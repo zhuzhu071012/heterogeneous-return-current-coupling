@@ -1,0 +1,13 @@
+{
+  "name": "B3r165_N64_785000000",
+  "variant": "B3r165",
+  "f_Hz": 785000000.0,
+  "kind": "AA",
+  "level": "M1",
+  "main_segments": 64,
+  "seconds": 45.42233180999756,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "a3157d402d74bbf8c26e49b2c463c93495be72c729745795b24811f3c7d1ecb8",
+  "warnings": []
+}

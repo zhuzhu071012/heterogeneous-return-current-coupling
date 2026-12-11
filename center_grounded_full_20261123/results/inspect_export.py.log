@@ -1,0 +1,28 @@
+------ Lua 5.1 ------
+Running 'F:/CodexResearch/heterogeneous_center_grounded_full_20261123/inspect.lua'
+ENUM FrequencyUnitEnum
+kHz	kHz
+MHz	MHz
+Hz	Hz
+GHz	GHz
+ENUM NetworkParameterTypeEnum
+Scattering	Scattering
+Admittance	Admittance
+Impedance	Impedance
+ENUM NetworkParameterFormatEnum
+DB	DB
+MA	MA
+RI	RI
+SP	SParameters1
+DataSet: 
+ Number of axes = 2
+	Frequency axis with a single value at 1e+6Hz
+	S-parameter axis spanning from S1,1 to S8,2 with 16 values
+ Number of quantities = 3
+	SParameter is a Complex with no unit
+	Load is a Scalar with the unit Ohm
+	PortFlag is a Boolean with no unit
+ MetaData
+
+EXPORT	false	[string "F:/CodexResearch/heterogeneous_center_grounded_full_20261123/inspect.lua"]:13: Invalid parameters (SParameterData, string, number, number, number, number, number) for function 'ExportData'. Did you use a '.' instead of a ':'?
+

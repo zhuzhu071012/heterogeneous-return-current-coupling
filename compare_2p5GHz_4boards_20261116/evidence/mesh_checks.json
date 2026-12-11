@@ -1,0 +1,242 @@
+[
+  {
+    "kind": "AA",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.009711026184252304,
+    "phase_change_deg": 0.011026508603509575,
+    "complex_change": 8.526471692167931e-09,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AA",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": -0.07206971459359018,
+    "phase_change_deg": 0.005446465197135475,
+    "complex_change": 3.016777086572957e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AA",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.09424888907225043,
+    "phase_change_deg": -0.266753217281565,
+    "complex_change": 1.2303526333744035e-05,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AA",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.023670130481431698,
+    "phase_change_deg": -0.602400271509276,
+    "complex_change": 6.419260137214483e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AA",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.11734048333908216,
+    "phase_change_deg": 0.258056050470135,
+    "complex_change": 8.096419057311436e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AA",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.01869716868856528,
+    "phase_change_deg": -1.042554642462759,
+    "complex_change": 5.162420783607479e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.036429880065642566,
+    "phase_change_deg": 0.08513477692000603,
+    "complex_change": 7.361749617785969e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.021047155218051505,
+    "phase_change_deg": 0.07185560828924634,
+    "complex_change": 3.514560816809211e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.09821234476710523,
+    "phase_change_deg": -0.24673849793858882,
+    "complex_change": 1.227297387540393e-05,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.02493664713152205,
+    "phase_change_deg": -0.564626777744554,
+    "complex_change": 6.155400637484434e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.12055358750879762,
+    "phase_change_deg": 0.34717485970385625,
+    "complex_change": 8.234437781096182e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CC",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.016967209015525217,
+    "phase_change_deg": -0.8307078739125009,
+    "complex_change": 4.922901568818607e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.027233917683442382,
+    "phase_change_deg": -0.021368685689020336,
+    "complex_change": 3.799170476363313e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.0015394955634257792,
+    "phase_change_deg": -0.08918025106336648,
+    "complex_change": 1.2992207388389701e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.09514469740037165,
+    "phase_change_deg": -0.2623542252371716,
+    "complex_change": 1.2264283462594624e-05,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.02418073988447185,
+    "phase_change_deg": -0.5834131681990122,
+    "complex_change": 6.275368949628744e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.11706526179266936,
+    "phase_change_deg": 0.2844829214203644,
+    "complex_change": 8.090889729144222e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "AC",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.015954597381466852,
+    "phase_change_deg": -0.9280669189207671,
+    "complex_change": 5.0127850937433575e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.02717617074700952,
+    "phase_change_deg": -0.02091510892997493,
+    "complex_change": 3.790958623546044e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.0014785247376507688,
+    "phase_change_deg": -0.08932667704555412,
+    "complex_change": 1.3006731365609515e-08,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.09733565727912731,
+    "phase_change_deg": -0.25177475284833917,
+    "complex_change": 1.2317418585761004e-05,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 49,
+    "f_Hz": 1237878787.8787878,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.024123392720593613,
+    "phase_change_deg": -0.583849580534201,
+    "complex_change": 6.279565414604701e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "NEXT",
+    "magnitude_change_dB": 0.12130020143890116,
+    "phase_change_deg": 0.31910478720208796,
+    "complex_change": 8.242017047689773e-06,
+    "pass_local_gate": true
+  },
+  {
+    "kind": "CA",
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "channel": "FEXT",
+    "magnitude_change_dB": 0.016137618054848677,
+    "phase_change_deg": -0.9299306150927865,
+    "complex_change": 5.0241927927328565e-06,
+    "pass_local_gate": true
+  }
+]

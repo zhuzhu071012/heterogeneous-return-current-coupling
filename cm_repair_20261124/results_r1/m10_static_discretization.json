@@ -1,0 +1,10 @@
+{
+  "nb": 72,
+  "points": 2064,
+  "modes": 10,
+  "cells": 40,
+  "qmain": 8,
+  "qarm": 16,
+  "qground": 100,
+  "end_modes": true
+}

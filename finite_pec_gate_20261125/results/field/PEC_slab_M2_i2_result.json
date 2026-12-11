@@ -1,0 +1,15 @@
+{
+  "name": "PEC_slab_M2_i2",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 2,
+  "f_Hz": 1500000000.0,
+  "main_segments": 64,
+  "ground_segments": 3,
+  "seconds": 14.071269273757935,
+  "returncode": 0,
+  "finished": true,
+  "warnings": [],
+  "pre_sha256": "d4edef82d3327871f3ddf9c1697de9235ae23989730b4281593c97485ca4590f"
+}

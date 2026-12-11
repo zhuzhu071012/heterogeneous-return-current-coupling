@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html
+  PUBLIC "" "about:legacy-compat">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:whc="http://www.oxygenxml.com/webhelp/components" xml:lang="en-us" lang="en-us">
+    <head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />        
+      <meta name="copyright" content="(C) Copyright 2020" /><meta name="DC.rights.owner" content="(C) Copyright 2020" /><meta name="DC.Type" content="reference" /><meta name="DC.Title" content="OS Card" /><meta name="abstract" content="With this card the currents on the surfaces and the segments can be extracted." /><meta name="description" content="With this card the currents on the surfaces and the segments can be extracted." /><meta name="indexterms" content="card, OS, OS card, currents" /><meta name="DC.subject" content="card, OS, OS card, currents" /><meta name="keywords" content="card, OS, OS card, currents" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/cards_control_feko_r.htm" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_om_feko_r.htm" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pp_feko_r.htm" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/cadfeko/request_current_feko_t-cadfeko.htm" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ac_feko_r.htm" /><meta name="DC.Relation" scheme="URI" content="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_da_feko_r.htm" /><meta name="DC.Format" content="XHTML" /><meta name="DC.Identifier" content="online_OScardSec" /><title>OS Card</title><!--  Generated with Oxygen version 20.0-SNAPSHOT, build number 2018042310.  --><meta name="wh-path2root" content="../../../../../../" /><meta name="wh-toc-id" content="online_OScardSec-d46e157122" />
+    	<!--ZOOMSTOP-->
+        <link rel="preload" href="../../oxygen-webhelp/template/resources/images/unity_gradient_resized.png" as="image" />
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'UA-4424669-1');
+        </script>
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script>
+          function debug(msg, object){
+              console.log(msg, object);
+          }
+          function executeQuery(){
+              $('#searchForm').submit();
+              return true;
+          }
+      </script>
+        <!-- Latest compiled and minified Bootstrap CSS -->
+        <link rel="stylesheet" type="text/css" href="../../../../../../oxygen-webhelp/lib/bootstrap/css/bootstrap.min.css" />
+
+        <!-- Bootstrap Optional theme -->
+        <link rel="stylesheet" href="../../../../../../oxygen-webhelp/lib/bootstrap/css/bootstrap-theme.min.css" />
+        <link rel="stylesheet" href="../../../../../../oxygen-webhelp/lib/jquery-ui/jquery-ui.min.css" />
+
+        <!-- Template default styles  -->
+        <link rel="stylesheet" type="text/css" href="../../../../../../oxygen-webhelp/app/topic-page.css?buildId=2018042310" />
+        
+
+        <script type="text/javascript" src="../../../../../../oxygen-webhelp/lib/jquery/jquery-3.1.1.min.js"></script>
+
+        <script data-main="../../../../../../oxygen-webhelp/app/topic-page.js" src="../../../../../../oxygen-webhelp/lib/requirejs/require.js"></script>
+        
+        <!-- Skin resources -->
+        <link rel="stylesheet" type="text/css" href="../../../../../../oxygen-webhelp/template/oxygen.css?buildId=2018042310" />
+        <link rel="stylesheet" type="text/css" href="../../../../../../altair-resources/css/bootstrap-toc.css" /><link rel="stylesheet" type="text/css" href="../../../../../../altair-resources/css/altair.css" />
+        <!-- EXM-36950 - Expand the args.hdf parameter here -->
+        
+        <div>
+    <!-- Add three possible locations for MathJax (not a bug, intentional) -->
+    <script type="text/javascript" src="../../../../../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <script type="text/javascript" src="../../../../../../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <script type="text/javascript" src="../../../../../../../../MathJax/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+    <script type="text/javascript" src="../../../../../../hw_custom.js"></script>
+    <link rel="stylesheet" href="../../../../../../hw_custom.css" />    
+</div>
+        <!--ZOOMRESTART-->
+    </head>
+
+    <body class="wh_topic_page dita_topic frmBody" id="online_OScardSec" data-spy="scroll" data-target="#toc">
+    	<!--ZOOMSTOP-->
+        <!-- EXM-36950 - Expand the args.hdr parameter here -->
+        
+        
+        
+<nav class="navbar navbar-default wh_header">
+    <div class="container-fluid">
+        <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title">
+                
+                    <!--
+                            This component will be generated when the next parameters are specified in the transformation scenario:
+                            'webhelp.logo.image' and 'webhelp.logo.image.target.url'.
+                            See: http://oxygenxml.com/doc/versions/17.1/ug-editor/#topics/dita_webhelp_output.html.
+                    -->
+                    <a href="../../../../../../index.htm" class=" wh_logo "><img src="../../../../../../logo_Feko_color_hw.svg" alt="Altair Feko  2020 Documentation" /></a>
+                    <div class=" wh_publication_title "><a href="../../../../../../index.htm"><span class="title"><span class="keyword">Altair Feko</span>  <span class="keyword">2020</span> Documentation</span></a></div>
+                    
+                </div>
+                
+                <!-- The menu button for mobile devices is copied in the output only when the 'webhelp.show.top.menu' parameter is set to 'yes' -->
+                <button type="button" data-target=".wh_top_menu_and_indexterms_link" id="wh_menu_mobile_button" data-toggle="collapse" class="navbar-toggle collapsed wh_toggle_button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+        <div class="wh_header_flex_container">
+            <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol xmlns:html="http://www.w3.org/1999/xhtml" class="hidden-print"><li><span class="home"><a href="../../../../../../index.htm"><span>Home</span></a></span></li>
+   <li><span class="topicref" data-id="reference_awk_5ph_wcb"><span class="title"><a href="../../../../../../topics/feko/master/appendix_feko_r.htm">Appendix</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Reference information is provided in the appendix.</p>
+               </span></span></span></li>
+   <li><span class="topicref" data-id="concept_u3s_fxf_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/cards_editfeko_feko_c.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">EDITFEKO</span> Cards
+               </a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Each geometry and calculation request are entered on a separate line in the                 <span class="ph filepath"><span class="keyword">.pre</span></span> and are referred to as         cards.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span class="topicref" data-id="reference_zvk_tzf_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/cards_control_feko_r.htm">Control Cards</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Control cards are used to specify requests and solver settings and are placed after the     EG card in the <span class="ph filepath"><span class="keyword">.pre</span></span> file.
+                  
+               </p>
+               </span></span></span></li>
+   <li class="active"><span class="topicref" data-id="online_OScardSec"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_os_feko_r.htm">OS Card</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">With this card the currents on the surfaces and the segments can be     extracted.</p>
+               </span></span></span></li>
+</ol></div>
+            <div class=" wh_navigation_links "><span id="topic_navigation_links" class="navheader">
+  
+<span class="navprev"><a class="link" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_om_feko_r.htm" title="OM Card"></a></span>  
+<span class="navnext"><a class="link" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pp_feko_r.htm" title="PP Card"></a></span>  </span></div>
+            <div class=" wh_search_input "><form id="searchForm" method="get" action="../../../../../../search.htm"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" /><button type="submit" class="wh_search_button"><span>Search Help</span></button></div></form></div>
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse">
+                
+                <div class=" wh_top_menu "><ul>
+   <li class="has-children"><span data-tocid="reference_n1p_jzd_wcb-d46e7656" data-state="not-ready" class=" topicref " data-id="reference_n1p_jzd_wcb"><span class="title"><a href="../../../../../../topics/feko/master/release_notes_feko_r.htm">Release Notes</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_vcf_fns_gbb-d46e17454" data-state="not-ready" class=" topicref " data-id="reference_vcf_fns_gbb"><span class="title"><a href="../../../../../../topics/feko/master/guide_getting_started_feko_r.htm">Get Started</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_j3l_g4s_gbb-d46e26706" data-state="not-ready" class=" topicref " data-id="reference_j3l_g4s_gbb"><span class="title"><a href="../../../../../../topics/feko/master/guide_example_feko_r.htm">Examples</a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_lcs_ybb_1cb-d46e49769" data-state="not-ready" class=" topicref " data-id="concept_lcs_ybb_1cb"><span class="title"><a href="../../../../../../topics/feko/user_guide/introduction/intro_feko_c.htm">Introduction to <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_ij5_tzc_2z-d46e57161" data-state="not-ready" class=" topicref " data-id="task_ij5_tzc_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/cadfeko/cadfeko_intro_feko_t-cadfeko.htm"><span class="keyword">CADFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_tsv_zzc_2z-d46e70977" data-state="not-ready" class=" topicref " data-id="task_tsv_zzc_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/postfeko/postfeko_intro_feko_t-postfeko.htm">  <span class="keyword">POSTFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_dqs_21d_2z-d46e80853" data-state="not-ready" class=" topicref " data-id="task_dqs_21d_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/editfeko/editfeko_intro_feko_t-editfeko.htm"><span class="keyword">EDITFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_zx1_2l5_mbb-d46e88731" data-state="not-ready" class=" topicref " data-id="concept_zx1_2l5_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/solver_solution_methods/solver_method_intro_feko_c.htm"><span class="keyword">Feko</span> Solution Methods
+               </a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_ic5_sfh_ccb-d46e96623" data-state="not-ready" class=" topicref " data-id="concept_ic5_sfh_ccb"><span class="title"><a href="../../../../../../topics/feko/user_guide/optimisation/optimisation_intro_feko_c.htm">Optimisation in <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_uyk_gby_kbb-d46e104159" data-state="not-ready" class=" topicref " data-id="concept_uyk_gby_kbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/utilities/intro_utility_feko_c.htm"><span class="keyword">Feko</span> Utilities
+               </a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_dcg_mww_pcb-d46e126378" data-state="not-ready" class=" topicref " data-id="concept_dcg_mww_pcb"><span class="title"><a href="../../../../../../topics/feko/user_guide/output_file/output_file_intro_feko_c.htm">Description of the Output File of <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_zdw_dcw_1cb-d46e126576" data-state="not-ready" class=" topicref " data-id="concept_zdw_dcw_1cb"><span class="title"><a href="../../../../../../topics/feko/user_guide/scripting/script_api_intro_feko_c.htm">Scripts and Application Programming Interface (API)</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_awk_5ph_wcb-d46e127381" data-state="not-ready" class=" topicref " data-id="reference_awk_5ph_wcb"><span class="title"><a href="../../../../../../topics/feko/master/appendix_feko_r.htm">Appendix</a></span></span></li>
+</ul></div>
+                <div class=" wh_indexterms_link "><a href="../../../../../../indexTerms.htm" title="Index"><span>Index</span></a></div>
+                <div class=" wh_print_link print "><a href="javascript:window.print();" title="Print this page" class="print_button"></a></div>
+                
+            </div>
+        </div>
+        <div class="nav_tools">
+            <nav class="wh_tools hidden-print">
+                <div class="wh_right_tools hidden-sm hidden-xs">  
+                    
+                </div>
+            </nav>
+        </div>
+    </div>
+</nav>
+
+        <div class="container-fluid">
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav role="navigation" id="wh_publication_toc" class="col-lg-3 col-md-3 col-sm-3 col-xs-12 navbar hidden-print">
+                            <div class="wh_logo_and_publication_title_container">
+                                <div class="wh_logo_and_publication_title">
+                                    
+                                    <a href="../../../../../../index.htm" class=" wh_logo hidden-xs "><img src="../../../../../../logo_Feko_color_hw.svg" alt="Altair Feko  2020 Documentation" /></a>
+                                    <div class=" wh_publication_title "><a href="../../../../../../index.htm"><span class="title"><span class="keyword">Altair Feko</span>  <span class="keyword">2020</span> Documentation</span></a></div>
+                                    
+                                </div>
+                            </div>
+                            <div class="nav_spacer"></div>
+                            <div class=" wh_publication_toc "><ul>
+   <li><span data-tocid="reference_n1p_jzd_wcb-d46e7656" class="topicref" data-id="reference_n1p_jzd_wcb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/master/release_notes_feko_r.htm">Release Notes</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">See what's new in the latest release.</p>
+               </span></span></span></li>
+   <li><span data-tocid="reference_vcf_fns_gbb-d46e17454" class="topicref" data-id="reference_vcf_fns_gbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/master/guide_getting_started_feko_r.htm">Get Started</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The <span class="keyword">Feko Getting Started Guide</span> contains step-by-step instructions     on how to get started with <span class="keyword">Feko</span>.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="reference_j3l_g4s_gbb-d46e26706" class="topicref" data-id="reference_j3l_g4s_gbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/master/guide_example_feko_r.htm">Examples</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The <span class="keyword">Feko Example Guide</span> contains a collection of examples that     teaches you <span class="keyword">Feko</span> concepts and essentials.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_lcs_ybb_1cb-d46e49769" class="topicref" data-id="concept_lcs_ybb_1cb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/introduction/intro_feko_c.htm">Introduction to <span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">Feko</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> is a comprehensive electromagnetic solver with         multiple solution methods that is used for electromagnetic field analyses
+                  involving 3D         objects of arbitrary shapes.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="task_ij5_tzc_2z-d46e57161" class="topicref" data-id="task_ij5_tzc_2z" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/cadfeko/cadfeko_intro_feko_t-cadfeko.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">CADFEKO</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">CADFEKO</span> is used to create and mesh the geometry or         model mesh, specify the solution settings and calculation requests in
+                  a graphical         environment.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="task_tsv_zzc_2z-d46e70977" class="topicref" data-id="task_tsv_zzc_2z" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/postfeko/postfeko_intro_feko_t-postfeko.htm">  <span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">POSTFEKO</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">POSTFEKO</span>, the <span class="keyword">Feko</span> post         processor, is used to display the model (configuration and mesh), results on graphs and 3D         views.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="task_dqs_21d_2z-d46e80853" class="topicref" data-id="task_dqs_21d_2z" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/editfeko/editfeko_intro_feko_t-editfeko.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">EDITFEKO</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">EDITFEKO</span> is used to construct advanced models (both the         geometry and solution requirements) using a high-level scripting language
+                  which includes         loops and conditional statements.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_zx1_2l5_mbb-d46e88731" class="topicref" data-id="concept_zx1_2l5_mbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/solver_solution_methods/solver_method_intro_feko_c.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">Feko</span> Solution Methods
+               </a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">One of the key features in <span class="keyword">Feko</span> is that it includes a broad     set of unique and hybridised solution methods. Effective use of <span class="keyword">Feko</span>     features requires an understanding of the available methods.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_ic5_sfh_ccb-d46e96623" class="topicref" data-id="concept_ic5_sfh_ccb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/optimisation/optimisation_intro_feko_c.htm">Optimisation in <span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">Feko</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> offers state-of-the-art optimisation engines based         on generic algorithm (GA) and other methods, which can be used
+                  to automatically optimise the         design and determine the optimum solution.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_uyk_gby_kbb-d46e104159" class="topicref" data-id="concept_uyk_gby_kbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/utilities/intro_utility_feko_c.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">Feko</span> Utilities
+               </a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The <span class="keyword">Feko</span> utilities consist of <span class="keyword">PREFEKO</span>, <span class="keyword">OPTFEKO</span>, <span class="keyword">ADAPTFEKO</span>, the <span class="keyword">Updater</span> and the crash     reporter.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_dcg_mww_pcb-d46e126378" class="topicref" data-id="concept_dcg_mww_pcb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/output_file/output_file_intro_feko_c.htm">Description of the Output File of <span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">Feko</span></a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> writes all the results to an ASCII output file             <span class="ph filepath">.out</span> as well as a binary output file <span class="ph filepath">.bof</span> for         usage by <span class="keyword">POSTFEKO</span>. Use the <span class="ph filepath">.out</span> file to         obtain additional information about the solution.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="concept_zdw_dcw_1cb-d46e126576" class="topicref" data-id="concept_zdw_dcw_1cb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/scripting/script_api_intro_feko_c.htm">Scripts and Application Programming Interface (API)</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">CADFEKO</span> and <span class="keyword">POSTFEKO</span> have         a powerful, fast, lightweight scripting language integrated into the application allowing         you to create
+                  models, get hold of simulation results and model configuration information as         well as manipulation of data and automate
+                  repetitive tasks.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span data-tocid="reference_awk_5ph_wcb-d46e127381" class="topicref" data-id="reference_awk_5ph_wcb" data-state="expanded"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/master/appendix_feko_r.htm">Appendix</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Reference information is provided in the appendix.</p>
+               </span></span></span><ul class="nav nav-list">
+         <li><span data-tocid="concept_gx5_vnr_gbb-d46e127392" class="topicref" data-id="concept_gx5_vnr_gbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/api_general_feko_c.htm">Application Programming Interface (API)</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">CADFEKO</span> and <span class="keyword">POSTFEKO</span> have a   powerful, fast, lightweight scripting language integrated into the application that allows you to   create models,
+                        get hold of simulation results and model configuration information and much more. 
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_u3s_fxf_mbb-d46e154971" class="topicref" data-id="concept_u3s_fxf_mbb" data-state="expanded"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/cards_editfeko_feko_c.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">EDITFEKO</span> Cards
+                     </a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Each geometry and calculation request are entered on a separate line in the                 <span class="ph filepath"><span class="keyword">.pre</span></span> and are referred to as         cards.
+                        
+                     </p>
+                     </span></span></span><ul class="nav nav-list">
+               <li><span data-tocid="reference_p2f_4zf_mbb-d46e154988" class="topicref" data-id="reference_p2f_4zf_mbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/cards_geometry_feko_r.htm">Geometry Cards</a><span class="wh-tooltip">
+                           
+                           <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Geometry cards are used to create geometry and are placed before the EG card in the         <span class="ph filepath"><span class="keyword">.pre</span></span> file.
+                              
+                           </p>
+                           </span></span></span></li>
+               <li><span data-tocid="reference_zvk_tzf_mbb-d46e156089" class="topicref" data-id="reference_zvk_tzf_mbb" data-state="expanded"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/cards_control_feko_r.htm">Control Cards</a><span class="wh-tooltip">
+                           
+                           <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Control cards are used to specify requests and solver settings and are placed after the     EG card in the <span class="ph filepath"><span class="keyword">.pre</span></span> file.
+                              
+                           </p>
+                           </span></span></span><ul class="nav nav-list">
+                     <li><span data-tocid="reference_osl_3nl_2cb-d46e156104" class="topicref" data-id="reference_osl_3nl_2cb" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ax_feko_r.htm">AX Cards</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"> These cards define the type of excitation (source) as well as other relevant         parameters.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A0cardSec-d46e156115" class="topicref" data-id="online_A0cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a0_feko_r.htm">A0 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"> The A0 card defines a linearly polarised incident plane wave.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A1cardSec-d46e156126" class="topicref" data-id="online_A1cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a1_feko_r.htm">A1 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a voltage source that is placed on a wire segment.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A2cardSec-d46e156137" class="topicref" data-id="online_A2cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a2_feko_r.htm">A2 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">With this card a voltage source is placed at a node between two segments or between a     segment and a triangle, ground plane
+                                    or polygonal plate. It is mostly used to feed wires     attached to plates.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A3cardSec-d46e156148" class="topicref" data-id="online_A3cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a3_feko_r.htm">A3 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card realises excitation by a magnetic ring current (TEM-frill) on a segment. It     gives an an accurate model of a
+                                    coaxial feed, but requires both the inner and outer     radii.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A5cardSec-d46e156159" class="topicref" data-id="online_A5cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a5_feko_r.htm">A5 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies excitation by an electric Hertzian dipole</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A6cardSec-d46e156170" class="topicref" data-id="online_A6cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a6_feko_r.htm">A6 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies excitation by an elementary magnetic Hertzian dipole.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_A7cardSec-d46e156181" class="topicref" data-id="online_A7cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_a7_feko_r.htm">A7 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies a voltage source on an edge between two triangles or at a     connection between a single triangle and
+                                    a PEC ground plane or <span class="ph">UTD</span>     plate.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ABcardSec-d46e156195" class="topicref" data-id="online_ABcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ab_feko_r.htm">AB Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card is used to create a FEM modal excitation, which is the fundamental mode of     the associated, infinitely long guided
+                                    wave structure of the modal port.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ACcardSec-d46e156206" class="topicref" data-id="online_ACcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ac_feko_r.htm">AC Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card inputs data from a <span class="ph filepath">.rsd</span> file containing the geometry of     a transmission line or PCB structure and the current distribution along this line or
+                                    on the PCB     for one or more frequencies.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AEcardSec-d46e156221" class="topicref" data-id="online_AEcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ae_feko_r.htm">AE Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies an excitation at an edge between triangular surface     elements.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AFcardSec-d46e156232" class="topicref" data-id="online_AFcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_af_feko_r.htm">AF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a uniform electric current filament impressed between two arbitrary     points inside of the <span class="ph">FEM</span> region (it does not have to coincide with     the edges of tetrahedra). This can be used to excite for instance a patch antenna.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AIcardSec-d46e156246" class="topicref" data-id="online_AIcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ai_feko_r.htm">AI Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines an impressed current source that varies linearly between the values     at the start and end points.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AJcardSec-d46e156257" class="topicref" data-id="online_AJcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_aj_feko_r.htm">AJ Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card uses current data calculated for a PCB as an impressed current source. The     data is read from an <span class="keyword">Altair PollEx</span>     <span class="ph filepath"><span class="keyword">.rei</span></span> file.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AKcardSec-d46e156275" class="topicref" data-id="online_AKcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ak_feko_r.htm">AK Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a voltage source to a radiating cable with or without irradiation     considered.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ANcardSec-d46e156308" class="topicref" data-id="online_ANcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_an_feko_r.htm">AN Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a voltage source that can be added to any port of a general     non-radiating network and that does not
+                                    have a connection to geometry.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_APcardSec-d46e156319" class="topicref" data-id="online_APcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ap_feko_r.htm">AP Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a planar, cylindrical or spherical aperture of measured or calculated     field values that is converted
+                                    by <span class="ph">PREFEKO</span> internally into an equivalent     array of electric and magnetic dipoles (A5/A6 cards).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ARcardSec-d46e156369" class="topicref" data-id="online_ARcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ar_feko_r.htm">AR Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card uses the radiation pattern of an antenna as an impressed source. The data is     read from file or defined in the
+                                    <span class="ph filepath">.pre</span> file.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AScardSec-d46e156383" class="topicref" data-id="online_AScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_as_feko_r.htm">AS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The AS card defines an excitation by means of impressed spherical modes which are     either radiating (propagating in positive
+                                    r direction to infinity, with r being the radius in a     spherical coordinate system) or incident onto a structure (propagating
+                                    towards the origin r =     0).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ATcardSec-d46e156394" class="topicref" data-id="online_ATcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_at_feko_r.htm">AT Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a voltage source that is applied to a voxel mesh in connection with a       <span class="ph">finite difference time domain</span> (<span class="ph">FDTD</span>) method.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AVcardSec-d46e156411" class="topicref" data-id="online_AVcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_av_feko_r.htm">AV Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines an impressed current source similar to the AI card but that makes     electrical contact with a conducting
+                                    surface.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_AWcardSec-d46e156423" class="topicref" data-id="online_AWcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_aw_feko_r.htm">AW Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The AW card is a two line card which is used to define a waveguide port excitation.     With this card a waveguide port excitation
+                                    by an impressed mode on a rectangular, circular, or     coaxial waveguide, can be modelled or the impressed travelling modes
+                                    in all waveguides of a     multi-port network can be imported from a <span class="ph filepath">.fim</span> file.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_BOcardSec-d46e156462" class="topicref" data-id="online_BOcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_bo_feko_r.htm">BO Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a ground plane with the reflection coefficient approximation (at z =     0). All computations that follow
+                                    this card will include the ground plane.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CAcardSec-d46e156473" class="topicref" data-id="online_CAcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ca_feko_r.htm">CA Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The CA card is used to define a section of a shielded cable which is used for     irradiation (for example, computing induced
+                                    currents and voltages at the cable terminals) due to     external sources. Transmission line theory is applied, for example,
+                                    no need to discretise the     cable as with the <span class="keyword">MoM</span>. A section is defined as a straight     part of a cable (one cable can consist of multiple sections).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CDcardSec-d46e156487" class="topicref" data-id="online_CDcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cd_feko_r.htm">CD Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a cable cross section.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CFcardSec-d46e156564" class="topicref" data-id="online_CFcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cf_feko_r.htm">CF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card sets the type of integral equation for perfectly conducting metallic     surfaces.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CGcardSec-d46e156575" class="topicref" data-id="online_CGcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cg_feko_r.htm">CG Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The CG card defines the method to solve the matrix equation. </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CIcardSec-d46e156586" class="topicref" data-id="online_CIcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ci_feko_r.htm">CI Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The CI card is used to define interconnections and terminations between     cables.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CMcardSec-d46e156597" class="topicref" data-id="online_CMcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cm_feko_r.htm">CM Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The CM card is used to couple <span class="keyword">Feko</span> with the     transmission line simulation programs CableMod or CRIPTE or the PCB tool PCBMod to calculate the     coupling
+                                    of electromagnetic fields into transmission lines. (The AC card is used for the case of     radiation by these lines.)
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_COcardSec-d46e156611" class="topicref" data-id="online_COcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_co_feko_r.htm">CO Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies a dielectric or magnetic coating of wire segments or triangular     surface elements.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CRcardSec-d46e156622" class="topicref" data-id="online_CRcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cr_feko_r.htm">CR Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies the orientation of a 3D anisotropic medium.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_CScardSec-d46e156633" class="topicref" data-id="online_CScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_cs_feko_r.htm">CS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a cable path as well as the centre or reference location to which a     cable cross section definition is
+                                    applied.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_DAcardSec-d46e156645" class="topicref" data-id="online_DAcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_da_feko_r.htm">DA Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card controls the export of data to additional ASCII files. For example the     currents can be exported to the <span class="ph">.out</span> file or S-parameters can be exported     to a Touchstone file.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_DIcardSec-d46e156659" class="topicref" data-id="online_DIcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_di_feko_r.htm">DI Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card can be used to define the frequency dependent or independent material     characteristics of a dielectric medium,
+                                    metallic medium or an impedance sheet.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_DLcardSec-d46e156743" class="topicref" data-id="online_DLcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_dl_feko_r.htm">DL Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card is used to define an isotropic or anisotropic layered medium by specifying     the label of the material to be used
+                                    for each layer.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_EEcardSec-d46e156776" class="topicref" data-id="online_EEcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ee_feko_r.htm">EE Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The EE card requests an a-posteriori error indicator whereby <span class="keyword">Feko</span> can test the solution against an unconstrained physical test. The     result is to give an indication of the region where
+                                    local mesh refinement should be     considered.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_ENcardSec-d46e156790" class="topicref" data-id="online_ENcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_en_feko_r.htm">EN Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The EN card indicates the end of the input file. It is essential and has no     parameters.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_FDcardSec-d46e156801" class="topicref" data-id="online_FDcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_fd_feko_r.htm">FD Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card sets the solver settings for the <span class="ph">finite difference time domain</span> (<span class="ph">FDTD</span>) solver.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_FEcardSec-d46e156818" class="topicref" data-id="online_FEcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_fe_feko_r.htm">FE Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card controls the calculation of near fields.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_FFcardSec-d46e156840" class="topicref" data-id="online_FFcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ff_feko_r.htm">FF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card controls the calculation of the far fields in         spherical or Cartesian coordinates.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_FRcardSec-d46e156873" class="topicref" data-id="online_FRcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_fr_feko_r.htm">FR Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The FR card sets the frequency/frequencies (in Hz), at which the solution will be     obtained.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_GFcardSec-d46e156884" class="topicref" data-id="online_GFcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_gf_feko_r.htm">GF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card includes the complexities of dielectric environments using special Green's     functions. The Green's functions
+                                    relates the fields in space to the sources.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_KCcardSec-d46e156931" class="topicref" data-id="online_KCcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_kc_feko_r.htm">KC Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The KC card facilitates the transferral of connector names from <span class="ph">CADFEKO</span> to <span class="ph">POSTFEKO</span>.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_KScardSec-d46e156949" class="topicref" data-id="online_KScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ks_feko_r.htm">KS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The KS card facilitates the transferral of signal names from <span class="ph">CADFEKO</span> to <span class="ph">POSTFEKO</span>.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_L2cardSec-d46e156966" class="topicref" data-id="online_L2cardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_l2_feko_r.htm">L2 Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This L2 card places a load (complex impedance) on a node.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LCcardSec-d46e156977" class="topicref" data-id="online_LCcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_lc_feko_r.htm">LC Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The LC card specifies complex, series and parallel circuits applied between connector     pins and also between a connector
+                                    pin and ground.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LDcardSec-d46e156988" class="topicref" data-id="online_LDcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ld_feko_r.htm">LD Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies a distributed resistive, capacitive or inductive loading or a     series combination of these loads for
+                                    a segment(s).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LEcardSec-d46e156999" class="topicref" data-id="online_LEcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_le_feko_r.htm">LE Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies complex series and parallel circuits applied to an edge between     surface triangles.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LFcardSec-d46e157010" class="topicref" data-id="online_LFcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_lf_feko_r.htm">LF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card impresses a complex impedance between two points inside a <span class="ph">FEM</span> mesh.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LNcardSec-d46e157024" class="topicref" data-id="online_LNcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ln_feko_r.htm">LN Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a complex load to any non-radiating network port that is not     connected to geometry (that is any non-radiating
+                                    network of the type     <em class="ph i">Internal</em>).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LPcardSec-d46e157038" class="topicref" data-id="online_LPcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_lp_feko_r.htm">LP Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card assigns a parallel circuit of discrete elements to a segment.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LScardSec-d46e157049" class="topicref" data-id="online_LScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ls_feko_r.htm">LS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card assigns a series circuit of discrete elements in series to a     segment.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LTcardSec-d46e157060" class="topicref" data-id="online_LTcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_lt_feko_r.htm">LT Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card assigns a resistor, inductor or capacitor in series to a voxel mesh for the       <span class="ph">finite difference time domain</span> (<span class="ph">FDTD</span>) method.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_LZcardSec-d46e157077" class="topicref" data-id="online_LZcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_lz_feko_r.htm">LZ Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card can be used to assign a complex impedance to a segment.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_NWcardSec-d46e157089" class="topicref" data-id="online_NWcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_nw_feko_r.htm">NW Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a linear non-radiating network.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_OFcardSec-d46e157100" class="topicref" data-id="online_OFcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_of_feko_r.htm">OF Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies an offset for the origin of the coordinate system for near and far     field calculations. It also facilitates
+                                    using only a part of the structure through label     selection when calculating fields.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_OMcardSec-d46e157111" class="topicref" data-id="online_OMcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_om_feko_r.htm">OM Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card can be used to calculate the weighted set of orthogonal current-modes which     are supported on a conducting surface.</p>
+                                 </span></span></span></li>
+                     <li class="active"><span data-tocid="online_OScardSec-d46e157122" class="topicref" data-id="online_OScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_os_feko_r.htm">OS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">With this card the currents on the surfaces and the segments can be     extracted.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_PPcardSec-d46e157133" class="topicref" data-id="online_PPcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pp_feko_r.htm">PP Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines the phase shift of the excitation between one unit cell and the next     for <span class="ph">periodic boundary conditions</span>. The unit cell for a <span class="ph">PBC</span> calculation     is specified with the PE card.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_PRcardSec-d46e157150" class="topicref" data-id="online_PRcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pr_feko_r.htm">PR Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a voltage or current probe along a cable.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_PScardSec-d46e157161" class="topicref" data-id="online_PScardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ps_feko_r.htm">PS Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card is for general program control such as storing the currents for re-use in a     subsequent version of the model
+                                    in order to save runtime.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_PWcardSec-d46e157172" class="topicref" data-id="online_PWcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pw_feko_r.htm">PW Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The PW card specifies the radiated power or the source power. It can also be used to     consider mismatch.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_RAcardSec-d46e157183" class="topicref" data-id="online_RAcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ra_feko_r.htm">RA Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines an ideal receiving antenna that can be placed anywhere in the         model.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SAcardSec-d46e157227" class="topicref" data-id="online_SAcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sa_feko_r.htm">SA Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card controls calculations of the specific absorption rate (SAR) in a     dielectric.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SBcardSec-d46e157238" class="topicref" data-id="online_SBcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sb_feko_r.htm">SB Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card specifies an external magnetostatic bias field applied to a 3D anisotropic     medium (ferrite).</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SCcardSec-d46e157250" class="topicref" data-id="online_SCcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sc_feko_r.htm">SC Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a SPICE circuit that can be used when defining a load.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SDcardSec-d46e157261" class="topicref" data-id="online_SDcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sd_feko_r.htm">SD Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines the impedance or admittance of an individual cable shield layer.         The shield layers are used when
+                                    defining a cable shield (SH card).
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SHcardSec-d46e157352" class="topicref" data-id="online_SHcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sh_feko_r.htm">SH Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a cable shield consisting either of a single layer or two         layers.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SKcardSec-d46e157443" class="topicref" data-id="online_SKcardSec" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sk_feko_r.htm">SK Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines a skin effect, ohmic losses or an arbitrary user defined impedance     boundary condition on wire segments
+                                    and surface elements. Layered dielectrics can also be     defined.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_SPcardSec-d46e157512" class="topicref" data-id="online_SPcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_sp_feko_r.htm">SP Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card defines an S-parameter (S-matrix) request for active sources.</p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_TLcardSec-d46e157523" class="topicref" data-id="online_TLcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_tl_feko_r.htm">TL Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card connects a non-radiating transmission line between <span class="ph">Feko</span> geometry or other general non-radiating networks or transmission lines.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_TRcardSec-d46e157537" class="topicref" data-id="online_TRcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_tr_feko_r.htm">TR Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card is used to calculate the transmission and reflection coefficients for a plane     wave interacting with a planar
+                                    structure.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                     <li><span data-tocid="online_WDcardSec-d46e157548" class="topicref" data-id="online_WDcardSec" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_wd_feko_r.htm">WD Card</a><span class="wh-tooltip">
+                                 
+                                 <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">This card is used to define the dielectric properties of each of the windscreen glass     layers. These layers are placed
+                                    over the antenna elements by defining the relative position of     the top layer to the reference plane.
+                                    
+                                 </p>
+                                 </span></span></span></li>
+                  </ul>
+               </li>
+            </ul>
+         </li>
+         <li><span data-tocid="concept_kxk_3nh_fdb-d46e164703" class="topicref" data-id="concept_kxk_3nh_fdb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/how_tos/how_to_into_feko_c.htm">How-Tos</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">A collection of how-tos are included that covers advanced concepts.</p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_tyb_bds_5cb-d46e165182" class="topicref" data-id="concept_tyb_bds_5cb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/mesh_intro_feko_c.htm">Meshing</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">When meshing a model, you can either use the automatic meshing algorithm to calculate         the appropriate mesh settings
+                        or you can specify the mesh sizes. When you specify the mesh         sizes, the mesh sizes should adhere to certain guidelines.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="reference_npq_szx_ybb-d46e165262" class="topicref" data-id="reference_npq_szx_ybb" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/sar_standard_feko_r.htm">SAR Standards</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> makes use of a local peak SAR algorithm.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_xw4_ntk_5cb-d46e165275" class="topicref" data-id="concept_xw4_ntk_5cb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/solution_control_feko_c.htm">Solution Control</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Control the execution of <span class="keyword">Feko</span> by specifying the memory         management and environment variables.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_u2x_qns_5cb-d46e165393" class="topicref" data-id="concept_u2x_qns_5cb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/read_files_intro_feko_c.htm">Read MAT, LUD, RHS and STR Files</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">The <span class="ph filepath">.mat</span> file, <span class="ph filepath">.lud</span> file and             <span class="ph filepath">.rhs</span> file are not generated by default, but can be read externally. 
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_t53_fxr_gbb-d46e165487" class="topicref" data-id="concept_t53_fxr_gbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/integration_with_other_tools_feko_c.htm">Integration With Other Tools</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> integrates with various products within <span class="keyword">HyperWorks</span> such as <span class="keyword">HyperStudy</span>. Integration with     third-party products is also supported through the powerful scripting and plug-in     infrastructure.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_ysh_dyr_gbb-d46e165610" class="topicref" data-id="concept_ysh_dyr_gbb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/spice_general_feko_c.htm">SPICE3f5</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Use the correct structure, convention and syntax for a SPICE circuit definition in    <span class="keyword">Feko</span>.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="reference_t2z_ndl_2bb-d46e165640" class="topicref" data-id="reference_t2z_ndl_2bb" data-state="leaf"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/technical_terms_feko_r.htm">List of Acronyms and Abbreviations</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">View the list of commonly used acronyms in <span class="keyword">Feko</span>.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="concept_br3_12l_2bb-d46e165654" class="topicref" data-id="concept_br3_12l_2bb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/files_summary_feko_c.htm">Summary of Files</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc"><span class="keyword">Feko</span> creates and uses many different file types. It is   useful to know what is stored in the various files and weather they were
+                        created by <span class="keyword">Feko</span> and if it is safe to delete them. The files are grouped as either native   files that have been created by <span class="keyword">Feko</span> or non-native files that are   supported by <span class="keyword">Feko</span>. Non-native files are often exported by <span class="keyword">Feko</span> even if the formats are not under the control of the <span class="keyword">Feko</span> development team.
+                        
+                     </p>
+                     </span></span></span></li>
+         <li><span data-tocid="reference_qb5_xdl_2bb-d46e165930" class="topicref" data-id="reference_qb5_xdl_2bb" data-state="not-ready"><span class="wh-expand-btn"></span><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/warnings_errors_common_feko_r.htm">Common Errors and Warnings</a><span class="wh-tooltip">
+                     
+                     <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">A list of notes, errors and warnings are provided as reference and to provide more     information regarding the reason for
+                        the message and how to resolve the problem in the     model.
+                        
+                     </p>
+                     </span></span></span></li>
+      </ul>
+   </li>
+</ul></div>
+                            <div></div>
+
+                        </nav>
+                    
+                    <div class="contentbody col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                        <div class="header">
+                            
+<nav class="navbar navbar-default wh_header">
+    <div class="container-fluid">
+        <div class="wh_logo_and_publication_title_container">
+            <div class="wh_logo_and_publication_title">
+                
+                    <!--
+                            This component will be generated when the next parameters are specified in the transformation scenario:
+                            'webhelp.logo.image' and 'webhelp.logo.image.target.url'.
+                            See: http://oxygenxml.com/doc/versions/17.1/ug-editor/#topics/dita_webhelp_output.html.
+                    -->
+                    <a href="../../../../../../index.htm" class=" wh_logo "><img src="../../../../../../logo_Feko_color_hw.svg" alt="Altair Feko  2020 Documentation" /></a>
+                    <div class=" wh_publication_title "><a href="../../../../../../index.htm"><span class="title"><span class="keyword">Altair Feko</span>  <span class="keyword">2020</span> Documentation</span></a></div>
+                    
+                </div>
+                
+                <!-- The menu button for mobile devices is copied in the output only when the 'webhelp.show.top.menu' parameter is set to 'yes' -->
+                <button type="button" data-target=".wh_top_menu_and_indexterms_link" id="wh_menu_mobile_button" data-toggle="collapse" class="navbar-toggle collapsed wh_toggle_button">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+        <div class="wh_header_flex_container">
+            <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol xmlns:html="http://www.w3.org/1999/xhtml" class="hidden-print"><li><span class="home"><a href="../../../../../../index.htm"><span>Home</span></a></span></li>
+   <li><span class="topicref" data-id="reference_awk_5ph_wcb"><span class="title"><a href="../../../../../../topics/feko/master/appendix_feko_r.htm">Appendix</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Reference information is provided in the appendix.</p>
+               </span></span></span></li>
+   <li><span class="topicref" data-id="concept_u3s_fxf_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/cards_editfeko_feko_c.htm"><span xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="keyword">EDITFEKO</span> Cards
+               </a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Each geometry and calculation request are entered on a separate line in the                 <span class="ph filepath"><span class="keyword">.pre</span></span> and are referred to as         cards.
+                  
+               </p>
+               </span></span></span></li>
+   <li><span class="topicref" data-id="reference_zvk_tzf_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/cards_control_feko_r.htm">Control Cards</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">Control cards are used to specify requests and solver settings and are placed after the     EG card in the <span class="ph filepath"><span class="keyword">.pre</span></span> file.
+                  
+               </p>
+               </span></span></span></li>
+   <li class="active"><span class="topicref" data-id="online_OScardSec"><span class="title"><a href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_os_feko_r.htm">OS Card</a><span class="wh-tooltip">
+               
+               <p xmlns:toc="http://www.oxygenxml.com/ns/webhelp/toc" xmlns:xhtml="http://www.w3.org/1999/xhtml" class="shortdesc">With this card the currents on the surfaces and the segments can be     extracted.</p>
+               </span></span></span></li>
+</ol></div>
+            <div class=" wh_navigation_links "><span id="topic_navigation_links" class="navheader">
+  
+<span class="navprev"><a class="link" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_om_feko_r.htm" title="OM Card"></a></span>  
+<span class="navnext"><a class="link" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_pp_feko_r.htm" title="PP Card"></a></span>  </span></div>
+            <div class=" wh_search_input "><form id="searchForm" method="get" action="../../../../../../search.htm"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" /><button type="submit" class="wh_search_button"><span>Search Help</span></button></div></form></div>
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse">
+                
+                <div class=" wh_top_menu "><ul>
+   <li class="has-children"><span data-tocid="reference_n1p_jzd_wcb-d46e7656" data-state="not-ready" class=" topicref " data-id="reference_n1p_jzd_wcb"><span class="title"><a href="../../../../../../topics/feko/master/release_notes_feko_r.htm">Release Notes</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_vcf_fns_gbb-d46e17454" data-state="not-ready" class=" topicref " data-id="reference_vcf_fns_gbb"><span class="title"><a href="../../../../../../topics/feko/master/guide_getting_started_feko_r.htm">Get Started</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_j3l_g4s_gbb-d46e26706" data-state="not-ready" class=" topicref " data-id="reference_j3l_g4s_gbb"><span class="title"><a href="../../../../../../topics/feko/master/guide_example_feko_r.htm">Examples</a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_lcs_ybb_1cb-d46e49769" data-state="not-ready" class=" topicref " data-id="concept_lcs_ybb_1cb"><span class="title"><a href="../../../../../../topics/feko/user_guide/introduction/intro_feko_c.htm">Introduction to <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_ij5_tzc_2z-d46e57161" data-state="not-ready" class=" topicref " data-id="task_ij5_tzc_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/cadfeko/cadfeko_intro_feko_t-cadfeko.htm"><span class="keyword">CADFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_tsv_zzc_2z-d46e70977" data-state="not-ready" class=" topicref " data-id="task_tsv_zzc_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/postfeko/postfeko_intro_feko_t-postfeko.htm">  <span class="keyword">POSTFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="task_dqs_21d_2z-d46e80853" data-state="not-ready" class=" topicref " data-id="task_dqs_21d_2z"><span class="title"><a href="../../../../../../topics/feko/user_guide/editfeko/editfeko_intro_feko_t-editfeko.htm"><span class="keyword">EDITFEKO</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_zx1_2l5_mbb-d46e88731" data-state="not-ready" class=" topicref " data-id="concept_zx1_2l5_mbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/solver_solution_methods/solver_method_intro_feko_c.htm"><span class="keyword">Feko</span> Solution Methods
+               </a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_ic5_sfh_ccb-d46e96623" data-state="not-ready" class=" topicref " data-id="concept_ic5_sfh_ccb"><span class="title"><a href="../../../../../../topics/feko/user_guide/optimisation/optimisation_intro_feko_c.htm">Optimisation in <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_uyk_gby_kbb-d46e104159" data-state="not-ready" class=" topicref " data-id="concept_uyk_gby_kbb"><span class="title"><a href="../../../../../../topics/feko/user_guide/utilities/intro_utility_feko_c.htm"><span class="keyword">Feko</span> Utilities
+               </a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_dcg_mww_pcb-d46e126378" data-state="not-ready" class=" topicref " data-id="concept_dcg_mww_pcb"><span class="title"><a href="../../../../../../topics/feko/user_guide/output_file/output_file_intro_feko_c.htm">Description of the Output File of <span class="keyword">Feko</span></a></span></span></li>
+   <li class="has-children"><span data-tocid="concept_zdw_dcw_1cb-d46e126576" data-state="not-ready" class=" topicref " data-id="concept_zdw_dcw_1cb"><span class="title"><a href="../../../../../../topics/feko/user_guide/scripting/script_api_intro_feko_c.htm">Scripts and Application Programming Interface (API)</a></span></span></li>
+   <li class="has-children"><span data-tocid="reference_awk_5ph_wcb-d46e127381" data-state="not-ready" class=" topicref " data-id="reference_awk_5ph_wcb"><span class="title"><a href="../../../../../../topics/feko/master/appendix_feko_r.htm">Appendix</a></span></span></li>
+</ul></div>
+                <div class=" wh_indexterms_link "><a href="../../../../../../indexTerms.htm" title="Index"><span>Index</span></a></div>
+                <div class=" wh_print_link print "><a href="javascript:window.print();" title="Print this page" class="print_button"></a></div>
+                
+            </div>
+        </div>
+        <div class="nav_tools">
+            <nav class="wh_tools hidden-print">
+                <div class="wh_right_tools hidden-sm hidden-xs">  
+                    
+                </div>
+            </nav>
+        </div>
+    </div>
+</nav>
+
+                        </div>
+                        <div class="content_spacer"></div>
+                        <div class="wrapper">
+                            <div class="col-lg-2 col-md-2 col-sm-2 col-xs-12 min">
+                                <nav id="toc" data-spy="affix" data-toggle="toc"></nav>
+                            </div>
+                            <!--ZOOMRESTART-->
+                            <div id="wh_topic_body" class="contentarea col-lg-10 col-md-10 col-sm-10 col-xs-12">
+                                <div class=" wh_topic_content body "><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+  <h1 class="title topictitle1 pagebreak" id="ariaid-title1">OS Card</h1>
+
+  
+  
+  <div class="body refbody"><p class="shortdesc">With this card the currents on the surfaces and the segments can be
+    extracted.</p>
+
+    <section class="section" id="online_OScardSec__section_gpf_kcd_pbb">
+      <p class="p">On the <span class="ph uicontrol">Request</span> tab, in the <span class="ph uicontrol">Solution requests</span>
+        group, click the <img class="image icon" id="online_OScardSec__image_rwf_3dv_4bb" src="../../../../../../images/feko/icons/editfeko/button_os.png" /> <span class="ph uicontrol">Currents (OS)</span>
+        icon.</p>
+
+      
+      <figure class="fig fignone" id="online_OScardSec__fig_wdn_sx1_pbb">
+        
+        <br /><div class="imagecenter"><img class="image imagecenter" id="online_OScardSec__image_xdn_sx1_pbb" src="../../../../../../images/feko/user_guide/editfeko_cards/dialog_os.png" height="248" width="283" /></div><br />
+      <span class="figcap"><span class="fig--title-label">Figure 1. </span>The <span class="keyword wintitle">OS - Output currents</span> dialog.</span></figure>
+
+    </section>
+
+    <section class="section" id="online_OScardSec__section_pdh_fbd_pbb"><h2 class="title sectiontitle">Parameters:</h2>
+      
+      <dl class="dl table">
+        
+          <dt class="dt dlterm">Request name</dt>
+
+          <dd class="dd">The name of the request.</dd>
+
+        
+        
+          <dt class="dt dlterm">No currents</dt>
+
+          <dd class="dd">No current output (but does start calculation).</dd>
+
+        
+        
+          <dt class="dt dlterm">All currents</dt>
+
+          <dd class="dd">Output all currents on triangles (metallic and dielectric).</dd>
+
+        
+        
+          <dt class="dt dlterm">Only the currents on triangles</dt>
+
+          <dd class="dd">Only output the currents on surface triangles.</dd>
+
+        
+        
+          <dt class="dt dlterm">Only the segment currents</dt>
+
+          <dd class="dd">Only output the currents on wires.</dd>
+
+        
+        
+          <dt class="dt dlterm">Currents on structures with specified label(s)</dt>
+
+          <dd class="dd">Output the currents on segments and triangles with the specified labels.</dd>
+
+        
+        
+          <dt class="dt dlterm">Currents on structures with label range</dt>
+
+          <dd class="dd">Output all currents on segments and triangles in the label range specified by the
+            fields <span class="ph uicontrol">Extract currents starting on label</span> and <span class="ph uicontrol">And
+              ending at label</span>.</dd>
+
+        
+        
+          <dt class="dt dlterm">All segment currents to *.rsd (CableMod/CRIPTE) file</dt>
+
+          <dd class="dd">Export the currents on all segments to a <span class="ph filepath">.rsd</span> file in
+            CableMod/CRIPTE/PCBMod format (see the comment below).</dd>
+
+        
+        
+          <dt class="dt dlterm">Segment currents (label range) to *.rsd file</dt>
+
+          <dd class="dd">Export the currents on all segments with labels in the range specified by the fields
+              <span class="ph uicontrol">Extract currents starting on label</span> and <span class="ph uicontrol">And ending at
+              label</span> to a <span class="ph filepath">.rsd</span> CableMod/CRIPTE/PCBMod file.</dd>
+
+        
+        
+          <dt class="dt dlterm">No averaging of currents at triangle corners</dt>
+
+          <dd class="dd">For the output of the magnitude of current densities at the vertices of triangles,
+            neighbouring triangles with common vertices are identified and the current densities are
+            then averaged over the neighbours. This ensures that a graphical representation of the
+            magnitude of the current density (found  in the <span class="ph filepath">.out</span> and
+              <span class="ph filepath">.os</span> files) is a smooth colour representation without
+            discontinuities. Note that this setting has no effect on the graphical representation in
+              <span class="ph">POSTFEKO</span>, the magnitude of the current density in <span class="ph">POSTFEKO</span> is always averaged. Averaging of the current densities
+            at the vertices could potentially be very time consuming, particularly for structures
+            containing a large number of triangles.</dd>
+
+        
+      </dl>
+
+    </section>
+
+    
+    
+    <section class="section" id="online_OScardSec__section_ibl_5wb_wbb">
+      <p class="p">Multiple OS cards can be used to extract currents on multiple, non-consecutive, labels. The
+        options where a <span class="ph filepath">.rsd</span> file is written permit the creation of a
+          <span class="ph filepath">.rsd</span> file for use with the transmission line simulation programs
+        CableMod or CRIPTE or the PCB tool PCBMod. The currents along all or selected segments are
+        exported to the <span class="ph filepath">.rsd</span> file (the file name without extension is the same
+        as that of the <span class="ph filepath">.fek</span> file). The <span class="ph filepath">.rsd</span> file is an
+        ASCII file and contains first a description of the geometry of the line, followed by blocks
+        with the current information for each frequency. It can be read by CableMod, CRIPTE or
+        PCBMod and can also be imported back into <span class="keyword">Feko</span> to realise an
+        impressed line source (see the AC card).</p>
+
+      <p class="p">If the current of dielectric triangles (surface current formulation) is to be output by the
+        OS card, both the equivalent electric and magnetic surface currents of the external problem
+        are written to the output file. (The currents of the internal problem are different to those
+        of the external problem only in that their sign is reversed.)</p>
+
+    </section>
+
+    <section class="section" id="online_OScardSec__section_omm_bxb_wbb">If requested by the DA card, an <span class="ph filepath">.os</span> file
+      will be created in addition to the currents written to the output file.</section>
+
+  </div>
+
+</article></main></div>
+                                
+                                <div class=" wh_related_links "><nav role="navigation" class="related-links"><div class="linklist linklist relinfo reltasks"><strong>Related tasks</strong><br /><div class="related_link"><a class="navheader_parent_path" href="../../../../../../topics/feko/user_guide/cadfeko/request_current_feko_t-cadfeko.htm" title="Add a request to calculate the currents in the model to be displayed in POSTFEKO.">Requesting Currents (CADFEKO)</a></div></div><div class="linklist linklist relinfo relref"><strong>Related reference</strong><br /><div class="related_link"><a class="navheader_parent_path" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_ac_feko_r.htm" title="This card inputs data from a .rsd file containing the geometry of a transmission line or PCB structure and the current distribution along this line or on the PCB for one or more frequencies.">AC Card</a></div><div class="related_link"><a class="navheader_parent_path" href="../../../../../../topics/feko/user_guide/appendix/editfeko_cards/control/card_da_feko_r.htm" title="This card controls the export of data to additional ASCII files. For example the currents can be exported to the .out file or S-parameters can be exported to a Touchstone file.">DA Card</a></div></div></nav></div>
+                                
+                            </div>
+                            <!--ZOOMSTOP-->
+                            <!--Turning off Oxygen Topic TOC, and using Bootstrap Topic Toc instead -->
+                            <!--<whc:webhelp_topic_toc>
+                                <nav role="navigation"  id="wh_topic_toc" 
+                                    class="col-lg-2 col-md-2 col-sm-2 col-xs-12 navbar hidden-print"> 
+                                    <whc:component_content/>
+                                </nav>
+                            </whc:webhelp_topic_toc> -->
+                            <div class="col-lg-2 col-md-2 col-sm-2 col-xs-12 max">
+                                <nav id="toc" data-spy="affix" data-toggle="toc"></nav>
+                            </div>
+                        </div>
+                        <nav class="navbar navbar-default wh_footer">
+  <div class=" footer-container text-center ">
+    
+        
+        <div>
+            <p>(c) 2020. Altair Engineering Inc. All Rights Reserved.</p>
+            <p><a href="../../../../../../intellectual_property_rights_notice_hyperworks_r.htm" onclick="window.open(this.href, 'windowOpenTab', 'scrollbars=1,resizable=1,width=740,height=500,left=0,top=0'); return false;">Intellectual Property Rights Notice</a>  |  <a href="../../../../../../technical_support_hyperworks_r.htm" onclick="window.open(this.href, 'windowOpenTab', 'scrollbars=1,resizable=1,width=740,height=500,left=0,top=0'); return false;">Technical Support</a></p>   
+        </div>
+    
+  </div>
+</nav>
+
+                    </div>
+            </div>
+        </div>
+        </div>
+        
+        <div id="go2top">
+            <span class="glyphicon glyphicon-chevron-up"></span>
+        </div>
+        
+        <!-- The modal container for images -->
+        <div id="modal_img_large" class="modal">
+            <span class="close glyphicon glyphicon-remove"></span>
+            <!-- Modal Content (The Image) -->
+            <img class="modal-content" id="modal-img" />
+            <!-- Modal Caption (Image Text) -->
+            <div id="caption"></div>
+        </div>
+        
+        <script src="../../../../../../oxygen-webhelp/lib/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+        <script type="text/javascript" src="../../../../../../altair-resources/js/bootstrap-toc.js"></script><script type="text/javascript" src="../../../../../../altair-resources/js/breadcrumbs.js"></script><script type="text/javascript" src="../../../../../../altair-resources/js/splash.js"></script><script type="text/javascript" src="../../../../../../altair-resources/js/homepage.js"></script><script type="text/javascript" src="../../../../../../altair-resources/js/topics.js"></script><script type="text/javascript" src="../../../../../../altair-resources/js/googleAnalytics.js"></script>
+        
+        <!--ZOOMRESTART-->
+    </body>
+</html>

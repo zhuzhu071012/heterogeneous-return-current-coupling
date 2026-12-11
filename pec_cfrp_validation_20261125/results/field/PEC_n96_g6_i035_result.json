@@ -1,0 +1,15 @@
+{
+  "name": "PEC_n96_g6_i035",
+  "kind": "AA",
+  "mode": "DM",
+  "level": "M2",
+  "index": 35,
+  "f_Hz": 884484848.4848485,
+  "main_segments": 96,
+  "ground_segments": 6,
+  "seconds": 4.583788633346558,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "d28c8e3abed885356ae72db743b7e0fa5e5ad21370c06bb332c3380d5b239e33",
+  "warnings": []
+}

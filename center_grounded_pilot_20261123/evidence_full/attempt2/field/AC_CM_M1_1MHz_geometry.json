@@ -1,0 +1,39 @@
+{
+  "contacts": [
+    {
+      "x_m": 0.02,
+      "y_m": -0.01,
+      "vertex_index": 189,
+      "incident_triangles": 6
+    },
+    {
+      "x_m": 0.02,
+      "y_m": 0.01,
+      "vertex_index": 197,
+      "incident_triangles": 6
+    },
+    {
+      "x_m": 0.22,
+      "y_m": -0.01,
+      "vertex_index": 1651,
+      "incident_triangles": 6
+    },
+    {
+      "x_m": 0.22,
+      "y_m": 0.01,
+      "vertex_index": 1659,
+      "incident_triangles": 6
+    }
+  ],
+  "triangles": 3528,
+  "ground_labels": [
+    700,
+    701,
+    702,
+    703
+  ],
+  "source_phases_deg": [
+    0,
+    0
+  ]
+}

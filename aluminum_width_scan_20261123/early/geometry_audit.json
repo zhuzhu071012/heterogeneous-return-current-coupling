@@ -1,0 +1,48 @@
+{
+  "baseline_PRE_identical_after_filename_normalization": true,
+  "baseline_CFM_byte_identical": true,
+  "new_geometries": [
+    {
+      "width_mm": 60,
+      "variant": "base",
+      "triangles": 3600,
+      "x_min": 0.0,
+      "x_max": 0.24,
+      "y_min": -0.03,
+      "y_max": 0.03,
+      "wire_and_load_cards_identical": true
+    },
+    {
+      "width_mm": 240,
+      "variant": "base",
+      "triangles": 10800,
+      "x_min": 0.0,
+      "x_max": 0.24,
+      "y_min": -0.12,
+      "y_max": 0.12,
+      "wire_and_load_cards_identical": true
+    },
+    {
+      "width_mm": 240,
+      "variant": "outerfine",
+      "triangles": 14400,
+      "x_min": 0.0,
+      "x_max": 0.24,
+      "y_min": -0.12,
+      "y_max": 0.12,
+      "wire_and_load_cards_identical": true
+    },
+    {
+      "width_mm": 60,
+      "variant": "corefine",
+      "triangles": 7200,
+      "x_min": 0.0,
+      "x_max": 0.24,
+      "y_min": -0.03,
+      "y_max": 0.03,
+      "wire_and_load_cards_identical": true
+    }
+  ],
+  "original_PRE_sha256": "efcc2a17a34eda4a0932d9dd99cda228ac174bd6e9da5c8487940e6de8e7a35a",
+  "original_CFM_sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+}

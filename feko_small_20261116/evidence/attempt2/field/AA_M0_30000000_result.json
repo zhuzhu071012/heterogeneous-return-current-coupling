@@ -1,0 +1,11 @@
+{
+  "name": "AA_M0_30000000",
+  "kind": "AA",
+  "level": "M0",
+  "f_Hz": 30000000.0,
+  "seconds": 15.678149461746216,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "6be10ca5e8269de0e4065f5bb1167869d4ed5b1da73c58539a239e9adddadde5",
+  "warnings": []
+}

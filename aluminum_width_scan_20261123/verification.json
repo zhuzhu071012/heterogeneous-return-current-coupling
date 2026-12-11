@@ -1,0 +1,172 @@
+{
+  "manifest_items": 2192,
+  "baseline_provenance_items": 503,
+  "all_hashes_valid": true,
+  "all_numeric_results_finite": true,
+  "mtl_max_boundary_residual": 4.5595065457290065e-15,
+  "new_field": {
+    "new_direct_field_solutions": 205,
+    "reused_baseline_field_solutions": 100,
+    "rows": 610,
+    "warning_cases": 0
+  },
+  "geometry": {
+    "baseline_PRE_identical_after_filename_normalization": true,
+    "baseline_CFM_byte_identical": true,
+    "new_geometries": [
+      {
+        "width_mm": 60,
+        "variant": "base",
+        "triangles": 3600,
+        "x_min": 0.0,
+        "x_max": 0.24,
+        "y_min": -0.03,
+        "y_max": 0.03,
+        "wire_and_load_cards_identical": true
+      },
+      {
+        "width_mm": 240,
+        "variant": "base",
+        "triangles": 10800,
+        "x_min": 0.0,
+        "x_max": 0.24,
+        "y_min": -0.12,
+        "y_max": 0.12,
+        "wire_and_load_cards_identical": true
+      },
+      {
+        "width_mm": 240,
+        "variant": "outerfine",
+        "triangles": 14400,
+        "x_min": 0.0,
+        "x_max": 0.24,
+        "y_min": -0.12,
+        "y_max": 0.12,
+        "wire_and_load_cards_identical": true
+      },
+      {
+        "width_mm": 60,
+        "variant": "corefine",
+        "triangles": 7200,
+        "x_min": 0.0,
+        "x_max": 0.24,
+        "y_min": -0.03,
+        "y_max": 0.03,
+        "wire_and_load_cards_identical": true
+      }
+    ],
+    "original_PRE_sha256": "efcc2a17a34eda4a0932d9dd99cda228ac174bd6e9da5c8487940e6de8e7a35a",
+    "original_CFM_sha256": "3aaf2367709ca6cc037a1a6b568933e2c8c9e47629e70b857ea0d182e325992b"
+  },
+  "mtl_checks": {
+    "rows": 1200,
+    "checks": [
+      {
+        "test": "baseline_DG_replay",
+        "index": 0,
+        "mode": "DM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "baseline_DG_replay",
+        "index": 0,
+        "mode": "CM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "baseline_DG_replay",
+        "index": 26,
+        "mode": "DM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "baseline_DG_replay",
+        "index": 26,
+        "mode": "CM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "baseline_DG_replay",
+        "index": 99,
+        "mode": "DM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "baseline_DG_replay",
+        "index": 99,
+        "mode": "CM",
+        "port_relative": 0.0
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 60,
+        "index": 26,
+        "mode": "DM",
+        "port_relative": 1.2893312591636252e-15
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 60,
+        "index": 26,
+        "mode": "CM",
+        "port_relative": 2.6035781509844335e-14
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 60,
+        "index": 99,
+        "mode": "DM",
+        "port_relative": 3.4242554393844082e-15
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 60,
+        "index": 99,
+        "mode": "CM",
+        "port_relative": 1.3779571705807342e-14
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 240,
+        "index": 26,
+        "mode": "DM",
+        "port_relative": 1.641840917827244e-15
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 240,
+        "index": 26,
+        "mode": "CM",
+        "port_relative": 3.1489253483160116e-14
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 240,
+        "index": 99,
+        "mode": "DM",
+        "port_relative": 9.163985167703382e-15
+      },
+      {
+        "test": "modal_vs_expm",
+        "width_mm": 240,
+        "index": 99,
+        "mode": "CM",
+        "port_relative": 4.7976369071340186e-14
+      }
+    ],
+    "max_implementation_relative": 4.7976369071340186e-14,
+    "ground_widths_mm": {
+      "60": 59.8,
+      "120": 119.6,
+      "240": 239.2
+    },
+    "GI_width_dependent": false,
+    "endpoint_L_identical_all_widths": true
+  },
+  "CM_mesh_max_abs_dB": 0.30607385447920166,
+  "CM_mesh_max_abs_phase_deg": 1.2282369891555596,
+  "all_channels_mesh_max_abs_dB": 0.30607385447920166,
+  "max_partial_S_power_eigenvalue": 0.9999964421590245,
+  "max_partial_reciprocity_absolute": 4.2469967474459496e-05,
+  "frequency_step_MHz": 25.242424242424242
+}

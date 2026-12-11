@@ -1,0 +1,13 @@
+{
+  "name": "B3r55_N64_782000000",
+  "variant": "B3r55",
+  "f_Hz": 782000000.0,
+  "kind": "AA",
+  "level": "M1",
+  "main_segments": 64,
+  "seconds": 44.22511076927185,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "d88852226dee45d34fac5ca8fc402c3b197a973c611bec1ed0831fc778f39db8",
+  "warnings": []
+}

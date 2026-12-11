@@ -1,0 +1,83 @@
+{
+  "groups": [
+    {
+      "model": "legacy",
+      "kind": "AA",
+      "pass_count": 1,
+      "count": 12,
+      "max_magnitude_error_dB": 2.1909366016275484,
+      "max_phase_error_deg": 3.94490489490351,
+      "max_complex_relative_error": 0.29305517193161795
+    },
+    {
+      "model": "legacy",
+      "kind": "CC",
+      "pass_count": 7,
+      "count": 12,
+      "max_magnitude_error_dB": 1.8706026672484555,
+      "max_phase_error_deg": 6.253752161927886,
+      "max_complex_relative_error": 0.2616007737426609
+    },
+    {
+      "model": "legacy",
+      "kind": "AC",
+      "pass_count": 4,
+      "count": 12,
+      "max_magnitude_error_dB": 4.69335615751595,
+      "max_phase_error_deg": 18.264304560530437,
+      "max_complex_relative_error": 0.716785729190552
+    },
+    {
+      "model": "legacy",
+      "kind": "CA",
+      "pass_count": 4,
+      "count": 12,
+      "max_magnitude_error_dB": 4.693391415357098,
+      "max_phase_error_deg": 18.264392069972736,
+      "max_complex_relative_error": 0.7167927102220126
+    },
+    {
+      "model": "overhang",
+      "kind": "AA",
+      "pass_count": 0,
+      "count": 12,
+      "max_magnitude_error_dB": 4.031235135438536,
+      "max_phase_error_deg": 7.569166215181445,
+      "max_complex_relative_error": 0.6136211695953435
+    },
+    {
+      "model": "overhang",
+      "kind": "CC",
+      "pass_count": 2,
+      "count": 12,
+      "max_magnitude_error_dB": 3.088357657807947,
+      "max_phase_error_deg": 10.409593257086843,
+      "max_complex_relative_error": 0.47883669045442734
+    },
+    {
+      "model": "overhang",
+      "kind": "AC",
+      "pass_count": 0,
+      "count": 12,
+      "max_magnitude_error_dB": 4.59526703265206,
+      "max_phase_error_deg": 11.346041832713748,
+      "max_complex_relative_error": 0.6976509165643233
+    },
+    {
+      "model": "overhang",
+      "kind": "CA",
+      "pass_count": 0,
+      "count": 12,
+      "max_magnitude_error_dB": 4.595302308759784,
+      "max_phase_error_deg": 11.346130077215483,
+      "max_complex_relative_error": 0.6976578267138095
+    }
+  ],
+  "solver_seconds": 19.335569858551025,
+  "max_numerical_V_relative": 1.9604933631775278e-07,
+  "max_numerical_I_relative": 5.7801513973744465e-12,
+  "max_uniform_split_V_relative": 1.679250464899237e-07,
+  "max_uniform_P0_V_relative": 1.8750827787265703e-07,
+  "max_dummy_NEXT_relative": 9.570536050561183e-07,
+  "max_dummy_FEXT_relative": 2.0984370525213478e-06
+}

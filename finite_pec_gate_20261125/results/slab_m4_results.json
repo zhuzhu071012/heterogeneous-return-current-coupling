@@ -1,0 +1,32 @@
+[
+  {
+    "name": "PEC_slab_M4_i2",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M4",
+    "index": 2,
+    "f_Hz": 1500000000.0,
+    "main_segments": 108,
+    "ground_segments": 12,
+    "seconds": 818.9250149726868,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "d671f614937d4e239ef081ebd2db3ed46354f9b8ab051bc57628f321b93b68bc"
+  },
+  {
+    "name": "PEC_slab_M4_i3",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "M4",
+    "index": 3,
+    "f_Hz": 2500000000.0,
+    "main_segments": 108,
+    "ground_segments": 12,
+    "seconds": 820.9304509162903,
+    "returncode": 0,
+    "finished": true,
+    "warnings": [],
+    "pre_sha256": "7efce03f324e61523668ef787ef3baddb83eb9febd88e5acb44cafa01969999f"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "CC_M0_10000000",
+    "kind": "CC",
+    "level": "M0",
+    "f_Hz": 10000000.0,
+    "seconds": 15.468889713287354,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "5c6ff988b8a79817ae379d6dfc1aacc1d93fb8ec1697ade97583060293b36c80",
+    "warnings": []
+  },
+  {
+    "name": "AA_M0_10000000",
+    "kind": "AA",
+    "level": "M0",
+    "f_Hz": 10000000.0,
+    "seconds": 15.461889505386353,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "0f0c4e8ec1953a640b59fcad9afae3148a26571b607e996b550a58e7b031794c",
+    "warnings": []
+  },
+  {
+    "name": "AC_M0_10000000",
+    "kind": "AC",
+    "level": "M0",
+    "f_Hz": 10000000.0,
+    "seconds": 15.332374811172485,
+    "returncode": 0,
+    "finished": true,
+    "pre_sha256": "a685c6e303c8d5b1e5595efb048dc100e9caecd4dcb0550a627493dbe73c7596",
+    "warnings": []
+  }
+]

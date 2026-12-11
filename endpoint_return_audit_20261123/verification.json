@@ -1,0 +1,16 @@
+{
+  "manifest_items": 136,
+  "all_hashes_valid": true,
+  "field_cases": 9,
+  "warnings": 0,
+  "max_direct_replay_absolute": 2.612012026770126e-16,
+  "max_wire_charge_continuity_relative": 5.789369754914474e-10,
+  "max_global_charge_balance_relative": 4.082186916563388e-14,
+  "max_charge_mesh_relative": 0.015528394659041161,
+  "ablation": {
+    "rows": 2200,
+    "max_baseline_replay_relative": 0.0,
+    "all_finite": true,
+    "max_residual": 1.8565942435707305e-14
+  }
+}

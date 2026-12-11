@@ -1,0 +1,6 @@
+{
+  "epoch": 1795487458.3501084,
+  "rows": 800,
+  "max_physical_rotated_basis_difference": 3.6349386947968954e-11,
+  "reason": "r0 PEC reference used inconsistent K/D bases; reference fixed, all Green and FEKO solves unchanged"
+}

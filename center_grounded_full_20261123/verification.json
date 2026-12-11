@@ -1,0 +1,20 @@
+{
+  "manifest_items": 3340,
+  "manifest_valid": true,
+  "completion": {
+    "field_solutions": 404,
+    "basis_RHS": 808,
+    "feko_rows": 808,
+    "warning_cases": 0,
+    "epoch": 1795423926.5075374
+  },
+  "mtl_all_finite": true,
+  "mtl_max_residual": 3.012139520446892e-12,
+  "mtl_expm_max_port_relative": 2.356237129936003e-13,
+  "grid_spacing_MHz": 25.242424242424242,
+  "mesh_max_abs_dB": 0.19147016253265292,
+  "mesh_max_abs_phase_deg": 1.2308572655345666,
+  "native_connection_checks": 404,
+  "max_partial_S_power_eigenvalue": 0.9999964419806873,
+  "max_partial_reciprocity_absolute": 3.727702945529433e-05
+}

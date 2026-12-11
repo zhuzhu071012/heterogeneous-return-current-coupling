@@ -1,0 +1,39 @@
+{
+  "negative_stop": true,
+  "points": 12,
+  "criteria": "AMENDMENT_03_NEGATIVE_STOP.md",
+  "tests": [
+    {
+      "method": "DG-MTL",
+      "channel": "Scc31",
+      "increment_error_relative": 0.699817313275646,
+      "signal_over_grid_change": 31.84438475656746,
+      "error_over_grid_change": 22.285251783256978,
+      "negative_stop": true
+    },
+    {
+      "method": "DG-MTL",
+      "channel": "Scc41",
+      "increment_error_relative": 0.6162602357068031,
+      "signal_over_grid_change": 32.020717795535205,
+      "error_over_grid_change": 19.73309509617755,
+      "negative_stop": true
+    },
+    {
+      "method": "GI-MTL",
+      "channel": "Scc31",
+      "increment_error_relative": 0.5492814804439725,
+      "signal_over_grid_change": 31.84438475656746,
+      "error_over_grid_change": 17.491530802914845,
+      "negative_stop": true
+    },
+    {
+      "method": "GI-MTL",
+      "channel": "Scc41",
+      "increment_error_relative": 0.5115714244603283,
+      "signal_over_grid_change": 32.020717795535205,
+      "error_over_grid_change": 16.38088421490413,
+      "negative_stop": true
+    }
+  ]
+}

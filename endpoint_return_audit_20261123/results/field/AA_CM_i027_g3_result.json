@@ -1,0 +1,14 @@
+{
+  "name": "AA_CM_i027_g3",
+  "kind": "AA",
+  "mode": "CM",
+  "level": "M2",
+  "index": 27,
+  "f_Hz": 682545454.5454545,
+  "ground_segments": 3,
+  "seconds": 265.57460379600525,
+  "returncode": 0,
+  "finished": true,
+  "pre_sha256": "60375419b9eceb732562a91f013047c58d3e5ab9db3291c66be81b33b5b402e1",
+  "warnings": []
+}

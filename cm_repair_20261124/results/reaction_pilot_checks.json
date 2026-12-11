@@ -1,0 +1,65 @@
+[
+  {
+    "index": 26,
+    "f_Hz": 657303030.3030303,
+    "reciprocity_relative": 1.6097668626360236e-16,
+    "port_reciprocity_relative": 5.531375099034085e-16,
+    "S_max_singular": 0.9999999981002882,
+    "minimum_radiation_eigenvalue_ohm": -0.0004225827887239264,
+    "maximum_radiation_eigenvalue_ohm": 2.5877881681833994
+  },
+  {
+    "index": 27,
+    "f_Hz": 682545454.5454545,
+    "reciprocity_relative": 1.175353219429962e-16,
+    "port_reciprocity_relative": 9.399891182890614e-16,
+    "S_max_singular": 0.9999999977590374,
+    "minimum_radiation_eigenvalue_ohm": -0.0004450176821245521,
+    "maximum_radiation_eigenvalue_ohm": 2.971340317907866
+  },
+  {
+    "index": 54,
+    "f_Hz": 1364090909.090909,
+    "reciprocity_relative": 1.8147168304758557e-16,
+    "port_reciprocity_relative": 1.048492288863101e-15,
+    "S_max_singular": 0.9999999023527643,
+    "minimum_radiation_eigenvalue_ohm": -0.0011358732684912938,
+    "maximum_radiation_eigenvalue_ohm": 32.09467466596699
+  },
+  {
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "reciprocity_relative": 2.0747742552990138e-16,
+    "port_reciprocity_relative": 1.208828257238047e-15,
+    "S_max_singular": 0.9999988078357583,
+    "minimum_radiation_eigenvalue_ohm": -0.0028437616488122455,
+    "maximum_radiation_eigenvalue_ohm": 119.26098284637646
+  },
+  {
+    "index": 99,
+    "f_Hz": 2500000000.0,
+    "reciprocity_relative": 1.9739432969201642e-16,
+    "port_reciprocity_relative": 4.368264153457131e-15,
+    "S_max_singular": 0.999995511488853,
+    "minimum_radiation_eigenvalue_ohm": -0.003852628036369274,
+    "maximum_radiation_eigenvalue_ohm": 211.5166207262335
+  },
+  {
+    "index": 0,
+    "f_Hz": 1000000.0,
+    "reciprocity_relative": 1.4493203731120934e-16,
+    "port_reciprocity_relative": 2.513448575739242e-16,
+    "S_max_singular": 1.000000000000017,
+    "minimum_radiation_eigenvalue_ohm": -1.6377807208625227e-09,
+    "maximum_radiation_eigenvalue_ohm": 3.5498693756934227e-06
+  },
+  {
+    "index": 30,
+    "f_Hz": 758272727.2727273,
+    "reciprocity_relative": 1.0697272301241434e-16,
+    "port_reciprocity_relative": 4.8968551914102724e-15,
+    "S_max_singular": 0.9999999981692493,
+    "minimum_radiation_eigenvalue_ohm": -0.0005109530845695163,
+    "maximum_radiation_eigenvalue_ohm": 4.352011356065949
+  }
+]

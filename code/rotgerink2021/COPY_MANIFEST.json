@@ -1,0 +1,587 @@
+[
+  {
+    "path": "baseline.py",
+    "sha256": "E7F44A17B61E8509886CF6382BEB4A88AFF2DE04E43CFC6B440D030F3E69C4B3",
+    "matches": true
+  },
+  {
+    "path": "check_gi_source.py",
+    "sha256": "E9328063833528506642CC0A13732C6DD6EE0758A27321E4A5272DFECAA9B9B8",
+    "matches": true
+  },
+  {
+    "path": "config.json",
+    "sha256": "789C916162E5EA9FD75B4ADB28BCF5D393C6C0FDDA6526BFAC8C08340ED78F4D",
+    "matches": true
+  },
+  {
+    "path": "EQUATION_TABLE.md",
+    "sha256": "1F336F6E2F455642FAFD5C09534A77F0D6293D57595B0C919651B0C174362897",
+    "matches": true
+  },
+  {
+    "path": "gi_server.ps1",
+    "sha256": "136807D6B6CBA47AC7562E74D3FFF6F6F70F248183D43BE496A090BF63864A44",
+    "matches": true
+  },
+  {
+    "path": "gi_source.py",
+    "sha256": "D51B8BE7A98D714B43A4EC6EAA14F9540998A3E1E69AB97EE791AC3B1EF8B133",
+    "matches": true
+  },
+  {
+    "path": "PAPER_AUDIT.md",
+    "sha256": "C0FDEEAB81B593CFFCEE6F1698C4B16470E45915D6E4DFA8FE674BDAEBAE1053",
+    "matches": true
+  },
+  {
+    "path": "README.md",
+    "sha256": "092DB1D580733E1EDA0C9B2A9D894B85626E676BF42E2CE0B885EF86AD14BE88",
+    "matches": true
+  },
+  {
+    "path": "RESEARCH_PLAN.md",
+    "sha256": "F79E4A3F9A6DB6110D38C9118DC40457A6A70EC588DAE1B9F29064D339266246",
+    "matches": true
+  },
+  {
+    "path": "server.ps1",
+    "sha256": "1835CD4FDE7151E5CE05D3452934A22EE279C316B30FFD91DC3C94762B4132D9",
+    "matches": true
+  },
+  {
+    "path": "STATUS.md",
+    "sha256": "DCF725A92A3284C971D770D7DB9A5A2D7BA3C88419F5D619806163A3C5639AD7",
+    "matches": true
+  },
+  {
+    "path": "WEDEPOHL1966_AUDIT.md",
+    "sha256": "3AAEAF76C45AAECFB5870486D590080652BFB01DED17307BD579881D6A374D39",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\archive_verification.json",
+    "sha256": "D8F4DF777B33C9BFA20EEF261369E05E298DFCBAB52FC1696C60BF986B4696BB",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\close_and_collect.ps1",
+    "sha256": "BCA1034DC6D19FEFAF56971DDC064BD6BBB590A6F4F2AA31ACADA0466E2EDD86",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\close_check.py",
+    "sha256": "F6AA43AF5D3A819CF72813A27F4CD1230C7D2A9C16DEBF35C0D2AD657921A562",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\collect.py",
+    "sha256": "3BD5725604112D1262C2827FD4838630D1C0417A2A5D5F70430DB171C8A34871",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\comparison_10GHz.csv",
+    "sha256": "DCF71EA796D1F61A1D3D794314894F98E34F4FB101126D4B6E74AE8B7928D30C",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\deliverable_manifest.json",
+    "sha256": "676AD722D7DDBDCC1D7E71119667BCD10FDE60259694D656127D9B87CD545C4C",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\DIAGNOSIS_NOTES.md",
+    "sha256": "7634C22568F7D1BB65D793D6C9C28E0B190164F00D8FBF08BB01313CFABC0AE7",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\extend_running.py",
+    "sha256": "CE0BC2B4F8FB11396108BDE3ED95F6FF9F3E68C40851B56E37D3B53DA57129B7",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\launch.ps1",
+    "sha256": "EC89E7E2A1239B49EC258CD593C2D5ACB06FA98754934FA18609DCC288C75FCF",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\monitor.py",
+    "sha256": "9122D06C1170C46C057DF067CB5C058483D644827CB05ECA388C2555E43486B4",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\plot_preliminary_response.py",
+    "sha256": "B4FF8E87CA6EA1CA412964E78C4F61995A59525B1D7F913B12E5A30A4971CA76",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\plot_progress.py",
+    "sha256": "E72A3EF126EFDAC3A76EABC4E7CBFD3B066999E0F8C4EC70DE824E3590DC5CB1",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\plot_results.py",
+    "sha256": "0327D15C729AF3C54D10CF078888D7DD20C0257BF44A9A09E8AC38ACD27409D6",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\postprocess_checks.json",
+    "sha256": "37D779FB72BDF975CF8DFE3D4D2C30293FAA742BE5C8DEA5BB68429069FEE6C0",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\preliminary_10GHz.csv",
+    "sha256": "FE47FF007DEC55FF560BDB9B10155750E4C4CDF9AE9A0B9A07F2592BC12B859B",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\probe_box.ps1",
+    "sha256": "0FA7F72947A8CA132444826555C70B7C3F42072364312587F3D67EB6FF49520C",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\probe_gmres_loads.csv",
+    "sha256": "99780B900662042D8F9566D5E100C5DC78A563412C5CA47BDFCDE15831966AD0",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\probe_gmres.ps1",
+    "sha256": "38C87C65B6FF25A0C6CE56985278583B77B68FC2880F8E6662F42A2FFB7BE1BD",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\probe_gmres.py",
+    "sha256": "064031EA54265738DDA4FDD53C617F31F1F90E12BFC0628DD359C163A376D2EF",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\PROTOCOL.md",
+    "sha256": "13638FFF6387D405AD686AC7176CB9EB89FDAA037804ADAEB2B2B229633E848E",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\REPORT.md",
+    "sha256": "DAD4C822B18A6009FCD6F395110ED292CA80903704D2AE90760B46FCA4F340BA",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\reused_comparison_manifest.json",
+    "sha256": "D4454F27DAD723C796AA44D653AAB45ACD462811C7CB9808402C65A33DD55E82",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\run_case.py",
+    "sha256": "DB7957C8019B07BDF22666142BC4C10BFA9EEE737F1617EFC2741ACE5B4B7802",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\STATUS.md",
+    "sha256": "A71931741786A5F1B470C747057090C8DED76DC0A257F3979FA7EA8D8897C4A7",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\stop_double.py",
+    "sha256": "76145A5C989EFF69850D17C4A2C253150E96E3497DBEA8BD2A8F34B775A02740",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\stop_gmres_box035.py",
+    "sha256": "3349B6AE21FDFE2C4EC3989279EEF096D089474F73939D6B66F2DE8F435986CD",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\stop_gmres.py",
+    "sha256": "167F3B5995C084679C684AB5A13A1A92AD4BA7D2AEDA7C80125D2AD990110A2B",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\unpack_evidence.py",
+    "sha256": "4BDF9D09FB0B9B1C78BAE24701033A286D2F7BD29C6CB45E4B6E7CFD546D3D3C",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\update_handoff.py",
+    "sha256": "A423A9B9AA7441CF8257A7434342745567C07E2C8F9BBF229FB137BC5BACC30C",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\watch.py",
+    "sha256": "743A1C7528C2DE25C90D6E14DA92E56284F0AE73904FF68C97C9908E00DA6FB9",
+    "matches": true
+  },
+  {
+    "path": "feko_10ghz_recovery_20261116\\write_report.py",
+    "sha256": "36D9DE1DEE4CAA98DE07F34EA1B2423806B28938039E76BC3D4AAC08037287E2",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\collect.py",
+    "sha256": "ADEC709F3CC05ABCEE7120F9313C7794F32C6F6C36DC0ED01DA0DE88384FC9D8",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\environment_snapshot.py",
+    "sha256": "A3081C85092EBCF5B0EBF810B79B2E453D995B19454E349639F8C0CB510E901D",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\launch.ps1",
+    "sha256": "EE8F8CE31B19412E7B0E17AA29B0E308C7ECDC61FCEE00759FCCD5A4D6FDCB87",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\monitor.py",
+    "sha256": "6FF91B50138ED2D1A54E399FD089BC97BB7862570DB352DFA1BA718B236E157A",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\plot_results.py",
+    "sha256": "10D335821CAB9581C537AF93B8B3803C0895F1C98D5F6BEBC0D554D8E8B4382E",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\PROTOCOL.md",
+    "sha256": "C2103D25100ADFB35785B3F10E84BFA6817D91F50FE05097CEC019393FADA271",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\run_sweep.py",
+    "sha256": "DB581738DCA1CFD08FBBDDA990A5A6DDCA79F4BEEAEAD956135FFB072B4743E3",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\STATUS.md",
+    "sha256": "ABCFFE7B0367DA6127DB6FB48910660D23C7170068F45F35B2C35E93C5A61A8C",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\unpack_evidence.py",
+    "sha256": "8DFFB7D33D2C7ECC0F23988F15D29AB52289BD64548FD57449EFEE595224EE6D",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\watch.py",
+    "sha256": "C34FEE568185EE3173AA2660FE6AABE4021F262A20C904E710A7B51FE20D8884",
+    "matches": true
+  },
+  {
+    "path": "feko_full200_10ghz_20261116\\write_report.py",
+    "sha256": "298694C479CA10D27BF9B8BBE106B2CBEBA45F2B565C7CA3543ED377072C4C01",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\adaptive_passes.csv",
+    "sha256": "DDA146C0326A93413ED3B0BC4F335E58E51331F9E68E78E9EBDE2B9DEB100720",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\analyze_hfss.py",
+    "sha256": "EF35E063F744B6F2468DC3DB1CBBB6647D9734FE298297E190EA2F4EAC23B880",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\comparison_summary.json",
+    "sha256": "15E640977C96B08D42AFFB624687398E6060242CC11DCFC8ACAD015F2960C0DC",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\comparison.csv",
+    "sha256": "15F86544293BB2D0E83D74487DE55A6D4985AAE2A98E7A481741B536933801B2",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\evidence_verification.json",
+    "sha256": "50335243E58A231EB7C061E881D6972DCD49296757E576F698B02574D19D570A",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\hfss_template.py",
+    "sha256": "B6D69885DB10CE56CCA240CF7DBFA28967C288CFBC2DDFFCD2146DF053A4D697",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\inspect_server.py",
+    "sha256": "74B098FB87395354A5AAF0F066FB6004000A6199D6E572C5E7FCB24634615D0D",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\M1_PRE_RUN.md",
+    "sha256": "D2B300BB2CCE3FC5332666B45C8F1FACE3CA25E7B0E2519DC0DAA839E41F4632",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\messages.json",
+    "sha256": "2D57016DE403CF259D625F64371E3BDEF8FDB4B9EE6001CF43FC282977100DEA",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\PROTOCOL.md",
+    "sha256": "4B56551F7EB013A298F076F53479EEE6A745E64FB04AD17FE7F04D846B8A2939",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\REPORT.md",
+    "sha256": "781A065F9A6B278A90F40A12D139E2D7D1DBCBD9FBB55FC8B39C275C92E3322C",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\server_driver.py",
+    "sha256": "5BE22693E0EE8F96DC163B23462C2AAD017B741DA9BA1CCB0EA349288BF38BC9",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\STATUS.md",
+    "sha256": "F894B7F1E4046129E5423B8A972F104D68BCC03F9E49265912051B886E7B7FD7",
+    "matches": true
+  },
+  {
+    "path": "hfss_same_case_20261113\\verify_evidence.py",
+    "sha256": "A1AC19ED45FE8DA3AF273A3F4AB01BF0473C5B99FBFC96AF912F2D1FCD71CBCC",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\check_full_length.py",
+    "sha256": "666E85C8AA4E51410F56E9A1B82EE20517C3D1F1F652324580988A16C68EFC8F",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\METHOD.md",
+    "sha256": "495E462A3B766007F453333AE58F7ABBA92BE56D970ED4630BC4966244A4A12A",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\plot_results.py",
+    "sha256": "9B4A35E3E1A99A80AD80004CE79D009D8C4F84FC877B9237B262778B22159C32",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\REPORT.md",
+    "sha256": "8F32DF33300AA3FC9EB915EF628BB564E6928957D14E106675CF782280FD8D2F",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\response_summary.csv",
+    "sha256": "ADB10A435A0BE3FF593FC532B4521C8A18A8386D2D41E6904484BC75DE801E02",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\run_validation.py",
+    "sha256": "934601F0B27A9DF58274CF2FDEA092E941B818E1ABCFDBD1886A62608AD2F2A8",
+    "matches": true
+  },
+  {
+    "path": "p0_terminal_validation_20261111\\server.ps1",
+    "sha256": "59D8D0749C32DD17365C82959D7F232239EEA581E53767738A52E7FD8889D55A",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\analyze.py",
+    "sha256": "83AC62EED69DAC6D4EA68DF6245BFA7F964DC5F88787BC38BC4DD57B5E8D793F",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\bundle.py",
+    "sha256": "AFB67073CEA686F84B2B90ECD1FD126C1DA462139734F9F94096B684AEC43C7C",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\campaign_single.py",
+    "sha256": "A69048296C0BB7CBE2AA049BED53E2A2322BFE7D805619D71111914BCE5589DB",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\campaign.py",
+    "sha256": "0D756FC61845123EC47270F37AB57CFA7E265D25917F4D6688BABB56046B9789",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\curve_protocol.md",
+    "sha256": "EF8994BFC53C626D6800297E3C4C63347D8BC80CDEEFAEB50DEE0CAC6111A582",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\digitize_feko.py",
+    "sha256": "C15A1AD3CCB33AE8C6BFFDC948B6DE78D759D51DE721DFFFCE0877FBB90F7AD0",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\HIGHBAND_READOUT.md",
+    "sha256": "7A254EB489CBDFD44DDDA7256A45EA470B22A4835057D1D324D819C4B46EE1AF",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\paper_comparison.csv",
+    "sha256": "4CCD36C12E90A78A6C781F749870A264FC94DFC7407FF4103686C409A190AFF1",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\probe_tds.ps1",
+    "sha256": "169168D714D60C4086C0BEF42CB1424E37FC76F1BBA05576823BD289A3CCDC22",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\PROTOCOL.md",
+    "sha256": "DDF0C4CA2778EB464CC7EC3011ED69BD157ECBDF556B4DFBC6E56E50B8A662F6",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\README.md",
+    "sha256": "E3CA9CB2A4CCCF99674E17B977E276A24D86753B066C47664914BBF0C0DC3606",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\REPORT.md",
+    "sha256": "CE7F78539167F36CDB86C2FA5BA8202F78CB5ABEBDA2F76B3D40EEBA2FB7DD4A",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\responses.csv",
+    "sha256": "38A9BD6D34EF24CC906CAE0F2D0410DA66C6DDAC3CB741E5A7ABC50E6693E3E3",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\retry_imported_mesh.py",
+    "sha256": "66D7B117E3045745238DF195B5BD65020334A7CA703A0D9E6429F305C0948251",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_attempt2.ps1",
+    "sha256": "D5C7177FBF9074CD52E249FA7AEDF48D5ECDCEE33F154C712F88D7D630B4E030",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_attempt3.ps1",
+    "sha256": "F86DF378E8B1BC27BC5A1C4D0383201FCDB93F32B39A1472453105BAC6985A8C",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_attempt3.py",
+    "sha256": "BE2D937484CCC9B8484A29142EC84FBBECB1492E9F2565F6C2AF3CA39DC5E49E",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_bundle.ps1",
+    "sha256": "4BFB97C814BDB3D887A9674417F630AA3CA5FFC3EE8164BD93502F6EE0EFF84C",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_curve.ps1",
+    "sha256": "40B274CDD9E627DDE4163F0C46142C756C5DF75C192E1DAF3419EF5903C96D9A",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_formula.ps1",
+    "sha256": "94D385C13D3C13129D3C99621D7753832556BF5D6A45F837656A70781E65E395",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\run_pilot.ps1",
+    "sha256": "B8F3A239020B2EB0B600C2B4E63F4693897C4E5D6B3D7461643E9C84376E98FF",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\SETTINGS_MAP.md",
+    "sha256": "0D91EA35E09B176B57E986EA0CB630382F3CF3179E9DEC8CE2449BAB90005174",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\STATUS.md",
+    "sha256": "8CADCE18358A667F443273736685153C6F00400F3437F9263AA272521C91A870",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\stop_owned_mpi_waits.py",
+    "sha256": "22B86F0607B546A22FAB81BDF4B005F56CE630809D95768F8ED2077469E54920",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\summary.json",
+    "sha256": "593FEE277316961FA88DF43C4CC8CD6A9F99B1D5477AFD30D0264C4DE3837BC5",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\sweep.py",
+    "sha256": "C3629900B419C281A14BE2079816343871318AFF218E48BAFD980870304DC9E0",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\tds_formula_check.py",
+    "sha256": "8AD0E31A27544673D94B4202F94D6B146680B0CD9E3CF86E7D714FEEDF5801CE",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\verification.json",
+    "sha256": "D109133AB65DDAD23B5491C2465DBF9EFFE0BA0CE3323ED1F2621A7545E312E4",
+    "matches": true
+  },
+  {
+    "path": "paper_feko_reproduction_20261114\\write_report.py",
+    "sha256": "0918C0A10828DA64E7577B0E90E8D74BD95B51CF7D36250B08B0C877C16A74A4",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\comparison_points.csv",
+    "sha256": "3004FD90CCB0FFF1C2901C913D33E59167CEBC2CE704E5D5E0527248E8004368",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\comparison_summary.json",
+    "sha256": "154BA19E62E46475655E7A5ADC70622BFF41A763FB26373A56ED6CCFF4D12817",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\digitization.json",
+    "sha256": "AB1BCD0F351C8E996312066EFE60CD73DC23526F9C40246F47D6E2C7A76B650A",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\digitize.py",
+    "sha256": "AC82CF2D386BC952F46A2691DC1E0D4E3997CC838DEFFBE72A2D4E3A625A1F12",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\digitized_points.csv",
+    "sha256": "D645BF58F7C5C843283BDB15257C51B19DF26AE6D9D52FD9BB8E50A97ECE828B",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\postprocess.py",
+    "sha256": "127A6AAD087DAF82E86CB5D8266FF93FC659461804E9145B67B154DBDBBAAF80",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\PROTOCOL.md",
+    "sha256": "BCA4071A99BAE65105CE0C3F84F0D6A6F74AD06C6CD3CC746098B72DC123035D",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\REPORT.md",
+    "sha256": "9A00330113873F8E30D54EAA012FB0D5A131DF305E27F6F06CE9281CE37F58D4",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\run_paper_reproduction_20261114.ps1",
+    "sha256": "BDA0CBAE07D3D3C7AF8869EA6A4BAA65538D3888A38F9447BD373A642308FC95",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\run_reproduction.py",
+    "sha256": "A817D16E50CAD1BFA6B437D74A8E829C931DEFD2530B60A0E741FCA95BC1BEB1",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\sample_frequencies.json",
+    "sha256": "1C26301882F08A9FC619ABD2933CABEB428F98804383E42451BA2DBC4F9ECCBB",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\STATUS.md",
+    "sha256": "CD4FC63079496A6FB661E3BE1C111A851D0DE07C7F977D2A87FDC5A2532FE800",
+    "matches": true
+  },
+  {
+    "path": "paper_reproduction_20261114\\verification.json",
+    "sha256": "DB9983EB656B5C379A364928A9837FBEAE710DF48DA6E44FE463FD2340042B40",
+    "matches": true
+  }
+]

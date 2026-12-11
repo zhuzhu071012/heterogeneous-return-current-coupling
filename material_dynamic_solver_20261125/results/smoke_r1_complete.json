@@ -1,0 +1,16 @@
+{
+  "scope": "Coarse implementation-only run; no FEKO accuracy/convergence claim",
+  "rows": 30,
+  "seconds": 2.6305808001197875,
+  "all_finite": true,
+  "max_residual": 7.437708909707563e-10,
+  "max_S_singular": 1.0000000009773509,
+  "max_reciprocity": 8.443987830349386e-17,
+  "max_Schur_difference": 1.726334703471745e-07,
+  "max_power_balance_relative": 2.8889504110656307e-11,
+  "max_junction_flux_relative": 0.0,
+  "max_radiation_angular_change": 2.115596755346717e-16,
+  "max_weak_vs_farfield_radiation_difference": 0.1829442972671215,
+  "warnings": 0,
+  "implementation_passed": false
+}

@@ -1,0 +1,29 @@
+{
+  "pid": 37036,
+  "epoch": 1795577552.2897146,
+  "command": [
+    "E:/software/Altair/2020/feko/bin/runfeko.exe",
+    "PEC_localMPI_probe",
+    "--execute-prefeko",
+    "-np",
+    "8",
+    "--parallel-authenticate",
+    "localonly",
+    "--machines-file",
+    "F:\\CodexResearch\\heterogeneous_pec_cfrp_validation_20261125\\local_machines.feko",
+    "--use-gpu",
+    "0"
+  ],
+  "job": {
+    "name": "PEC_localMPI_probe",
+    "kind": "AA",
+    "mode": "DM",
+    "level": "B2",
+    "index": 82,
+    "f_Hz": 2070878787.8787878,
+    "main_segments": 64,
+    "ground_segments": 3,
+    "boundary": "finite_PEC",
+    "processes": 8
+  }
+}

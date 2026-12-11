@@ -1,0 +1,19 @@
+{
+  "zero_bridge": {
+    "NEXT": {
+      "max_absolute": 5.444847267588977e-14,
+      "relative_L2": 4.334493050478223e-12
+    },
+    "FEXT": {
+      "max_absolute": 5.444332685971979e-14,
+      "relative_L2": 9.762055782099569e-12
+    },
+    "drive_V": {
+      "max_absolute": 2.025922647787432e-13,
+      "relative_L2": 1.650409683316909e-14
+    }
+  },
+  "implementation_max_relative": 2.340547747428485e-13,
+  "max_boundary_residual": 1.758664766483143e-13,
+  "all_finite": true
+}

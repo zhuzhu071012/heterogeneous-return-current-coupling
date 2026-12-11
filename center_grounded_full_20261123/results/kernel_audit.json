@@ -1,0 +1,20 @@
+[
+  {
+    "sigma": 16500.0,
+    "samples": 200100,
+    "all_finite": true,
+    "max_relative": 9.1716164998669e-16,
+    "warning_messages": [
+      "overflow encountered in tanh"
+    ]
+  },
+  {
+    "sigma": 35000000.0,
+    "samples": 200100,
+    "all_finite": true,
+    "max_relative": 5.892509340979793e-16,
+    "warning_messages": [
+      "overflow encountered in tanh"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "epoch": 1795598237.56421,
+  "host": "DESKTOP-730NDTB",
+  "config": {
+    "mesh": {
+      "nx": 2,
+      "ny": 2,
+      "nz": 2,
+      "volume_subdivisions": 1,
+      "face_subdivisions": 1,
+      "z_grading": "cosine",
+      "duplicate_material_interface": true
+    },
+    "wire": {
+      "modes": 4,
+      "cells": 12,
+      "qmain": 4,
+      "qarm": 4,
+      "qground": 16
+    },
+    "geometry": {
+      "length_m": 0.24,
+      "width_m": 0.12,
+      "thickness_m": 0.0013,
+      "interface_x_m": 0.12,
+      "contact_wire_radius_m": 5.5e-05
+    },
+    "integration": {
+      "block_rows": 256,
+      "radiation_theta": 16,
+      "radiation_phi": 32
+    },
+    "materials": {
+      "A": {
+        "sigma_S_m": 35000000.0,
+        "eps_r": 1.0
+      },
+      "C": {
+        "sigma_S_m": 16500.0,
+        "eps_r": 1.0
+      }
+    },
+    "frequencies_Hz": [
+      1000000.0,
+      100000000.0,
+      1500000000.0
+    ],
+    "boards": [
+      "PEC",
+      "AA",
+      "CC",
+      "AC",
+      "CA"
+    ],
+    "scope": "Coarse implementation smoke checks only; not a converged FEKO validation or a calibrated physical prediction"
+  },
+  "scope": "implementation checks, not converged FEKO validation",
+  "pid": 22608
+}

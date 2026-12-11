@@ -1,0 +1,22 @@
+{
+  "PEC_gate_passed": false,
+  "material_stage_enabled": false,
+  "scope": "Four initial pilots, two further GHz refinements; not a 100-point sweep",
+  "finest_model_unknowns": 3456,
+  "CM_vs_M4": [
+    {
+      "channel": "NEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.2581486895693002,
+      "max_dB": 2.6967766747045827,
+      "max_deg": 10.610306492850604
+    },
+    {
+      "channel": "FEXT",
+      "samples": 2,
+      "complex_relative_L2": 0.16222247889877667,
+      "max_dB": 2.3581103612015277,
+      "max_deg": 16.900245549984614
+    }
+  ]
+}

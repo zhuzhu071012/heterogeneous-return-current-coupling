@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "max_independent_volume_energy_relative": 9.644083428430888e-16,
+  "scalar_vs_isotropic_tensor_relative": 0.0,
+  "rotated_tensor_eigenvalues_S_m": [
+    500.0,
+    5500.000000000001,
+    16500.0
+  ],
+  "cases": [
+    {
+      "kind": "AA",
+      "quadratic_form_real": 0.9784905215667681,
+      "quadrature_relative": 9.098632193212136e-16
+    },
+    {
+      "kind": "CC",
+      "quadratic_form_real": 5484.728699845684,
+      "quadrature_relative": 4.981259862599869e-16
+    },
+    {
+      "kind": "AC",
+      "quadratic_form_real": 2832.0079653040084,
+      "quadrature_relative": 9.644083428430888e-16
+    },
+    {
+      "kind": "CA",
+      "quadratic_form_real": 2653.699225063244,
+      "quadrature_relative": 8.580903342372859e-16
+    }
+  ]
+}

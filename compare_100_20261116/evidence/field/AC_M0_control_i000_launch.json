@@ -1,0 +1,11 @@
+{
+  "pid": 14904,
+  "epoch": 1794833641.2700016,
+  "job": {
+    "name": "AC_M0_control_i000",
+    "kind": "AC",
+    "level": "M0",
+    "index": 0,
+    "f_Hz": 1000000.0
+  }
+}
