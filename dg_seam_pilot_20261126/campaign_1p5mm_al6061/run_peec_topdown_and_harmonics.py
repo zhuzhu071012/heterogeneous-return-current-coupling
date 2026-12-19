@@ -99,12 +99,15 @@ def wrap_deg(d):
 
 
 class TopDownReductionBench:
-    """Unified Ng=48 Case S1 (edge2) geometry supporting R0, R1, R2, R3, R4a, R4b, R4c
-    under the EXACT same unified SK3 thin-sheet SIBC (two_sided=False), same 5-mm bridges,
-    same axial stations, and same termination risers.
+    """Unified Ng=48 Case S1 (edge2) or Case S2 (center1) geometry supporting
+    R0, R1_gap, R1, R2, R3, R4a, R4b, R4c under the EXACT same unified SK3 thin-sheet SIBC
+    (two_sided=False), same 5-mm bridges, same axial stations, same non-overlapping patch centroids,
+    same leggauss(10) quadrature, and same port gap-voltage plane (v_p = e_p - R_L * i_p)
+    as UnifiedSingleSeamModel.
     """
 
-    def __init__(self, ng=48, n_sub_half=8):
+    def __init__(self, ng=48, n_sub_half=8, seam_type='edge2'):
+        self.seam_type = seam_type
         self.L_tot = 0.240
         self.W = 0.120
         self.t_g = T_G
@@ -145,8 +148,13 @@ class TopDownReductionBench:
             self.dx_w_eff[m] = xr - xl
             self.x_w_center[m] = 0.5 * (xl + xr)
 
-        self.bidx = np.where((np.abs(self.strip_y + 0.040) <= 0.0025 + 1e-9) |
-                             (np.abs(self.strip_y - 0.040) <= 0.0025 + 1e-9))[0]
+        if seam_type == 'edge2':
+            self.bidx = np.where((np.abs(self.strip_y + 0.040) <= 0.0025 + 1e-9) |
+                                 (np.abs(self.strip_y - 0.040) <= 0.0025 + 1e-9))[0]
+        elif seam_type == 'center1':
+            self.bidx = np.where(np.abs(self.strip_y) <= 0.0025 + 1e-9)[0]
+        else:
+            raise ValueError(seam_type)
 
         node_sizes = [(4 + ng) if hw else ng for hw in self.node_has_wires]
         self.offsets = np.r_[0, np.cumsum(node_sizes)]
@@ -154,22 +162,36 @@ class TopDownReductionBench:
         self.idx_N = [self.n_cell + k for k in range(4)]
         self.n_tot = self.n_cell + 4
 
-        quad = _build_gauss_quad(n_per_dec=8)
+        quad = _build_gauss_quad(n_per_dec=10)
 
-        # --- Full 3D P_3D and C_3D ---
-        px, py, pz, pax, pay, pisw = [], [], [], [], [], []
+        # --- Full 3D P_3D and C_3D (plus R1_gap: zeroing ONLY cross-seam plate-plate C_3D couplings with diagonal compensation) ---
+        px, py, pz, pax, pay, pisw, p_plate_side = [], [], [], [], [], [], []
         for m in range(self.n_nodes):
+            side_m = 0 if m <= self.idx_seam_L else 1
             if self.node_has_wires[m]:
                 for w in range(4):
                     px.append(self.x_w_center[m]); py.append(self.wire_y[w]); pz.append(self.wire_h)
-                    pax.append(self.dx_w_eff[m]); pay.append(1e-7); pisw.append(True)
+                    pax.append(self.dx_w_eff[m]); pay.append(1e-7); pisw.append(True); p_plate_side.append(-1)
             for k in range(ng):
                 px.append(self.x_cell_center[m]); py.append(self.strip_y[k]); pz.append(0.0)
-                pax.append(self.dx_eff[m]); pay.append(self.w_g); pisw.append(False)
+                pax.append(self.dx_eff[m]); pay.append(self.w_g); pisw.append(False); p_plate_side.append(side_m)
         invR_P = coulomb_avg_3d(np.array(px), np.array(py), np.array(pz),
                                 np.array(pax), np.array(pay), np.array(pisw), self.wire_r, quad)
-        self.C_3D = linalg.inv(invR_P / (4.0 * np.pi * EPS0))
+        P_3D = invR_P / (4.0 * np.pi * EPS0)
+        self.C_3D = linalg.inv(P_3D)
         self.C_3D = 0.5 * (self.C_3D + self.C_3D.T)
+        # R1_gap: zero ONLY cross-seam plate-to-plate capacitive entries in C_3D (all opposite-bank pairs, including remote cells)
+        p_side = np.array(p_plate_side)
+        is_cross_plate = (p_side[:, None] >= 0) & (p_side[None, :] >= 0) & (p_side[:, None] != p_side[None, :])
+        # In Maxwell capacitance matrix C_3D, off-diagonal C_ij = -c_ij; deleting mutual capacitors between
+        # left and right plate halves zeros C_ij for cross-seam pairs and adds C_ij back to diagonal C_ii
+        # to preserve capacitance-to-infinity / total self charge conservation!
+        self.cross_plate_mask = is_cross_plate
+        C_gap_cut = self.C_3D.copy()
+        removed = np.where(is_cross_plate, C_gap_cut, 0.0)
+        C_gap_cut[is_cross_plate] = 0.0
+        C_gap_cut[np.arange(self.n_cell), np.arange(self.n_cell)] += np.sum(removed, axis=1)
+        self.C_3D_nocross = 0.5 * (C_gap_cut + C_gap_cut.T)
 
         # --- Full 3D L_x,3D ---
         bx_x, bx_y, bx_z, bx_ax, bx_ay, bx_isw = [], [], [], [], [], []
@@ -283,7 +305,7 @@ class TopDownReductionBench:
 
         # 1. Longitudinal + capacitance part
         Y_glob = np.zeros((self.n_tot, self.n_tot), dtype=complex)
-        if variant in ('R0', 'R1', 'R4a', 'R4b', 'R4c'):
+        if variant in ('R0', 'R1_gap', 'R1', 'R4a', 'R4b', 'R4c'):
             Zx_diag = np.zeros(self.n_bx, dtype=complex)
             for i, (_, _, ell, isw, reg, _) in enumerate(self.bx_meta):
                 if not isw:
@@ -291,7 +313,12 @@ class TopDownReductionBench:
                     Zx_diag[i] = Zs * (ell / self.w_g)
             Zx = np.diag(Zx_diag) + 1j * omega * self.L_x3D
             Y_glob += self.A_x.T @ linalg.solve(Zx, self.A_x)
-            C_use = self.C_loc if variant == 'R1' else self.C_3D
+            if variant == 'R1':
+                C_use = self.C_loc
+            elif variant == 'R1_gap':
+                C_use = self.C_3D_nocross
+            else:
+                C_use = self.C_3D
             Y_glob[:self.n_cell, :self.n_cell] += 1j * omega * C_use
         elif variant == 'R2':
             # Span-local lumped L_x^lon + span-local lumped C_x^lon (Pi-section per span)
@@ -384,9 +411,10 @@ class TopDownReductionBench:
             if e[p] != 0.0:
                 rhs[wn] += e[p] * Y_arm; rhs[nn] -= e[p] * Y_arm
         V = linalg.lu_solve(lu, rhs / scale) / scale
-        vp = np.zeros(8, dtype=complex)
-        for p, nn, wn in port_meta:
-            vp[p] = V[wn] - V[nn]
+        # UNIFIED port gap voltage definition matching UnifiedSingleSeamModel identically:
+        # i_p = (e_p + V_N - V_w) * Y_arm,  v_p = e_p - R_load * i_p
+        ip = np.array([(e[p] + V[nn] - V[wn]) * Y_arm for p, nn, wn in port_meta])
+        vp = e - R_load * ip
         v_drv = 0.5 * (vp[0] + vp[1])
         v_ne = 0.5 * (vp[4] + vp[5])
         v_fe = 0.5 * (vp[6] + vp[7])
@@ -394,64 +422,95 @@ class TopDownReductionBench:
 
 
 def run_part_a_topdown():
-    print('=== PART A: PEEC -> TC-DG-MTL TOP-DOWN OPERATOR REDUCTION (Ng=48, Case S1) ===')
-    t0 = time.perf_counter()
-    bench = TopDownReductionBench(ng=48, n_sub_half=8)
-    print(f'Setup complete in {time.perf_counter() - t0:.2f} s')
-
-    # Load FEKO M1 reference for AC_edge2 CM
-    feko = {}
-    for r in csv.DictReader((CAMP / 'feko_1p5mm_responses_dense.csv').open()):
-        if r['case'] == 'AC_edge2' and r['level'] == 'M1' and r['mode'] == 'CM':
-            feko[round(float(r['f_Hz']), 1)] = (
-                complex(float(r['NEXT_c_real']), float(r['NEXT_c_imag'])),
-                complex(float(r['FEXT_c_real']), float(r['FEXT_c_imag'])),
-            )
-
+    import recompute_all_unified_sk3 as rec
     freqs = [1e6, 10e6, 30e6, 100e6, 200e6, 300e6]
-    variants = ['R0', 'R1', 'R2', 'R3', 'R4a', 'R4b', 'R4c']
-    raw = {v: {} for v in variants}
-    for f in freqs:
-        for v in variants:
-            raw[v][f] = bench.solve_variant(f, variant=v)
-        print(f'  f = {f/1e6:5.1f} MHz | FEKO={dB(feko[f][0]):6.2f} | ' +
-              ' '.join(f'{v}={dB(raw[v][f][0]):6.2f}' for v in variants))
+    variants = ['R0', 'R1_gap', 'R1', 'R2', 'R3', 'R4a', 'R4b', 'R4c']
 
-    summary = {'freqs_MHz': [f / 1e6 for f in freqs], 'variants': {}}
-    for v in variants:
-        d_peec_n, d_peec_f, p_peec_n = [], [], []
-        d_feko_n, d_feko_f, p_feko_n = [], [], []
-        per_f = {}
+    # Build primary TC-DG-MTL solver for strict R3 == primary cross-check
+    m_primary = rec.UnifiedSingleSeamModel(ng=48, n_sub_half=8, wire_h=0.004, mode_trans='full')
+
+    all_summaries = {}
+    for seam_type, case_name in [('edge2', 'AC_edge2'), ('center1', 'AC_center1')]:
+        print(f'\n=== PART A: PEEC -> TC-DG-MTL TOP-DOWN OPERATOR REDUCTION (Ng=48, {case_name}) ===')
+        t0 = time.perf_counter()
+        bench = TopDownReductionBench(ng=48, n_sub_half=8, seam_type=seam_type)
+        print(f'Setup complete in {time.perf_counter() - t0:.2f} s')
+
+        feko = {}
+        for r in csv.DictReader((CAMP / 'feko_1p5mm_responses_dense.csv').open()):
+            if r['case'] == case_name and r['level'] == 'M1' and r['mode'] == 'CM':
+                feko[round(float(r['f_Hz']), 1)] = (
+                    complex(float(r['NEXT_c_real']), float(r['NEXT_c_imag'])),
+                    complex(float(r['FEXT_c_real']), float(r['FEXT_c_imag'])),
+                )
+
+        raw = {v: {} for v in variants}
+        r3_vs_primary_max_dB = 0.0
+        r3_vs_primary_max_deg = 0.0
         for f in freqs:
-            zn, zf = raw[v][f]
-            r0n, r0f = raw['R0'][f]
-            fkn, fkf = feko[f]
-            dn_p = abs(dB(zn) - dB(r0n)); df_p = abs(dB(zf) - dB(r0f)); pn_p = abs(wrap_deg(deg(zn) - deg(r0n)))
-            dn_f = abs(dB(zn) - dB(fkn)); df_f = abs(dB(zf) - dB(fkf)); pn_f = abs(wrap_deg(deg(zn) - deg(fkn)))
-            d_peec_n.append(dn_p); d_peec_f.append(df_p); p_peec_n.append(pn_p)
-            d_feko_n.append(dn_f); d_feko_f.append(df_f); p_feko_n.append(pn_f)
-            per_f[f'{f/1e6:.0f}MHz'] = dict(
-                NEXT_dB=round(dB(zn), 3),
-                diff_vs_R0_dB=round(dn_p, 3), diff_vs_R0_deg=round(pn_p, 2),
-                diff_vs_FEKO_dB=round(dn_f, 3), diff_vs_FEKO_deg=round(pn_f, 2),
+            for v in variants:
+                raw[v][f] = bench.solve_variant(f, variant=v)
+            # Exact R3 vs primary solver identity check!
+            prim = m_primary.solve(seam_type, f)['CM']['vals']
+            r3n, r3f = raw['R3'][f]
+            dn_chk = abs(dB(r3n) - dB(prim['NEXT_c']))
+            df_chk = abs(dB(r3f) - dB(prim['FEXT_c']))
+            dp_chk = abs(wrap_deg(deg(r3n) - deg(prim['NEXT_c'])))
+            r3_vs_primary_max_dB = max(r3_vs_primary_max_dB, dn_chk, df_chk)
+            r3_vs_primary_max_deg = max(r3_vs_primary_max_deg, dp_chk)
+            print(f'  f = {f/1e6:5.1f} MHz | FEKO={dB(feko[f][0]):6.2f} | ' +
+                  ' '.join(f'{v}={dB(raw[v][f][0]):6.2f}' for v in variants))
+
+        print(f'  [IDENTITY CHECK] max |R3 - Primary TC-DG-MTL| = {r3_vs_primary_max_dB:.3e} dB, {r3_vs_primary_max_deg:.3e} deg')
+        assert r3_vs_primary_max_dB < 1e-8, f'R3 != Primary TC-DG-MTL: {r3_vs_primary_max_dB}'
+
+        summary = {
+            'case': case_name,
+            'freqs_MHz': [f / 1e6 for f in freqs],
+            'r3_vs_primary_max_dB': float(r3_vs_primary_max_dB),
+            'r3_vs_primary_max_deg': float(r3_vs_primary_max_deg),
+            'variants': {},
+        }
+        for v in variants:
+            d_peec_n, d_peec_f, p_peec_n = [], [], []
+            d_feko_n, d_feko_f, p_feko_n = [], [], []
+            per_f = {}
+            for f in freqs:
+                zn, zf = raw[v][f]
+                r0n, r0f = raw['R0'][f]
+                fkn, fkf = feko[f]
+                dn_p = abs(dB(zn) - dB(r0n)); df_p = abs(dB(zf) - dB(r0f)); pn_p = abs(wrap_deg(deg(zn) - deg(r0n)))
+                dn_f = abs(dB(zn) - dB(fkn)); df_f = abs(dB(zf) - dB(fkf)); pn_f = abs(wrap_deg(deg(zn) - deg(fkn)))
+                d_peec_n.append(dn_p); d_peec_f.append(df_p); p_peec_n.append(pn_p)
+                d_feko_n.append(dn_f); d_feko_f.append(df_f); p_feko_n.append(pn_f)
+                per_f[f'{f/1e6:.0f}MHz'] = dict(
+                    NEXT_dB=round(dB(zn), 3),
+                    diff_vs_R0_dB=round(dn_p, 3), diff_vs_R0_deg=round(pn_p, 2),
+                    diff_vs_FEKO_dB=round(dn_f, 3), diff_vs_FEKO_deg=round(pn_f, 2),
+                )
+            summary['variants'][v] = dict(
+                mean_vs_R0_NEXT_dB=round(float(np.mean(d_peec_n)), 3),
+                mean_vs_R0_FEXT_dB=round(float(np.mean(d_peec_f)), 3),
+                max_vs_R0_dB=round(float(max(max(d_peec_n), max(d_peec_f))), 3),
+                mean_vs_R0_deg=round(float(np.mean(p_peec_n)), 2),
+                mean_vs_FEKO_NEXT_dB=round(float(np.mean(d_feko_n)), 3),
+                mean_vs_FEKO_FEXT_dB=round(float(np.mean(d_feko_f)), 3),
+                max_vs_FEKO_dB=round(float(max(max(d_feko_n), max(d_feko_f))), 3),
+                mean_vs_FEKO_deg=round(float(np.mean(p_feko_n)), 2),
+                per_freq=per_f,
             )
-        summary['variants'][v] = dict(
-            mean_vs_R0_NEXT_dB=round(float(np.mean(d_peec_n)), 3),
-            mean_vs_R0_FEXT_dB=round(float(np.mean(d_peec_f)), 3),
-            max_vs_R0_dB=round(float(max(max(d_peec_n), max(d_peec_f))), 3),
-            mean_vs_R0_deg=round(float(np.mean(p_peec_n)), 2),
-            mean_vs_FEKO_NEXT_dB=round(float(np.mean(d_feko_n)), 3),
-            mean_vs_FEKO_FEXT_dB=round(float(np.mean(d_feko_f)), 3),
-            max_vs_FEKO_dB=round(float(max(max(d_feko_n), max(d_feko_f))), 3),
-            mean_vs_FEKO_deg=round(float(np.mean(p_feko_n)), 2),
-            per_freq=per_f,
-        )
-    print('\nSUMMARY TABLE (6 freqs: 1, 10, 30, 100, 200, 300 MHz):')
-    for v in variants:
-        s = summary['variants'][v]
-        print(f"  {v:4s} | vs R0(PEEC): NEXT={s['mean_vs_R0_NEXT_dB']:.2f} dB, FEXT={s['mean_vs_R0_FEXT_dB']:.2f} dB, max={s['max_vs_R0_dB']:.2f} dB, phi={s['mean_vs_R0_deg']:.2f} deg"
-              f" | vs FEKO M1: NEXT={s['mean_vs_FEKO_NEXT_dB']:.2f} dB, max={s['max_vs_FEKO_dB']:.2f} dB, phi={s['mean_vs_FEKO_deg']:.2f} deg")
-    return summary
+        # Also compute direct R1 -> R2 step difference (not just R2 vs R0)
+        d_r12_n = [abs(dB(raw['R2'][f][0]) - dB(raw['R1'][f][0])) for f in freqs]
+        d_r23_n = [abs(dB(raw['R3'][f][0]) - dB(raw['R2'][f][0])) for f in freqs]
+        summary['direct_step_R1_to_R2_mean_dB'] = round(float(np.mean(d_r12_n)), 3)
+        summary['direct_step_R2_to_R3_max_dB'] = round(float(max(d_r23_n)), 3)
+        print(f'\nSUMMARY TABLE ({case_name}, 6 freqs: 1..300 MHz):')
+        for v in variants:
+            s = summary['variants'][v]
+            print(f"  {v:6s} | vs R0(PEEC): NEXT={s['mean_vs_R0_NEXT_dB']:.3f} dB, FEXT={s['mean_vs_R0_FEXT_dB']:.3f} dB, max={s['max_vs_R0_dB']:.3f} dB, phi={s['mean_vs_R0_deg']:.2f} deg"
+                  f" | vs FEKO M1: NEXT={s['mean_vs_FEKO_NEXT_dB']:.3f} dB, max={s['max_vs_FEKO_dB']:.3f} dB, phi={s['mean_vs_FEKO_deg']:.2f} deg")
+        all_summaries[case_name] = summary
+    return all_summaries
 
 
 def run_part_b_harmonics():

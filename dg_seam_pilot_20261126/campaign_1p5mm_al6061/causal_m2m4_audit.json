@@ -11,15 +11,15 @@
     "at_300M_NEXT_err_deg": 5.34
   },
   "ACA_double_edge2_TC_DG_MTL_CM_11pts": {
-    "mean_N_dB": 0.4,
-    "mean_F_dB": 0.31,
-    "max_dB": 1.12,
-    "mean_N_deg": 1.46,
-    "mean_F_deg": 1.01,
-    "at_100M_NEXT_dB": -27.53,
+    "mean_N_dB": 0.63,
+    "mean_F_dB": 0.53,
+    "max_dB": 1.17,
+    "mean_N_deg": 1.43,
+    "mean_F_deg": 0.82,
+    "at_100M_NEXT_dB": -27.79,
     "at_100M_FEKO_dB": -27.35,
-    "at_300M_NEXT_err_dB": 0.79,
-    "at_300M_NEXT_err_deg": 2.52
+    "at_300M_NEXT_err_dB": 1.09,
+    "at_300M_NEXT_err_deg": 2.95
   },
   "ACA_double_shift2_Legacy_DG_CM_11pts": {
     "mean_N_dB": 24.09,
@@ -33,15 +33,15 @@
     "at_300M_NEXT_err_deg": 41.67
   },
   "ACA_double_shift2_TC_DG_MTL_CM_11pts": {
-    "mean_N_dB": 0.5,
-    "mean_F_dB": 0.38,
-    "max_dB": 1.39,
-    "mean_N_deg": 2.04,
-    "mean_F_deg": 1.1,
-    "at_100M_NEXT_dB": -30.79,
+    "mean_N_dB": 0.7,
+    "mean_F_dB": 0.57,
+    "max_dB": 1.4,
+    "mean_N_deg": 1.98,
+    "mean_F_deg": 0.93,
+    "at_100M_NEXT_dB": -31.03,
     "at_100M_FEKO_dB": -30.58,
-    "at_300M_NEXT_err_dB": 1.02,
-    "at_300M_NEXT_err_deg": 5.92
+    "at_300M_NEXT_err_dB": 1.29,
+    "at_300M_NEXT_err_deg": 6.4
   },
   "causal_shift_M4_minus_M2_10to300MHz": {
     "feko_dB": [
@@ -81,38 +81,38 @@
     "tc_dB": [
       [
         10.0,
-        -3.85
+        -3.79
       ],
       [
         30.0,
-        -3.6
+        -3.55
       ],
       [
         60.0,
-        -3.33
+        -3.3
       ],
       [
         100.0,
-        -3.26
+        -3.24
       ],
       [
         150.0,
-        -3.46
+        -3.44
       ],
       [
         200.0,
-        -3.92
+        -3.89
       ],
       [
         250.0,
-        -4.67
+        -4.64
       ],
       [
         300.0,
-        -5.79
+        -5.75
       ]
     ],
-    "max_shift_err_dB": 0.24
+    "max_shift_err_dB": 0.2
   },
   "ACA_double_edge2_100M_LD50": {
     "sp_gate": {
@@ -126,41 +126,41 @@
         "name": "S1 Bot (-40)",
         "feko_mA": 3.413,
         "feko_deg": 126.28,
-        "tc_mA": 3.431,
-        "tc_deg": 126.46,
-        "mag_err_pct": 0.52,
-        "ph_err_deg": 0.18,
-        "cplx_err_pct": 0.61
+        "tc_mA": 3.46,
+        "tc_deg": 126.75,
+        "mag_err_pct": 1.36,
+        "ph_err_deg": 0.47,
+        "cplx_err_pct": 1.59
       },
       {
         "name": "S1 Top (+40)",
         "feko_mA": 2.048,
         "feko_deg": 121.54,
-        "tc_mA": 1.996,
-        "tc_deg": 121.57,
-        "mag_err_pct": -2.52,
-        "ph_err_deg": 0.03,
-        "cplx_err_pct": 2.52
+        "tc_mA": 2.015,
+        "tc_deg": 122.07,
+        "mag_err_pct": -1.58,
+        "ph_err_deg": 0.53,
+        "cplx_err_pct": 1.82
       },
       {
         "name": "S2 Bot (-40)",
         "feko_mA": 3.579,
         "feko_deg": 124.18,
-        "tc_mA": 3.599,
-        "tc_deg": 124.35,
-        "mag_err_pct": 0.54,
-        "ph_err_deg": 0.16,
-        "cplx_err_pct": 0.61
+        "tc_mA": 3.627,
+        "tc_deg": 124.64,
+        "mag_err_pct": 1.33,
+        "ph_err_deg": 0.46,
+        "cplx_err_pct": 1.55
       },
       {
         "name": "S2 Top (+40)",
         "feko_mA": 2.157,
         "feko_deg": 119.59,
-        "tc_mA": 2.103,
-        "tc_deg": 119.62,
-        "mag_err_pct": -2.51,
-        "ph_err_deg": 0.03,
-        "cplx_err_pct": 2.51
+        "tc_mA": 2.122,
+        "tc_deg": 120.11,
+        "mag_err_pct": -1.65,
+        "ph_err_deg": 0.53,
+        "cplx_err_pct": 1.89
       }
     ]
   },
@@ -176,41 +176,41 @@
         "name": "S1 Bot (-40)",
         "feko_mA": 3.665,
         "feko_deg": 128.79,
-        "tc_mA": 3.68,
-        "tc_deg": 128.92,
-        "mag_err_pct": 0.41,
-        "ph_err_deg": 0.12,
-        "cplx_err_pct": 0.47
+        "tc_mA": 3.697,
+        "tc_deg": 129.1,
+        "mag_err_pct": 0.87,
+        "ph_err_deg": 0.3,
+        "cplx_err_pct": 1.02
       },
       {
         "name": "S1 Top (+40)",
         "feko_mA": 2.283,
         "feko_deg": 125.65,
-        "tc_mA": 2.228,
-        "tc_deg": 125.7,
-        "mag_err_pct": -2.38,
-        "ph_err_deg": 0.05,
-        "cplx_err_pct": 2.38
+        "tc_mA": 2.238,
+        "tc_deg": 125.99,
+        "mag_err_pct": -1.94,
+        "ph_err_deg": 0.35,
+        "cplx_err_pct": 2.03
       },
       {
         "name": "S2 Aggr (-10)",
         "feko_mA": 5.207,
         "feko_deg": 128.38,
-        "tc_mA": 5.298,
-        "tc_deg": 128.38,
-        "mag_err_pct": 1.74,
-        "ph_err_deg": -0.0,
-        "cplx_err_pct": 1.74
+        "tc_mA": 5.316,
+        "tc_deg": 128.51,
+        "mag_err_pct": 2.09,
+        "ph_err_deg": 0.13,
+        "cplx_err_pct": 2.1
       },
       {
         "name": "S2 Vict (+10)",
         "feko_mA": 0.993,
         "feko_deg": 110.71,
-        "tc_mA": 0.88,
-        "tc_deg": 109.16,
-        "mag_err_pct": -11.34,
-        "ph_err_deg": -1.55,
-        "cplx_err_pct": 11.62
+        "tc_mA": 0.887,
+        "tc_deg": 110.05,
+        "mag_err_pct": -10.64,
+        "ph_err_deg": -0.67,
+        "cplx_err_pct": 10.7
       }
     ]
   }

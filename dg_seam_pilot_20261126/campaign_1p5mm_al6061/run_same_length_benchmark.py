@@ -47,10 +47,11 @@ def dB(z):
 class SameLengthTCDG:
     """True L_tot-length TC-DG-MTL with fixed seam-localized transverse window + exact analytical outer bays."""
 
-    def __init__(self, L_tot=0.240, ng=24, n_sub_half=7, wire_h=0.004):
+    def __init__(self, L_tot=0.240, ng=24, n_sub_half=7, wire_h=0.004, win_half=0.099, block_diag_Ly=False, outer_subdivisions=1):
         t_setup0 = time.perf_counter()
         self.L_tot = L_tot
         self.W = 0.120; self.t_g = T_G; self.ng = ng; self.w_g = self.W / ng
+        self.block_diag_Ly = block_diag_Ly
         self.strip_y = -0.5 * self.W + (np.arange(ng) + 0.5) * self.w_g
         self.wire_y = np.array([-0.0111, -0.0089, 0.0089, 0.0111])
         self.wire_h = wire_h; self.wire_r = 0.00055; self.arm_r = 0.000055
@@ -61,22 +62,24 @@ class SameLengthTCDG:
         x_sL = x_s - 0.001
         x_sR = x_s + 0.001
 
-        # Seam-localized transverse window of half-width 0.099 m around seam (matches 0.24 m exactly!)
-        win_L = max(x_wL, x_sL - 0.099)
-        win_R = min(x_wR, x_sR + 0.099)
+        # Seam-localized transverse window of half-width win_half around seam (0.099 m matches 0.24 m exactly)
+        win_L = max(x_wL, x_sL - win_half)
+        win_R = min(x_wR, x_sR + win_half)
 
         u = np.linspace(0.0, 1.0, n_sub_half + 1)
         s = 0.5 * (1.0 - np.cos(np.pi * u))
         x_left_win = win_L + (x_sL - win_L) * s
         x_right_win = x_sR + (win_R - x_sR) * s
 
+        if int(outer_subdivisions) != outer_subdivisions or outer_subdivisions < 1:
+            raise ValueError("outer_subdivisions must be a positive integer")
         pts = [0.0]
         if win_L > x_wL + 1e-9:
-            pts.append(x_wL)
+            pts.extend(np.linspace(x_wL, win_L, int(outer_subdivisions)+1)[:-1])
         pts.extend(x_left_win.tolist())
         pts.extend(x_right_win.tolist())
         if win_R < x_wR - 1e-9:
-            pts.append(x_wR)
+            pts.extend(np.linspace(win_R, x_wR, int(outer_subdivisions)+1)[1:])
         pts.append(L_tot)
 
         self.x_nodes = np.array(pts, dtype=float)
@@ -94,33 +97,26 @@ class SameLengthTCDG:
                              (np.abs(self.strip_y - 0.040) <= 0.0025 + 1e-9))[0]
         self.L_b, self.C_b = build_section_lc(self.wire_y, self.wire_h, self.wire_r, self.strip_y[self.bidx], self.w_g, True)
 
-        # Transverse stations: include all seam-window nodes PLUS wire-end nodes (clipped to local 20-mm tributary at ends)
+        # Transverse stations: non-overlapping control-volume intervals clipped to 60 mm on uniform outer bays
         self.dx_eff = np.zeros(self.n_nodes)
+        self.x_cell_center = np.zeros(self.n_nodes)
         for m in range(self.n_nodes):
             dl = (self.x_nodes[m] - self.x_nodes[m - 1]) if (m > 0 and m != self.idx_seam_R) else 0.0
             dr = (self.x_nodes[m + 1] - self.x_nodes[m]) if (m < self.n_nodes - 1 and m != self.idx_seam_L) else 0.0
-            # Clip tributary width on long uniform outer spans to <= 0.06 m (physical transverse decay length W/2)
-            dl = min(dl, 0.06)
-            dr = min(dr, 0.06)
-            self.dx_eff[m] = 0.5 * (dl + dr)
+            # Clip tributary half-span on long uniform outer bays to <= 30 mm (span cap 60 mm)
+            xl = self.x_nodes[m] - 0.5 * min(dl, 0.06)
+            xr = self.x_nodes[m] + 0.5 * min(dr, 0.06)
+            self.dx_eff[m] = xr - xl
+            self.x_cell_center[m] = 0.5 * (xl + xr)
 
         centers, widths = [], []
         for m in range(self.n_nodes):
-            xm, dxm = self.x_nodes[m], self.dx_eff[m]
-            if m == 0:
-                xc = 0.5 * dxm
-            elif m == self.idx_seam_L:
-                xc = x_sL - 0.5 * dxm
-            elif m == self.idx_seam_R:
-                xc = x_sR + 0.5 * dxm
-            elif m == self.n_nodes - 1:
-                xc = L_tot - 0.5 * dxm
-            else:
-                xc = xm
+            xc, dxm = self.x_cell_center[m], self.dx_eff[m]
             for k in range(self.ng - 1):
                 centers.append((xc, 0.5 * (self.strip_y[k] + self.strip_y[k + 1])))
                 widths.append((dxm, self.w_g))
         self.Ly = partial_inductance_y_patches(np.array(centers), np.array(widths))
+        self.n_by = self.n_nodes * (self.ng - 1)
 
         self.L_arm = (MU0 * 0.0011 / (2.0 * np.pi)) * (np.log(0.0022 / self.arm_r) - 1.0)
         self.L_gnd_lead = (MU0 * self.wire_h / (2.0 * np.pi)) * (np.log(2.0 * self.wire_h / self.arm_r) - 1.0)
@@ -190,7 +186,15 @@ class SameLengthTCDG:
                 ri.extend((row, row)); cj.extend((gid[k], gid[k + 1])); vv.extend((-1.0, +1.0))
                 row += 1
         A_y_sp = sparse.csc_matrix((vv, (ri, cj)), shape=(n_y, n_tot))
-        Z_inv = linalg.inv(np.diag(Z_int_diag) + 1j * omega * self.Ly, overwrite_a=True)
+        if self.block_diag_Ly:
+            nb = self.ng - 1
+            Z_inv = np.zeros((n_y, n_y), dtype=complex)
+            for m_b in range(self.n_nodes):
+                s0, s1 = m_b * nb, (m_b + 1) * nb
+                Z_blk = np.diag(Z_int_diag[s0:s1]) + 1j * omega * self.Ly[s0:s1, s0:s1]
+                Z_inv[s0:s1, s0:s1] = linalg.inv(Z_blk, overwrite_a=True)
+        else:
+            Z_inv = linalg.inv(np.diag(Z_int_diag) + 1j * omega * self.Ly, overwrite_a=True)
         Y_trans = (A_y_sp.T @ (A_y_sp.T @ Z_inv.T).T)
         Y_glob += 0.5 * (Y_trans + Y_trans.T)
 
@@ -240,22 +244,44 @@ def main():
     patch_peec_sk3()
     print('Host:', platform.node(), flush=True)
 
-    # 1. Baseline 0.24 m at Ng=48 (single-thread, idle, unified SK3)
+    # 1. Baseline 0.24 m at Ng=48 (single-thread, idle, unified SK3, exact centroids)
+    import tracemalloc
+    tracemalloc.start()
     pm48 = peec_mod.SurfacePEECModel(L_tot=0.240, x_seam=0.120, ng=48, n_sub_half=8, wire_h=0.004, uniform_x=False)
     pm48.solve(100e6)
+    _, peec48_peak_bytes = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
     tp48 = [pm48.solve(100e6)[1] for _ in range(5)]
 
+    tracemalloc.start()
     tc48 = SameLengthTCDG(L_tot=0.240, ng=48, n_sub_half=8, wire_h=0.004)
     tc48.solve(100e6)
+    _, tc48_peak_bytes = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
     tt48 = [tc48.solve(100e6)[1] for _ in range(5)]
 
+    tc48_blk = SameLengthTCDG(L_tot=0.240, ng=48, n_sub_half=8, wire_h=0.004, block_diag_Ly=True)
+    tc48_blk.solve(100e6)
+    tt48_blk = [tc48_blk.solve(100e6)[1] for _ in range(5)]
+
     base_024 = dict(
-        peec48=dict(dofs=pm48.n_tot + pm48.n_bx + pm48.n_by, nodes=pm48.n_tot,
-                    dense_MB=round(pm48.dense_mb, 2), setup_s=round(pm48.setup_seconds, 2),
+        peec48=dict(mna_dofs=pm48.n_tot + pm48.n_bx + pm48.n_by, nodes=pm48.n_tot,
+                    n_bx=pm48.n_bx, n_by=pm48.n_by,
+                    static_MB=round(pm48.dense_mb, 2),
+                    nodal_mat_MB=round(16.0 * pm48.n_tot * pm48.n_tot / (1024.0**2), 2),
+                    peak_alloc_MB=round(peec48_peak_bytes / (1024.0**2), 2),
+                    setup_s=round(pm48.setup_seconds, 2),
                     per_freq_s=round(float(np.median(tp48)), 4)),
-        tc48=dict(dofs=tc48.n_tot, Ly_MB=round(tc48.Ly_mb, 2),
+        tc48=dict(nodes=tc48.n_tot, n_by=tc48.n_by,
+                  static_Ly_MB=round(tc48.Ly_mb, 2),
+                  nodal_mat_MB=round(16.0 * tc48.n_tot * tc48.n_tot / (1024.0**2), 2),
+                  peak_alloc_MB=round(tc48_peak_bytes / (1024.0**2), 2),
                   setup_s=round(tc48.setup_seconds, 2),
                   per_freq_s=round(float(np.median(tt48)), 4)),
+        tc48_block_diag=dict(nodes=tc48_blk.n_tot, n_by=tc48_blk.n_by,
+                             static_Ly_blk_MB=round(tc48_blk.Ly_mb, 2),
+                             packed_estimate_MiB=round(tc48_blk.Ly_mb / tc48_blk.n_nodes, 2),
+                             per_freq_s=round(float(np.median(tt48_blk)), 4)),
     )
     print('BASE_024_NG48:', base_024, flush=True)
 
@@ -269,7 +295,7 @@ def main():
         ans_p10, _ = pm.solve(10e6)
         tp = [pm.solve(10e6)[1] for _ in range(3)]
 
-        tc = SameLengthTCDG(L_tot=L_tot, ng=24, n_sub_half=7, wire_h=0.004)
+        tc = SameLengthTCDG(L_tot=L_tot, ng=24, n_sub_half=7, wire_h=0.004, win_half=0.099)
         assert np.array_equal(pm.bidx_edge2, tc.bidx), f'Bridge mismatch: {pm.bidx_edge2} vs {tc.bidx}'
         ans_t10, _ = tc.solve(10e6)
         tt = [tc.solve(10e6)[1] for _ in range(5)]
@@ -286,12 +312,15 @@ def main():
             bridge_strips=tc.bidx.tolist(),
             peec_mna_dofs=pm.n_tot + pm.n_bx + pm.n_by,
             peec_nodes=pm.n_tot,
-            peec_dense_MB=round(pm.dense_mb, 2),
+            peec_static_MB=round(pm.dense_mb, 2),
+            peec_nodal_MB=round(16.0 * pm.n_tot * pm.n_tot / (1024.0**2), 2),
             peec_setup_s=round(pm.setup_seconds, 2),
             peec_per_freq_s=round(float(np.median(tp)), 4),
             tc_nodes=tc.n_tot,
+            tc_n_by=tc.n_by,
             tc_n_xnodes=tc.n_nodes,
-            tc_Ly_MB=round(tc.Ly_mb, 2),
+            tc_static_Ly_MB=round(tc.Ly_mb, 2),
+            tc_nodal_MB=round(16.0 * tc.n_tot * tc.n_tot / (1024.0**2), 2),
             tc_setup_s=round(tc.setup_seconds, 2),
             tc_per_freq_s=round(float(np.median(tt)), 4),
             speedup_vs_peec=round(float(np.median(tp)) / max(float(np.median(tt)), 1e-6), 1),
@@ -303,7 +332,24 @@ def main():
         scaling.append(row)
         print('SAME_LENGTH:', row, flush=True)
 
-    out = dict(host=platform.node(), base_024_ng48=base_024, same_length_ng24=scaling)
+    # 3. Window-width sensitivity check at L_tot = 1.44 m (win_half = 0.060, 0.099, 0.150, 0.240 m)
+    win_sens = []
+    ref_w = None
+    for wh, nsub in [(0.060, 7), (0.099, 7), (0.150, 10), (0.240, 14)]:
+        tc_w = SameLengthTCDG(L_tot=1.44, ng=24, n_sub_half=nsub, wire_h=0.004, win_half=wh)
+        ans_w, _ = tc_w.solve(10e6)
+        zn_w = ans_w['CM']['NEXT_c']
+        if wh == 0.240:
+            ref_w = zn_w
+        win_sens.append(dict(win_half_mm=round(wh * 1e3, 1), n_xnodes=tc_w.n_nodes,
+                             sum_dx_mm=round(float(np.sum(tc_w.dx_eff)) * 1e3, 1),
+                             NEXT_dB=round(dB(zn_w), 4), NEXT_deg=round(float(np.degrees(np.angle(zn_w))), 3)))
+    for item in win_sens:
+        item['diff_vs_240mm_dB'] = round(item['NEXT_dB'] - win_sens[-1]['NEXT_dB'], 4)
+    print('WINDOW_SENSITIVITY_1440mm:', win_sens, flush=True)
+
+    out = dict(matrix_storage_unit="MiB", host=platform.node(), base_024_ng48=base_024, same_length_ng24=scaling,
+               window_sensitivity_1440mm=win_sens)
     (CAMP / 'peec_same_length_benchmark.json').write_text(json.dumps(out, indent=2), encoding='utf-8')
     print('SAME-LENGTH BENCHMARK COMPLETE!', flush=True)
 

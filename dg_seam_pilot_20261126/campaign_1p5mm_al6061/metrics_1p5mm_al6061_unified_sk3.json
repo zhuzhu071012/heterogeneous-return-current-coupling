@@ -1,28 +1,28 @@
 {
   "algebraic": {
     "1MHz": {
-      "recip_mat": 7.949984900435311e-16,
-      "min_eig_all": -5.351997859672079e-14,
-      "min_eig_nonref": -3.1203393091499257e-15,
-      "kcl_res": 2.9144877907613717e-11
+      "recip_mat": 5.6554692477500775e-16,
+      "min_eig_all": -3.305150068366342e-14,
+      "min_eig_nonref": -5.658938577671267e-15,
+      "kcl_res": 3.051126983776718e-11
     },
     "10MHz": {
-      "recip_mat": 1.714639453783583e-15,
-      "min_eig_all": 1.362994455207538e-15,
-      "min_eig_nonref": 2.8703168195371613e-13,
-      "kcl_res": 3.230458588188968e-12
+      "recip_mat": 5.536972841068336e-16,
+      "min_eig_all": 2.508480444695637e-16,
+      "min_eig_nonref": 2.8496067364693075e-13,
+      "kcl_res": 3.289299191332183e-12
     },
     "100MHz": {
-      "recip_mat": 1.5676897152643957e-15,
-      "min_eig_all": 1.5210508223385847e-14,
-      "min_eig_nonref": 9.329983322908239e-11,
-      "kcl_res": 7.268918806280471e-13
+      "recip_mat": 8.15497812157942e-16,
+      "min_eig_all": 1.4917290659205696e-14,
+      "min_eig_nonref": 9.329995066699183e-11,
+      "kcl_res": 6.438273800509423e-13
     },
     "300MHz": {
-      "recip_mat": 1.7690119132376413e-15,
-      "min_eig_all": 2.3485467014419775e-13,
-      "min_eig_nonref": 5.739534898178332e-11,
-      "kcl_res": 3.245042099172964e-13
+      "recip_mat": 9.123703281817835e-16,
+      "min_eig_all": 2.348073539622725e-13,
+      "min_eig_nonref": 6.000189554055591e-11,
+      "kcl_res": 3.227811967925336e-13
     }
   },
   "ORIG_158": {
@@ -56,17 +56,17 @@
     },
     "S1_TCDG": {
       "n": 11,
-      "mean_N": 0.22,
-      "mean_F": 0.14,
-      "max_dB": 0.65,
+      "mean_N": 0.41,
+      "mean_F": 0.32,
+      "max_dB": 0.96,
       "phase": 0.9
     },
     "S2_TCDG": {
       "n": 10,
-      "mean_N": 1.13,
-      "mean_F": 0.89,
-      "max_dB": 2.47,
-      "phase": 2.7
+      "mean_N": 1.29,
+      "mean_F": 1.03,
+      "max_dB": 2.69,
+      "phase": 2.9
     },
     "S1S2_SegDG": {
       "n": 21,
@@ -91,9 +91,9 @@
     },
     "S1S2_TCDG": {
       "n": 21,
-      "mean_N": 0.65,
-      "mean_F": 0.5,
-      "max_dB": 2.47,
+      "mean_N": 0.83,
+      "mean_F": 0.66,
+      "max_dB": 2.69,
       "phase": 1.8
     },
     "Cont_SegDG": {
@@ -107,8 +107,8 @@
       "n": 10,
       "mean_N": 0.16,
       "mean_F": 0.04,
-      "max_dB": 0.38,
-      "phase": 1.5
+      "max_dB": 0.36,
+      "phase": 1.4
     },
     "Hold_CM_SegDG": {
       "n": 60,
@@ -119,9 +119,9 @@
     },
     "Hold_CM_TCDG": {
       "n": 60,
-      "mean_N": 0.23,
-      "mean_F": 0.2,
-      "max_dB": 1.09,
+      "mean_N": 0.35,
+      "mean_F": 0.35,
+      "max_dB": 1.45,
       "phase": 1.0
     },
     "Hold_DM_SegDG": {
@@ -133,58 +133,58 @@
     },
     "Hold_DM_TCDG": {
       "n": 60,
-      "mean_N": 0.45,
-      "mean_F": 0.88,
-      "max_dB": 1.94,
+      "mean_N": 0.44,
+      "mean_F": 0.93,
+      "max_dB": 1.95,
       "phase": 1.9
     },
     "Hold_ind_AC_edge2_Rc50m": {
       "n": 9,
-      "mean_N": 0.19,
-      "mean_F": 0.12,
-      "max_dB": 0.65,
+      "mean_N": 0.36,
+      "mean_F": 0.28,
+      "max_dB": 0.95,
       "phase": 0.7
     },
     "Hold_ind_AC_edge2_Rc500m": {
       "n": 9,
-      "mean_N": 0.15,
-      "mean_F": 0.08,
-      "max_dB": 0.65,
-      "phase": 0.6
+      "mean_N": 0.3,
+      "mean_F": 0.22,
+      "max_dB": 0.95,
+      "phase": 0.7
     },
     "Hold_ind_AC_asym3": {
       "n": 8,
-      "mean_N": 0.39,
-      "mean_F": 0.29,
-      "max_dB": 0.9,
-      "phase": 1.5
+      "mean_N": 0.47,
+      "mean_F": 0.36,
+      "max_dB": 1.01,
+      "phase": 1.6
     },
     "Hold_ind_AC_edge2_h8mm": {
       "n": 8,
-      "mean_N": 0.26,
-      "mean_F": 0.09,
-      "max_dB": 1.09,
-      "phase": 1.4
+      "mean_N": 0.35,
+      "mean_F": 0.17,
+      "max_dB": 1.28,
+      "phase": 1.5
     },
     "Hold_ind_AC_edge2_R200": {
       "n": 8,
-      "mean_N": 0.13,
-      "mean_F": 0.47,
-      "max_dB": 1.05,
-      "phase": 0.9
+      "mean_N": 0.11,
+      "mean_F": 0.75,
+      "max_dB": 1.45,
+      "phase": 0.8
     },
     "Hold_ind_AC_edge2_sig2k": {
       "n": 9,
-      "mean_N": 0.35,
-      "mean_F": 0.29,
-      "max_dB": 0.68,
-      "phase": 1.2
+      "mean_N": 0.46,
+      "mean_F": 0.38,
+      "max_dB": 0.94,
+      "phase": 1.0
     },
     "Hold_ind_AC_edge2_sig40k": {
       "n": 9,
-      "mean_N": 0.16,
-      "mean_F": 0.1,
-      "max_dB": 0.65,
+      "mean_N": 0.36,
+      "mean_F": 0.29,
+      "max_dB": 0.96,
       "phase": 0.7
     },
     "E6_300_SegDG": {
@@ -196,10 +196,10 @@
     },
     "E6_300_TCDG": {
       "n": 44,
-      "mean_N": 0.46,
-      "mean_F": 0.34,
-      "max_dB": 2.03,
-      "phase": 1.6
+      "mean_N": 0.67,
+      "mean_F": 0.53,
+      "max_dB": 2.29,
+      "phase": 1.5
     },
     "E6_500_SegDG": {
       "n": 60,
@@ -210,38 +210,38 @@
     },
     "E6_500_TCDG": {
       "n": 60,
-      "mean_N": 0.81,
-      "mean_F": 0.37,
-      "max_dB": 6.18,
-      "phase": 8.9
+      "mean_N": 1.01,
+      "mean_F": 0.55,
+      "max_dB": 6.41,
+      "phase": 9.2
     },
     "M3_300_TCDG": {
       "n": 11,
-      "mean_N": 0.93,
-      "mean_F": 0.72,
-      "max_dB": 2.03,
+      "mean_N": 1.14,
+      "mean_F": 0.92,
+      "max_dB": 2.29,
       "phase": 2.6
     },
     "M3_500_TCDG": {
       "n": 15,
-      "mean_N": 1.58,
-      "mean_F": 0.76,
-      "max_dB": 6.18,
-      "phase": 24.9
+      "mean_N": 1.77,
+      "mean_F": 0.93,
+      "max_dB": 6.41,
+      "phase": 25.1
     },
     "Refine_Unif48": {
       "n": 28,
-      "mean_N": 0.54,
-      "mean_F": 0.39,
-      "max_dB": 2.47,
-      "phase": 1.6
+      "mean_N": 0.74,
+      "mean_F": 0.57,
+      "max_dB": 2.69,
+      "phase": 1.7
     },
     "Refine_NonUnif64": {
       "n": 28,
-      "mean_N": 0.56,
-      "mean_F": 0.39,
-      "max_dB": 2.54,
-      "phase": 1.6
+      "mean_N": 0.9,
+      "mean_F": 0.72,
+      "max_dB": 2.92,
+      "phase": 1.9
     }
   },
   "DENSE_265": {
@@ -275,17 +275,17 @@
     },
     "S1_TCDG": {
       "n": 22,
-      "mean_N": 0.19,
-      "mean_F": 0.12,
-      "max_dB": 0.65,
+      "mean_N": 0.39,
+      "mean_F": 0.31,
+      "max_dB": 0.96,
       "phase": 0.8
     },
     "S2_TCDG": {
       "n": 22,
-      "mean_N": 1.07,
-      "mean_F": 0.88,
-      "max_dB": 2.47,
-      "phase": 2.2
+      "mean_N": 1.22,
+      "mean_F": 1.02,
+      "max_dB": 2.69,
+      "phase": 2.3
     },
     "S1S2_SegDG": {
       "n": 44,
@@ -310,10 +310,10 @@
     },
     "S1S2_TCDG": {
       "n": 44,
-      "mean_N": 0.63,
-      "mean_F": 0.5,
-      "max_dB": 2.47,
-      "phase": 1.5
+      "mean_N": 0.8,
+      "mean_F": 0.66,
+      "max_dB": 2.69,
+      "phase": 1.6
     },
     "Cont_SegDG": {
       "n": 10,
@@ -326,8 +326,8 @@
       "n": 10,
       "mean_N": 0.16,
       "mean_F": 0.04,
-      "max_dB": 0.38,
-      "phase": 1.5
+      "max_dB": 0.36,
+      "phase": 1.4
     },
     "Hold_CM_SegDG": {
       "n": 95,
@@ -338,10 +338,10 @@
     },
     "Hold_CM_TCDG": {
       "n": 95,
-      "mean_N": 0.21,
-      "mean_F": 0.2,
-      "max_dB": 1.09,
-      "phase": 0.9
+      "mean_N": 0.32,
+      "mean_F": 0.35,
+      "max_dB": 1.45,
+      "phase": 0.8
     },
     "Hold_DM_SegDG": {
       "n": 95,
@@ -352,58 +352,58 @@
     },
     "Hold_DM_TCDG": {
       "n": 95,
-      "mean_N": 0.45,
-      "mean_F": 0.94,
-      "max_dB": 1.94,
-      "phase": 1.8
+      "mean_N": 0.44,
+      "mean_F": 0.99,
+      "max_dB": 1.95,
+      "phase": 1.9
     },
     "Hold_ind_AC_edge2_Rc50m": {
       "n": 16,
-      "mean_N": 0.16,
-      "mean_F": 0.1,
-      "max_dB": 0.65,
-      "phase": 0.7
+      "mean_N": 0.33,
+      "mean_F": 0.27,
+      "max_dB": 0.95,
+      "phase": 0.6
     },
     "Hold_ind_AC_edge2_Rc500m": {
       "n": 16,
-      "mean_N": 0.13,
-      "mean_F": 0.07,
-      "max_dB": 0.65,
-      "phase": 0.5
+      "mean_N": 0.29,
+      "mean_F": 0.22,
+      "max_dB": 0.95,
+      "phase": 0.6
     },
     "Hold_ind_AC_asym3": {
       "n": 15,
-      "mean_N": 0.38,
-      "mean_F": 0.29,
-      "max_dB": 0.9,
+      "mean_N": 0.46,
+      "mean_F": 0.37,
+      "max_dB": 1.01,
       "phase": 1.3
     },
     "Hold_ind_AC_edge2_h8mm": {
       "n": 15,
-      "mean_N": 0.23,
-      "mean_F": 0.09,
-      "max_dB": 1.09,
-      "phase": 1.1
+      "mean_N": 0.33,
+      "mean_F": 0.17,
+      "max_dB": 1.28,
+      "phase": 1.2
     },
     "Hold_ind_AC_edge2_R200": {
       "n": 15,
-      "mean_N": 0.13,
-      "mean_F": 0.45,
-      "max_dB": 1.05,
-      "phase": 0.8
+      "mean_N": 0.1,
+      "mean_F": 0.73,
+      "max_dB": 1.45,
+      "phase": 0.7
     },
     "Hold_ind_AC_edge2_sig2k": {
       "n": 9,
-      "mean_N": 0.35,
-      "mean_F": 0.29,
-      "max_dB": 0.68,
-      "phase": 1.2
+      "mean_N": 0.46,
+      "mean_F": 0.38,
+      "max_dB": 0.94,
+      "phase": 1.0
     },
     "Hold_ind_AC_edge2_sig40k": {
       "n": 9,
-      "mean_N": 0.16,
-      "mean_F": 0.1,
-      "max_dB": 0.65,
+      "mean_N": 0.36,
+      "mean_F": 0.29,
+      "max_dB": 0.96,
       "phase": 0.7
     },
     "E6_300_SegDG": {
@@ -415,9 +415,9 @@
     },
     "E6_300_TCDG": {
       "n": 88,
-      "mean_N": 0.42,
-      "mean_F": 0.32,
-      "max_dB": 2.03,
+      "mean_N": 0.63,
+      "mean_F": 0.52,
+      "max_dB": 2.29,
       "phase": 1.4
     },
     "E6_500_SegDG": {
@@ -429,47 +429,47 @@
     },
     "E6_500_TCDG": {
       "n": 120,
-      "mean_N": 0.76,
-      "mean_F": 0.34,
-      "max_dB": 6.18,
-      "phase": 7.9
+      "mean_N": 0.97,
+      "mean_F": 0.53,
+      "max_dB": 6.41,
+      "phase": 8.2
     },
     "M3_300_TCDG": {
       "n": 22,
-      "mean_N": 0.86,
-      "mean_F": 0.68,
-      "max_dB": 2.03,
+      "mean_N": 1.07,
+      "mean_F": 0.89,
+      "max_dB": 2.29,
       "phase": 2.4
     },
     "M3_500_TCDG": {
       "n": 30,
-      "mean_N": 1.5,
-      "mean_F": 0.72,
-      "max_dB": 6.18,
-      "phase": 21.5
+      "mean_N": 1.7,
+      "mean_F": 0.9,
+      "max_dB": 6.41,
+      "phase": 21.8
     },
     "Refine_Unif48": {
       "n": 48,
-      "mean_N": 0.56,
-      "mean_F": 0.42,
-      "max_dB": 2.47,
+      "mean_N": 0.75,
+      "mean_F": 0.61,
+      "max_dB": 2.69,
       "phase": 1.5
     },
     "Refine_NonUnif64": {
       "n": 28,
-      "mean_N": 0.56,
-      "mean_F": 0.39,
-      "max_dB": 2.54,
-      "phase": 1.6
+      "mean_N": 0.9,
+      "mean_F": 0.72,
+      "max_dB": 2.92,
+      "phase": 1.9
     }
   },
   "fig5_physics": {
-    "f_cross_MHz": 5.47,
+    "f_cross_MHz": 5.35,
     "max_ud90_over_ud0_dB": 13.75,
-    "max_ud0_over_ud90_dB": 1.28,
+    "max_ud0_over_ud90_dB": 1.44,
     "rc500_lift_100kHz_dB": 15.65,
-    "lc2nh_lift_30to300MHz_min_dB": 0.63,
-    "lc2nh_lift_30to300MHz_max_dB": 0.83
+    "lc2nh_lift_30to300MHz_min_dB": 0.65,
+    "lc2nh_lift_30to300MHz_max_dB": 0.86
   },
   "seam_elevation_10to300MHz_dB": [
     8.34,

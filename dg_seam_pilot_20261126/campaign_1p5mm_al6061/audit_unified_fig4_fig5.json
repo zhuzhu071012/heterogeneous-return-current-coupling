@@ -4,48 +4,48 @@
       "x_ret_mm": 60.0,
       "I_ret_feko_mA": 5.813,
       "I_ret_feko_deg": 128.47,
-      "I_ret_tc_mA": 5.781,
-      "I_ret_tc_deg": 128.5,
-      "I_ret_mag_err_pct": -0.55,
-      "I_ret_cplx_err_pct": 0.55,
+      "I_ret_tc_mA": 5.808,
+      "I_ret_tc_deg": 128.72,
+      "I_ret_mag_err_pct": -0.09,
+      "I_ret_cplx_err_pct": 0.44,
       "bridges": [
         {
           "name": "S1 Top (+40 mm)",
           "feko_mA": 2.34,
           "feko_deg": 125.01,
-          "tc_mA": 2.285,
-          "tc_deg": 124.96,
-          "mag_err_pct": -2.36,
-          "ph_err_deg": -0.06,
-          "cplx_err_pct": 2.367
+          "tc_mA": 2.291,
+          "tc_deg": 125.25,
+          "mag_err_pct": -2.09,
+          "ph_err_deg": 0.23,
+          "cplx_err_pct": 2.128
         },
         {
           "name": "S1 Bot (-40 mm)",
           "feko_mA": 3.772,
           "feko_deg": 127.99,
-          "tc_mA": 3.772,
-          "tc_deg": 128.03,
-          "mag_err_pct": 0.01,
-          "ph_err_deg": 0.04,
-          "cplx_err_pct": 0.064
+          "tc_mA": 3.79,
+          "tc_deg": 128.21,
+          "mag_err_pct": 0.5,
+          "ph_err_deg": 0.22,
+          "cplx_err_pct": 0.625
         }
       ],
       "banks": [
         {
           "name": "Al bank [109, 119] mm",
           "peak_feko_mA": 2.88,
-          "peak_tc_mA": 2.913,
-          "peak_err_pct": 1.16,
-          "cplx_L2_pct": 10.41,
-          "cplx_corr": 0.9946
+          "peak_tc_mA": 3.027,
+          "peak_err_pct": 5.13,
+          "cplx_L2_pct": 10.53,
+          "cplx_corr": 0.9951
         },
         {
           "name": "CFRP bank [121, 131] mm",
           "peak_feko_mA": 2.827,
-          "peak_tc_mA": 2.912,
-          "peak_err_pct": 3.02,
-          "cplx_L2_pct": 10.82,
-          "cplx_corr": 0.9942
+          "peak_tc_mA": 2.998,
+          "peak_err_pct": 6.07,
+          "cplx_L2_pct": 11.12,
+          "cplx_corr": 0.9946
         }
       ]
     },
@@ -53,74 +53,74 @@
       "x_ret_mm": 50.0,
       "I_ret_feko_mA": 5.536,
       "I_ret_feko_deg": 127.03,
-      "I_ret_tc_mA": 5.552,
-      "I_ret_tc_deg": 127.34,
-      "I_ret_mag_err_pct": 0.28,
-      "I_ret_cplx_err_pct": 0.62,
+      "I_ret_tc_mA": 5.588,
+      "I_ret_tc_deg": 127.62,
+      "I_ret_mag_err_pct": 0.93,
+      "I_ret_cplx_err_pct": 1.39,
       "bridges": [
         {
           "name": "Seam1 Top (+40 mm @ 80)",
           "feko_mA": 2.205,
           "feko_deg": 124.06,
-          "tc_mA": 2.173,
-          "tc_deg": 124.4,
-          "mag_err_pct": -1.44,
-          "ph_err_deg": 0.34,
-          "cplx_err_pct": 1.555
+          "tc_mA": 2.188,
+          "tc_deg": 124.74,
+          "mag_err_pct": -0.75,
+          "ph_err_deg": 0.68,
+          "cplx_err_pct": 1.4
         },
         {
           "name": "Seam1 Bot (-40 mm @ 80)",
           "feko_mA": 3.517,
           "feko_deg": 127.5,
-          "tc_mA": 3.54,
-          "tc_deg": 127.8,
-          "mag_err_pct": 0.63,
-          "ph_err_deg": 0.3,
-          "cplx_err_pct": 0.82
+          "tc_mA": 3.56,
+          "tc_deg": 128.03,
+          "mag_err_pct": 1.2,
+          "ph_err_deg": 0.53,
+          "cplx_err_pct": 1.518
         },
         {
           "name": "Seam2 Ctr (  0 mm @ 160)",
           "feko_mA": 5.98,
           "feko_deg": 124.14,
-          "tc_mA": 5.957,
-          "tc_deg": 124.47,
-          "mag_err_pct": -0.37,
-          "ph_err_deg": 0.33,
-          "cplx_err_pct": 0.691
+          "tc_mA": 5.993,
+          "tc_deg": 124.74,
+          "mag_err_pct": 0.21,
+          "ph_err_deg": 0.61,
+          "cplx_err_pct": 1.081
         }
       ],
       "banks": [
         {
           "name": "Seam1 Al bank [69, 79] mm",
           "peak_feko_mA": 2.701,
-          "peak_tc_mA": 2.717,
-          "peak_err_pct": 0.57,
-          "cplx_L2_pct": 11.42,
-          "cplx_corr": 0.9937
+          "peak_tc_mA": 2.781,
+          "peak_err_pct": 2.96,
+          "cplx_L2_pct": 10.73,
+          "cplx_corr": 0.9944
         },
         {
           "name": "Seam1 CFRP bank [81, 91] mm",
           "peak_feko_mA": 2.665,
-          "peak_tc_mA": 2.679,
-          "peak_err_pct": 0.51,
-          "cplx_L2_pct": 12.29,
-          "cplx_corr": 0.9928
+          "peak_tc_mA": 2.754,
+          "peak_err_pct": 3.34,
+          "cplx_L2_pct": 11.38,
+          "cplx_corr": 0.9936
         },
         {
           "name": "Seam2 CFRP bank [149, 159] mm",
           "peak_feko_mA": 4.098,
-          "peak_tc_mA": 4.377,
-          "peak_err_pct": 6.79,
-          "cplx_L2_pct": 22.87,
-          "cplx_corr": 0.9738
+          "peak_tc_mA": 4.465,
+          "peak_err_pct": 8.94,
+          "cplx_L2_pct": 21.94,
+          "cplx_corr": 0.9768
         },
         {
           "name": "Seam2 Al bank [161, 171] mm",
           "peak_feko_mA": 4.228,
-          "peak_tc_mA": 4.505,
-          "peak_err_pct": 6.55,
-          "cplx_L2_pct": 21.16,
-          "cplx_corr": 0.9778
+          "peak_tc_mA": 4.581,
+          "peak_err_pct": 8.35,
+          "cplx_L2_pct": 20.43,
+          "cplx_corr": 0.9802
         }
       ]
     },
@@ -128,58 +128,58 @@
       "x_ret_mm": 60.0,
       "I_ret_feko_mA": 6.126,
       "I_ret_feko_deg": 130.59,
-      "I_ret_tc_mA": 6.105,
-      "I_ret_tc_deg": 130.66,
-      "I_ret_mag_err_pct": -0.34,
-      "I_ret_cplx_err_pct": 0.36,
+      "I_ret_tc_mA": 6.119,
+      "I_ret_tc_deg": 130.78,
+      "I_ret_mag_err_pct": -0.11,
+      "I_ret_cplx_err_pct": 0.34,
       "bridges": [
         {
           "name": "B1 Bot (-45 mm)",
           "feko_mA": 2.442,
           "feko_deg": 129.95,
-          "tc_mA": 2.411,
-          "tc_deg": 130.0,
-          "mag_err_pct": -1.25,
-          "ph_err_deg": 0.05,
-          "cplx_err_pct": 1.258
+          "tc_mA": 2.418,
+          "tc_deg": 130.12,
+          "mag_err_pct": -0.98,
+          "ph_err_deg": 0.16,
+          "cplx_err_pct": 1.023
         },
         {
           "name": "B2 Mid (+10 mm)",
           "feko_mA": 3.428,
           "feko_deg": 128.82,
-          "tc_mA": 3.519,
-          "tc_deg": 128.86,
-          "mag_err_pct": 2.66,
-          "ph_err_deg": 0.04,
-          "cplx_err_pct": 2.659
+          "tc_mA": 3.543,
+          "tc_deg": 128.94,
+          "mag_err_pct": 3.35,
+          "ph_err_deg": 0.12,
+          "cplx_err_pct": 3.357
         },
         {
           "name": "B3 Top (+45 mm)",
           "feko_mA": 0.522,
           "feko_deg": 125.68,
-          "tc_mA": 0.43,
-          "tc_deg": 125.31,
-          "mag_err_pct": -17.59,
-          "ph_err_deg": -0.38,
-          "cplx_err_pct": 17.599
+          "tc_mA": 0.413,
+          "tc_deg": 125.59,
+          "mag_err_pct": -20.89,
+          "ph_err_deg": -0.1,
+          "cplx_err_pct": 20.889
         }
       ],
       "banks": [
         {
           "name": "Al bank [109, 119] mm",
           "peak_feko_mA": 2.984,
-          "peak_tc_mA": 3.012,
-          "peak_err_pct": 0.94,
-          "cplx_L2_pct": 14.09,
-          "cplx_corr": 0.99
+          "peak_tc_mA": 3.12,
+          "peak_err_pct": 4.54,
+          "cplx_L2_pct": 13.91,
+          "cplx_corr": 0.991
         },
         {
           "name": "CFRP bank [121, 131] mm",
           "peak_feko_mA": 2.926,
-          "peak_tc_mA": 2.997,
-          "peak_err_pct": 2.43,
-          "cplx_L2_pct": 14.43,
-          "cplx_corr": 0.9896
+          "peak_tc_mA": 3.075,
+          "peak_err_pct": 5.1,
+          "cplx_L2_pct": 14.45,
+          "cplx_corr": 0.9904
         }
       ]
     }
@@ -187,27 +187,27 @@
   "noly_10_to_300MHz_mean_dB": 5.6,
   "m3_amp_phase_bounds": {
     "100MHz": {
-      "NEXT_dB_err": 0.5,
-      "NEXT_deg_err": 0.97,
-      "FEXT_dB_err": 0.47,
-      "FEXT_deg_err": 0.05
+      "NEXT_dB_err": 0.75,
+      "NEXT_deg_err": 1.22,
+      "FEXT_dB_err": 0.71,
+      "FEXT_deg_err": 0.18
     },
     "300MHz": {
-      "NEXT_dB_err": 2.03,
-      "NEXT_deg_err": 8.84,
-      "FEXT_dB_err": 0.79,
-      "FEXT_deg_err": 0.72
+      "NEXT_dB_err": 2.29,
+      "NEXT_deg_err": 9.4,
+      "FEXT_dB_err": 0.99,
+      "FEXT_deg_err": 0.88
     },
     "500MHz": {
-      "NEXT_dB_err": 6.18,
-      "NEXT_deg_err": 178.1,
-      "FEXT_dB_err": 0.92,
-      "FEXT_deg_err": 7.84
+      "NEXT_dB_err": 6.41,
+      "NEXT_deg_err": 177.08,
+      "FEXT_dB_err": 0.9,
+      "FEXT_deg_err": 10.03
     }
   },
   "isolated_Lc_toggle": {
-    "isolated_Lc2nH_30to300MHz_min_dB": 0.72,
-    "isolated_Lc2nH_30to300MHz_max_dB": 0.96,
-    "lumped_vs_sheet_500m_max_diff_dB": 0.127
+    "isolated_Lc2nH_30to300MHz_min_dB": 0.75,
+    "isolated_Lc2nH_30to300MHz_max_dB": 1.0,
+    "lumped_vs_sheet_500m_max_diff_dB": 0.133
   }
 }

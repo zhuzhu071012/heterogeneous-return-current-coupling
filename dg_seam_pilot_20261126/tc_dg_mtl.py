@@ -192,10 +192,21 @@ def terminal_admittance_mtl(Z, Y, length):
     gamma = np.where(gamma.real < 0.0, -gamma, gamma)
     invS = linalg.inv(S)
     w = gamma * length
-    e = np.exp(-w)
-    den = -np.expm1(-2.0 * w)
-    fc = gamma * (1.0 + e * e) / den
-    fs = 2.0 * gamma * e / den
+    small = np.abs(w) < 1e-4
+    fc = np.empty_like(w)
+    fs = np.empty_like(w)
+    if np.any(small):
+        ws = w[small]
+        w2 = ws * ws
+        fc[small] = (1.0 + w2 / 3.0 - (w2 * w2) / 45.0) / length
+        fs[small] = (1.0 - w2 / 6.0 + 7.0 * (w2 * w2) / 360.0) / length
+    reg = ~small
+    if np.any(reg):
+        wr = w[reg]
+        e = np.exp(-wr)
+        den = -np.expm1(-2.0 * wr)
+        fc[reg] = gamma[reg] * (1.0 + e * e) / den
+        fs[reg] = 2.0 * gamma[reg] * e / den
     A = linalg.solve(Z, (S * fc) @ invS)
     B = -linalg.solve(Z, (S * fs) @ invS)
     M = np.block([[A, B], [B, A]])
@@ -245,14 +256,15 @@ class SeamDGModel:
         self.L_all, self.C_all = build_section_lc(self.wire_y, self.wire_h, self.wire_r, self.strip_y, self.w_g, True)
         self.L_gnd, self.C_gnd = build_section_lc(self.wire_y, self.wire_h, self.wire_r, self.strip_y, self.w_g, False)
 
-        # Tributary longitudinal widths dx_eff for each cross-section node (left side & right side do NOT cross open gap!)
+        # Tributary longitudinal control-volume intervals [x_lo, x_hi] (exact non-overlapping partition!)
         self.dx_eff = np.zeros(self.n_nodes)
+        self.x_cell_center = np.zeros(self.n_nodes)
         for m in range(self.n_nodes):
-            # Left neighbor span (if not crossing the seam gap from R to L)
-            dl = (self.x_nodes[m] - self.x_nodes[m - 1]) if (m > 0 and m != self.idx_seam_R) else 0.0
-            dr = (self.x_nodes[m + 1] - self.x_nodes[m]) if (m < self.n_nodes - 1 and m != self.idx_seam_L) else 0.0
-            self.dx_eff[m] = 0.5 * (dl + dr)
-        # Note: each plate half has sum(dx_eff) == 0.119 m exactly!
+            xl = self.x_nodes[m] if (m == 0 or m == self.idx_seam_R) else 0.5 * (self.x_nodes[m - 1] + self.x_nodes[m])
+            xr = self.x_nodes[m] if (m == self.n_nodes - 1 or m == self.idx_seam_L) else 0.5 * (self.x_nodes[m] + self.x_nodes[m + 1])
+            self.dx_eff[m] = xr - xl
+            self.x_cell_center[m] = 0.5 * (xl + xr)
+        # Note: each plate half has sum(dx_eff) == 0.119 m with zero overlaps or gaps!
 
         # Precompute exact transverse partial inductance matrix L_y across all cross-sections (frequency-independent!)
         self.Ly = None
@@ -260,19 +272,8 @@ class SeamDGModel:
             centers = []
             widths = []
             for m in range(self.n_nodes):
-                xm = self.x_nodes[m]
+                xc = self.x_cell_center[m]
                 dxm = self.dx_eff[m]
-                # Shift center slightly inward at boundaries so patch lies inside plate
-                if m == 0:
-                    xc = 0.5 * dxm
-                elif m == self.idx_seam_L:
-                    xc = 0.119 - 0.5 * dxm
-                elif m == self.idx_seam_R:
-                    xc = 0.121 + 0.5 * dxm
-                elif m == self.n_nodes - 1:
-                    xc = 0.24 - 0.5 * dxm
-                else:
-                    xc = xm
                 for k in range(self.ng - 1):
                     yc = 0.5 * (self.strip_y[k] + self.strip_y[k + 1])
                     centers.append((xc, yc))

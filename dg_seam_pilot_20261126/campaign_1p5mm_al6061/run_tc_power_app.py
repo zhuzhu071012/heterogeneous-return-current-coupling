@@ -113,10 +113,12 @@ class PowerSignalTCDG:
         self.L_gnd, self.C_gnd = build_asym_section_lc(WIRE_Y, WIRE_H, WIRE_R, self.strip_y, self.w_g, False)
 
         self.dx_eff = np.zeros(self.n_nodes)
+        self.x_cell_center = np.zeros(self.n_nodes)
         for m in range(self.n_nodes):
-            dl = (self.x_nodes[m] - self.x_nodes[m - 1]) if (m > 0 and m != self.idx_seam_R) else 0.0
-            dr = (self.x_nodes[m + 1] - self.x_nodes[m]) if (m < self.n_nodes - 1 and m != self.idx_seam_L) else 0.0
-            self.dx_eff[m] = 0.5 * (dl + dr)
+            xl = self.x_nodes[m] if (m == 0 or m == self.idx_seam_R) else 0.5 * (self.x_nodes[m - 1] + self.x_nodes[m])
+            xr = self.x_nodes[m] if (m == self.n_nodes - 1 or m == self.idx_seam_L) else 0.5 * (self.x_nodes[m] + self.x_nodes[m + 1])
+            self.dx_eff[m] = xr - xl
+            self.x_cell_center[m] = 0.5 * (xl + xr)
 
         self.Ly = None
         if include_transverse:
@@ -125,9 +127,7 @@ class PowerSignalTCDG:
             else:
                 centers, widths = [], []
                 for m in range(self.n_nodes):
-                    xm, dxm = self.x_nodes[m], self.dx_eff[m]
-                    xc = 0.5 * dxm if m == 0 else (0.119 - 0.5 * dxm if m == self.idx_seam_L else
-                         (0.121 + 0.5 * dxm if m == self.idx_seam_R else (0.24 - 0.5 * dxm if m == self.n_nodes - 1 else xm)))
+                    xc, dxm = self.x_cell_center[m], self.dx_eff[m]
                     for k in range(self.ng - 1):
                         centers.append((xc, 0.5 * (self.strip_y[k] + self.strip_y[k + 1])))
                         widths.append((dxm, self.w_g))

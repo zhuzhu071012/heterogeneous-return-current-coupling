@@ -57,7 +57,7 @@ class UnifiedSingleSeamModel:
     """Single-seam TC-DG-MTL supporting all 4 ablation stages, orthotropic sigma, Zc, and non-uniform strips."""
 
     def __init__(self, strip_edges=None, ng=48, n_sub_half=8, wire_h=0.004,
-                 mode_trans='full', shared_Ly=None):
+                 mode_trans='full', shared_Ly=None, *, unclipped=False):
         """mode_trans: 'none' (Seg-DG), 'noLy', 'diagLy', 'full'."""
         self.W = 0.120
         self.t_g = T_G
@@ -73,6 +73,11 @@ class UnifiedSingleSeamModel:
         self.wire_r = 0.00055
         self.arm_r = 0.000055
         self.mode_trans = mode_trans
+        self.unclipped = unclipped
+        self._unbroken = None
+        self._n_sub_half = n_sub_half
+        if unclipped and shared_Ly is not None:
+            raise ValueError("Cannot reuse a clipped inductance matrix on a continuous plate")
 
         u = np.linspace(0.0, 1.0, n_sub_half + 1)
         s_grid = 0.5 * (1.0 - np.cos(np.pi * u))
@@ -89,29 +94,21 @@ class UnifiedSingleSeamModel:
         self.L_gnd, self.C_gnd = self._build_lc_general(self.strip_y, self.strip_w, False)
 
         self.dx_eff = np.zeros(self.n_nodes)
+        self.x_cell_center = np.zeros(self.n_nodes)
         for m in range(self.n_nodes):
-            dl = (self.x_nodes[m] - self.x_nodes[m - 1]) if (m > 0 and m != self.idx_seam_R) else 0.0
-            dr = (self.x_nodes[m + 1] - self.x_nodes[m]) if (m < self.n_nodes - 1 and m != self.idx_seam_L) else 0.0
-            self.dx_eff[m] = 0.5 * (dl + dr)
+            xl = self.x_nodes[m] if (m == 0 or (not unclipped and m == self.idx_seam_R)) else 0.5 * (self.x_nodes[m - 1] + self.x_nodes[m])
+            xr = self.x_nodes[m] if (m == self.n_nodes - 1 or (not unclipped and m == self.idx_seam_L)) else 0.5 * (self.x_nodes[m] + self.x_nodes[m + 1])
+            self.dx_eff[m] = xr - xl
+            self.x_cell_center[m] = 0.5 * (xl + xr)
 
         self.Ly = None
-        if mode_trans in ('diagLy', 'full'):
+        if mode_trans in ('diagLy', 'stationLy', 'nocrossLy', 'full'):
             if shared_Ly is not None:
                 self.Ly = shared_Ly
             else:
                 centers, widths = [], []
                 for m in range(self.n_nodes):
-                    xm, dxm = self.x_nodes[m], self.dx_eff[m]
-                    if m == 0:
-                        xc = 0.5 * dxm
-                    elif m == self.idx_seam_L:
-                        xc = 0.119 - 0.5 * dxm
-                    elif m == self.idx_seam_R:
-                        xc = 0.121 + 0.5 * dxm
-                    elif m == self.n_nodes - 1:
-                        xc = 0.24 - 0.5 * dxm
-                    else:
-                        xc = xm
+                    xc, dxm = self.x_cell_center[m], self.dx_eff[m]
                     for k in range(self.ng - 1):
                         yc = 0.5 * (self.strip_y[k] + self.strip_y[k + 1])
                         centers.append((xc, yc))
@@ -120,10 +117,11 @@ class UnifiedSingleSeamModel:
 
         self.L_arm = (MU0 * 0.0011 / (2.0 * np.pi)) * (np.log(2.0 * 0.0011 / self.arm_r) - 1.0)
         self.L_gnd_lead = (MU0 * self.wire_h / (2.0 * np.pi)) * (np.log(2.0 * self.wire_h / self.arm_r) - 1.0)
-        self.contact_strips = {
-            0: np.argsort(np.abs(self.strip_y - (-0.01)))[:2],
-            1: np.argsort(np.abs(self.strip_y - (+0.01)))[:2],
-        }
+        # Fixed 5-mm injection window centered at y = +/- 10 mm (width-weighted conductance, mesh-invariant!)
+        self.contact_strips = {}
+        for p_idx, y_c in ((0, -0.01), (1, +0.01)):
+            in_win = np.flatnonzero(np.abs(self.strip_y - y_c) < 0.0025 + 1e-12)
+            self.contact_strips[p_idx] = in_win if len(in_win) > 0 else np.argsort(np.abs(self.strip_y - y_c))[:2]
         self._bridge_lc_cache = {}
         self._ytrans_cache = {}
 
@@ -196,7 +194,21 @@ class UnifiedSingleSeamModel:
 
     def solve(self, seam_type, f_Hz, sig_L_xy=(SIG_AL, SIG_AL), sig_R_xy=(SIG_CF, SIG_CF),
               sig_B=SIG_AL, R_load=50.0, Zc_extra_per_fastener=0.0,
-              extract_currents=False, check_algebraic=False):
+              extract_currents=False, check_algebraic=False, *, end_ties=None, clip_virtual=False):
+        """Continuous plates tile the full length. clip_virtual is only for the legacy sensitivity test.
+        end_ties=None preserves each baseline. Override it to hold the end network fixed.
+        """
+        if self.unclipped and (seam_type != 'continuous' or clip_virtual):
+            raise ValueError("Unclipped geometry requires a continuous sheet")
+        if seam_type == 'continuous' and not self.unclipped and not clip_virtual and self.mode_trans != 'none':
+            if self._unbroken is None:
+                self._unbroken = UnifiedSingleSeamModel(strip_edges=self.strip_edges,
+                    n_sub_half=self._n_sub_half, wire_h=self.wire_h,
+                    mode_trans=self.mode_trans, unclipped=True)
+            return self._unbroken.solve(seam_type, f_Hz, sig_L_xy, sig_R_xy, sig_B, R_load,
+                Zc_extra_per_fastener, extract_currents, check_algebraic, end_ties=end_ties)
+        if end_ties is None:
+            end_ties = self.mode_trans == 'none' 
         omega = 2.0 * np.pi * f_Hz
         # UNIFIED FEKO SK3 one-sided thin-sheet impedance: two_sided=False
         Zs_Lx = sheet_surface_impedance(f_Hz, sig_L_xy[0], self.t_g, False)
@@ -238,8 +250,11 @@ class UnifiedSingleSeamModel:
                     Z = 1j * omega * L_b.copy()
                     diag_b = Zs_B / self.strip_w[bidx]
                     if Zc_extra_per_fastener != 0.0:
-                        # Add Zc_extra per 5-mm fastener uniformly across its constituent strips
-                        diag_b = diag_b + (Zc_extra_per_fastener / dx) * (0.005 / self.strip_w[bidx])
+                        # Group contiguous bridge strips into individual fasteners so arbitrary w_f is exact
+                        splits = np.where(np.diff(bidx) > 1)[0] + 1
+                        for grp in np.split(np.arange(len(bidx)), splits):
+                            wf = float(np.sum(self.strip_w[bidx[grp]]))
+                            diag_b[grp] = diag_b[grp] + (Zc_extra_per_fastener / dx) * (wf / self.strip_w[bidx[grp]])
                     Z[4:, 4:] += np.diag(diag_b)
                     Y = 1j * omega * C_b
                     Y_sec = terminal_admittance_mtl(Z, Y, dx)
@@ -294,6 +309,24 @@ class UnifiedSingleSeamModel:
                     z_diag = Z_int_diag + 1j * omega * np.diag(self.Ly)
                     Z_y_mat = np.diag(z_diag)
                     Y_trans = (A_y_sp.T @ sparse.diags(1.0 / z_diag) @ A_y_sp).toarray()
+                elif self.mode_trans == 'stationLy':
+                    nb = self.ng - 1
+                    stat_ids = np.repeat(np.arange(self.n_nodes), nb)
+                    Ly_stat = self.Ly * (stat_ids[:, None] == stat_ids[None, :])
+                    Z_y_mat = np.diag(Z_int_diag) + 1j * omega * Ly_stat
+                    # Block-diagonal solve: M independent (ng-1)x(ng-1) solves
+                    Z_inv = np.zeros_like(Z_y_mat)
+                    for m_b in range(self.n_nodes):
+                        s0, s1 = m_b * nb, (m_b + 1) * nb
+                        Z_inv[s0:s1, s0:s1] = linalg.inv(Z_y_mat[s0:s1, s0:s1], overwrite_a=False)
+                    Y_trans = (A_y_sp.T @ (A_y_sp.T @ Z_inv.T).T)
+                elif self.mode_trans == 'nocrossLy':
+                    nb = self.ng - 1
+                    side_ids = np.repeat(np.arange(self.n_nodes) <= self.idx_seam_L, nb)
+                    Ly_nc = self.Ly * (side_ids[:, None] == side_ids[None, :])
+                    Z_y_mat = np.diag(Z_int_diag) + 1j * omega * Ly_nc
+                    Z_inv = linalg.inv(Z_y_mat, overwrite_a=False)
+                    Y_trans = (A_y_sp.T @ (A_y_sp.T @ Z_inv.T).T)
                 else:
                     Z_y_mat = np.diag(Z_int_diag) + 1j * omega * self.Ly
                     Z_inv = linalg.inv(Z_y_mat, overwrite_a=False)
@@ -304,7 +337,7 @@ class UnifiedSingleSeamModel:
                 Y_glob += Y_trans
             else:
                 Y_glob += 0.5 * (Y_trans + Y_trans.T)
-        else:
+        if end_ties:
             Rg = 0.001
             Y_star = (np.eye(self.ng) - np.ones((self.ng, self.ng)) / self.ng) / Rg
             for m in (0, self.n_nodes - 1):
@@ -435,22 +468,18 @@ class UnifiedMultiSeamModel:
         self.L_gnd, self.C_gnd = build_section_lc(self.wire_y, self.wire_h, self.wire_r, self.strip_y, self.w_g, False)
 
         self.dx_eff = np.zeros(self.n_nodes)
+        self.x_cell_center = np.zeros(self.n_nodes)
         for m in range(self.n_nodes):
-            dl = (self.x_nodes[m] - self.x_nodes[m - 1]) if (m > 0 and m not in seam_R_set) else 0.0
-            dr = (self.x_nodes[m + 1] - self.x_nodes[m]) if (m < self.n_nodes - 1 and m not in seam_L_set) else 0.0
-            self.dx_eff[m] = 0.5 * (dl + dr)
+            xl = self.x_nodes[m] if (m == 0 or m in seam_R_set) else 0.5 * (self.x_nodes[m - 1] + self.x_nodes[m])
+            xr = self.x_nodes[m] if (m == self.n_nodes - 1 or m in seam_L_set) else 0.5 * (self.x_nodes[m] + self.x_nodes[m + 1])
+            self.dx_eff[m] = xr - xl
+            self.x_cell_center[m] = 0.5 * (xl + xr)
 
         self.Ly = None
         if self.include_transverse:
             centers, widths = [], []
             for m in range(self.n_nodes):
-                xm, dxm = self.x_nodes[m], self.dx_eff[m]
-                if m == 0 or m in seam_R_set:
-                    xc = xm + 0.5 * dxm
-                elif m == self.n_nodes - 1 or m in seam_L_set:
-                    xc = xm - 0.5 * dxm
-                else:
-                    xc = xm
+                xc, dxm = self.x_cell_center[m], self.dx_eff[m]
                 for k in range(self.ng - 1):
                     centers.append((xc, 0.5 * (self.strip_y[k] + self.strip_y[k + 1])))
                     widths.append((dxm, self.w_g))
@@ -620,18 +649,33 @@ class UnifiedMultiSeamModel:
 
 
 def build_nonunif64_edges():
-    """Same 64-strip non-uniform mesh graded to 0.5 mm around fasteners & wires."""
-    # Exact match to run_tc_dg_nonuniform.py (64 strips spanning [-60, +60] mm)
-    pts = [
-        np.linspace(-0.060, -0.045, 4),
-        np.linspace(-0.045, -0.035, 11)[1:],   # 1 mm near -40 mm fastener
-        np.linspace(-0.035, -0.015, 6)[1:],
-        np.linspace(-0.015, +0.015, 25)[1:],   # 1.25 mm around wires & center fastener
-        np.linspace(+0.015, +0.035, 6)[1:],
-        np.linspace(+0.035, +0.045, 11)[1:],   # 1 mm near +40 mm fastener
-        np.linspace(+0.045, +0.060, 4)[1:],
-    ]
-    edges = np.unique(np.round(np.concatenate(pts), 9))
+    """True 64-strip non-uniform mesh graded to 0.5 mm at fastener edges with EXACT bridge boundaries
+    at +/-42.5, +/-37.5, +/-2.5 mm and EXACT 5-mm injection windows at +/-12.5, +/-7.5 mm."""
+    # Exact 64 strips (65 edges) symmetric about y = 0:
+    # Half-plate [0, 60] mm -> 32 strips:
+    #   [0, 2.5]    : 2 strips of 1.25 mm (exact center bridge half)
+    #   [2.5, 7.5]  : 4 strips of 1.25 mm
+    #   [7.5, 12.5] : 4 strips of 1.25 mm (exact 5-mm ground-pin injection window!)
+    #   [12.5, 35.0]: 9 strips of 2.50 mm
+    #   [35.0, 37.5]: 2 strips of 1.25 mm
+    #   [37.5, 38.5]: 2 strips of 0.50 mm (0.5 mm refinement at inner edge of edge2 bridge!)
+    #   [38.5, 41.5]: 2 strips of 1.50 mm (bridge interior)
+    #   [41.5, 42.5]: 2 strips of 0.50 mm (0.5 mm refinement at outer edge of edge2 bridge!)
+    #   [42.5, 45.0]: 2 strips of 1.25 mm
+    #   [45.0, 60.0]: 3 strips of 5.00 mm
+    # Total on [0, 60] mm = 2+4+4+9+2+2+2+2+2+3 = 32 strips -> 64 strips total!
+    pos = np.concatenate([
+        np.linspace(0.0, 0.0125, 11),
+        np.linspace(0.0125, 0.0350, 10)[1:],
+        np.linspace(0.0350, 0.0375, 3)[1:],
+        np.linspace(0.0375, 0.0385, 3)[1:],
+        np.linspace(0.0385, 0.0415, 3)[1:],
+        np.linspace(0.0415, 0.0425, 3)[1:],
+        np.linspace(0.0425, 0.0450, 3)[1:],
+        np.linspace(0.0450, 0.0600, 4)[1:],
+    ])
+    edges = np.unique(np.round(np.concatenate([-pos[::-1], pos]), 9))
+    assert len(edges) == 65, f'Expected 64 strips (65 edges), got {len(edges)-1}'
     return edges
 
 
@@ -985,9 +1029,9 @@ def main():
     np.savez_compressed(CAMP / 'feko_1p5mm_current_maps_ld50.npz', **fk_ld50_cur)
     print(f'[5/7] True 50-Ohm FEKO LD50 current maps saved ({time.perf_counter()-t0:.1f}s)', flush=True)
 
-    # --- 6. NonUnif64 Refinement Check + Algebraic Checks + Surface PEEC (SK3) ---
+    # --- 6. True NonUnif64 Transverse Refinement (fixed M=20, 0.5-mm min) + Algebraic Checks + Surface PEEC (SK3) ---
     nu_edges = build_nonunif64_edges()
-    nu_mod = UnifiedSingleSeamModel(strip_edges=nu_edges, n_sub_half=10, wire_h=0.004, mode_trans='full')
+    nu_mod = UnifiedSingleSeamModel(strip_edges=nu_edges, n_sub_half=8, wire_h=0.004, mode_trans='full')
     nu_rows = []
     for case, sL, sR, seam, flist in [
         ('AA_edge2',   SIG_AL, SIG_AL, 'edge2',   f_4),

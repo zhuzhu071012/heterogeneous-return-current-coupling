@@ -29,7 +29,7 @@ plt.rcParams.update({
 def make_fig1():
     fig, (ax1, ax2, ax3) = plt.subplots(
         1, 3, figsize=(7.16, 2.75),
-        gridspec_kw={'width_ratios': [1.08, 0.96, 1.04], 'wspace': 0.14}
+        gridspec_kw={'width_ratios': [1.08, 0.96, 1.04], 'wspace': 0.18}
     )
 
     # =========================================================================
@@ -95,17 +95,17 @@ def make_fig1():
     # =========================================================================
     ax = ax2
     ax.set_xlim(0, 10); ax.set_ylim(0, 10); ax.axis('off')
-    ax.set_title('(b) Conventional DG-MTL / Seg-DG', fontweight='bold', fontsize=8.4, pad=4)
+    ax.set_title('(b) Conventional DG [1] / Seg-DG', fontweight='bold', fontsize=8.0, pad=4)
 
     # Top cross-section: touching buried circular ground cylinders (d_g = t_g, z = -t_g/2)
     ax.add_patch(Rectangle((0.30, 7.35), 9.40, 2.30, fc='#fafafa', ec='#aaaaaa', lw=0.65, ls='--'))
-    ax.text(5.0, 9.48, 'Cylinders ($d_g=t_g$, $z^{\\mathrm{lon}}_{\\mathrm{cyl}}$)', ha='center', va='top', fontsize=6.3, style='italic', color='#222222')
+    ax.text(5.0, 9.52, 'Orig. DG: cyls. ($d_g=t_g$, $z^{\\mathrm{lon}}_{\\mathrm{cyl}}$)', ha='center', va='top', fontsize=6.0, style='italic', color='#222222')
     for xc in np.linspace(1.3, 8.7, 13):
-        ax.add_patch(Circle((xc, 8.06), 0.21, fc='#bdd7e7', ec='#2171b5', lw=0.65, zorder=4))
+        ax.add_patch(Circle((xc, 8.14), 0.19, fc='#bdd7e7', ec='#2171b5', lw=0.65, zorder=4))
     for xw, col in [(3.4, '#c02020'), (4.0, '#c02020'), (6.0, '#1f77b4'), (6.6, '#1f77b4')]:
-        ax.add_patch(Circle((xw, 8.72), 0.14, fc=col, ec='black', lw=0.55, zorder=5))
-    ax.text(5.0, 7.43, 'Thin-wire log ($\\mathbf{L}^{\\mathrm{lon}}_{\\mathrm{DG}},\\mathbf{C}^{\\mathrm{lon}}_{\\mathrm{DG}}$)',
-            ha='center', va='bottom', fontsize=6.0, color='#08306b')
+        ax.add_patch(Circle((xw, 8.78), 0.13, fc=col, ec='black', lw=0.55, zorder=5))
+    ax.text(5.0, 7.42, 'Sec. III Seg-DG: flat strips, $\\mathbf{Y}_{y,n}=\\mathbf{0}$',
+            ha='center', va='bottom', fontsize=5.8, color='#08306b')
 
     # Main plan schematic: isolated 1D longitudinal cylinders + end-only Y_g + open seam
     ax.add_patch(Rectangle((0.40, 0.95), 9.20, 5.70, fc='#f8fbfe', ec='#9ecae1', lw=0.75, ls='--'))

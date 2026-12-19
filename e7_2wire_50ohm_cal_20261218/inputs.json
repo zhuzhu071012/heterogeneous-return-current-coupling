@@ -1,0 +1,22 @@
+{
+  "Measurement20261218\\C1_Al_Fulll_FEXT_50Ohm_Cal.s2p": "59c99936f61e8703d8485c6fdfcbac46e7a59d91c4ec2e7cec7cc425cefbd0c9",
+  "Measurement20261218\\C1_Al_Fulll_NEXT_50Ohm_Cal.s2p": "5b30ef2c6413090b629cd1804a9cdca843c74d16f93fe5ff4f81f5d926a4a426",
+  "Measurement20261218\\C1_Al_Fulll_Thru1_50Ohm_Cal.jpg": "1b604bc0f1a5ef710f1c3855e593a6b06a1722060aec299a21b70c30d0e33258",
+  "Measurement20261218\\C1_Al_Fulll_Thru1_50Ohm_Cal.s2p": "2823b2db6328c1ab429c106a49f28119ab380ce152a80b487141beb53b5651f5",
+  "Measurement20261218\\C1_Al_Fulll_Thru2_50Ohm_Cal.s2p": "7a289d06657877d280ce6424679a1b58412189a05c7218e831e03737be0c2baa",
+  "Measurement20261218\\C2_nobond_FEXT_50Ohm_Cal.s2p": "1d72983ae28d62aafadba19b02469831ee5ca0be07722aa5991c105d6016ad4b",
+  "Measurement20261218\\C2_nobond_NEXT_50Ohm_Cal.s2p": "902d64118136b33a42fc1cecbf64611b358ef9daefc3f80ad83e92a60c1e28ff",
+  "Measurement20261218\\C2_nobond_thru1_50Ohm_Cal.s2p": "b4d27cab9ffb30cf3a9e7cbd4d5691b66726a0a92251c30a7b40c6bd99af2389",
+  "Measurement20261218\\C2_nobond_thru2_50Ohm_Cal.s2p": "d32474ad4e5bb764bc041d37e726e1c99aca47a89ecc4000a0630ad715c6425d",
+  "Measurement20261218\\C3_AC_Edge2_FEXT_50Ohm_Cal.s2p": "ebc1e9d4f7d73d43a845cb95fae8830fa3e9c8ede3048aebf18e19f1899084a2",
+  "Measurement20261218\\C3_AC_Edge2_NEXT_50Ohm_Cal.s2p": "d249fac28651027246e10e7b03474c359746b6a9158c9eef42dfef440ac9a3b0",
+  "Measurement20261218\\C3_AC_Edge2_Thru1_50Ohm_Cal.s2p": "b799166a37fe992ed5c66520a2fa53a623b7ce1924aa2282eff443a2a0bc31da",
+  "Measurement20261218\\C3_AC_Edge2_Thru2_50Ohm_Cal.s2p": "2c758f91052a48fff6196a1c4cebd3e42357ed916947b2b7fd181d68bd0e8d09",
+  "Measurement20261218\\C4_AC_Center2_FEXT_50Ohm_Cal.s2p": "51dbe37c4df5855bff508c673c37662ccd4aa8231d6ecdb4af9699c996fb9d81",
+  "Measurement20261218\\C4_AC_Center2_NEXT_50Ohm_Cal.s2p": "ed50f52b75d8a61d49e3eea96f694c920317b6bba534e2e085ffc2c4af389b7c",
+  "Measurement20261218\\C4_AC_Center2_Thru1_50Ohm_Cal.s2p": "499228d3dd67b4687703f1c8890ef15b4e2d2a043eb7b870b597e41a993f7afa",
+  "Measurement20261218\\C4_AC_Center2_Thru2_50Ohm_Cal.s2p": "f038e5f8df7fd5a0487f16bb161e8903ef349cf6b0b3fbc66557771888f9183e",
+  "dg_seam_pilot_20261126\\generate_e7_cad.py": "2ae583e6e409fb2d469c4ca5ef2d3a7e5633d5a2765cc2fc8279cec38494f28d",
+  "dg_seam_pilot_20261126\\tc_dg_mtl.py": "5e80816d28d62c42274195295da58f7767a1810ea1bbb50e60079452993e1a2e",
+  "e7_pilot_2wire_open_20261214\\tc_dg_mtl_2wire_open.py": "ed3668ed7f909dbf3d38aef2fed8c03da72ab1b67204303d626a7ab353b18b91"
+}

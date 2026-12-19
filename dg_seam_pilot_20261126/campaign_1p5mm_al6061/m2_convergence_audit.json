@@ -4,34 +4,34 @@
       "f_MHz": 10,
       "M1_NEXT_dB": -38.285,
       "M2_NEXT_dB": -38.507,
-      "TC_NEXT_dB": -38.337,
+      "TC_NEXT_dB": -38.486,
       "diff_M2_M1_NEXT_dB": 0.223,
       "diff_M2_M1_FEXT_dB": 0.226,
       "diff_M2_M1_deg": 0.22,
-      "err_TC_vs_M1_dB": 0.053,
-      "err_TC_vs_M2_dB": 0.17
+      "err_TC_vs_M1_dB": 0.201,
+      "err_TC_vs_M2_dB": 0.021
     },
     {
       "f_MHz": 100,
       "M1_NEXT_dB": -30.704,
       "M2_NEXT_dB": -30.961,
-      "TC_NEXT_dB": -30.846,
+      "TC_NEXT_dB": -31.023,
       "diff_M2_M1_NEXT_dB": 0.257,
       "diff_M2_M1_FEXT_dB": 0.254,
       "diff_M2_M1_deg": 0.05,
-      "err_TC_vs_M1_dB": 0.142,
-      "err_TC_vs_M2_dB": 0.115
+      "err_TC_vs_M1_dB": 0.32,
+      "err_TC_vs_M2_dB": 0.063
     },
     {
       "f_MHz": 300,
       "M1_NEXT_dB": -37.937,
       "M2_NEXT_dB": -38.274,
-      "TC_NEXT_dB": -38.651,
+      "TC_NEXT_dB": -38.893,
       "diff_M2_M1_NEXT_dB": 0.337,
       "diff_M2_M1_FEXT_dB": 0.26,
       "diff_M2_M1_deg": 0.27,
-      "err_TC_vs_M1_dB": 0.714,
-      "err_TC_vs_M2_dB": 0.377
+      "err_TC_vs_M1_dB": 0.957,
+      "err_TC_vs_M2_dB": 0.62
     }
   ],
   "Case S2 (Center)": [
@@ -39,34 +39,34 @@
       "f_MHz": 10,
       "M1_NEXT_dB": -42.7,
       "M2_NEXT_dB": -43.096,
-      "TC_NEXT_dB": -43.396,
+      "TC_NEXT_dB": -43.587,
       "diff_M2_M1_NEXT_dB": 0.396,
       "diff_M2_M1_FEXT_dB": 0.409,
       "diff_M2_M1_deg": 0.05,
-      "err_TC_vs_M1_dB": 0.696,
-      "err_TC_vs_M2_dB": 0.3
+      "err_TC_vs_M1_dB": 0.887,
+      "err_TC_vs_M2_dB": 0.491
     },
     {
       "f_MHz": 100,
       "M1_NEXT_dB": -35.199,
       "M2_NEXT_dB": -35.61,
-      "TC_NEXT_dB": -35.981,
+      "TC_NEXT_dB": -36.146,
       "diff_M2_M1_NEXT_dB": 0.411,
       "diff_M2_M1_FEXT_dB": 0.405,
       "diff_M2_M1_deg": 0.14,
-      "err_TC_vs_M1_dB": 0.781,
-      "err_TC_vs_M2_dB": 0.37
+      "err_TC_vs_M1_dB": 0.947,
+      "err_TC_vs_M2_dB": 0.536
     },
     {
       "f_MHz": 300,
       "M1_NEXT_dB": -43.183,
       "M2_NEXT_dB": -43.828,
-      "TC_NEXT_dB": -45.658,
+      "TC_NEXT_dB": -45.874,
       "diff_M2_M1_NEXT_dB": 0.645,
       "diff_M2_M1_FEXT_dB": 0.422,
       "diff_M2_M1_deg": 1.32,
-      "err_TC_vs_M1_dB": 2.475,
-      "err_TC_vs_M2_dB": 1.829
+      "err_TC_vs_M1_dB": 2.691,
+      "err_TC_vs_M2_dB": 2.046
     }
   ],
   "Case M3 (Stagger)": [
@@ -74,34 +74,34 @@
       "f_MHz": 10,
       "M1_NEXT_dB": -36.436,
       "M2_NEXT_dB": -36.799,
-      "TC_NEXT_dB": -36.912,
+      "TC_NEXT_dB": -37.194,
       "diff_M2_M1_NEXT_dB": 0.363,
       "diff_M2_M1_FEXT_dB": 0.369,
       "diff_M2_M1_deg": 0.04,
-      "err_TC_vs_M1_dB": 0.476,
-      "err_TC_vs_M2_dB": 0.114
+      "err_TC_vs_M1_dB": 0.758,
+      "err_TC_vs_M2_dB": 0.395
     },
     {
       "f_MHz": 100,
       "M1_NEXT_dB": -29.663,
       "M2_NEXT_dB": -30.015,
-      "TC_NEXT_dB": -30.167,
+      "TC_NEXT_dB": -30.409,
       "diff_M2_M1_NEXT_dB": 0.351,
       "diff_M2_M1_FEXT_dB": 0.345,
       "diff_M2_M1_deg": 0.17,
-      "err_TC_vs_M1_dB": 0.504,
-      "err_TC_vs_M2_dB": 0.152
+      "err_TC_vs_M1_dB": 0.745,
+      "err_TC_vs_M2_dB": 0.394
     },
     {
       "f_MHz": 300,
       "M1_NEXT_dB": -37.98,
       "M2_NEXT_dB": -38.509,
-      "TC_NEXT_dB": -40.011,
+      "TC_NEXT_dB": -40.268,
       "diff_M2_M1_NEXT_dB": 0.529,
       "diff_M2_M1_FEXT_dB": 0.345,
       "diff_M2_M1_deg": 0.95,
-      "err_TC_vs_M1_dB": 2.031,
-      "err_TC_vs_M2_dB": 1.502
+      "err_TC_vs_M1_dB": 2.288,
+      "err_TC_vs_M2_dB": 1.759
     }
   ]
 }

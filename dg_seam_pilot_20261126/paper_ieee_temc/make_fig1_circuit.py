@@ -93,10 +93,10 @@ def make_fig1():
     ax.axis('off')
 
     # --- Top Banner ---
-    ax.add_patch(Rectangle((2.15, 9.55), 15.70, 0.62, fc='#dcecf9', ec='none', zorder=0))
+    ax.add_patch(Rectangle((1.65, 9.55), 16.70, 0.62, fc='#dcecf9', ec='none', zorder=0))
     ax.text(10.0, 9.86,
             'Global TC-DG-MTL Equivalent Circuit:  '
-            '$\\left(\\mathbf{Y}_{\\mathrm{long}}(\\omega) + \\Delta\\mathbf{Y}_\\perp(\\omega) + \\mathbf{Y}_{\\mathrm{term}}(\\omega)\\right)\\mathbf{V}(\\omega) = \\mathbf{I}_{\\mathrm{src}}(\\omega)$',
+            '$\\left(\\mathbf{Y}_{x,n}(\\omega) + \\mathbf{Y}_{y,n}(\\omega) + \\mathbf{Y}_{\\mathrm{term}}(\\omega)\\right)\\mathbf{V}(\\omega) = \\mathbf{I}_{\\mathrm{src}}(\\omega)$',
             ha='center', va='center', fontsize=7.8, fontweight='bold', color='#08306b')
 
     # --- Shaded Structural Regions ---
@@ -110,22 +110,22 @@ def make_fig1():
     ax.add_patch(Rectangle((6.36, 0.72), 7.28, 7.82, fc='#fef2e8', ec='#d97b38', lw=0.8, ls='--', zorder=0))
 
     # Crisp non-overlapping top brackets
-    draw_bracket(ax, 2.22, 6.16, 8.78, h=0.15, label='Al Span $\\mathbf{Y}_{\\mathrm{span}}^{(m-1)}$ ($Z_{s,Lx}$)', fontsize=6.7)
-    draw_bracket(ax, 6.44, 13.56, 8.78, h=0.15, label='Seam ($g$) & Transverse Network $\\Delta\\mathbf{Y}_\\perp$', fontsize=6.7, ec='#b35412', tcol='#8c2d04')
-    draw_bracket(ax, 13.84, 17.78, 8.78, h=0.15, label='CFRP Span $\\mathbf{Y}_{\\mathrm{span}}^{(m+1)}$ ($Z_{s,Rx}$)', fontsize=6.7)
+    draw_bracket(ax, 2.22, 6.16, 8.78, h=0.15, label='Al Span $\\mathbf{Y}_{x,\\mathrm{span}}^{(m-1)}$ ($Z_{s,Lx}$)', fontsize=6.5)
+    draw_bracket(ax, 6.44, 13.56, 8.78, h=0.15, label='Seam ($g$) & Transverse Network $\\mathbf{Y}_{y,n}$ (all $M$ stations)', fontsize=6.4, ec='#b35412', tcol='#8c2d04')
+    draw_bracket(ax, 13.84, 17.78, 8.78, h=0.15, label='CFRP Span $\\mathbf{Y}_{x,\\mathrm{span}}^{(m+1)}$ ($Z_{s,Rx}$)', fontsize=6.5)
 
     # --- Horizontal Conductor Y-Coordinates ---
-    y_w1 = 7.25   # Overhead wire pair 1 (Aggressor)
-    y_w2 = 6.28   # Overhead wire pair 2 (Victim)
+    y_w1 = 7.25   # Leg 1 of differential pair (replicated for Pair 2 with own N)
+    y_w2 = 6.28   # Leg 2 of differential pair
     y_g3 = 4.85   # Ground strip k+1 (bridged by fastener)
     y_g2 = 3.15   # Ground strip k   (open at seam)
     y_g1 = 1.45   # Ground strip k-1 (open at seam)
 
-    # Clean wire-pair banner inside left blue span (generous margins!)
-    ax.text(4.19, 8.15, 'Cylindrical Wires ($N_w$, $r_w$)', ha='center', va='center',
-            fontsize=6.0, color='#a50f15', fontweight='bold')
-    ax.text(2.28, y_w1 + 0.16, 'Agg.', ha='left', va='bottom', fontsize=5.6, color='#a50f15', fontweight='bold')
-    ax.text(2.28, y_w2 + 0.14, 'Vic.', ha='left', va='bottom', fontsize=5.6, color='#08519c', fontweight='bold')
+    # Clean wire-pair banner inside left blue span (explicit single pair + replication!)
+    ax.text(4.19, 8.12, 'One Diff. Pair\n(2nd pair replicated in $y$)', ha='center', va='center',
+            fontsize=5.3, color='#a50f15', fontweight='bold', linespacing=1.12)
+    ax.text(2.26, y_w1 + 0.16, 'Leg 1', ha='left', va='bottom', fontsize=5.6, color='#a50f15', fontweight='bold')
+    ax.text(2.26, y_w2 + 0.14, 'Leg 2', ha='left', va='bottom', fontsize=5.6, color='#a50f15', fontweight='bold')
 
     # --- 1. OVERHEAD CYLINDRICAL WIRES ---
     for yw in (y_w1, y_w2):
@@ -207,20 +207,20 @@ def make_fig1():
         ax.text(xm, 0.84, bank_lbl, ha='center', va='bottom', fontsize=5.9, fontweight='bold', color='#8c2d04')
 
     # Transverse component labels placed CLEANLY inside peach margins!
-    ax.text(7.24, 4.38, '$Z_{\\perp,\\mathrm{int}}$', ha='right', va='center', fontsize=5.7, color='#00441b')
+    ax.text(7.24, 4.38, '$Z_{y,\\mathrm{int}}$', ha='right', va='center', fontsize=5.7, color='#00441b')
     ax.text(7.24, 3.60, '$L_{y,pp}$', ha='right', va='center', fontsize=5.7, color='#00441b')
-    ax.text(12.76, 4.38, '$Z_{\\perp,\\mathrm{int}}$', ha='left', va='center', fontsize=5.7, color='#00441b')
+    ax.text(12.76, 4.38, '$Z_{y,\\mathrm{int}}$', ha='left', va='center', fontsize=5.7, color='#00441b')
     ax.text(12.76, 3.60, '$L_{y,pp}$', ha='left', va='center', fontsize=5.7, color='#00441b')
 
     # Purple mutual partial inductance coupling arcs (100% collision-free!)
     ax.add_patch(FancyArrowPatch((7.75, 3.72), (12.25, 3.72), connectionstyle='arc3,rad=-0.16',
                                  arrowstyle='<->', mutation_scale=8, lw=1.15, color='#6a3d9a', zorder=6))
-    ax.text(10.0, 4.32, 'Antiparallel $M_{pq}=L_{y,pq}$ (full $\\mathbf{L}_y$)',
+    ax.text(10.0, 4.32, 'Cross-Seam $L_{y,pq}$ (opposing flux)',
             ha='center', va='center', fontsize=5.9, fontweight='bold', color='#54278f')
 
     ax.add_patch(FancyArrowPatch((7.75, 2.02), (12.25, 2.02), connectionstyle='arc3,rad=-0.14',
                                  arrowstyle='<->', mutation_scale=7.5, lw=1.0, ls='--', color='#6a3d9a', zorder=6))
-    ax.text(10.0, 2.55, '2D Mutual Coupling ($p\\neq q$)',
+    ax.text(10.0, 2.55, 'All-Station Nonlocal $\\mathbf{L}_y$ ($p\\neq q$)',
             ha='center', va='center', fontsize=5.7, color='#54278f')
 
     ax.add_patch(FancyArrowPatch((12.92, 1.98), (12.92, 3.35), connectionstyle='arc3,rad=0.28',
@@ -241,13 +241,14 @@ def make_fig1():
 
     ax.plot([x_ct_L, x_ct_L], [y_g2 + 1.25, y_w1], color='#222222', lw=1.05, zorder=4)
     ax.scatter([x_ct_L], [0.5 * (y_w1 + y_w2)], s=15, c='black', zorder=7)
-    ax.text(x_ct_L - 0.11, 0.5 * (y_w1 + y_w2), '$N$', ha='right', va='center', fontsize=6.0, fontweight='bold')
+    ax.text(x_ct_L - 0.11, 0.5 * (y_w1 + y_w2), '$N_p$', ha='right', va='center', fontsize=6.0, fontweight='bold')
     draw_inductor_v(ax, x_ct_L, y_g2, y_g2 + 1.25, n_loops=3, r=0.10, side=1, lw=1.0, ec='#222222')
     ax.plot([x_ct_L, 1.48], [y_g2, y_g2], color='#1f77b4', lw=1.1, zorder=4)
     ax.scatter([1.48], [y_g2], s=14, c='black', zorder=7)
     ax.text(x_ct_L + 0.18, y_g2 + 0.62, '$L_{\\mathrm{gnd}}$', ha='left', va='center', fontsize=5.8)
     ax.plot([1.48, 1.48], [y_g1, y_g3], color='#1b7837', lw=0.9, ls=':', zorder=3)
-    ax.text(1.02, 2.05, '$\\mathbf{Y}_{\\mathrm{term}}$', ha='center', fontsize=6.3, fontweight='bold', color='#1f4e79')
+    ax.text(1.06, 2.22, '$\\mathbf{Y}_{\\mathrm{term}}$\n(5-mm tap)\n$v_p=e_p-R_L i_p$', ha='center', va='center', fontsize=4.9, fontweight='bold', color='#1f4e79',
+            bbox=dict(fc='#eaf1f7', ec='none', pad=0.7), zorder=6)
 
     x_ct_R = 19.44
     draw_resistor_h(ax, 18.50, 19.15, y_w1, h=0.18, lw=0.95, ec='#222222')
@@ -257,26 +258,28 @@ def make_fig1():
     ax.text(18.82, y_w1 + 0.19, '$R_L,L_{\\mathrm{arm}}$', ha='center', va='bottom', fontsize=5.4)
     ax.plot([x_ct_R, x_ct_R], [y_g2 + 1.25, y_w1], color='#222222', lw=1.05, zorder=4)
     ax.scatter([x_ct_R], [0.5 * (y_w1 + y_w2)], s=15, c='black', zorder=7)
-    ax.text(x_ct_R + 0.11, 0.5 * (y_w1 + y_w2), '$N$', ha='left', va='center', fontsize=6.0, fontweight='bold')
+    ax.text(x_ct_R + 0.11, 0.5 * (y_w1 + y_w2), '$N_p$', ha='left', va='center', fontsize=6.0, fontweight='bold')
     draw_inductor_v(ax, x_ct_R, y_g2, y_g2 + 1.25, n_loops=3, r=0.10, side=-1, lw=1.0, ec='#222222')
     ax.plot([18.52, x_ct_R], [y_g2, y_g2], color='#1f77b4', lw=1.1, zorder=4)
     ax.scatter([18.52], [y_g2], s=14, c='black', zorder=7)
     ax.text(x_ct_R - 0.18, y_g2 + 0.62, '$L_{\\mathrm{gnd}}$', ha='right', va='center', fontsize=5.8)
     ax.plot([18.52, 18.52], [y_g1, y_g3], color='#1b7837', lw=0.9, ls=':', zorder=3)
-    ax.text(18.98, 2.05, '$\\mathbf{Y}_{\\mathrm{term}}$', ha='center', fontsize=6.3, fontweight='bold', color='#1f4e79')
+    ax.text(18.94, 2.22, '$\\mathbf{Y}_{\\mathrm{term}}$\n(4 indep. $N_p$\nacross 2 pairs)', ha='center', va='center', fontsize=4.9, fontweight='bold', color='#1f4e79',
+            bbox=dict(fc='#eaf1f7', ec='none', pad=0.7), zorder=6)
 
-    # --- 5. Bottom 4-Stage Ablation Mapping Bar ---
+    # --- 5. Bottom Ablation Mapping Bar ---
     ax.text(10.0, 0.28,
-            'Transverse evolution in $\\Delta\\mathbf{Y}_\\perp$:  (a) Seg-DG ($\\Delta\\mathbf{Y}_\\perp=\\mathbf{0}$)  $\\to$  '
-            '(b) $\\mathbf{Z}_y=\\mathbf{Z}_{\\perp,\\mathrm{int}}$  $\\to$  '
+            'Transverse network $\\mathbf{Y}_{y,n}$:  (a) Seg-DG ($\\mathbf{Y}_{y,n}=\\mathbf{0}$)  $\\to$  '
+            '(b) $\\mathbf{Z}_{y,\\mathrm{int}}$  $\\to$  '
             '(c) $+j\\omega\\,\\mathrm{diag}(\\mathbf{L}_y)$  $\\to$  '
-            '(d) Full TC-DG-MTL ($\\mathbf{Z}_y=\\mathbf{Z}_{\\perp,\\mathrm{int}}+j\\omega\\mathbf{L}_y$)',
-            ha='center', va='center', fontsize=6.25, color='#222222',
+            '(d) Intra-station $\\mathbf{L}_y$  $\\to$  '
+            '(e) Full nonlocal $\\mathbf{L}_y$',
+            ha='center', va='center', fontsize=6.0, color='#222222',
             bbox=dict(fc='#f7f7f7', ec='#bbbbbb', lw=0.6, pad=2.0))
 
-    fig.savefig(OUT / 'fig1_geometry_architecture.pdf', bbox_inches='tight')
+    fig.savefig(OUT / 'fig2_tc_dg_circuit.pdf', bbox_inches='tight')
     plt.close(fig)
-    print('EXPORTED POLISHED IEEE CIRCUIT FIG1!')
+    print('EXPORTED POLISHED IEEE CIRCUIT FIG2!')
 
 
 if __name__ == '__main__':

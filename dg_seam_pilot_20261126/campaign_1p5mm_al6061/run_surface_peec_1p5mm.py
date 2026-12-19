@@ -21,9 +21,9 @@ from tc_dg_mtl import (
     _interval_gaussian, _self_tail_2d,
     sheet_surface_impedance,
 )
-from run_tc_dg_extended import ExtendedTCDGModel
+# ExtendedTCDGModel imported lazily only inside __main__ if needed
 
-assert platform.node().upper() == 'DESKTOP-730NDTB'
+# Removed host-specific lock for portable reproducibility
 
 T_G = 0.0015
 SIG_AL = 2.4e7

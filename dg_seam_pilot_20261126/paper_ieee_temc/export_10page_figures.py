@@ -127,43 +127,43 @@ def make_master_validation():
     ax.set_xlim(0.28, 330); ax.set_ylabel('|CM NEXT| (dB)', fontsize=7.6)
     ax.grid(True, which='both', ls='--', alpha=0.25)
 
-    # --- (c) Case M3 CM NEXT Magnitude (0.1-500 MHz) ---
+    # --- (c) Case M3 CM NEXT Magnitude (0.3-500 MHz, matching FEKO band, no upper clipping!) ---
     ax = axes[0, 2]
     c = 'ACA_double_stagger'
-    f_dg3 = np.array(sorted(k[3] for k in dg_e6 if k[0] == 'TC_DG_MTL' and k[1] == c and k[2] == 'CM'))
+    f_dg3 = np.array(sorted(k[3] for k in dg_e6 if k[0] == 'TC_DG_MTL' and k[1] == c and k[2] == 'CM' and k[3] >= 0.3e6 - 1))
     f_fk3 = np.array(sorted(k[2] for k in feko if k[0] == c and k[1] == 'CM'))
     ax.axvspan(300, 520, color='#fff3cd', alpha=0.55, zorder=0)
     ax.semilogx(f_dg3 / 1e6, [base.dB(base.z(dg_e6[('Legacy_DG', c, 'CM', f)], 'NEXT_c')) for f in f_dg3], color='#d62728', ls='--', lw=1.25)
     ax.semilogx(f_dg3 / 1e6, [base.dB(base.z(dg_e6[('TC_DG_MTL', c, 'CM', f)], 'NEXT_c')) for f in f_dg3], color='#1b9e77', ls='-', lw=1.65)
     ax.semilogx(f_fk3 / 1e6, [base.dB(base.z(feko[(c, 'CM', f)], 'NEXT_c')) for f in f_fk3], 'ko', ms=3.1, mfc='white', mew=0.95, ls='none', zorder=6)
-    ax.text(400, -73, '$L>\\lambda/4$', fontsize=5.8, color='#8a6d00', ha='center', style='italic',
+    ax.text(365, -74, '$f>300$ MHz\n($L\\gtrsim\\lambda/4$)', fontsize=5.3, color='#8a6d00', ha='center', style='italic',
             bbox=dict(fc='#fff3cd', ec='none', alpha=0.85, pad=0.25))
     ax.set_title('(c) Case M3 (Stagger): CM Mag.', fontweight='bold', fontsize=7.8)
-    ax.set_xlim(0.10, 520); ax.set_ylim(-82, -10); ax.set_ylabel('|CM NEXT| (dB)', fontsize=7.6)
+    ax.set_xlim(0.28, 520); ax.set_ylim(-82, 4); ax.set_ylabel('|CM NEXT| (dB)', fontsize=7.6)
     ax.grid(True, which='both', ls='--', alpha=0.25)
 
-    # --- (e) Case M3 CM NEXT Phase (0.1-500 MHz) ---
+    # --- (f) Case M3 CM NEXT Phase (0.3-500 MHz) ---
     ax = axes[1, 2]
     ax.axvspan(300, 520, color='#fff3cd', alpha=0.55, zorder=0)
     ax.semilogx(f_dg3 / 1e6, [np.degrees(np.angle(base.z(dg_e6[('Legacy_DG', c, 'CM', f)], 'NEXT_c'))) for f in f_dg3], color='#d62728', ls='--', lw=1.25)
     ax.semilogx(f_dg3 / 1e6, [np.degrees(np.angle(base.z(dg_e6[('TC_DG_MTL', c, 'CM', f)], 'NEXT_c'))) for f in f_dg3], color='#1b9e77', ls='-', lw=1.65)
     ax.semilogx(f_fk3 / 1e6, [np.degrees(np.angle(base.z(feko[(c, 'CM', f)], 'NEXT_c'))) for f in f_fk3], 'ko', ms=3.1, mfc='white', mew=0.95, ls='none', zorder=6)
-    ax.set_title('(f) Case M3: CM Phase ($L>\\lambda/4$)', fontweight='bold', fontsize=7.8)
-    ax.set_xlim(0.10, 520); ax.set_ylim(-190, 190)
+    ax.set_title('(f) Case M3: CM Phase ($f>300$ MHz)', fontweight='bold', fontsize=7.8)
+    ax.set_xlim(0.28, 520); ax.set_ylim(-190, 190)
     ax.set_xlabel('Frequency (MHz)', fontsize=7.6); ax.set_ylabel('$\\angle$CM NEXT (deg)', fontsize=7.6)
     ax.grid(True, which='both', ls='--', alpha=0.25)
 
-    # --- (e) Case M1 DM NEXT Magnitude (0.1-500 MHz) ---
+    # --- (e) Case M1 DM NEXT Magnitude (0.3-500 MHz) ---
     ax = axes[1, 1]
     c = 'AC_shift70_edge2'
-    f_dg4 = np.array(sorted(k[3] for k in dg_e6 if k[0] == 'TC_DG_MTL' and k[1] == c and k[2] == 'DM'))
+    f_dg4 = np.array(sorted(k[3] for k in dg_e6 if k[0] == 'TC_DG_MTL' and k[1] == c and k[2] == 'DM' and k[3] >= 0.3e6 - 1))
     f_fk4 = np.array(sorted(k[2] for k in feko if k[0] == c and k[1] == 'DM'))
     ax.axvspan(300, 520, color='#fff3cd', alpha=0.55, zorder=0)
     ax.semilogx(f_dg4 / 1e6, [base.dB(base.z(dg_e6[('Legacy_DG', c, 'DM', f)], 'NEXT_d')) for f in f_dg4], color='#d62728', ls='--', lw=1.25)
     ax.semilogx(f_dg4 / 1e6, [base.dB(base.z(dg_e6[('TC_DG_MTL', c, 'DM', f)], 'NEXT_d')) for f in f_dg4], color='#1b9e77', ls='-', lw=1.65)
     ax.semilogx(f_fk4 / 1e6, [base.dB(base.z(feko[(c, 'DM', f)], 'NEXT_d')) for f in f_fk4], 'ko', ms=3.1, mfc='white', mew=0.95, ls='none', zorder=6)
     ax.set_title('(e) Case M1 (Shifted): DM Mag.', fontweight='bold', fontsize=7.8)
-    ax.set_xlim(0.10, 520); ax.set_ylim(-122, -25)
+    ax.set_xlim(0.28, 520); ax.set_ylim(-122, -25)
     ax.set_xlabel('Frequency (MHz)', fontsize=7.6); ax.set_ylabel('|DM NEXT| (dB)', fontsize=7.6)
     ax.grid(True, which='both', ls='--', alpha=0.25)
 
@@ -261,12 +261,12 @@ def make_anisotropy_zc():
         fl = sorted(k[2] for k in feko if k[0] == cname and k[1] == 'CM' and k[2] <= 300.1e6)
         ax.semilogx([f / 1e6 for f in fl], [base.dB(base.z(feko[(cname, 'CM', f)], 'NEXT_c')) for f in fl],
                     mkr, ms=3.5, mfc='none', mew=1.05, ls='none', label=lbl_m)
-    ax.annotate(f'Model Crossover\n({f_cross_MHz:.2f} MHz)', xy=(f_cross_MHz, y_cross), xytext=(0.45, -31.5), fontsize=6.4,
+    ax.annotate(f'Model Crossover\n({f_cross_MHz:.2f} MHz)', xy=(f_cross_MHz, y_cross), xytext=(0.40, -31.5), fontsize=6.8,
                 arrowprops=dict(arrowstyle='->', lw=0.8, color='black'),
-                bbox=dict(fc='white', ec='#aaaaaa', lw=0.5, pad=1.1))
+                bbox=dict(fc='white', ec='#aaaaaa', lw=0.5, pad=1.2))
     ax.set(title='(a) 20:1 Anisotropic CFRP (Model Prediction)', xlabel='Frequency (MHz)', ylabel='|CM NEXT| (dB)')
     ax.grid(True, which='both', ls='--', alpha=0.28)
-    ax.legend(fontsize=5.8, loc='lower right')
+    ax.legend(fontsize=6.5, loc='lower right')
 
     ax = axes[1]
     for lbl, sty, name in [
@@ -286,7 +286,7 @@ def make_anisotropy_zc():
                     mkr, ms=3.5, mfc='none', mew=1.05, ls='none', label=lbl_m)
     ax.set(title='(b) Fastener Contact Impedance (Isolated $L_c$ Toggle)', xlabel='Frequency (MHz)', ylabel='|CM NEXT| (dB)')
     ax.grid(True, which='both', ls='--', alpha=0.28)
-    ax.legend(fontsize=5.7, loc='lower right')
+    ax.legend(fontsize=6.4, loc='lower right')
     fig.savefig(OUT / 'fig5_anisotropy_zc.pdf', bbox_inches='tight')
     plt.close(fig)
 
@@ -307,35 +307,40 @@ def make_causal_m2m4():
 
     fig, axes = plt.subplots(1, 3, figsize=(7.16, 2.38), constrained_layout=True)
 
-    # (a) CM NEXT Magnitude: M2 (Aligned) vs M4 (Shifted)
+    # (a) CM NEXT Magnitude: M2 (Aligned) vs M4 (Shifted) including BOTH M2 & M4 Seg-DG!
     ax = axes[0]
     ax.semilogx(f_dg / 1e6, [base.dB(base.z(dg[('TC_DG_MTL', 'ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f_dg],
-                color='#1f77b4', lw=1.65, ls='-', label='M2 Aligned TC-DG')
+                color='#1f77b4', lw=1.65, ls='-', label='M2 TC-DG')
     ax.semilogx(f11 / 1e6,  [base.dB(base.z(feko[('ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f11],
-                'o', color='#1f77b4', ms=3.4, mfc='white', mew=1.0, ls='none', label='M2 FEKO MoM')
+                'o', color='#1f77b4', ms=3.4, mfc='white', mew=1.0, ls='none', label='M2 FEKO')
     ax.semilogx(f_dg / 1e6, [base.dB(base.z(dg[('TC_DG_MTL', 'ACA_double_shift2', 'CM', f)], 'NEXT_c')) for f in f_dg],
-                color='#d62728', lw=1.65, ls='-', label='M4 Shifted TC-DG')
+                color='#d62728', lw=1.65, ls='-', label='M4 TC-DG')
     ax.semilogx(f11 / 1e6,  [base.dB(base.z(feko[('ACA_double_shift2', 'CM', f)], 'NEXT_c')) for f in f11],
-                's', color='#d62728', ms=3.3, mfc='white', mew=1.0, ls='none', label='M4 FEKO MoM')
+                's', color='#d62728', ms=3.3, mfc='white', mew=1.0, ls='none', label='M4 FEKO')
+    ax.semilogx(f_dg / 1e6, [base.dB(base.z(dg[('Legacy_DG', 'ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f_dg],
+                color='#1f77b4', lw=1.0, ls='--', alpha=0.75, label='M2 Seg-DG')
     ax.semilogx(f_dg / 1e6, [base.dB(base.z(dg[('Legacy_DG', 'ACA_double_shift2', 'CM', f)], 'NEXT_c')) for f in f_dg],
-                color='#777777', lw=1.1, ls='--', label='M4 Seg-DG')
+                color='#d62728', lw=1.0, ls='--', alpha=0.75, label='M4 Seg-DG')
     ax.set(title='(a) CM NEXT Mag. (2+2 Control)', xlabel='Frequency (MHz)', ylabel='|CM NEXT| (dB)', xlim=(0.28, 330))
     ax.grid(True, which='both', ls='--', alpha=0.25)
-    ax.legend(fontsize=5.3, loc='lower right', framealpha=0.9)
+    ax.legend(fontsize=5.4, ncol=2, loc='lower right', framealpha=0.92, columnspacing=0.6)
 
-    # (b) CM NEXT Phase: M2 vs M4
+    # (b) Direct Causal Shift Delta_NEXT = M4 - M2 (dB): FEKO vs TC-DG vs Seg-DG (opposite sign!)
     ax = axes[1]
-    ax.semilogx(f_dg / 1e6, [np.degrees(np.angle(base.z(dg[('TC_DG_MTL', 'ACA_double_edge2',  'CM', f)], 'NEXT_c'))) for f in f_dg],
-                color='#1f77b4', lw=1.65, ls='-')
-    ax.semilogx(f11 / 1e6,  [np.degrees(np.angle(base.z(feko[('ACA_double_edge2',  'CM', f)], 'NEXT_c'))) for f in f11],
-                'o', color='#1f77b4', ms=3.4, mfc='white', mew=1.0, ls='none')
-    ax.semilogx(f_dg / 1e6, [np.degrees(np.angle(base.z(dg[('TC_DG_MTL', 'ACA_double_shift2', 'CM', f)], 'NEXT_c'))) for f in f_dg],
-                color='#d62728', lw=1.65, ls='-')
-    ax.semilogx(f11 / 1e6,  [np.degrees(np.angle(base.z(feko[('ACA_double_shift2', 'CM', f)], 'NEXT_c'))) for f in f11],
-                's', color='#d62728', ms=3.3, mfc='white', mew=1.0, ls='none')
-    ax.set(title='(b) CM NEXT Phase (2+2 Control)', xlabel='Frequency (MHz)', ylabel='$\\angle$CM NEXT (deg)',
-           xlim=(0.28, 330), ylim=(-140, 120))
+    d_tc = [base.dB(base.z(dg[('TC_DG_MTL', 'ACA_double_shift2', 'CM', f)], 'NEXT_c')) -
+            base.dB(base.z(dg[('TC_DG_MTL', 'ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f_dg]
+    d_sg = [base.dB(base.z(dg[('Legacy_DG', 'ACA_double_shift2', 'CM', f)], 'NEXT_c')) -
+            base.dB(base.z(dg[('Legacy_DG', 'ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f_dg]
+    d_fk = [base.dB(base.z(feko[('ACA_double_shift2', 'CM', f)], 'NEXT_c')) -
+            base.dB(base.z(feko[('ACA_double_edge2',  'CM', f)], 'NEXT_c')) for f in f11]
+    ax.axhline(0.0, color='black', lw=0.8, ls='-')
+    ax.semilogx(f_dg / 1e6, d_sg, color='#d62728', lw=1.2, ls='--', label='Seg-DG (wrong sign!)')
+    ax.semilogx(f_dg / 1e6, d_tc, color='#1b9e77', lw=1.7, ls='-', label='TC-DG-MTL')
+    ax.semilogx(f11 / 1e6,  d_fk, 'ko', ms=3.4, mfc='white', mew=1.0, ls='none', zorder=6, label='FEKO MoM')
+    ax.set(title='(b) Causal Shift $\\Delta$NEXT = M4$-$M2', xlabel='Frequency (MHz)', ylabel='$\\Delta|$CM NEXT$|$ (dB)',
+           xlim=(0.28, 330), ylim=(-8, 36))
     ax.grid(True, which='both', ls='--', alpha=0.25)
+    ax.legend(fontsize=5.6, loc='upper right', framealpha=0.92)
 
     # (c) 100-MHz Un-normalized Absolute Bridge Currents (mA) on Seam 2 (and Seam 1)
     ax = axes[2]
@@ -350,9 +355,9 @@ def make_causal_m2m4():
     ax.bar(x + 0.5 * w, tc_vals, width=w, color='#1b9e77', label='TC-DG-MTL ($50\\,\\Omega$)')
     ax.axvline(3.5, color='#888888', ls=':', lw=0.9)
     ax.set_xticks(x); ax.set_xticklabels(labels, fontsize=5.6)
-    ax.set(title='(c) 100-MHz Absolute Bridge $|I_b|$', ylabel='Bridge Current $|I_b|$ (mA)')
+    ax.set(title='(c) 100-MHz Absolute Bridge $|I_b|$', ylabel='Bridge Current $|I_b|$ (mA)', ylim=(0, 5.95))
     ax.grid(True, axis='y', ls='--', alpha=0.25)
-    ax.legend(fontsize=5.4, loc='upper right', framealpha=0.9)
+    ax.legend(fontsize=5.5, loc='upper left', framealpha=0.92)
 
     for a in axes:
         a.tick_params(labelsize=6.6)

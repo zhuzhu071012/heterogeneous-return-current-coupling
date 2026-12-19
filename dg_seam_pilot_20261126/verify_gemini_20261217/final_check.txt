@@ -1,0 +1,18 @@
+R3 max rel 1.0636642350619804e-09
+max relative Frobenius 9.758787286290978e-14
+unaffected rows unchanged dg_1p5mm_fig2_responses.csv 648
+unaffected rows unchanged dg_1p5mm_diag_ly_responses.csv 200
+pages 10 underfulls 13
+figures ['Fig. 1.', 'Fig. 2.', 'Fig. 3.', 'Fig. 4.', 'Fig. 5.', 'Fig. 6.', 'Fig. 7.'] tables ['TABLE I\n', 'TABLE II\n', 'TABLE III\n', 'TABLE IV\n', 'TABLE V\n', 'TABLE VI\n']
+1 748.9
+2 748.3
+3 748.9
+4 749.5
+5 749.9
+6 748.3
+7 748.3
+8 748.9
+9 748.3
+10 747.8
+baseline PDF SHA256 80e206f63a5f1bf042987a3f4939ddb0420725c3ce2ea7e1fdeebc836cba0b6c
+final PDF SHA256 d8261779f45262813533852cccbacd737612bcf3714e20f8e59a5c4330644c8d

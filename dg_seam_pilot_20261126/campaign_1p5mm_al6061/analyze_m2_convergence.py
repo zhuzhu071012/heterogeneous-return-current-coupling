@@ -49,7 +49,7 @@ def main():
         zf = complex(float(r['xt_fext_real']), float(r['xt_fext_imag']))
         feko_m2[key] = (zn, zf)
 
-    # Load TC-DG-MTL unified SK3 results from dg_1p5mm_fig2_responses.csv and dg_1p5mm_e6_responses.csv
+    # Load TC-DG-MTL unified SK3 results without overwriting primary S1 grid with E6 grid
     tc = {}
     for fname in ('dg_1p5mm_fig2_responses.csv', 'dg_1p5mm_e6_responses.csv'):
         p = CAMP / fname
@@ -59,6 +59,8 @@ def main():
             if r.get('method') != 'TC_DG_MTL' or r.get('mode') != 'CM':
                 continue
             key = (r['case'], round(float(r['f_Hz']), 1))
+            if key in tc:
+                continue  # Preserve primary single-seam S1 grid from fig2_responses.csv
             zn = complex(float(r['NEXT_c_real']), float(r['NEXT_c_imag']))
             zf = complex(float(r['FEXT_c_real']), float(r['FEXT_c_imag']))
             tc[key] = (zn, zf)

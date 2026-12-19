@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.2)  10 DEC 2026 14:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.2)  18 DEC 2026 14:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -430,24 +430,24 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 (./main_10page.aux)
 \openout1 = `main_10page.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 31.
-LaTeX Font Info:    ... okay on input line 31.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
 
 -- Lines per column: 58 (exact).
 (e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -472,197 +472,190 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 31.
+Package hyperref Info: Link coloring OFF on input line 37.
 
 (./main_10page.out) (./main_10page.out)
 \@outlinefile=\write3
 \openout3 = `main_10page.out'.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 46.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 52.
 
 
 (e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 46.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 52.
 
 
 (e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 49--51
+Underfull \hbox (badness 10000) in paragraph at lines 55--57
 []\OT1/ptm/b/it/9 Index Terms\OT1/ptm/b/n/9 ---Carbon-fiber-reinforced poly-mer
  (CFRP),
  []
 
+<figures/fig1_modeling_concept.pdf, id=80, 421.18208pt x 177.20955pt>
+File: figures/fig1_modeling_concept.pdf Graphic file (type pdf)
+<use figures/fig1_modeling_concept.pdf>
+Package pdftex.def Info: figures/fig1_modeling_concept.pdf  used on input line 
+73.
+(pdftex.def)             Requested size: 433.43811pt x 182.37643pt.
 [1{e:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{e:/texlive/202
 6/texmf-dist/fonts/enc/dvips/base/8r.enc}
 
 
 ]
-<figures/fig1_modeling_concept.pdf, id=115, 419.70767pt x 177.20955pt>
-File: figures/fig1_modeling_concept.pdf Graphic file (type pdf)
-<use figures/fig1_modeling_concept.pdf>
-Package pdftex.def Info: figures/fig1_modeling_concept.pdf  used on input line 
-67.
-(pdftex.def)             Requested size: 397.3222pt x 167.76404pt.
-
-Underfull \hbox (badness 4391) in paragraph at lines 81--83
+Underfull \hbox (badness 4391) in paragraph at lines 87--89
 \OT1/ptm/m/n/10 where $\OML/cmm/m/it/10 D[]$ \OT1/ptm/m/n/10 and $\OML/cmm/m/it
 /10 d[]$ \OT1/ptm/m/n/10 de-note conductor-to-reference and
  []
 
 
-Underfull \hbox (badness 3503) in paragraph at lines 81--83
+Underfull \hbox (badness 3503) in paragraph at lines 87--89
 \OT1/ptm/m/n/10 center-to-center spac-ings, $\OML/cmm/m/it/10 r[] \OMS/cmsy/m/n
 /10 2 f\OML/cmm/m/it/10 r[]; d[]=\OT1/cmr/m/n/10 2\OMS/cmsy/m/n/10 g$\OT1/ptm/m
 /n/10 , $\OT1/cmr/bx/n/10 C[] \OT1/cmr/m/n/10 =
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 120--122
-\OT1/ptm/m/n/10 the strip-to-strip mu-tual av-er-age is $[][] \OT1/cmr/m/n/10 =
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 120--122
-[] [][]  [][] [] \OMS/cmsy/m/n/10 j\OML/cmm/m/it/10 y \OMS/cmsy/m/n/10 ^^@ \OML
-/cmm/m/it/10 y[]\OMS/cmsy/m/n/10 j \OT1/cmr/m/n/10 d\OML/cmm/m/it/10 y[] \OT1/c
-mr/m/n/10 d\OML/cmm/m/it/10 y$\OT1/ptm/m/n/10 , and the wire-to-strip
- []
-
-
-Underfull \hbox (badness 2111) in paragraph at lines 120--122
-\OT1/ptm/m/n/10 av-er-age is $[][] \OT1/cmr/m/n/10 = [] [][] [] [] d\OML/cmm/m/
-it/10 y$ \OT1/ptm/m/n/10 (all
- []
-
-[2]
+[2 <./figures/fig1_modeling_concept.pdf>]
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 1
-29.
- (e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
+35.
+
+(e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
-) [3 <./figures/fig1_modeling_concept.pdf>]
-<figures/fig2_tc_dg_circuit.pdf, id=232, 517.45322pt x 235.6002pt>
+)
+<figures/fig2_tc_dg_circuit.pdf, id=222, 415.48024pt x 221.46419pt>
 File: figures/fig2_tc_dg_circuit.pdf Graphic file (type pdf)
 <use figures/fig2_tc_dg_circuit.pdf>
-Package pdftex.def Info: figures/fig2_tc_dg_circuit.pdf  used on input line 169
+Package pdftex.def Info: figures/fig2_tc_dg_circuit.pdf  used on input line 177
 .
-(pdftex.def)             Requested size: 397.3222pt x 180.9058pt.
+(pdftex.def)             Requested size: 454.08252pt x 242.04337pt.
 
-Underfull \hbox (badness 4441) in paragraph at lines 183--185
-\OT1/ptm/m/n/10 with $[][] \OT1/cmr/m/n/10 = [] [] [][]  [] [][] []$\OT1/ptm/m/
-n/10 , pre-com-
- []
+Underfull \vbox (badness 1173) has occurred while \output is active []
 
-
-Underfull \hbox (badness 3965) in paragraph at lines 183--185
+ [3]
+Underfull \hbox (badness 3965) in paragraph at lines 198--200
 \OT1/ptm/m/n/10 puted once via Gaus-sian in-te-gral trans-form ($\OT1/cmr/m/n/1
 0 1\OML/cmm/m/it/10 =R \OT1/cmr/m/n/10 =
  []
 
-[4] [5 <./figures/fig2_tc_dg_circuit.pdf>]
-<figures/fig10p_master_validation.pdf, id=321, 511.12505pt x 302.72395pt>
+
+Underfull \hbox (badness 2073) in paragraph at lines 212--213
+[]\OT1/ptm/m/n/10 Across seam $\OML/cmm/m/it/10 q$\OT1/ptm/m/n/10 , each fas-te
+ner $\OML/cmm/m/it/10 f$ \OT1/ptm/m/n/10 span-ning strips $\OMS/cmsy/m/n/10 B[]
+$
+ []
+
+[4 <./figures/fig2_tc_dg_circuit.pdf>]
+<figures/fig10p_master_validation.pdf, id=331, 510.5139pt x 302.72395pt>
 File: figures/fig10p_master_validation.pdf Graphic file (type pdf)
 <use figures/fig10p_master_validation.pdf>
 Package pdftex.def Info: figures/fig10p_master_validation.pdf  used on input li
-ne 269.
-(pdftex.def)             Requested size: 438.60315pt x 259.78322pt.
-
-Underfull \hbox (badness 3189) in paragraph at lines 364--365
-[]\OT1/ptm/m/n/10 To com-ple-ment the bottom-up ab-la-tion with a \OT1/ptm/m/it
-/10 top-
+ne 295.
+(pdftex.def)             Requested size: 485.04126pt x 287.62306pt.
+ [5]
+Underfull \hbox (badness 2809) in paragraph at lines 342--343
+[]\OT1/ptm/m/n/10 With the same trans-verse con-nec-tiv-ity on S1, sheet
  []
 
-[6]
-<figures/fig10p_currents_2x2.pdf, id=339, 525.7749pt x 272.21652pt>
-File: figures/fig10p_currents_2x2.pdf Graphic file (type pdf)
-<use figures/fig10p_currents_2x2.pdf>
-Package pdftex.def Info: figures/fig10p_currents_2x2.pdf  used on input line 37
-0.
-(pdftex.def)             Requested size: 417.95874pt x 216.40277pt.
-<figures/fig10p_causal_m2m4.pdf, id=342, 525.88419pt x 180.43362pt>
-File: figures/fig10p_causal_m2m4.pdf Graphic file (type pdf)
-<use figures/fig10p_causal_m2m4.pdf>
-Package pdftex.def Info: figures/fig10p_causal_m2m4.pdf  used on input line 377
-.
-(pdftex.def)             Requested size: 454.08252pt x 155.80035pt.
- [7 <./figures/fig10p_master_validation.pdf>]
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-<figures/fig5_anisotropy_zc.pdf, id=395, 525.88419pt x 214.40051pt>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [6 <./figures/fig10p_master_validation.pdf>]
+<figures/fig10p_currents_2x2.pdf, id=400, 525.7749pt x 272.21652pt>
+File: figures/fig10p_currents_2x2.pdf Graphic file (type pdf)
+<use figures/fig10p_currents_2x2.pdf>
+Package pdftex.def Info: figures/fig10p_currents_2x2.pdf  used on input line 40
+5.
+(pdftex.def)             Requested size: 454.08252pt x 235.10681pt.
+<figures/fig10p_causal_m2m4.pdf, id=402, 525.88419pt x 180.43362pt>
+File: figures/fig10p_causal_m2m4.pdf Graphic file (type pdf)
+<use figures/fig10p_causal_m2m4.pdf>
+Package pdftex.def Info: figures/fig10p_causal_m2m4.pdf  used on input line 449
+.
+(pdftex.def)             Requested size: 495.36346pt x 169.96277pt.
+ [7]
+<figures/fig5_anisotropy_zc.pdf, id=412, 525.88419pt x 214.40051pt>
 File: figures/fig5_anisotropy_zc.pdf Graphic file (type pdf)
 <use figures/fig5_anisotropy_zc.pdf>
-Package pdftex.def Info: figures/fig5_anisotropy_zc.pdf  used on input line 387
+Package pdftex.def Info: figures/fig5_anisotropy_zc.pdf  used on input line 467
 .
-(pdftex.def)             Requested size: 335.39685pt x 136.74149pt.
+(pdftex.def)             Requested size: 423.12378pt x 172.50534pt.
+<figures/fig10p_power_app.pdf, id=413, 531.27164pt x 183.32442pt>
+File: figures/fig10p_power_app.pdf Graphic file (type pdf)
+<use figures/fig10p_power_app.pdf>
+Package pdftex.def Info: figures/fig10p_power_app.pdf  used on input line 473.
+(pdftex.def)             Requested size: 485.04126pt x 167.37654pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [8 <./figures/fig10p_currents_2x2.pdf> <./figures/fig10p_causal_m2m4.pdf>]
-<figures/fig10p_power_app.pdf, id=492, 527.24506pt x 183.32442pt>
-File: figures/fig10p_power_app.pdf Graphic file (type pdf)
-<use figures/fig10p_power_app.pdf>
-Package pdftex.def Info: figures/fig10p_power_app.pdf  used on input line 398.
-(pdftex.def)             Requested size: 412.80157pt x 143.53793pt.
-
-Underfull \hbox (badness 2181) in paragraph at lines 404--405
-[]\OT1/ptm/m/n/10 To test TC-DG-MTL un-der re-al-is-tic wire asym-me-try
+Underfull \hbox (badness 1442) in paragraph at lines 499--500
+[]\OT1/ptm/m/n/10 To test TC-DG-MTL un-der wire asym-me-try and un-
  []
 
 
-Underfull \hbox (badness 1412) in paragraph at lines 409--410
-[]\OT1/ptm/m/n/10 We de-vel-oped a zero-tuning, direction-selective hy-brid
+Underfull \hbox (badness 3679) in paragraph at lines 499--500
+\OT1/ptm/m/n/10 equal loads, Fig. []7[](a) mod-els a mixed-gauge har-ness
  []
 
-[9 <./figures/fig5_anisotropy_zc.pdf>] (./main_10page.bbl) [10 <./figures/fig10
-p_power_app.pdf>] (./main_10page.aux)
+
+Underfull \hbox (badness 3758) in paragraph at lines 499--500
+\OT1/ptm/m/n/10 across a four-bolt $\OT1/cmr/m/n/10 1\OML/cmm/m/it/10 :\OT1/cmr
+/m/n/10 5$\OT1/ptm/m/n/10 -mm Al--CFRP bulk-head ($\OML/cmm/m/it/10 y \OT1/cmr/
+m/n/10 =
+ []
+
+[9 <./figures/fig5_anisotropy_zc.pdf> <./figures/fig10p_power_app.pdf>]
+(./main_10page.bbl) [10] (./main_10page.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main_10page.out' has not changed.
-(rerunfilecheck)             Checksum: 35F79D5ABF06034B864028949FB44046;3921.
+(rerunfilecheck)             Checksum: 62E4F89A4E86D1E4D9ECCE2145C987BB;3674.
  ) 
 Here is how much of TeX's memory you used:
- 11638 strings out of 467525
- 179947 string characters out of 5423210
- 644952 words of memory out of 5000000
- 40296 multiletter control sequences out of 15000+600000
- 679020 words of font info for 138 fonts, out of 8000000 for 9000
+ 11642 strings out of 467525
+ 180035 string characters out of 5423210
+ 632816 words of memory out of 5000000
+ 40299 multiletter control sequences out of 15000+600000
+ 677678 words of font info for 134 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,14n,79p,3111b,608s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,14n,79p,1508b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/tex
 live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb><e:/texlive/2026/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb><e:/texlive/2026/texmf-dist
-/fonts/type1/public/amsfonts/cm/cmbx9.pfb><e:/texlive/2026/texmf-dist/fonts/typ
-e1/public/amsfonts/cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public
-/amsfonts/cm/cmmi10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmmi5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.
-pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><e:/te
-xlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/texlive/2026
-/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><e:/texlive/2026/texmf-dis
-t/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
-pe1/public/amsfonts/cm/cmr5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/
-amsfonts/cm/cmr6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm
-/cmr7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><
-e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><e:/texlive/
-2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><e:/texlive/2026/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/p
-ublic/amsfonts/cm/cmsy7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cm
-sy9.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.
-pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-<e:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb><e:/texlive/2026
-/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><e:/texlive/2026/texmf-dist/fonts/
-type1/urw/times/utmbi8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/u
-tmr8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main_10page.pdf (10 pages, 985925 bytes).
+/fonts/type1/public/amsfonts/cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmmi10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmmi6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.
+pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/te
+xlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb><e:/texlive/2026
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2026/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmr5.pfb><e:/texlive/2026/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmr6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/a
+msfonts/cm/cmr7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmr8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><e
+:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/texlive
+/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><e:/texlive/2026/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmsy7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/p
+ublic/amsfonts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsf
+onts/symbols/msam10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts
+/symbols/msbm10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.
+pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><e:/texlive/20
+26/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb><e:/texlive/2026/texmf-dist/fon
+ts/type1/urw/times/utmr8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times
+/utmri8a.pfb>
+Output written on main_10page.pdf (10 pages, 1030446 bytes).
 PDF statistics:
- 840 PDF objects out of 1000 (max. 8388607)
- 512 compressed objects within 6 object streams
- 85 named destinations out of 1000 (max. 500000)
+ 849 PDF objects out of 1000 (max. 8388607)
+ 499 compressed objects within 5 object streams
+ 88 named destinations out of 1000 (max. 500000)
  148 words of extra memory for PDF output out of 10000 (max. 10000000)
 

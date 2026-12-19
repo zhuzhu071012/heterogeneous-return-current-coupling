@@ -1,0 +1,43 @@
+{
+  "T_PLATE": 1.5,
+  "W_PLATE": 120.0,
+  "L_FULL": 240.0,
+  "L_HALF": 119.0,
+  "D_M3_HOLE": 3.2,
+  "FASTENER_Y": [
+    -40.0,
+    0.0,
+    10.0,
+    40.0
+  ],
+  "X_FAST_L": 115.5,
+  "X_FAST_R": 124.5,
+  "STRAP_L": 14.0,
+  "STRAP_W": 5.0,
+  "STRAP_HOLE_X": [
+    -4.5,
+    4.5
+  ],
+  "SMA_Y": [
+    -10.0,
+    10.0
+  ],
+  "X_SMA_L": 20.0,
+  "X_SMA_R": 220.0,
+  "D_SMA_CENTER": 4.2,
+  "D_SMA_MOUNT": 2.6,
+  "SMA_MOUNT_DX": 6.1,
+  "POM_L": 256.0,
+  "POM_W": 136.0,
+  "POM_T": 10.0,
+  "POCKET_L": 240.4,
+  "POCKET_W": 120.4,
+  "POCKET_DEPTH": 1.5,
+  "D_SMA_BOTTOM_CLEAR": 18.0,
+  "D_NUT_BOTTOM_CLEAR": 6.5,
+  "D_DOWEL_PIN": 2.0,
+  "DOWEL_Y": [
+    -54.0,
+    54.0
+  ]
+}

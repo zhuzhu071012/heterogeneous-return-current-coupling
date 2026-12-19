@@ -226,7 +226,7 @@ def run_one(job):
 def parse_sp_csv(path):
     S = np.zeros((8, 8), dtype=complex)
     for r in csv.DictReader(path.open()):
-        m = re.match(r'S\((\d+),(\d+)\)', r['parameter'].strip())
+        m = re.match(r'S\(?(\d+),(\d+)\)?', r['parameter'].strip())
         if m:
             i, j = int(m.group(1)) - 1, int(m.group(2)) - 1
             S[i, j] = complex(float(r['real']), float(r['imag']))
