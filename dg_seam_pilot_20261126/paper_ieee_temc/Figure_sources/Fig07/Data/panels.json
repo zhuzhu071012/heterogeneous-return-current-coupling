@@ -1,0 +1,204 @@
+[
+  {
+    "tag": "F7b",
+    "kind": "curves",
+    "limits": [
+      0.14,
+      330.0,
+      -78.0,
+      -18.5
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM transfer (dB)",
+    "title": "(b) CM transfer $H_{\\mathrm{oc}}$ (0.15\u2013300 MHz)",
+    "series": [
+      {
+        "name": "F7b_01",
+        "label": "Intact Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "--",
+        "width": 1.05,
+        "N": 65,
+        "visible": 65
+      },
+      {
+        "name": "F7b_02",
+        "label": "Open Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.05,
+        "N": 65,
+        "visible": 65
+      },
+      {
+        "name": "F7b_03",
+        "label": "Intact TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "-",
+        "width": 1.55,
+        "N": 65,
+        "visible": 65
+      },
+      {
+        "name": "F7b_04",
+        "label": "Open TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "-",
+        "width": 1.55,
+        "N": 65,
+        "visible": 65
+      },
+      {
+        "name": "F7b_05",
+        "label": "Intact FEKO",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#1f77b4",
+        "style": "None",
+        "width": 1.5,
+        "N": 31,
+        "visible": 31
+      },
+      {
+        "name": "F7b_06",
+        "label": "Open FEKO",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#d62728",
+        "style": "None",
+        "width": 1.5,
+        "N": 31,
+        "visible": 31
+      }
+    ]
+  },
+  {
+    "tag": "F7c",
+    "kind": "curves",
+    "limits": [
+      8.0,
+      92.0,
+      -0.35,
+      2.28
+    ],
+    "log": false,
+    "xlabel": "Time (ns)",
+    "ylabel": "CAN CM voltage (V)",
+    "title": "(c) Periodic reconstruction",
+    "series": [
+      {
+        "name": "F7c_01",
+        "label": "Intact FEKO",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "-",
+        "width": 2.3,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7c_02",
+        "label": "Intact TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "--",
+        "width": 1.25,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7c_03",
+        "label": "Open FEKO",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "-",
+        "width": 2.3,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7c_04",
+        "label": "Open TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 1201,
+        "visible": 1201
+      }
+    ]
+  },
+  {
+    "tag": "F7i",
+    "kind": "curves",
+    "limits": [
+      10.0,
+      75.0,
+      -1.2,
+      10.6
+    ],
+    "log": false,
+    "xlabel": "Time (ns)",
+    "ylabel": "CAN CM voltage (V)",
+    "title": "Including Seg-DG",
+    "series": [
+      {
+        "name": "F7i_01",
+        "label": "Open Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": ":",
+        "width": 0.95,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7i_02",
+        "label": "Intact Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": ":",
+        "width": 0.95,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7i_03",
+        "label": "Open FEKO",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "-",
+        "width": 1.1,
+        "N": 1201,
+        "visible": 1201
+      },
+      {
+        "name": "F7i_04",
+        "label": "Intact FEKO",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "-",
+        "width": 1.1,
+        "N": 1201,
+        "visible": 1201
+      }
+    ]
+  }
+]

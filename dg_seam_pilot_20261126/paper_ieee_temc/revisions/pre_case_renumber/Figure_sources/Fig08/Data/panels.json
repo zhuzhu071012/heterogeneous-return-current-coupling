@@ -1,0 +1,95 @@
+[
+  {
+    "tag": "F8e",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -6.05,
+      0.37
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "S21 magnitude (dB)",
+    "title": "",
+    "series": [
+      {
+        "name": "F8e_01",
+        "label": "C1 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#4e5d74",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F8e_02",
+        "label": "C1 measured",
+        "kind": "scatter",
+        "marker": "^",
+        "color": "#25364c",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 9
+      },
+      {
+        "name": "F8e_03",
+        "label": "C3 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#b3411e",
+        "style": "-",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F8e_04",
+        "label": "C3 measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#8f2d10",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 9
+      },
+      {
+        "name": "F8e_05",
+        "label": "C4 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F8e_06",
+        "label": "C4 measured",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#004c7d",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 9
+      },
+      {
+        "name": "F8e_07",
+        "label": "Thru check",
+        "kind": "line",
+        "marker": "None",
+        "color": "#2e7856",
+        "style": "-.",
+        "width": 0.9,
+        "N": 401,
+        "visible": 401
+      }
+    ]
+  }
+]

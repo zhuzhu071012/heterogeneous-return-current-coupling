@@ -1,0 +1,49 @@
+x_mm [  0.          20.          23.79650832  34.60804929  50.78866381
+  69.875       88.96133619 105.14195071 115.95349168 119.75
+ 120.25       124.04650832 134.85804929 151.03866381 170.125
+ 189.21133619 205.39195071 216.20349168 220.         240.        ] sum_dx 0.2395 pin 1.226857457415425e-09
+Reference Al and zero-resistance split panels
+index 0 elapsed seconds 7.9
+index 100 elapsed seconds 51.8
+index 200 elapsed seconds 95.7
+index 300 elapsed seconds 130.9
+index 400 elapsed seconds 166.9
+E, Rc [array([0.01881553, 0.0358423 ]), array([0.0245797 , 0.03462316])] [[0.         0.        ]
+ [0.43371322 0.82700457]
+ [0.56677016 0.79881881]] check diff 0.007996025499999544
+TC
+index 0 elapsed seconds 167.0
+index 100 elapsed seconds 167.3
+index 200 elapsed seconds 167.7
+index 300 elapsed seconds 168.0
+index 400 elapsed seconds 168.6
+peak reciprocity error, peak singular value 2.618766711094416e-11 1.0000000000210525
+Seg
+index 0 elapsed seconds 169.0
+index 100 elapsed seconds 175.2
+index 200 elapsed seconds 180.1
+index 300 elapsed seconds 184.7
+index 400 elapsed seconds 189.2
+peak reciprocity error, peak singular value 1.1669047291386762e-11 0.9999999999699866
+diag
+index 0 elapsed seconds 190.0
+index 100 elapsed seconds 207.7
+index 200 elapsed seconds 223.6
+index 300 elapsed seconds 239.8
+index 400 elapsed seconds 258.6
+peak reciprocity error, peak singular value 1.4880757453425055e-11 1.0000000000118077
+intra
+index 0 elapsed seconds 259.4
+index 100 elapsed seconds 276.1
+index 200 elapsed seconds 293.3
+index 300 elapsed seconds 310.9
+index 400 elapsed seconds 331.3
+peak reciprocity error, peak singular value 1.3436933774149793e-11 1.000000000008196
+sheet
+index 0 elapsed seconds 331.7
+index 100 elapsed seconds 337.7
+index 200 elapsed seconds 342.3
+index 300 elapsed seconds 346.7
+index 400 elapsed seconds 352.8
+peak reciprocity error, peak singular value 1.864528813912886e-11 1.000000000009654
+Done 352.8549411999993

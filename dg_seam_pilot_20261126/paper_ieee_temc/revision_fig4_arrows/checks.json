@@ -1,0 +1,30 @@
+{
+  "F4a": {
+    "previous_count": 384,
+    "arrow_count": 43,
+    "overlaps": 0,
+    "panel_peak_Apm": 1.0126610111332104,
+    "min_drawn_fraction": 0.01500362411821023
+  },
+  "F4b": {
+    "previous_count": 288,
+    "arrow_count": 41,
+    "overlaps": 0,
+    "panel_peak_Apm": 1.149627799041495,
+    "min_drawn_fraction": 0.015098562198126447
+  },
+  "F4c": {
+    "previous_count": 400,
+    "arrow_count": 28,
+    "overlaps": 0,
+    "panel_peak_Apm": 1.6622561173672368,
+    "min_drawn_fraction": 0.019100612557210916
+  },
+  "F4d": {
+    "previous_count": 320,
+    "arrow_count": 30,
+    "overlaps": 0,
+    "panel_peak_Apm": 1.9088202796710345,
+    "min_drawn_fraction": 0.016198691647030063
+  }
+}

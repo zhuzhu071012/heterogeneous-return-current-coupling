@@ -1,0 +1,1924 @@
+1
+Modeling Crosstalk Across Metal–CFRP Fastener
+Seams With Transverse-Coupled Discrete-Ground
+Transmission Lines
+Abstract—When a wire crosses a gap between metal and
+carbon-fiber-reinforced polymer (CFRP) panels, the return cur-
+rent can spread sideways to reach a fastener. A model that
+connects longitudinal ground strips only at the panel ends can
+predict the wrong direction of the crosstalk change when a
+fastener moves. Our transverse-coupled discrete-ground model
+connects analytical multiconductor transmission line spans to a
+transverse network of sheet impedances and partial inductances
+at shared nodes. In five four-wire configurations, the mean
+absolute error in common-mode near-end crosstalk (NEXT)
+relative to thin-sheet method-of-moments simulations fell from
+14.55 to 0.73 dB over 110 samples from 0.3 to 300 MHz. Moving
+two bridges inward at fixed area reduced NEXT by 3.23–5.55 dB
+at eight frequencies from 10 to 300 MHz. The model predicted
+this reduction within 0.20 dB. On a two-wire coupon, edge straps
+gave 5.46 dB more NEXT than center straps on average from
+30 to 300 MHz. With effective strap resistances estimated from
+through transmission, the model predicted 6.48 dB. A simpler
+network with self-inductance alone gave 4.92 dB.
+Index Terms—Carbon-fiber-reinforced polymer, crosstalk, dis-
+crete ground, multiconductor transmission lines, partial induc-
+tance, return current.
+I. INTRODUCTION
+M
+OVING a pair of fasteners can change crosstalk be-
+tween wires even when the total conducting area across
+a seam stays fixed. Consider two wire pairs above a carbon-
+fiber-reinforced polymer (CFRP) panel flanked by two alu-
+minum panels. In the double-seam example in Section III,
+moving two bridges on the second seam toward the wires
+reduces common-mode (CM) near-end crosstalk (NEXT) by
+3.23 dB at 100 MHz in a surface simulation. A model that
+connects ground strips only at the panel ends predicts a
+4.99 dB increase.
+The return path depends on the conductivity of the panels
+[1]–[4] and on the electrical connections at a joint [5]–[7].
+As with a trace crossing a split reference plane [8]–[10], a
+gap can force current away from the wire. The distance to the
+nearest conducting bridge then matters. A model must allow
+the current to reach that bridge from the region beneath the
+wire.
+Multiconductor transmission line (MTL) theory describes
+propagation along the wires [11], [12]. The discrete-ground
+MTL (DG-MTL) formulation of Lansink Rotgerink et al. [1]
+represents a continuous plate by longitudinal conductors con-
+nected at the ends. We adapt this arrangement to a segmented
+plate with discrete bridges and call the resulting baseline Seg-
+DG. If a strip ends at an unbridged part of the seam, Seg-DG
+provides no local path for current to turn onto a neighboring
+strip.
+A surface method of moments (MoM) with Rao–Wilton–
+Glisson (RWG) basis functions [13] and a surface impedance
+boundary condition [14], [15] can resolve both current di-
+rections. Partial element equivalent circuit (PEEC) models
+also describe current on conducting surfaces [10], [16]–[18].
+Hybrid approaches combine PEEC and transmission lines in
+different regions [19], [20] or couple generalized MTL equa-
+tions to a mixed-potential integral equation (GMTL–MPIE)
+for nearby conductors [21], [22].
+We separate the two current directions on the same plate. In
+the transverse-coupled DG-MTL (TC-DG-MTL) formulation,
+each longitudinal span retains its analytical MTL solution.
+Transverse branches connect neighboring strips and can couple
+magnetically across axial stations. The two networks share
+node voltages and satisfy current balance at each junction.
+Section II derives the model. Section III uses four-wire
+MoM simulations to distinguish the effect of adding transverse
+paths from that of retaining mutual inductance between them.
+Section IV compares two-wire measurements with five models
+using the same geometry and effective strap resistances. It
+examines both the crosstalk for each assembly and the change
+between strap positions.
+II. TC-DG-MTL FORMULATION
+A. Return Paths in Conventional and Segmented DG-MTL
+Consider a strip of the plate directly beneath a wire in
+Fig. 1(a). If the strip ends at the gap, current flowing toward
+a fastener must be able to move sideways onto another strip.
+We call the direction along the wires x and the transverse
+direction across the plate y. TC-DG-MTL represents these two
+components of the same return current by longitudinal MTL
+spans and transverse branches that share the strip voltages.
+The plate has length Ltot, width W, thickness tg, and upper
+surface at z = 0. The Nw parallel wires extend from xwL to
+xwR at height h. The four-wire benchmark uses two pairs
+of wires of radius rw. The principal conductivities of each
+panel are σx and σy. A seam q separates adjacent panels over
+[x(q)
+sL, x(q)
+sR] with width g(q) = x(q)
+sR −x(q)
+sL. Only the strips in
+B(q) cross this gap. Superscript lon denotes longitudinal per-
+unit-length (p.u.l.) quantities.
+Conventional DG-MTL [1] represents an unbroken isotropic
+plate of conductivity σg by Ng touching cylinders of diameter
+dg = tg centered at z = −tg/2. In our implementation a
+floating star connects them at each plate end, x = 0, Ltot, with
+admittance Yˆg = R−1
+g (INg −11T /Ng), where Rg = 1 mΩ
+and 1 is the vector of ones. The cylinders can carry different
+
+2
+Cross section (y–z): cyl. wires (rw)
+tg
+h
+6061-T6 Al
+(σL)
+CFRP
+(σRx,σRy)
+Victim
+Aggressor
+Fasteners (Zc)
+2D detour (Jx,Jy)
+Gap g (x–y plan view)
+(a) Metal–CFRP Fastener Seam
+Orig. DG: cyls. (dg =tg, zlon
+cyl)
+Sec. III Seg-DG: flat strips, Yy,n =0
+End Ŷg
+End Ŷg
+No lateral path (Yy,n =0)
+Isolated 1D conductors; end-only ties
+(b) Conventional DG [1] / Seg-DG
+×
+Coplanar strips (z=0, Zs,x,Zs,y)
+Exact flat-strip GMD (Llon
+x ,Clon
+x )
+Ly (Ly,pq)
+Yx,n (blue)
+Yy,n (green)
+KCL-coupled 2D detour
+Common-node KCL (Yx,n +Yy,n)
+(c) Proposed Coplanar TC-DG-MTL
+Fig. 1. Return paths at a metal–CFRP seam. (a) Fasteners bridge the gap at discrete positions. (b) Conventional DG-MTL [1] and our segmented baseline
+(Seg-DG) connect adjacent ground conductors only at the plate ends. (c) Transverse branches in TC-DG-MTL allow current to change strips near the seam.
+The conductor counts are schematic.
+longitudinal currents but have no conducting paths between
+them inside the plate.
+For this uniform line, the voltage and current vectors obey
+dV(x)
+dx
+= −Zlon
+DG(ω)I(x),
+(1)
+dI(x)
+dx
+= −Ylon
+DG(ω)V(x),
+(2)
+where Zlon
+DG
+=
+Rlon
+w
++ Zlon
+g,DG + jωLlon
+DG and Ylon
+DG
+=
+Glon
+DG + jωClon
+DG. Here Rlon
+w
+accounts for wire resistance.
+The auxiliary reference conductor of radius r0 = rw lies at
+(y, z) = (0, −100 m). With distances Di0 to the reference and
+dij between conductor centers, the thin-wire expressions [1],
+[11] give
+Llon
+DG,ii = µ0
+2π ln
+ D2
+i0
+rir0
+
+,
+(3)
+Llon
+DG,ij = µ0
+2π ln
+Di0Dj0
+dijr0
+
+(i̸ = j),
+(4)
+where ri is rw or dg/2. The ground contribution Zlon
+g,DG is
+diagonal, with zero wire entries and cylinder entries
+zlon
+cyl (ω) =
+γgd
+2π(dg/2)σgd
+I0(γgddg/2)
+I1(γgddg/2),
+(5)
+where σgd = 4σg/π, γgd = pjωµ0σgd, and I0, I1 are
+modified Bessel functions of the first kind.
+We adapt the end connections of [1] to a segmented plate in
+Seg-DG. Seg-DG and TC-DG-MTL use the same flat strips,
+longitudinal spans, bridges, and wire terminations. Seg-DG
+retains the two star connections. TC-DG-MTL replaces them
+with branches between neighboring strips at each axial station,
+including both plate ends. Section III also tests the branches
+with the stars retained.
+B. Longitudinal MTL Spans
+The M stations x0, . . . , xM−1 divide the structure into
+uniform spans of length ℓm = xm+1 −xm. We place stations
+at the plate and wire ends and both banks of each seam, with
+cosine spacing near the seams. Each span includes only the
+TABLE I
+LONGITUDINAL LINE MODELS FOR CYLINDERS AND COPLANAR STRIPS
+Element
+DG-MTL [1]
+TC-DG-MTL
+Ground
+Cylinders, z = −tg/2
+Strips, z = 0
+External inductance
+Cylinders (3)–(4)
+Strip GMD (6)
+Internal impedance
+Cylinder (5)
+Sheet (9)
+Propagation
+Uniform line
+Nodal spans (12)–(13)
+conductors present in its cross section. The plate overhangs
+contain only ground strips, and each seam span contains the
+wires and the strips in B(q).
+1) Cross-sectional parameters: Table I summarizes the
+changes to the longitudinal model. We divide the sheet at
+z = 0 into Ng contiguous strips of centers yk and widths
+wk with P
+k wk = W. Using the geometric mean distance
+(GMD) [11], [23], the external inductance becomes
+Llon
+x,ij = µ0
+2π
+ ln Di0 + ln Dj0 −ln Rij −ln r0
+
+.
+(6)
+For two strips, ln Rij averages ln |y −y′| over their widths.
+The self term is ln wk −3/2. For a wire at (yi, hi) we average
+1
+2 ln[(y −yi)2 + h2
+i ] over the strip. Wire pairs use their center
+spacing, and a wire self term uses ln rw. We evaluate these
+averages in closed form [23].
+For a homogeneous nonmagnetic dielectric, let εr = ε′
+r −
+jε′′
+r and σd,eff = σd + ωε0ε′′
+r. The shunt parameters are
+Clon
+x
+= µ0ε0ε′
+r
+ Llon
+x
+−1,
+(7)
+Glon
+x
+= µ0σd,eff
+ Llon
+x
+−1.
+(8)
+The same relations apply to the cylinder model with Llon
+DG.
+Changing the auxiliary reference adds a matrix of the form
+a1T + 1aT + c11T to the inductance. For 1T I = 0, this
+changes only the common offset of the series voltage drop.
+The shunt matrices retain the specified finite reference.
+2) Sheet impedance: Along each principal axis α ∈{x, y}
+we use the scalar good-conductor approximation [14], [15],
+[24] adopted for the FEKO SK mode 3 comparison. It neglects
+internal displacement current and assumes tg is small relative
+
+3
+to the wavelength and lateral scale of field variation. The
+impedance in Ω/□is
+Zs,α(ω) = γα
+σα
+coth(γαtg) = γα
+σα
+· 1 + e−2γαtg
+1 −e−2γαtg ,
+(9)
+with γα = √jωµ0σα and ℜγα > 0. This is a one-sided sheet
+model. For span m the line matrices are
+Zlon,(m)
+x
+= jωLlon,(m)
+x
++ Zlon,(m)
+sheet
+,
+(10)
+Ylon,(m)
+x
+= Glon,(m)
+x
++ jωClon,(m)
+x
+,
+(11)
+where Zlon,(m)
+sheet
+is diagonal with entries Z(m)
+s,x /wk for the active
+strips and zero for the perfectly conducting wires.
+3) Span admittance: To join spans at common voltages,
+we express the currents entering both ends in terms of the end
+voltages. Suppressing the span index on Zlon
+x , Ylon
+x , we solve
+V′′ = Zlon
+x Ylon
+x V using Zlon
+x Ylon
+x
+= S diag(γ2
+i )S−1 with
+ℜγi ≥0. For a complete modal basis and nonsingular series
+matrix, away from poles γiℓm = jnπ (n a nonzero integer),
+the span admittance has equal diagonal blocks Am and equal
+off-diagonal blocks Bm,
+Am =
+ Zlon,(m)
+x
+−1SDAS−1,
+(12)
+Bm = −
+ Zlon,(m)
+x
+−1SDBS−1,
+(13)
+where ei = exp(−γiℓm), DA = diag[γi(1+e2
+i )/(1−e2
+i )], and
+DB = diag[2γiei/(1 −e2
+i )]. We use expm1 for the denomi-
+nators and fourth-order Taylor expansions for |γiℓm| < 10−4.
+Assembling the blocks gives the longitudinal nodal admittance
+Yx,n.
+For a 52-conductor CFRP section, we compared the span
+admittance with a state-transition matrix exponential at eight
+frequencies from 1 Hz to 300 MHz and lengths of 2, 12, and
+99 mm. The largest relative difference in Frobenius norm was
+9.76 × 10−14.
+C. Transverse Current Between Strips
+1) Magnetic coupling and charge continuity: The sheet
+carries surface current Js = Jxˆx+Jyˆy. With the material axes
+aligned with x and y, Zs = diag(Zs,x, Zs,y). The tangential
+vector potential At and scalar potential Φ give
+Et(r) = −jωAt(r) −∇sΦ(r) = Zs(ω) · Js(r).
+(14)
+Consider unit-current pulses ˆx/wi and −ˆy/∆xj on longi-
+tudinal and transverse patches Sx,i and Sy,j. Their mutual
+partial inductance vanishes for a scalar magnetic kernel. For
+the magnetoquasistatic kernel,
+Lxy,ij =
+µ0
+4πwi∆xj
+ZZ
+Sx,i
+ZZ
+Sy,j
+ˆx · (−ˆy)
+|r −r′| dS′ dS ≡0.
+(15)
+This orthogonality also holds between vertical pins and the
+sheet. We separately neglect magnetic coupling of the short
+y-directed terminal arms to the sheet.
+The two current components share the surface charge ρs.
+With leakage density jd,n leaving the sheet, charge continuity
+requires
+∂Jx
+∂x + ∂Jy
+∂y + jd,n + jωρs = 0.
+(16)
+Integrating over a cell away from sources gives ∆Ix +
+∆Iy + Id + jωQ = 0, where the first two terms are net
+outward currents, Id is leakage, and Q is the cell charge. The
+longitudinal spans account for Id and Q through Glon
+x
+and
+Clon
+x . We therefore omit additional shunt capacitance from
+the transverse branches.
+We approximate the scalar potential and longitudinal induc-
+tance using local cross sections. This quasi-transverse electro-
+magnetic approximation is independent of the orthogonality in
+(15). We assume electrically small transverse dimensions and
+neglect retardation in the transverse inductance. Section III
+tests the effects of localizing the potential and longitudinal
+inductance and of changing the coupling across the seam.
+2) Transverse branches: At each station xm in Fig. 2, a
+branch connects every pair of neighboring strip centers. Its
+patch extends halfway to each adjacent station on the same
+panel. Let dl,m and dr,m be the distances to these neighbors
+on the left and right. A missing neighbor contributes zero.
+Thus dl,m = 0 at x0 and x(q)
+sR, and dr,m = 0 at xM−1 and
+x(q)
+sL. The patch extends from xm,lo = xm−dl,m/2 to xm,hi =
+xm + dr,m/2. Its width and centroid are
+∆xm = xm,hi −xm,lo = (dl,m + dr,m)/2,
+xc,m = xm,lo + xm,hi
+2
+= xm + dr,m −dl,m
+4
+.
+(17)
+These intervals cover each panel without overlap, giving
+P
+m ∆xm = Ltot −P
+q g(q).
+Branch p = (m, k) runs from strip k + 1 to strip k over
+Sp = [xm,lo, xm,hi] × [yk, yk+1]. Its length is sp = yk+1 −yk.
+Let V collect the Ntot nodal voltages. The incidence matrix
+Ay has Ny = M(Ng −1) rows, with (AyV)p = Vm,k+1 −
+Vm,k = ∆Vy,p. Testing (14) with the transverse pulses and
+using the nodal potentials gives
+∆Vy,p = Zy,int,p(ω) Iy,p + jω
+Ny
+X
+q=1
+Ly,pq Iy,q,
+(18)
+where Zy,int,p = Z(m)
+s,y sp/∆xm is the sheet impedance times
+the number of squares. The partial inductance between patches
+[16], [17] is
+Ly,pq = µ0
+4π spsq
+ 1
+R
+
+Sp×Sq
+.
+(19)
+Here the bar denotes the area average of 1/|r−r′| over the two
+patches. We precompute the real symmetric matrix Ly for each
+patch grid using 1/R = (2/√π)
+R ∞
+0
+exp(−u2R2) du. We use
+ten Gauss–Legendre points per decade of u and integrate the
+self-patch tail analytically.
+Collecting the branch currents gives AyV = ZyIy, with
+Zy(ω) = Zy,int(ω) + jωLy.
+(20)
+The net transverse currents leaving the nodes are AT
+y Iy.
+Eliminating Iy yields the nodal admittance
+Yy,n(ω) = AT
+y Zy(ω)−1Ay.
+(21)
+We compare Seg-DG (Yy,n = 0) with four models on the
+same transverse grid. In (20) we successively retain no induc-
+tance, only self-inductance, all inductances within each station,
+and the full matrix including couplings between stations.
+
+4
+Global TC-DG-MTL Equivalent Circuit:  (Yx,n(ω)+Yy,n(ω)+Yterm(ω))V(ω)=Isrc(ω)
+Near-End
+Port (xwL)
+Far-End
+Port (xwR)
+Al Span Y(m−1)
+x,span (Zs,Lx)
+Seam (g) & Transverse Network Yy,n (all M stations)
+CFRP Span Y(m+1)
+x,span (Zs,Rx)
+One Diff. Pair
+(2nd pair replicated in y)
+Leg 1
+Leg 2
+Lx
+Cx
+L(q)
+x (unbroken wires)
+Lx
+Cx
+Strip k+1
+Fastener Bridge: Zc =Rc +jωLc
+Strip k
+Open Gap (g)
+Strip k−1
+Open Gap (g)
+Zs,Lx/wk
+Lx
+Zs,Rx/wk
+Lx
+xsL (Al bank)
+xsR (CFRP bank)
+Zy,int
+Ly,pp
+Zy,int
+Ly,pp
+Cross-Seam Ly,pq (opposing flux)
+All-Station Nonlocal Ly (p≠q)
+Mpq
+Vs RL
+RL,Larm
+Np
+Lgnd
+RL,Larm
+Np
+Lgnd
+Transverse network Yy,n:  (a) Seg-DG (Yy,n =0)  →  (b) Zy,int  →  (c) +jωdiag(Ly)  →  (d) Intra-station Ly  →  (e) Full nonlocal Ly
+Yterm
+(5-mm tap)
+vp =ep −RLip
+Yterm
+(4 indep. Np
+across 2 pairs)
+Fig. 2. TC-DG-MTL circuit for one of the two wire pairs. The longitudinal MTL spans (blue) share strip voltages with the transverse branches (green). At
+the seam, only bridged strips conduct across the gap. Purple links indicate mutual inductance between transverse branches. Each pair has its own center tap
+and vertical pin at each end, giving four center taps in the four-wire benchmark.
+D. Assembly and Port Quantities
+1) Bridges and current balance: Fastener f spans strips
+Bf of total width wf = P
+k∈Bf wk. We distribute its contact
+impedance Zc,f = Rc,f + jωLc,f over seam q by adding
+∆Zlon
+c,k = (Zc,f/g(q))(wf/wk) to the corresponding diagonal
+entries in (10). The parallel contact contributions recover Zc,f
+for nearly uniform potentials across each end of the bridge.
+This approximation omits current crowding at bolt holes.
+At an interior strip node (m, k) away from terminals,
+Kirchhoff’s current law (KCL) gives
+I(m−1)
+R,k
++ I(m)
+L,k + Iy,(m,k−1) −Iy,(m,k) = 0.
+Here IL and IR enter the spans at their left and right ends. At
+the left bank of a seam, an unbridged strip has no I(m)
+L,k term.
+The transverse branches then balance the current at the end
+of that strip. A bridged strip retains the seam-span current.
+The same rule applies at the opposite bank with left and right
+interchanged.
+2) Four-wire benchmark: At each end of a wire pair, both
+legs connect to a common center tap through individual loads
+RL and arms of inductance Larm = µ0s
+4π [ln(s/ra) −1], where
+s is the wire spacing and ra = 0.055 mm. A vertical pin
+of inductance Lgnd =
+µ0h
+2π [ln(2h/ra) −1] connects each
+tap to strips within a window of width wt = 5 mm. Strip
+k receives admittance (wk/wt)/(jωLgnd). These connections
+form Yterm. With source vector Isrc, the assembled equations
+are
+YTC-DG(ω)V(ω) = Isrc(ω),
+(22)
+YTC-DG(ω) = Yx,n(ω) + Yy,n(ω) + Yterm(ω). (23)
+After diagonal equilibration and LU solution, we recover
+Iy = Z−1
+y AyV. The span-averaged estimate J(m)
+x,k = (I(m)
+L,k −
+I(m)
+R,k )/(2wk) reverses the inward current at the right end. Since
+transverse branches point along −y, Jy,p = −Iy,p/∆xm.
+Ports 1–2 and 3–4 are the near and far ends of the aggressor
+pair. Ports 5–6 and 7–8 are the corresponding victim ports. We
+drive ports 1–2 with eCM = [0.5, 0.5]T or eDM = [−0.5, 0.5]T
+for common-mode (CM) or differential-mode (DM) excitation.
+All other source voltages vanish. At port p with wire voltage
+Vw,p and tap voltage VNp, ip = (ep + VNp −Vw,p)/(RL +
+jωLarm). Both TC-DG-MTL and the surface PEEC compari-
+son use the port gap voltage vp = ep −RLip, which includes
+the arm drop.
+For ordered pair voltages v1, v2, let vc = (v1 + v2)/2 and
+vd = v2−v1. We normalize the near- or far-end victim voltage
+(p = NE, FE) by the loaded drive voltage [1],
+XT(p)
+CM = vp,c
+vdrv,c
+,
+(24)
+XT(p)
+DM = vp,d
+vdrv,d
+.
+(25)
+Under single-mode excitation with matched loads ZCM =
+RL/2 and ZDM = 2RL, these ratios are Scc,p1/(1+Scc11) and
+Sdd,p1/(1 + Sdd11), respectively. For unequal loads, we also
+use H(p)
+oc
+= vp,c/Voc, referenced to the open-circuit source
+voltage.
+Theorem 1 (Reciprocity, Per-Frequency Passivity, and Struc-
+tural Reduction). Assume a nonsingular assembled system,
+finite span admittances, reciprocal line matrices with nonneg-
+ative series resistance and shunt conductance, real symmetric
+Ly, positive sheet conductivities and loads, and ℜZc,f ≥0. At
+each real ω > 0 the source-free nodal admittance is symmetric
+and ℜ(VHYTC-DGV) ≥0 for all V. On a homogeneous
+panel a virtual seam recovers the continuous model on the
+
+5
+TABLE II
+LONGITUDINAL AND RETURN-PATH MODELS
+Method
+Along the line
+Return network
+Seg-DG (adapted from [1]) Analytical MTL
+End ties only
+Surface PEEC [10], [18]
+Partial inductances Surface currents
+PEEC–TL [19], [20]
+Uniform TL spans PEEC regions
+GMTL–MPIE [21], [22]
+Generalized MTL
+Surface MPIE
+TC-DG-MTL
+Analytical MTL
+Same-plate Ly
+same stations when every strip continues with the same mate-
+rial, thickness and cross section, contact impedance vanishes,
+and transverse volumes are restored across the interface.
+Proof. For two solutions of a reciprocal MTL span the deriva-
+tive of vT
+1 i2 −iT
+1 v2 vanishes by the telegrapher equations.
+Using inward port currents gives a symmetric terminal admit-
+tance. The real power entering the span equals
+1
+2
+Z ℓm
+0
+(iHℜZlon
+x i + vHGlon
+x v) dx ≥0.
+For δα =
+p
+2/(ωµ0σα) and ξ = tg/δα > 0, (9) gives
+ℜZs,α = [sinh(2ξ) + sin(2ξ)]/{σαδα[cosh(2ξ) −cos(2ξ)]} >
+0. The transverse admittance in (21) is symmetric. With
+u = Z−1
+y AyV, ℜ(VHYy,nV) = uHℜ(Zy,int)u ≥0. Adding
+reciprocal passive terminations preserves both properties. Un-
+der the stated virtual-seam conditions, each span and each
+transverse patch has the same admittance contribution as on
+the continuous plate.
+Table II distinguishes the partition by current direction on
+one plate from the partition by region in PEEC–TL hybrids
+[19], [20]. Dense elimination of the transverse currents and
+the nodal solve cost O(N 3
+y + N 3
+tot). The intra-station approx-
+imation reduces the first term to O(MN 3
+g ). Section III also
+tests the effect of restricting the transverse network to fixed
+windows for longer spans.
+III. FOUR-WIRE NUMERICAL BENCHMARKS
+We first test whether transverse paths change the predicted
+crosstalk and how much accuracy depends on mutual induc-
+tance between stations. The four wires in Table III run in air
+from x = 20 to 220 mm at y = {±11.1, ±8.9} mm. Each
+pair has a 5-mm tap centered below it at y = ±10 mm.
+All numerical seams in this section have a 2-mm gap. The
+numerical comparisons use no fitted port data.
+The single Al–CFRP seam at x = 120 mm has two edge
+bridges at y = ±40 mm (S1), one central bridge (S2), or
+three bridges at y = −45, 10, 45 mm (S3). M1 shifts the S1
+seam to x = 70 mm. In the Al–CFRP–Al cases, the first
+seam at x = 80 mm has the S1 bridges. The second seam at
+x = 160 mm has bridges at y = ±40 mm (M2), 0 (M3),
+or ±10 mm (M4). A continuous Al–CFRP control retains
+all strips and transverse cells. Its 2-mm transition uses the
+arithmetic mean of the longitudinal sheet impedances.
+Altair FEKO 2020 supplies 274 case–frequency samples
+on Mesh-1, nine on the finer Mesh-2, and 62 for the mixed-
+gauge harness in Section III-C. Six additional 100-MHz sim-
+ulations use explicit 50 Ωsegment loads (LZ) for current
+TABLE III
+FOUR-WIRE NUMERICAL BENCHMARK PARAMETERS
+Item
+Baseline
+Variation
+Plate
+240 × 120 × 1.5 mm3
+2-mm gap, 5-mm bridges
+Wires
+rw = 0.55 mm, h = 4 mm
+h = 8 mm
+Ports
+50 Ω, 5-mm taps
+200 Ω
+Grid
+Ng = 48, M = 20 (S1–S3)
+M = 22 (M1), 23 (M2–M4)
+Al / CFRP
+24 MS/m / 16.5 kS/m
+CFRP 2 or 40 kS/m
+Bridge
+6061-T6 Al
+Rc = 50, 500 mΩDC
+extraction. FEKO and TC-DG-MTL share the scalar thin-
+sheet approximation (SK mode 3). Near the seam, FEKO
+reports WARNING 2757 where the 1.5-mm sheet thickness is
+comparable to a 1.12-mm element dimension. The comparison
+therefore leaves the accuracy of the sheet model for finite-
+thickness joints untested.
+A. Crosstalk, Discretization, and Computational Cost
+Figure 3 shows selected responses. At each matched fre-
+quency we form q = Hmodel/Href for the same case, mode,
+and port. Table IV averages |20 log10 |q|| and | arg q| with
+equal weight per sample and phase wrapped to [−180◦, 180◦].
+1) Transverse paths and mutual inductance: On S1 and S2,
+the Seg-DG baseline gives mean CM NEXT magnitude errors
+of 12.95 and 16.51 dB. Adding the full transverse network
+while retaining both end stars (1 mΩper arm) reduces the
+errors to 0.41 and 1.21 dB. Removing the stars then gives
+0.39 and 1.22 dB. Thus the main improvement in these two
+cases comes from adding transverse paths.
+With these paths fixed on S1, sheet impedance alone gives
+4.71 dB mean error. Including self-inductance reduces it to
+2.15 dB. At 20 stations, the intra-station and full matrices give
+similar errors of 0.38 and 0.39 dB, respectively. Their mean
+phase errors are 1.1◦and 0.8◦. To examine this similarity,
+we use the full-model currents at 100 MHz to evaluate
+IH
+y LIy/|i1 + i2|2 for each part of Ly. Self and intra-station
+mutual terms contribute 2.728 and 3.168 nH. The inter-station
+terms on the same and opposite banks contribute 3.234 and
+−3.765 nH, partly canceling on this grid.
+2) Frequency range: Across S1, S2, and M1–M3, each
+sampled at 22 frequencies from 0.3 to 300 MHz, mean CM
+NEXT and far-end crosstalk (FEXT) magnitude errors fall
+from 14.55 and 14.65 dB with Seg-DG to 0.73 and 0.60 dB
+with TC-DG-MTL. Mean phase errors fall from 26.61◦and
+23.93◦to 1.55◦and 0.67◦. Over the 40 samples above
+100 MHz, the TC-DG-MTL mean CM NEXT errors rise to
+1.01 dB and 2.89◦. The largest errors, 2.69 dB and 12.5◦,
+occur on S2 at 300 MHz.
+We chose 300 MHz as the upper comparison frequency for
+these panels (Ltot ≃0.24λ). On M3, CM NEXT phase error
+grows from 9.40◦at 300 MHz to 21.18◦at 350 MHz, 49.41◦
+at 400 MHz, and 177.08◦at 500 MHz. The magnitude error
+reaches 6.41 dB at 500 MHz. On M1, DM NEXT magnitude
+error averages 0.34 dB through 300 MHz and reaches 3.10 dB
+at 500 MHz.
+3) Mesh and station spacing: At 10, 100, and 300 MHz
+on S1, S2, and M3, refining FEKO from Mesh-1 to Mesh-2
+
+6
+10
+0
+10
+1
+10
+2
+−60
+−50
+−40
+−30
+−20
+|CM NEXT| (dB)
+(a) S1 CM magnitude
+10
+0
+10
+1
+10
+2
+−50
+−40
+−30
+−20
+|CM NEXT| (dB)
+(b) S2 CM magnitude
+10
+0
+10
+1
+10
+2
+−80
+−60
+−40
+−20
+0
+|CM NEXT| (dB)
+(c) M3 CM magnitude
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−100
+−50
+0
+50
+100
+∠CM NEXT (deg)
+(d) S1 CM phase
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−120
+−100
+−80
+−60
+−40
+|DM NEXT| (dB)
+(e) M1 DM magnitude
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−100
+0
+100
+∠CM NEXT (deg)
+(f) M3 CM phase
+Seg-DG
+TC-DG (no Ly)
+TC-DG (diag Ly)
+TC-DG-MTL (full Ly)
+FEKO MoM
+Fig. 3. Crosstalk compared with FEKO Mesh-1. (a), (d) S1 common-mode (CM) NEXT magnitude and phase. (b) S2 CM NEXT. (c), (f) M3 CM NEXT
+magnitude and phase through 500 MHz. Shading marks the range above 300 MHz. (e) M1 differential-mode (DM) NEXT.
+TABLE IV
+ABSOLUTE MAGNITUDE AND PHASE ERRORS RELATIVE TO FEKO MESH-1 THROUGH 300 MHZ
+Case and sample count
+Model
+NEXT (dB)
+FEXT (dB)
+Peak (dB)
+NEXT phase (deg)
+S1 (22, CM)
+Seg-DG (Yy,n = 0)
+12.95
+12.89
+20.10
+22.7
+Sheet impedance only
+4.71
+4.21
+7.94
+5.5
+Self-inductance only
+2.15
+1.96
+3.34
+2.7
+Intra-station coupling∗
+0.38
+0.31
+0.78
+1.1
+Surface PEEC
+0.90
+0.86
+1.05
+1.0
+Full TC-DG-MTL
+0.39
+0.31
+0.96
+0.8
+S1, S2, M1–M3 (110, CM)
+Seg-DG / TC
+14.55 / 0.73
+14.65 / 0.60
+45.18 / 2.69
+26.6 / 1.6
+S1, S2, M1–M3 (110, DM)
+Seg-DG / TC
+6.63 / 0.37
+8.65 / 0.78
+13.27 / 1.40
+5.5 / 2.2
+S2 (22, CM)
+Seg-DG / TC
+16.51 / 1.22
+16.22 / 1.02
+23.57 / 2.69
+24.6 / 2.3
+Continuous (10, CM)
+Seg-DG / TC
+1.53 / 0.16
+1.20 / 0.04
+2.53 / 0.36
+5.5 / 1.4
+Variations (95, CM)†
+Seg-DG / TC
+12.81 / 0.32
+13.22 / 0.35
+22.22 / 1.45
+22.6 / 0.8
+Variations (95, DM)†
+Seg-DG / TC
+5.52 / 0.44
+7.09 / 0.99
+12.26 / 1.95
+5.6 / 1.9
+M2 / M4 (11 each, CM)
+Seg-DG / TC
+8.17–24.09 / 0.63–0.70 9.06–23.72 / 0.53–0.57 47.76 / 1.40
+1.4–2.0
+Power–CAN Hoc (62)
+Seg-DG / TC
+9.67–12.03 / 0.41–0.52 9.41–11.80 / 0.31–0.41 16.36 / 1.95
+0.9–1.2
+Power–CAN loaded XT (62) Seg-DG / TC
+8.80–9.90 / 0.39–0.50
+8.53–9.66 / 0.29–0.39
+15.00 / 1.94
+1.1–1.4
+NEXT, FEXT, and phase are means. Peak is the largest magnitude error at either end. TC denotes full TC-DG-MTL.
+In the last three rows, ranges span two case means. Phase is for TC only. ∗The intra-station model retains 1/M of Ly entries.
+†Seven variations cover two Rc values, S3, h, RL, and two CFRP conductivities (Table III).
+changes CM NEXT by 0.22–0.65 dB. The mean absolute TC-
+DG-MTL discrepancy falls from 1.09 to 0.70 dB and from
+3.26◦to 2.95◦. Phase discrepancies increase at three of the
+nine points. At 300 MHz the magnitude discrepancies against
+Mesh-2 remain 0.62, 2.05, and 1.76 dB, respectively. These
+two meshes do not establish convergence.
+We also vary the TC-DG-MTL grid independently. At
+M = 20, doubling Ng from 48 to 96 with fixed 5-mm bridge
+and tap widths changes CM NEXT by at most 0.094 dB on
+S1 and 0.232 dB on S2 at the same three frequencies. At
+Ng = 48, increasing M from 20 to 36 reduces the S2 errors
+against Mesh-2 from 0.49/0.54/2.05 to 0.09/0.20/1.62 dB. The
+S1 errors change from 0.02/0.06/0.62 to 0.29/0.13/0.41 dB.
+Station spacing affects the intra-station approximation. At
+300 MHz, the difference in CM NEXT magnitude (intra-
+station minus full) changes from +0.18 to −0.93 dB on S1
+
+7
+TABLE V
+TIMINGS AND MATRIX STORAGE FOR THE IMPLEMENTATIONS TESTED
+Solver
+Nodes / Br.
+Static / Nodal
+Setup
+Time / freq.
+Mesh-1
+7,092 unknowns
+—
+—
+45.7 s
+Mesh-2
+20,902 unknowns
+—
+—
+1,676 s
+PEEC
+1,036 / 1,876
+21.6 / 16.4 MiB
+9.00 s
+0.885 s
+TC full
+1,036 / 940
+6.7 / 16.4 MiB
+3.20 s
+0.305 s (2.9×)
+TC block
+1,036 / 940
+6.7 / 16.4 MiB
+—
+0.162 s (5.5×)
+Length
+Nodes
+Static
+Setup
+Time / freq.
+0.24 m∗
+556 / 500
+5.9 / 1.3 MiB
+2.26 / 0.44 s
+0.132 / 0.058 s (2.3×)
+0.48 m∗
+1,116 / 556
+24.5 / 1.6 MiB
+10.3 / 0.59 s
+1.116 / 0.053 s (21×)
+0.96 m∗
+2,236 / 556
+100.2 / 1.6 MiB 46.7 / 0.58 s 7.864 / 0.050 s (156×)
+1.44 m∗
+3,356 / 556
+227.1 / 1.6 MiB
+112 / 0.61 s
+27.98 / 0.053 s (525×)
+Upper rows use S1 at 100 MHz. FEKO times are from individual jobs on an AMD
+EPYC 9654. The two jobs used different timing procedures. Python times are medians
+of five warm runs. Br. counts branches before elimination. TC block uses intra-station
+coupling and stores the full Ly.
+∗Lower rows give PEEC / TC values at 10 MHz with Ng = 24 and 10-mm bridges
+and taps. Times are medians of three / five warm runs. Factors compare Python assembly
+and solve times with PEEC.
+and from +0.06 to −0.23 dB on S2 as M increases from 20
+to 36. These differences alone cannot establish which model
+is more accurate.
+4) Implementation checks:
+On S1 at 1, 10, 100, and
+300 MHz, the relative KCL residual stays below 4 × 10−11.
+The assembled admittance has a relative symmetry residual
+below 10−14. The code symmetrizes each longitudinal ter-
+minal matrix before assembly and retains the raw transverse
+block for this check. The residual therefore does not test the
+original longitudinal blocks. The minimum eigenvalue of the
+Hermitian part is −3.31×10−14 S at 1 MHz and positive at the
+other three frequencies. On homogeneous aluminum, clipping
+the transverse volumes at a virtual 2-mm seam changes CM
+NEXT by less than 10−6 dB at these frequencies. The exact
+identity in Theorem 1 requires restoring the volumes.
+5) Computational cost: Table V compares single-threaded
+Python implementations on the same host. At 100 MHz both
+dense surface PEEC and full TC-DG-MTL factor a 1036-node
+system for the 0.24-m panel (Ng = 48). Median assembly and
+solution times are 0.885 and 0.305 s, a factor of 2.9. Static
+storage counts Lx, Ly, P for PEEC and Ly for TC-DG-MTL.
+Peak Python allocations during setup and the first solve are
+166.3 and 98.9 MiB. We exclude FEKO from the timing ratios.
+The length study at 10 MHz restricts transverse stations to a
+window extending 99 mm from each seam edge and to the wire
+and panel ends. Only in this study do we cap each adjacent
+distance d in (17) at 60 mm before taking half intervals. For
+the 1.44-m panel, transverse patches cover 358 of 1438 mm of
+sheet. Longitudinal spans cover the full structure. The timing
+ratio of 525 includes the difference in discretization (3356
+PEEC nodes and 556 TC-DG-MTL nodes).
+For that panel, varying the window half-width from 60 to
+240 mm gives a CM NEXT spread of 0.045 dB and 0.045◦.
+Keeping the 99-mm seam grid and dividing each outer wire
+span into 10, 20, or 40 sections restores full coverage. Changes
+from the windowed model stay below 0.0064 dB and 0.004◦
+at both ends. The windowed model differs from PEEC by
+0.24/0.25 dB and 0.19◦/0.13◦for NEXT/FEXT. No long-
+panel MoM reference is available.
+6) Reduction of the surface PEEC model: Table VI sepa-
+rates changes relative to PEEC from errors relative to FEKO.
+TABLE VI
+SURFACE PEEC OPERATOR TESTS ON S1 / S2 AT 1, 10, 30, 100, 200,
+AND 300 MHZ
+Stage (S1 / S2)
+R0 (dB)
+Max (dB)
+R0 (deg)
+MoM (dB)
+R0, PEEC
+0.00 / 0.00 0.00 / 0.00 0.00/0.00 0.92 / 1.52
+R1gap, interplate cut 0.06 / 0.18 0.25 / 0.82 0.10/0.54 0.98 / 1.69
+R1, local C
+0.15 / 0.35 0.60 / 1.53 0.64/1.89 1.06 / 1.86
+R2, local C, Lx
+0.50 / 0.48 0.79 / 0.86 0.84/1.57 0.42 / 1.33
+R3, analytical MTL
+0.50 / 0.48 0.79 / 0.84 0.84/1.57 0.42 / 1.32
+R4a, same bank
+1.76 / 0.34 2.37 / 0.57 2.17/0.64 0.90 / 1.80
+R4b, intra-station
+0.11 / 0.04 0.35 / 0.10 0.44/0.11 1.02 / 1.48
+R4c, diagonal
+2.30 / 0.12 3.07 / 0.24 2.89/0.71 3.22 / 1.57
+Columns 2, 4, and 5 give mean absolute CM NEXT differences from the indicated
+reference. Column 3 gives the largest magnitude difference from R0 over both ends.
+MoM uses Mesh-1. R1gap and R4a–c each modify R0 separately.
+R0 is a nonretarded surface PEEC model with the same sheet
+impedance, quadrature, centroids, and port voltages as TC-
+DG-MTL. R1 replaces the full potential operator with local
+span capacitances. R2 also localizes longitudinal partial in-
+ductances, changing CM NEXT from R1 by 0.63 and 0.53 dB
+on average for S1 and S2. Replacing the resulting spans with
+analytical MTL sections (R3) changes NEXT and FEXT by
+less than 0.024 dB. The complex R3 responses agree with the
+main implementation within a relative difference of 2 × 10−9
+at the six frequencies. This is an internal consistency check.
+R4a–c change only Ly in R0. Removing opposite-bank
+mutual inductances changes CM NEXT by 1.76 dB on average
+for S1 and 0.34 dB for S2. Retaining only intra-station
+blocks changes it by 0.11 and 0.04 dB. These tests retain
+the longitudinal and electrostatic operators of PEEC, so their
+reference differs from the TC-DG-MTL variants in Table IV.
+R1gap removes all 230,400 mutual capacitances between
+banks in R0. For each pair we add the original Cij to both
+diagonal entries and set Cij = Cji = 0 to preserve row sums.
+At 300 MHz, CM NEXT changes by 0.25/0.82 dB on S1/S2.
+Restricting the change to the two rows bordering the seam
+(2304 pairs) gives 0.047/0.078 dB and 0.08◦/0.27◦. The larger
+perturbation includes distant cells and cannot isolate a lumped
+gap capacitance.
+B. Return Currents, Bridge Position, and Material Properties
+Figure 4 compares cell-averaged FEKO currents with TC-
+DG-MTL under the same CM drive and eight 50 Ωloads. At
+100 MHz, the relative complex error |ITC −IFEKO|/|IFEKO|
+in total return current is 0.44% on S1 at x = 60 mm and
+1.39% on M3 at x = 50 mm. For the two S1 bridges, FEKO
+gives 3.772 and 2.340 mA and TC-DG-MTL gives 3.790 and
+2.291 mA. The complex errors are 0.63% and 2.13% on S1
+and 1.52%, 1.40%, and 1.08% on the three M3 bridges.
+Local errors are larger. Transverse current profiles integrated
+over 10-mm banks beside the seam have relative L2 errors
+of 10.5–21.9%. On S3, the bridge currents at y = −45
+and +10 mm agree within 3.36%, while the weak branch at
++45 mm carries 0.413 mA in TC-DG-MTL and 0.522 mA
+in FEKO (20.9% complex error). Agreement in total current
+therefore gives limited information about local current density.
+
+8
+0
+50
+100
+150
+200
+−60
+−40
+−20
+0
+20
+40
+60
+y (mm)
+Al
+CFRP
+(a) Full-Wave FEKO MoM (50Ω): Case S1 @ 100 MHz
+Aggressor
+Victim
+0
+50
+100
+150
+200
+−60
+−40
+−20
+0
+20
+40
+60
+Al
+CFRP
+(b) Proposed TC-DG-MTL (50Ω): Case S1 @ 100 MHz
+0
+50
+100
+150
+200
+x (mm)
+−60
+−40
+−20
+0
+20
+40
+60
+y (mm)
+Al
+CFRP
+Al
+(c) Full-Wave FEKO MoM (50Ω): Case M3 @ 100 MHz
+0
+50
+100
+150
+200
+x (mm)
+−60
+−40
+−20
+0
+20
+40
+60
+Al
+CFRP
+Al
+(d) Proposed TC-DG-MTL (50Ω): Case M3 @ 100 MHz
+10
+−3
+10
+−2
+10
+−1
+Absolute Surface Current Density |Js| (A/m)
+Fig. 4. Surface current density under CM excitation at 100 MHz. Panels (a), (b) compare FEKO and TC-DG-MTL on S1 and (c), (d) on M3. Colors share
+a logarithmic magnitude scale. Phase-aligned arrows show direction. Arrow lengths scale as |Js|0.38 with separate normalization in each panel.
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−60
+−50
+−40
+−30
+−20
+−10
+|CM NEXT| (dB)
+(a) CM NEXT magnitude
+M2 TC-DG
+M2 FEKO
+M4 TC-DG
+M4 FEKO
+M2 Seg-DG
+M4 Seg-DG
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−5
+0
+5
+10
+15
+20
+25
+30
+35
+Δ|CM NEXT| (dB)
+(b) ΔNEXT = M4−M2
+Seg-DG
+TC-DG-MTL
+FEKO MoM
+M2
+-40
+M2
++40
+M2
+-40
+M2
++40
+M4
+-40
+M4
++40
+M4
+-10
+M4
++10
+0
+1
+2
+3
+4
+5
+Bridge Current |Ib| (mA)
+(c) Bridge currents at 100 MHz
+FEKO MoM (50Ω)
+TC-DG-MTL (50Ω)
+Fig. 5. Moving the second pair of bridges from y = ±40 mm (M2) to ±10 mm (M4) at fixed area. (a) CM NEXT. (b) Change in CM NEXT magnitude
+in decibels, M4 minus M2. (c) Bridge-current magnitudes at 100 MHz. The first two positions in each group refer to the first seam and the last two to the
+second seam. The numbers give y in millimeters.
+Figure 5 changes only the positions of the two bridges on
+the second seam. At 100 MHz the inward move reduces CM
+NEXT by 3.23 dB in FEKO and 3.24 dB in TC-DG-MTL.
+Seg-DG predicts a 4.99 dB increase. At the eight common
+frequencies from 10 to 300 MHz, FEKO gives a 3.23–5.55 dB
+reduction and Seg-DG gives a 4.99–11.26 dB increase. The
+maximum TC-DG-MTL error in this change is 0.193 dB at
+these eight frequencies and 0.230 dB over all 11 samples from
+0.3 to 300 MHz.
+At 100 MHz, the bridge on the aggressor side accounts
+for 62% of the sum of the two FEKO current magnitudes
+on the second seam in M2 and 84% in M4. For M4, TC-
+DG-MTL gives 5.316 and 0.887 mA compared with 5.207
+and 0.993 mA in FEKO. The complex errors are 2.10% and
+10.7%, respectively.
+In Fig. 6(a), the FEKO comparison uses isotropic CFRP
+conductivities of 2, 16.5, and 40 kS/m. For (σx, σy) =
+(40, 2) and (2, 40) kS/m, the two predicted curves cross near
+5.35 MHz. In Fig. 6(b), setting σB = g/(Rcwftg) gives a
+bridge with dc resistance Rc and frequency-dependent sheet
+impedance. Relative to Al, a 500-mΩbridge raises CM NEXT
+at 300 kHz by 14.23 dB in FEKO and 14.61 dB in TC-DG-
+MTL. The modeled increase falls below 0.20 dB from 30 to
+300 MHz. In a separate calculation with an Al bridge and a
+lumped 500-mΩcontact, adding 2 nH raises CM NEXT by
+0.75–1.00 dB in that band. Only the isotropic sheet cases have
+MoM references.
+C. Power-to-CAN Coupling With Unequal Loads
+Figure 7(a) places an unshielded power pair and a con-
+troller area network (CAN) pair over four bridges at y =
+{−45, −15, 15, 45} mm, each with 50 mΩdc resistance. We
+compare all four bridges intact with the bridge at y = −15 mm
+open. The power wires at y = −18, −12 mm have a 1.5-mm
+radius, 6-mm height, and 0.15-mm riser radius. Each has a
+
+9
+10
+−1
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−65
+−60
+−55
+−50
+−45
+−40
+−35
+−30
+|CM NEXT| (dB)
+Model Crossover
+(5.35 MHz)
+(a) 20:1 Anisotropic CFRP (Model Prediction)
+Iso. 2 kS/m (ref.)
+UD-90 ∘ (σx=2k, σy=40k)
+Iso. 16.5 kS/m (base)
+UD-0 ∘ (σx=40k, σy=2k)
+Iso. 40 kS/m (ref.)
+FEKO MoM (2/16.5/40 kS/m)
+10
+−1
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−60
+−55
+−50
+−45
+−40
+−35
+−30
+|CM NEXT| (dB)
+(b) Fastener Contact Impedance (Isolated Lc Toggle)
+Ideal 6061-T6 (Rc ≈0)
+Sheet Rc =50mΩ
+Al + lumped 500mΩ (Lc =0)
+Al + lumped 500mΩ+jω(2nH)
+FEKO MoM (0, 50, 500 mΩ)
+Fig. 6. S1 CM NEXT for (a) different CFRP conductivities and (b) different bridge impedances. FEKO markers start at 0.3 MHz and cover isotropic sheets
+and bridges with specified dc resistance. The anisotropic and lumped-contact curves are model predictions. The 500-mΩmarkers use resistive sheet bridges.
+−45
+−15 (open)
++15
++45
+Fastener y (mm)  |  tg =1.5mm
+HV Power (Aggr.)
+rw =1.5mm, h=6mm
+Near: 50Ω/line
+Far: 10Ω/line
+50Ω / 10Ω
+to chassis
+CAN Pair (Vict.)
+rw =0.4mm, h=4mm
+60Ω/leg to node N
+(120Ω DM, 30Ω CM)
+60Ω/leg
+(30Ω CM)
+30 mm
+(a) Conductors and loads
+Al–CFRP
+50mΩ/bolt
+10
+0
+10
+1
+10
+2
+Frequency (MHz)
+−70
+−60
+−50
+−40
+−30
+−20
+|VCAN,CM/Voc,pwr| (dB)
+25 odd harmonics (2.5–122.5 MHz)
+(b) CM transfer Hoc (0.15–300 MHz)
+Intact Seg-DG
+Open Seg-DG
+Intact TC-DG
+Open TC-DG
+Intact FEKO
+Open FEKO
+20
+40
+60
+80
+Time t (ns)
+0.0
+0.5
+1.0
+1.5
+2.0
+Induced vCAN,CM(t) (V)
++33.0%
+(1.24→1.65 V)
+(c) Periodic reconstruction
+20
+40
+60
+0
+5
+10
+Seg-DG
+9.31 V
+Including Seg-DG
+Intact FEKO
+Intact TC-DG
+Open FEKO
+Open TC-DG
+Fig. 7. Power-to-CAN example. (a) Conductors and terminations. (b) CM transfer relative to the open-circuit source voltage. Shading spans 25 odd harmonics.
+(c) Periodic reconstruction for a 400-V CM change with a 15-ns rise time. The inset includes Seg-DG.
+50 Ωsource and a 10 Ωload. The CAN wires at y = 14, 16 mm
+have a 0.4-mm radius, 4-mm height, and 0.055-mm riser
+radius. Each connects at both ends through 60 Ωto its local
+chassis tap, giving 120 Ωin DM and 30 Ωin CM.
+We terminate the FEKO eight-port network at 31 fre-
+quencies per state, including 25 odd harmonics from 2.5 to
+122.5 MHz and six additional points at 0.15, 0.3, 0.6, 1, 200,
+and 300 MHz. For the intact and open cases, the mean near-
+end Hoc errors are 0.41 and 0.52 dB in magnitude and 1.21◦
+and 0.89◦in phase. Phase errors reach 15.7◦and 11.3◦at
+300 MHz.
+We reconstruct a 2.5-MHz trapezoid (50% duty cycle,
+400-V CM change, 15-ns rise time) using only the 25 odd
+harmonics. Over one 400-ns period, the root-mean-square
+differences are 0.012 and 0.019 V (relative L2 errors of 3.9%
+and 4.7%). Opening the bridge raises the peak magnitude from
+1.244 to 1.654 V in FEKO and from 1.199 to 1.576 V in TC-
+DG-MTL. In a separate TC-DG-MTL check over 0–120 ns,
+using 25 instead of 60 odd harmonics changes the peaks by
+0.70% and 0.39% and the waveforms by 2.46% and 2.32%
+in relative L2 norm. The example assumes periodic excitation
+and grounded loads.
+IV. TWO-WIRE MEASUREMENTS
+A. Coupon and Port Definitions
+Figure 8 shows the two-wire fixture used to compare strap
+positions on a single seam. Two 1.0-mm-diameter enameled
+copper wires run 200 mm between flange-mounted SMA
+connectors at x
+=
+20 and 220 mm. The wire centers
+are at y = ±10 mm. The nominal panel dimensions are
+240 × 120 × 1.5 mm. The measured wire-center height above
+the plate is h = 4.0 mm and the measured gap between the
+panels is g = 0.5 mm.
+C1 uses a continuous 5052 aluminum plate. C3 and C4
+join 5052 aluminum to 3K T300 CFRP with two nominally
+14 × 5 × 1.5 mm aluminum straps and M3 bolts. The straps
+lie near the edges at y = ±40 mm in C3 and near the center
+at y = 0 and +10 mm in C4. We abraded the CFRP under the
+straps and connector flanges to expose the fibers and applied
+conductive silver paste.
+Preliminary comparisons with C1 guided a check of the
+wire height. We use the measured height for all three cases
+and treat C1 as a fixture consistency check. The split-panel
+model places the gap between x = 119.75 and 120.25 mm
+and represents each strap by a 5-mm-wide conducting path
+across the gap. The model uses 48 strips, 20 stations, and
+
+10
+Ceyear 3656D VNA
+EPS foam
++ ferrites
+Al–CFRP (C3 edge straps)
+(a) VNA bench (C3)
+5052 Al
+3K T300 CFRP
+C4 straps (y=0, +10 mm) + Ag paste
+P1
+P2
+P3
+P4
+(b) Al–CFRP coupon (C4 center straps)
+SMA plugs
+13-mm NiZn cores (5/cable in test)
+(c) Snap-on NiZn ferrite cable chokes
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−6
+−5
+−4
+−3
+−2
+−1
+0
+|S21| (dB)
+(d) Through transmission
+Lines  TC-DG-MTL
+Symbols  Measured
+C1 (Al)
+C3 (edge)
+C4 (center)
+Thru check (C3/C4)
+Fig. 8. Two-wire experiment. (a) Edge straps (C3) on the foam-supported fixture. (b) Center straps (C4) and physical ports P1–P4. (c) Ferrites on the coaxial
+cables. (d) Through transmission for the three assemblies and the calibration thru check for the C3/C4 session. Symbols show every tenth measured point,
+and the three corresponding lines show TC-DG-MTL.
+assumed isotropic conductivities of 20 MS/m for aluminum
+and 16.5 kS/m for CFRP. We neglect wire loss and represent
+each SMA launch by a 5-mm equipotential flange tap and a
+series pin inductance of 1.227 nH (pin radius 0.635 mm).
+We drove P1 with a Ceyear 3656D two-port vector network
+analyzer (VNA). We connected its second port in turn to P2,
+P3, and P4 and terminated the two unused ports in 50 Ω. The
+recorded forward transmissions thus correspond to the single-
+ended four-port parameters S21 (through), S31 (NEXT), and
+S41 (FEXT). We calculated these scattering parameters with
+50 Ωreferences. The four-wire results in Section III use the
+loaded voltage ratios in (24) and (25).
+B. Measurement Conditions and Repeatability
+We swept 401 logarithmically spaced frequencies from 0.3
+to 300 MHz at 0 dBm with a 100-Hz intermediate-frequency
+bandwidth. Five snap-on NiZn ferrites with 13-mm inner
+diameter were placed near each cable connector to reduce
+return current through the coaxial shields. The residual shield
+current was not measured.
+We measured C1 in the afternoon and C3 and C4 in the
+evening of the same day. Both sessions used short–open–load–
+thru calibration with an adapter delay correction and omitted
+the isolation step. The through checks stayed within 0.024 dB
+of unity. From 10 to 300 MHz the magnitude and phase of
+the two-port ratio S21/S12 stayed within 0.26 dB and 0.39◦
+of unity on all coupon sweeps.
+For C3 and C4 we compare models with the first NEXT
+and FEXT sweeps. Repeating each sweep gave mean absolute
+differences of 0.05–0.11 dB and 0.17◦–0.30◦. These values
+describe short-term repeatability within each assembly.
+C. Aluminum Reference and Effective Strap Resistance
+In Fig. 9, the C1 signals fall below −80 dB at some
+frequencies below 1 MHz. We report the C1 comparison over
+1–300 MHz (331 points). Mean absolute magnitude errors are
+0.03 dB for S21 and 0.16 dB for S11. The NEXT errors are
+1.04 dB and 1.67◦, and the FEXT errors are 1.20 dB and
+3.06◦.
+For each split assembly i we estimate one effective series
+resistance per strap from low-frequency through transmission.
+Let Ti = 20 log10 |S21,i| and Di = Ti −TC1. Superscript 0
+denotes the full model with no added contact impedance. For
+the set FL of 110 points from 0.3 to 2 MHz we compute
+Ei = median
+f∈FL
+
+D0
+i (f) −Dmeas
+i
+(f)
+
+,
+(26)
+Rc,i = 4Z0
+ 10Ei/20 −1
+
+,
+Z0 = 50 Ω.
+(27)
+Equation (27) treats the two equal strap resistances as a parallel
+pair in series with a matched line. The series resistance Rc,i/2
+gives a through amplitude of [1 + Rc,i/(4Z0)]−1. The excess
+losses of 0.01882 and 0.03584 dB give 0.434 and 0.827 Ωper
+strap for C3 and C4, respectively. We use these values with
+Lc = 0 for all five models. Neither NEXT nor FEXT enters
+the estimate.
+The median change in the calibration thru over the same
+band was +0.0080 dB from afternoon to evening. We applied
+no correction for this change. Using S12 in place of S21 for
+both the reference and split plates gives 0.567 and 0.799 Ω
+per strap. The estimate can include flange losses and shield ef-
+fects. Isolating the contact resistance would require a separate
+measurement [5].
+D. Crosstalk and the Change With Strap Position
+Table VII compares all five models from 30 to 300 MHz,
+above both the estimation band and the crossings of the
+measured C3 and C4 curves. For C3 and C4, respectively, the
+mean NEXT magnitude errors fall from 16.60 and 13.47 dB
+with Seg-DG to 0.91 and 0.16 dB with the full model.
+The improvement persists with Rc = 0. In that case the
+corresponding errors are 16.61 and 13.48 dB for Seg-DG and
+0.85 and 0.20 dB for the full model.
+Including the low frequencies makes the choice of Rc more
+important. Over all 401 points, using the forward estimates in
+the full model reduces the C3 NEXT errors from 4.04 dB and
+
+11
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−90
+−75
+−60
+−45
+−30
+|S31| (dB)
+(a) NEXT magnitude
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−60
+−30
+0
+30
+60
+∠S31 (deg)
+(b) NEXT phase
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−6
+−3
+0
+3
+6
+9
+12
+ΔNEXT (dB)
+(c) NEXT, edge minus center
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−90
+−75
+−60
+−45
+−30
+|S41| (dB)
+(d) FEXT magnitude
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+90
+120
+150
+180
+210
+240
+∠S41 (deg)
+(e) FEXT phase
+0.3
+1
+3
+10
+30
+100
+300
+Frequency (MHz)
+−6
+−3
+0
+3
+6
+9
+12
+ΔFEXT (dB)
+(f) FEXT, edge minus center
+Magnitude and phase     Lines  TC-DG-MTL     Symbols  Measured
+C1 (Al)
+C3 (edge)
+C4 (center)
+Seg-DG
+Self only
+Full TC
+Measured
+Fig. 9. Two-wire NEXT (top) and FEXT (bottom). (a), (d) Magnitude for C1, C3, and C4. (b), (e) Phase for C3 and C4, with FEXT phase displayed on a
+0◦–360◦scale. (c), (f) Edge minus center magnitude in decibels. Positive values indicate more coupling with edge straps. Symbols mark every tenth measured
+point. All seam models use the same resistance estimates for a given assembly.
+TABLE VII
+MEAN ABSOLUTE ERRORS RELATIVE TO THE TWO-WIRE MEASUREMENTS AT 134 FREQUENCIES FROM 30 TO 300 MHZ
+C3 (edge straps)
+C4 (center straps)
+C3 minus C4
+NEXT
+FEXT
+NEXT
+FEXT
+∆NEXT
+∆FEXT
+Model
+dB
+deg
+dB
+deg
+dB
+deg
+dB
+deg
+dB
+dB
+Seg-DG
+16.60
+27.01
+17.21
+20.88
+13.47
+14.32
+13.66
+6.02
+3.13
+3.55
+Sheet impedance only
+4.15
+8.68
+3.56
+4.15
+0.63
+4.84
+0.45
+3.34
+3.54
+3.12
+Self-inductance only
+0.64
+9.21
+0.22
+7.18
+0.24
+5.35
+0.11
+5.09
+0.57
+0.20
+Intra-station coupling
+1.70
+9.04
+2.12
+9.34
+0.14
+6.28
+0.07
+6.41
+1.67
+2.06
+Full TC-DG-MTL
+0.91
+8.39
+1.34
+7.95
+0.16
+5.95
+0.08
+5.76
+1.02
+1.41
+All models use the forward through estimates of 0.434 Ωper strap for C3 and 0.827 Ωfor C4. The last two columns give the mean absolute error in the
+edge-minus-center difference, computed at each frequency before averaging.
+23.12◦to 0.54 dB and 4.07◦. The C4 errors fall from 8.17 dB
+and 29.47◦to 0.14 dB and 2.61◦. With the reverse estimates,
+the errors are 1.33 dB and 3.76◦on C3 and 0.23 dB and 3.00◦
+on C4.
+For H = S31 or S41 the edge-minus-center difference is
+∆H = 20 log10 |HC3/HC4|. In Fig. 9(c), the NEXT difference
+changes sign at 7.71 MHz in the measurements and 7.05 MHz
+in the full model (log-frequency interpolation). From 30 to
+300 MHz the measured mean is +5.46 dB (+5.40 dB on the
+repeat), compared with +8.59 dB for Seg-DG and +6.48 dB
+for the full model. The mean FEXT difference is +4.99 dB in
+the measurements and +6.40 dB in the full model. The full
+model overestimates both differences at every point in this
+decade.
+The self-inductance approximation gives smaller mean ab-
+solute errors in the NEXT and FEXT differences, 0.57 and
+0.20 dB. Its C3 NEXT phase error at 300 MHz is larger,
+23.50◦versus 19.93◦for the full model. The full model’s
+C4 phase error reaches 20.73◦at 300 MHz. Since the two
+assemblies have different estimated resistances, the experiment
+cannot isolate the effect of strap position.
+V. CONCLUSION
+TC-DG-MTL allows return current to move between strips
+near a seam. In the four-wire simulations, adding these paths
+accounted for most of the reduction in CM NEXT error.
+Moving two bridges inward at fixed area reduced coupling in
+both the thin-sheet MoM and TC-DG-MTL models. Seg-DG
+predicted an increase.
+In the two-wire test, TC-DG-MTL overestimated the mean
+edge-minus-center NEXT difference by 1.02 dB over 30–
+300 MHz. Self-inductance alone gave a closer estimate of this
+difference. The full model’s NEXT phase errors approached
+20◦at 300 MHz. Applying the model to another joint requires
+an estimate of its effective strap resistance.
+
+12
+REFERENCES
+[1] J. Lansink Rotgerink, R. Serra, and F. Leferink, “Multiconductor trans-
+mission line modeling of crosstalk between cables in the presence
+of composite ground planes,” IEEE Transactions on Electromagnetic
+Compatibility, vol. 63, no. 4, pp. 1231–1239, Aug. 2021.
+[2] I. M. De Rosa, F. Sarasini, M. S. Sarto, and A. Tamburrano, “EMC
+impact of advanced carbon fiber/carbon nanotube reinforced compos-
+ites for next-generation aerospace applications,” IEEE Transactions on
+Electromagnetic Compatibility, vol. 50, no. 3, pp. 556–563, Aug. 2008.
+[3] C. L. Holloway, M. S. Sarto, and M. N. Johansson, “Analyzing carbon-
+fiber composite materials with equivalent-layer models,” IEEE Trans-
+actions on Electromagnetic Compatibility, vol. 47, no. 4, pp. 833–844,
+Nov. 2005.
+[4] G. Al Achkar, L. Pichon, L. Daniel, and N. Benjelloun, “Effective
+electromagnetic properties of woven fiber composites for shielding appli-
+cations,” IEEE Transactions on Electromagnetic Compatibility, vol. 62,
+no. 4, pp. 1082–1089, Aug. 2020.
+[5] B. Plaza, D. L´opez, and D. Poyatos, “Characterization of joints be-
+tween carbon fiber composite parts using a microstrip transmission line
+method,” Sensors, vol. 21, no. 4, p. 1142, Feb. 2021.
+[6] A. A. M. Laudani, E. C. Senis, P. L. Lewin, I. O. Golosnoy, J. Kremer,
+H. Klein, and O. T. Thomsen, “Estimation of contact resistivity in
+lightning protection equipotential bonding joints of wind turbine blades,”
+IEEE Transactions on Electromagnetic Compatibility, vol. 63, no. 4, pp.
+1163–1178, Aug. 2021.
+[7] P. Monferran, C. Guiffaut, A. Reineix, F. Fustin, and F. Tristant,
+“Lightning currents on fastening assemblies of an aircraft fuel tank—
+part II: FDTD modeling merged with a circuit model supplemented by a
+statistical model,” IEEE Transactions on Electromagnetic Compatibility,
+vol. 62, no. 3, pp. 818–828, Jun. 2020.
+[8] H.-J. Liaw and H. Merkelo, “Signal integrity issues at split ground and
+power planes,” in Proceedings of the 46th IEEE Electronic Components
+and Technology Conference (ECTC), May 1996, pp. 752–755.
+[9] T.-L. Wu, F. Buesink, and F. Canavero, “Overview of signal integrity and
+EMC design technologies on PCB: Fundamentals and latest progress,”
+IEEE Transactions on Electromagnetic Compatibility, vol. 55, no. 4, pp.
+624–638, Aug. 2013.
+[10] L. Ye, X. Sun, T. Huang, Y. Sun, S. Jin, B. Chen, and J. Fan,
+“Modeling stripline with slotted ground plane in multilayered circuit
+board using PEEC formulation,” IEEE Transactions on Electromagnetic
+Compatibility, vol. 62, no. 1, pp. 280–284, Feb. 2020.
+[11] C. R. Paul, Analysis of Multiconductor Transmission Lines, 2nd ed.
+Hoboken, NJ, USA: Wiley-IEEE Press, 2008.
+[12] F. M. Tesche, M. Ianoz, and T. Karlsson, EMC Analysis Methods and
+Computational Models.
+New York, NY, USA: John Wiley & Sons,
+1996.
+[13] S. M. Rao, D. R. Wilton, and A. W. Glisson, “Electromagnetic scattering
+by surfaces of arbitrary shape,” IEEE Transactions on Antennas and
+Propagation, vol. 30, no. 3, pp. 409–418, May 1982.
+[14] T. B. A. Senior and J. L. Volakis, Approximate Boundary Conditions
+in Electromagnetics.
+London, U.K.: Institution of Engineering and
+Technology (IET), 1995.
+[15] Altair FEKO 2020 User Manual, Altair Engineering, Inc., Troy, MI,
+USA, 2020.
+[16] A. E. Ruehli, “Inductance calculations in a complex integrated circuit
+environment,” IBM Journal of Research and Development, vol. 16, no. 5,
+pp. 470–481, Sep. 1972.
+[17] A. E. Ruehli, G. Antonini, and L. J. Jiang, Circuit Oriented Electro-
+magnetic Modeling Using the PEEC Techniques.
+Hoboken, NJ, USA:
+Wiley-IEEE Press, 2017.
+[18] M. Bandinelli, A. Mori, G. Galgani, D. Romano, G. Antonini, A.-L. G.
+Dieudonn´e, and M. Dunand, “A surface PEEC formulation for high-
+fidelity analysis of the current return networks in composite aircrafts,”
+IEEE Transactions on Electromagnetic Compatibility, vol. 57, no. 5, pp.
+1027–1036, Oct. 2015.
+[19] G. Wollenberg and A. G¨orisch, “Coupling of PEEC models with trans-
+mission line models for simulation of wiring structures,” in Proceedings
+of the IEEE International Symposium on Electromagnetic Compatibility
+(EMC), Seattle, WA, USA, Aug. 1999, pp. 848–853.
+[20] Z. Du, Y. Ding, Y. Du, X. Zhao, and R. Qi, “Performance assessment
+of grounding system for large-scale grid-connected-photovoltaic system
+using the PEEC–MTL hybrid model,” IEEE Transactions on Electro-
+magnetic Compatibility, vol. 67, no. 2, pp. 658–666, Apr. 2025.
+[21] Y. Wang, D. Liu, Y. S. Cao, R. W. Kautz, N. Altunyurt, S. Chandra,
+and J. Fan, “Evaluating field interactions between multiple wires and
+the nearby surface enabled by a generalized MTL approach,” IEEE
+Transactions on Electromagnetic Compatibility, vol. 60, no. 4, pp. 971–
+980, Aug. 2018.
+[22] Y. Wang, Y. S. Cao, D. Liu, R. W. Kautz, N. Altunyurt, and J. Fan,
+“A generalized multiple-scattering method for modeling a cable harness
+with ground connections to a nearby metal surface,” IEEE Transactions
+on Electromagnetic Compatibility, vol. 61, no. 1, pp. 261–270, Feb.
+2019.
+[23] E. B. Rosa, “The self and mutual inductances of linear conductors,”
+Bulletin of the Bureau of Standards, vol. 4, no. 2, pp. 301–344, Jan.
+1908.
+[24] S. A. Schelkunoff, “The electromagnetic theory of coaxial transmission
+lines and cylindrical shields,” Bell System Technical Journal, vol. 13,
+no. 4, pp. 532–579, Oct. 1934.

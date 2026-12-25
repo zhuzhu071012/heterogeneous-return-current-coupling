@@ -1,0 +1,24 @@
+\title{Modeling Crosstalk Across Metal--CFRP Fastener Seams With Transverse-Coupled Discrete-Ground Transmission Lines}
+\author{}
+\maketitle
+
+\begin{abstract}
+When a wire crosses a gap between metal and carbon-fiber-reinforced polymer (CFRP) panels, the return current can spread sideways to reach a fastener. A model that connects longitudinal ground strips only at the panel ends can predict the wrong direction of the crosstalk change when a fastener moves. Our transverse-coupled discrete-ground model connects analytical multiconductor transmission line spans to a transverse network of sheet impedances and partial inductances at shared nodes. In five four-wire configurations, the mean absolute error in common-mode near-end crosstalk (NEXT) relative to thin-sheet method-of-moments simulations fell from 14.55 to 0.73~dB over 110 samples from 0.3 to 300~MHz. Moving two bridges inward at fixed area reduced NEXT by 3.23--5.55~dB at eight frequencies from 10 to 300~MHz. The model predicted this reduction within 0.20~dB. On a two-wire coupon, edge straps gave 5.46~dB more NEXT than center straps on average from 30 to 300~MHz. With effective strap resistances estimated from through transmission, the model predicted 6.48~dB. A simpler network with self-inductance alone gave 4.92~dB.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Carbon-fiber-reinforced polymer, crosstalk, discrete ground, multiconductor transmission lines, partial inductance, return current.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{M}{oving} a pair of fasteners can change crosstalk between wires even when the total conducting area across a seam stays fixed. Consider two wire pairs above a carbon-fiber-reinforced polymer (CFRP) panel flanked by two aluminum panels. In the double-seam example in Section~III, moving two bridges on the second seam toward the wires reduces common-mode (CM) near-end crosstalk (NEXT) by 3.23~dB at 100~MHz in a surface simulation. A model that connects ground strips only at the panel ends predicts a 4.99~dB increase.
+
+The return path depends on the conductivity of the panels \cite{rotgerink2021,sarto2008,holloway2005,alachkar2020} and on the electrical connections at a joint \cite{plaza2021,laudani2021,monferran2020p2}. As with a trace crossing a split reference plane \cite{liaw1996,wu2013,ye2020}, a gap can force current away from the wire. The distance to the nearest conducting bridge then matters. A model must allow the current to reach that bridge from the region beneath the wire.
+
+Multiconductor transmission line (MTL) theory describes propagation along the wires \cite{paul2008mtl,tesche1996emc}. The discrete-ground MTL (DG-MTL) formulation of Lansink Rotgerink \emph{et al.} \cite{rotgerink2021} represents a continuous plate by longitudinal conductors connected at the ends. We adapt this arrangement to a segmented plate with discrete bridges and call the resulting baseline Seg-DG. If a strip ends at an unbridged part of the seam, Seg-DG provides no local path for current to turn onto a neighboring strip.
+
+A surface method of moments (MoM) with Rao--Wilton--Glisson (RWG) basis functions \cite{rao1982rwg} and a surface impedance boundary condition \cite{senior1995ibc,feko2020manual} can resolve both current directions. Partial element equivalent circuit (PEEC) models also describe current on conducting surfaces \cite{ruehli1972peec,ruehli2017book,bandinelli2015,ye2020}. Hybrid approaches combine PEEC and transmission lines in different regions \cite{wollenberg1999,du2025} or couple generalized MTL equations to a mixed-potential integral equation (GMTL--MPIE) for nearby conductors \cite{wang2018,wang2019}.
+
+We separate the two current directions on the same plate. In the transverse-coupled DG-MTL (TC-DG-MTL) formulation, each longitudinal span retains its analytical MTL solution. Transverse branches connect neighboring strips and can couple magnetically across axial stations. The two networks share node voltages and satisfy current balance at each junction.
+
+Section~II derives the model. Section~III uses four-wire MoM simulations to distinguish the effect of adding transverse paths from that of retaining mutual inductance between them. Section~IV compares two-wire measurements with five models using the same geometry and effective strap resistances. It examines both the crosstalk for each assembly and the change between strap positions.

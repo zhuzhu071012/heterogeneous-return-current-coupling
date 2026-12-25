@@ -1,0 +1,406 @@
+[
+  {
+    "tag": "F9a",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -93.0,
+      -20.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "NEXT magnitude (dB)",
+    "title": "(a) NEXT magnitude",
+    "series": [
+      {
+        "name": "F9a_01",
+        "label": "C1 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#4e5d74",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9a_02",
+        "label": "C1 measured",
+        "kind": "scatter",
+        "marker": "^",
+        "color": "#25364c",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9a_03",
+        "label": "C3 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#b3411e",
+        "style": "-",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9a_04",
+        "label": "C3 measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#8f2d10",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9a_05",
+        "label": "C4 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9a_06",
+        "label": "C4 measured",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#004c7d",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  },
+  {
+    "tag": "F9b",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -66.0,
+      69.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "NEXT phase (deg)",
+    "title": "(b) NEXT phase",
+    "series": [
+      {
+        "name": "F9b_01",
+        "label": "C3 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#b3411e",
+        "style": "-",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9b_02",
+        "label": "C3 measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#8f2d10",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9b_03",
+        "label": "C4 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9b_04",
+        "label": "C4 measured",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#004c7d",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  },
+  {
+    "tag": "F9c",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -6.7,
+      12.8
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "NEXT edge - center (dB)",
+    "title": "(c) NEXT, edge minus center",
+    "series": [
+      {
+        "name": "F9c_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#8d4869",
+        "style": "--",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9c_02",
+        "label": "Self only",
+        "kind": "line",
+        "marker": "None",
+        "color": "#24784d",
+        "style": "-.",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9c_03",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "-",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9c_04",
+        "label": "Measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#181a1b",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  },
+  {
+    "tag": "F9d",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -93.0,
+      -20.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "FEXT magnitude (dB)",
+    "title": "(d) FEXT magnitude",
+    "series": [
+      {
+        "name": "F9d_01",
+        "label": "C1 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#4e5d74",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9d_02",
+        "label": "C1 measured",
+        "kind": "scatter",
+        "marker": "^",
+        "color": "#25364c",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9d_03",
+        "label": "C3 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#b3411e",
+        "style": "-",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9d_04",
+        "label": "C3 measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#8f2d10",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9d_05",
+        "label": "C4 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9d_06",
+        "label": "C4 measured",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#004c7d",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  },
+  {
+    "tag": "F9e",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      78.0,
+      245.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "FEXT phase (deg)",
+    "title": "(e) FEXT phase",
+    "series": [
+      {
+        "name": "F9e_01",
+        "label": "C3 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#b3411e",
+        "style": "-",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9e_02",
+        "label": "C3 measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#8f2d10",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      },
+      {
+        "name": "F9e_03",
+        "label": "C4 TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "--",
+        "width": 1.14,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9e_04",
+        "label": "C4 measured",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#004c7d",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  },
+  {
+    "tag": "F9f",
+    "kind": "curves",
+    "limits": [
+      0.277,
+      329.0,
+      -6.7,
+      12.8
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "FEXT edge - center (dB)",
+    "title": "(f) FEXT, edge minus center",
+    "series": [
+      {
+        "name": "F9f_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#8d4869",
+        "style": "--",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9f_02",
+        "label": "Self only",
+        "kind": "line",
+        "marker": "None",
+        "color": "#24784d",
+        "style": "-.",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9f_03",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#006c9c",
+        "style": "-",
+        "width": 1.2,
+        "N": 401,
+        "visible": 401
+      },
+      {
+        "name": "F9f_04",
+        "label": "Measured",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#181a1b",
+        "style": "None",
+        "width": 1.5,
+        "N": 401,
+        "visible": 17
+      }
+    ]
+  }
+]

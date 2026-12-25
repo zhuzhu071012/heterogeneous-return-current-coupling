@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "F4a",
+    "kind": "map",
+    "title": "(a) Full-Wave FEKO MoM ($50\\,\\Omega$): Case S1 @ 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 2400,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4b",
+    "kind": "map",
+    "title": "(b) Proposed TC-DG-MTL ($50\\,\\Omega$): Case S1 @ 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 912,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4c",
+    "kind": "map",
+    "title": "(c) Full-Wave FEKO MoM ($50\\,\\Omega$): Case M3 @ 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 2496,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4d",
+    "kind": "map",
+    "title": "(d) Proposed TC-DG-MTL ($50\\,\\Omega$): Case M3 @ 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 1056,
+    "xmin": 0.0,
+    "xmax": 240.0
+  }
+]

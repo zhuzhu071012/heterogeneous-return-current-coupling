@@ -1,0 +1,226 @@
+\section{TC-DG-MTL Formulation}
+
+\subsection{Return Paths in Conventional and Segmented DG-MTL}
+Consider a strip of the plate directly beneath a wire in Fig.~\ref{fig:concept}(a). If the strip ends at the gap, current flowing toward a fastener must be able to move sideways onto another strip. We call the direction along the wires $x$ and the transverse direction across the plate $y$. TC-DG-MTL represents these two components of the same return current by longitudinal MTL spans and transverse branches that share the strip voltages.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=0.84\textwidth]{figures/fig1_modeling_concept.pdf}
+    \caption{Return paths at a metal--CFRP seam. (a) Fasteners bridge the gap at discrete positions. (b) Conventional DG-MTL \cite{rotgerink2021} and our segmented baseline (Seg-DG) connect adjacent ground conductors only at the plate ends. (c) Transverse branches in TC-DG-MTL allow current to change strips near the seam. The conductor counts are schematic.}
+    \label{fig:concept}
+\end{figure*}
+
+The plate has length $L_{\mathrm{tot}}$, width $W$, thickness $t_g$, and upper surface at $z=0$. The $N_w$ parallel wires extend from $x_{wL}$ to $x_{wR}$ at height $h$. The four-wire benchmark uses two pairs of wires of radius $r_w$. The principal conductivities of each panel are $\sigma_x$ and $\sigma_y$. A seam $q$ separates adjacent panels over $[x_{sL}^{(q)},x_{sR}^{(q)}]$ with width $g^{(q)}=x_{sR}^{(q)}-x_{sL}^{(q)}$. Only the strips in $\mathcal B^{(q)}$ cross this gap. Superscript $\mathrm{lon}$ denotes longitudinal per-unit-length (p.u.l.) quantities.
+
+Conventional DG-MTL \cite{rotgerink2021} represents an unbroken isotropic plate of conductivity $\sigma_g$ by $N_g$ touching cylinders of diameter $d_g=t_g$ centered at $z=-t_g/2$. In our implementation a floating star connects them at each plate end, $x=0,L_{\mathrm{tot}}$, with admittance $\mathbf Y_{\hat g}=R_g^{-1}(\mathbf I_{N_g}-\mathbf1\mathbf1^T/N_g)$, where $R_g=1$~m$\Omega$ and $\mathbf1$ is the vector of ones. The cylinders can carry different longitudinal currents but have no conducting paths between them inside the plate.
+
+For this uniform line, the voltage and current vectors obey
+\begin{align}
+    \frac{\mathrm{d}\mathbf{V}(x)}{\mathrm{d}x} &= -\mathbf{Z}^{\mathrm{lon}}_{\mathrm{DG}}(\omega)\mathbf{I}(x), \label{eq:dg_v}\\
+    \frac{\mathrm{d}\mathbf{I}(x)}{\mathrm{d}x} &= -\mathbf{Y}^{\mathrm{lon}}_{\mathrm{DG}}(\omega)\mathbf{V}(x), \label{eq:dg_i}
+\end{align}
+where $\mathbf Z^{\mathrm{lon}}_{\mathrm{DG}}=\mathbf R^{\mathrm{lon}}_w+\mathbf Z^{\mathrm{lon}}_{g,\mathrm{DG}}+j\omega\mathbf L^{\mathrm{lon}}_{\mathrm{DG}}$ and $\mathbf Y^{\mathrm{lon}}_{\mathrm{DG}}=\mathbf G^{\mathrm{lon}}_{\mathrm{DG}}+j\omega\mathbf C^{\mathrm{lon}}_{\mathrm{DG}}$. Here $\mathbf R^{\mathrm{lon}}_w$ accounts for wire resistance. The auxiliary reference conductor of radius $r_0=r_w$ lies at $(y,z)=(0,-100~\mathrm{m})$. With distances $D_{i0}$ to the reference and $d_{ij}$ between conductor centers, the thin-wire expressions \cite{paul2008mtl,rotgerink2021} give
+\begin{align}
+    L^{\mathrm{lon}}_{\mathrm{DG},ii} &= \frac{\mu_0}{2\pi}\ln\!\left(\frac{D_{i0}^2}{r_i r_0}\right), \label{eq:dg_lii}\\
+    L^{\mathrm{lon}}_{\mathrm{DG},ij} &= \frac{\mu_0}{2\pi}\ln\!\left(\frac{D_{i0}D_{j0}}{d_{ij} r_0}\right) \quad (i\neq j), \label{eq:dg_lij}
+\end{align}
+where $r_i$ is $r_w$ or $d_g/2$. The ground contribution $\mathbf Z^{\mathrm{lon}}_{g,\mathrm{DG}}$ is diagonal, with zero wire entries and cylinder entries
+\begin{equation}
+    z^{\mathrm{lon}}_{\mathrm{cyl}}(\omega) = \frac{\gamma_{\mathrm{gd}}}{2\pi (d_g/2)\sigma_{\mathrm{gd}}}\frac{I_0(\gamma_{\mathrm{gd}} d_g/2)}{I_1(\gamma_{\mathrm{gd}} d_g/2)},
+    \label{eq:dg_zcyl}
+\end{equation}
+where $\sigma_{\mathrm{gd}}=4\sigma_g/\pi$, $\gamma_{\mathrm{gd}}=\sqrt{j\omega\mu_0\sigma_{\mathrm{gd}}}$, and $I_0,I_1$ are modified Bessel functions of the first kind.
+
+We adapt the end connections of \cite{rotgerink2021} to a segmented plate in Seg-DG. Seg-DG and TC-DG-MTL use the same flat strips, longitudinal spans, bridges, and wire terminations. Seg-DG retains the two star connections. TC-DG-MTL replaces them with branches between neighboring strips at each axial station, including both plate ends. Section~III also tests the branches with the stars retained.
+
+\subsection{Longitudinal MTL Spans}
+The $M$ stations $x_0,\ldots,x_{M-1}$ divide the structure into uniform spans of length $\ell_m=x_{m+1}-x_m$. We place stations at the plate and wire ends and both banks of each seam, with cosine spacing near the seams. Each span includes only the conductors present in its cross section. The plate overhangs contain only ground strips, and each seam span contains the wires and the strips in $\mathcal B^{(q)}$.
+
+\begin{table}[!t]
+\centering
+\caption{Longitudinal Line Models for Cylinders and Coplanar Strips}
+\label{tab:dg_upgrade}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{3.2pt}
+\scriptsize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Element} & \textbf{DG-MTL \cite{rotgerink2021}} & \textbf{TC-DG-MTL} \\
+\midrule
+Ground & Cylinders, $z=-t_g/2$ & Strips, $z=0$ \\
+External inductance & Cylinders \eqref{eq:dg_lii}--\eqref{eq:dg_lij} & Strip GMD \eqref{eq:Lx} \\
+Internal impedance & Cylinder \eqref{eq:dg_zcyl} & Sheet \eqref{eq:Zs} \\
+Propagation & Uniform line & Nodal spans \eqref{eq:Am}--\eqref{eq:Bm} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsubsection{Cross-sectional parameters}
+Table~\ref{tab:dg_upgrade} summarizes the changes to the longitudinal model. We divide the sheet at $z=0$ into $N_g$ contiguous strips of centers $y_k$ and widths $w_k$ with $\sum_k w_k=W$. Using the geometric mean distance (GMD) \cite{rosa1908gmd,paul2008mtl}, the external inductance becomes
+\begin{equation}
+    L^{\mathrm{lon}}_{x,ij} = \frac{\mu_0}{2\pi}\bigl(\ln D_{i0} + \ln D_{j0} - \overline{\ln R}_{ij} - \ln r_0\bigr).
+    \label{eq:Lx}
+\end{equation}
+For two strips, $\overline{\ln R}_{ij}$ averages $\ln|y-y'|$ over their widths. The self term is $\ln w_k-3/2$. For a wire at $(y_i,h_i)$ we average $\tfrac12\ln[(y-y_i)^2+h_i^2]$ over the strip. Wire pairs use their center spacing, and a wire self term uses $\ln r_w$. We evaluate these averages in closed form \cite{rosa1908gmd}.
+
+For a homogeneous nonmagnetic dielectric, let $\varepsilon_r=\varepsilon'_r-j\varepsilon''_r$ and $\sigma_{d,\mathrm{eff}}=\sigma_d+\omega\varepsilon_0\varepsilon''_r$. The shunt parameters are
+\begin{align}
+    \mathbf{C}^{\mathrm{lon}}_x &= \mu_0\varepsilon_0\varepsilon'_r\bigl(\mathbf{L}^{\mathrm{lon}}_x\bigr)^{-1}, \label{eq:Cx}\\
+    \mathbf{G}^{\mathrm{lon}}_x &= \mu_0\sigma_{d,\mathrm{eff}}\bigl(\mathbf{L}^{\mathrm{lon}}_x\bigr)^{-1}. \label{eq:Gx}
+\end{align}
+The same relations apply to the cylinder model with $\mathbf L^{\mathrm{lon}}_{\mathrm{DG}}$. Changing the auxiliary reference adds a matrix of the form $\mathbf a\mathbf1^T+\mathbf1\mathbf a^T+c\mathbf1\mathbf1^T$ to the inductance. For $\mathbf1^T\mathbf I=0$, this changes only the common offset of the series voltage drop. The shunt matrices retain the specified finite reference.
+
+\subsubsection{Sheet impedance}
+Along each principal axis $\alpha\in\{x,y\}$ we use the scalar good-conductor approximation \cite{schelkunoff1934,senior1995ibc,feko2020manual} adopted for the FEKO \texttt{SK} mode~3 comparison. It neglects internal displacement current and assumes $t_g$ is small relative to the wavelength and lateral scale of field variation. The impedance in $\Omega/\square$ is
+\begin{equation}
+    Z_{s,\alpha}(\omega) = \frac{\gamma_\alpha}{\sigma_\alpha}\coth(\gamma_\alpha t_g)
+    = \frac{\gamma_\alpha}{\sigma_\alpha}\cdot\frac{1+e^{-2\gamma_\alpha t_g}}{1-e^{-2\gamma_\alpha t_g}},
+    \label{eq:Zs}
+\end{equation}
+with $\gamma_\alpha=\sqrt{j\omega\mu_0\sigma_\alpha}$ and $\Re\gamma_\alpha>0$. This is a one-sided sheet model. For span $m$ the line matrices are
+\begin{align}
+    \mathbf{Z}^{\mathrm{lon},(m)}_x &= j\omega\mathbf{L}^{\mathrm{lon},(m)}_x + \mathbf{Z}^{\mathrm{lon},(m)}_{\mathrm{sheet}}, \label{eq:Zx}\\
+    \mathbf{Y}^{\mathrm{lon},(m)}_x &= \mathbf{G}^{\mathrm{lon},(m)}_x + j\omega\mathbf{C}^{\mathrm{lon},(m)}_x, \label{eq:Yx}
+\end{align}
+where $\mathbf Z^{\mathrm{lon},(m)}_{\mathrm{sheet}}$ is diagonal with entries $Z_{s,x}^{(m)}/w_k$ for the active strips and zero for the perfectly conducting wires.
+
+\subsubsection{Span admittance}
+To join spans at common voltages, we express the currents entering both ends in terms of the end voltages. Suppressing the span index on $\mathbf Z^{\mathrm{lon}}_x,\mathbf Y^{\mathrm{lon}}_x$, we solve $\mathbf V''=\mathbf Z^{\mathrm{lon}}_x\mathbf Y^{\mathrm{lon}}_x\mathbf V$ using $\mathbf Z^{\mathrm{lon}}_x\mathbf Y^{\mathrm{lon}}_x=\mathbf S\operatorname{diag}(\gamma_i^2)\mathbf S^{-1}$ with $\Re\gamma_i\ge0$. For a complete modal basis and nonsingular series matrix, away from poles $\gamma_i\ell_m=jn\pi$ ($n$ a nonzero integer), the span admittance has equal diagonal blocks $\mathbf A_m$ and equal off-diagonal blocks $\mathbf B_m$,
+\begin{align}
+    \mathbf{A}_m &= \bigl(\mathbf{Z}^{\mathrm{lon},(m)}_x\bigr)^{-1}\mathbf{S}\mathbf{D}_A\mathbf{S}^{-1}, \label{eq:Am}\\
+    \mathbf{B}_m &= -\bigl(\mathbf{Z}^{\mathrm{lon},(m)}_x\bigr)^{-1}\mathbf{S}\mathbf{D}_B\mathbf{S}^{-1}, \label{eq:Bm}
+\end{align}
+where $e_i=\exp(-\gamma_i\ell_m)$, $\mathbf D_A=\operatorname{diag}[\gamma_i(1+e_i^2)/(1-e_i^2)]$, and $\mathbf D_B=\operatorname{diag}[2\gamma_i e_i/(1-e_i^2)]$. We use \texttt{expm1} for the denominators and fourth-order Taylor expansions for $|\gamma_i\ell_m|<10^{-4}$. Assembling the blocks gives the longitudinal nodal admittance $\mathbf Y_{x,n}$.
+
+For a 52-conductor CFRP section, we compared the span admittance with a state-transition matrix exponential at eight frequencies from 1~Hz to 300~MHz and lengths of 2, 12, and 99~mm. The largest relative difference in Frobenius norm was $9.76\times10^{-14}$.
+
+\subsection{Transverse Current Between Strips}
+
+\subsubsection{Magnetic coupling and charge continuity}
+The sheet carries surface current $\mathbf J_s=J_x\hat{\mathbf x}+J_y\hat{\mathbf y}$. With the material axes aligned with $x$ and $y$, $\overline{\overline{\mathbf Z}}_s=\operatorname{diag}(Z_{s,x},Z_{s,y})$. The tangential vector potential $\mathbf A_t$ and scalar potential $\Phi$ give
+\begin{equation}
+    \mathbf{E}_t(\mathbf{r}) = -j\omega\mathbf{A}_t(\mathbf{r}) - \nabla_s\Phi(\mathbf{r}) = \overline{\overline{\mathbf{Z}}}_s(\omega)\cdot\mathbf{J}_s(\mathbf{r}).
+    \label{eq:mpie}
+\end{equation}
+Consider unit-current pulses $\hat{\mathbf x}/w_i$ and $-\hat{\mathbf y}/\Delta x_j$ on longitudinal and transverse patches $S_{x,i}$ and $S_{y,j}$. Their mutual partial inductance vanishes for a scalar magnetic kernel. For the magnetoquasistatic kernel,
+\begin{equation}
+    L_{xy,ij} = \frac{\mu_0}{4\pi w_i \Delta x_j}\iint_{S_{x,i}}\!\iint_{S_{y,j}} \frac{\hat{\mathbf{x}}\cdot(-\hat{\mathbf{y}})}{|\mathbf{r}-\mathbf{r}'|}\,\mathrm{d}S'\,\mathrm{d}S \equiv 0.
+    \label{eq:orthog}
+\end{equation}
+This orthogonality also holds between vertical pins and the sheet. We separately neglect magnetic coupling of the short $y$-directed terminal arms to the sheet.
+
+The two current components share the surface charge $\rho_s$. With leakage density $j_{d,n}$ leaving the sheet, charge continuity requires
+\begin{equation}
+    \frac{\partial J_x}{\partial x} + \frac{\partial J_y}{\partial y} + j_{d,n} + j\omega\rho_s = 0.
+    \label{eq:continuity}
+\end{equation}
+Integrating over a cell away from sources gives $\Delta I_x+\Delta I_y+I_d+j\omega Q=0$, where the first two terms are net outward currents, $I_d$ is leakage, and $Q$ is the cell charge. The longitudinal spans account for $I_d$ and $Q$ through $\mathbf G_x^{\mathrm{lon}}$ and $\mathbf C_x^{\mathrm{lon}}$. We therefore omit additional shunt capacitance from the transverse branches.
+
+We approximate the scalar potential and longitudinal inductance using local cross sections. This quasi-transverse electromagnetic approximation is independent of the orthogonality in \eqref{eq:orthog}. We assume electrically small transverse dimensions and neglect retardation in the transverse inductance. Section~III tests the effects of localizing the potential and longitudinal inductance and of changing the coupling across the seam.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=0.97\textwidth]{figures/fig2_tc_dg_circuit.pdf}
+    \caption{TC-DG-MTL circuit for one of the two wire pairs. The longitudinal MTL spans (blue) share strip voltages with the transverse branches (green). At the seam, only bridged strips conduct across the gap. Purple links indicate mutual inductance between transverse branches. Each pair has its own center tap and vertical pin at each end, giving four center taps in the four-wire benchmark.}
+    \label{fig:circuit}
+\end{figure*}
+
+\subsubsection{Transverse branches}
+At each station $x_m$ in Fig.~\ref{fig:circuit}, a branch connects every pair of neighboring strip centers. Its patch extends halfway to each adjacent station on the same panel. Let $d_{l,m}$ and $d_{r,m}$ be the distances to these neighbors on the left and right. A missing neighbor contributes zero. Thus $d_{l,m}=0$ at $x_0$ and $x_{sR}^{(q)}$, and $d_{r,m}=0$ at $x_{M-1}$ and $x_{sL}^{(q)}$. The patch extends from $x_{m,\mathrm{lo}}=x_m-d_{l,m}/2$ to $x_{m,\mathrm{hi}}=x_m+d_{r,m}/2$. Its width and centroid are
+\begin{align}
+    \Delta x_m &= x_{m,\mathrm{hi}} - x_{m,\mathrm{lo}}=(d_{l,m}+d_{r,m})/2, \nonumber\\
+    x_{c,m} &= \frac{x_{m,\mathrm{lo}} + x_{m,\mathrm{hi}}}{2}
+             = x_m + \frac{d_{r,m}-d_{l,m}}{4}.
+    \label{eq:tributary}
+\end{align}
+These intervals cover each panel without overlap, giving $\sum_m\Delta x_m=L_{\mathrm{tot}}-\sum_q g^{(q)}$.
+
+Branch $p=(m,k)$ runs from strip $k+1$ to strip $k$ over $S_p=[x_{m,\mathrm{lo}},x_{m,\mathrm{hi}}]\times[y_k,y_{k+1}]$. Its length is $s_p=y_{k+1}-y_k$. Let $\mathbf V$ collect the $N_{\mathrm{tot}}$ nodal voltages. The incidence matrix $\mathbf A_y$ has $N_y=M(N_g-1)$ rows, with $(\mathbf A_y\mathbf V)_p=V_{m,k+1}-V_{m,k}=\Delta V_{y,p}$. Testing \eqref{eq:mpie} with the transverse pulses and using the nodal potentials gives
+\begin{equation}
+    \Delta V_{y,p} = Z_{y,\mathrm{int},p}(\omega)\,I_{y,p} + j\omega\sum_{q=1}^{N_y} L_{y,pq}\,I_{y,q},
+    \label{eq:branch_vi}
+\end{equation}
+where $Z_{y,\mathrm{int},p}=Z_{s,y}^{(m)}s_p/\Delta x_m$ is the sheet impedance times the number of squares. The partial inductance between patches \cite{ruehli1972peec,ruehli2017book} is
+\begin{equation}
+    L_{y,pq} = \frac{\mu_0}{4\pi}\,s_p s_q\,\overline{\left(\frac{1}{R}\right)}_{S_p\times S_q}.
+    \label{eq:Ly}
+\end{equation}
+Here the bar denotes the area average of $1/|\mathbf r-\mathbf r'|$ over the two patches. We precompute the real symmetric matrix $\mathbf L_y$ for each patch grid using $1/R=(2/\sqrt{\pi})\int_0^\infty\exp(-u^2R^2)\,\mathrm du$. We use ten Gauss--Legendre points per decade of $u$ and integrate the self-patch tail analytically.
+
+Collecting the branch currents gives $\mathbf A_y\mathbf V=\mathbf Z_y\mathbf I_y$, with
+\begin{equation}
+    \mathbf{Z}_y(\omega) = \mathbf{Z}_{y,\mathrm{int}}(\omega) + j\omega\mathbf{L}_y.
+    \label{eq:Zy_mat}
+\end{equation}
+The net transverse currents leaving the nodes are $\mathbf A_y^T\mathbf I_y$. Eliminating $\mathbf I_y$ yields the nodal admittance
+\begin{equation}
+    \mathbf{Y}_{y,n}(\omega) = \mathbf{A}_y^T\mathbf{Z}_y(\omega)^{-1}\mathbf{A}_y.
+    \label{eq:Yperp}
+\end{equation}
+We compare Seg-DG ($\mathbf Y_{y,n}=\mathbf0$) with four models on the same transverse grid. In \eqref{eq:Zy_mat} we successively retain no inductance, only self-inductance, all inductances within each station, and the full matrix including couplings between stations.
+
+\subsection{Assembly and Port Quantities}
+\subsubsection{Bridges and current balance}
+Fastener $f$ spans strips $\mathcal B_f$ of total width $w_f=\sum_{k\in\mathcal B_f}w_k$. We distribute its contact impedance $Z_{c,f}=R_{c,f}+j\omega L_{c,f}$ over seam $q$ by adding $\Delta Z^{\mathrm{lon}}_{c,k}=(Z_{c,f}/g^{(q)})(w_f/w_k)$ to the corresponding diagonal entries in \eqref{eq:Zx}. The parallel contact contributions recover $Z_{c,f}$ for nearly uniform potentials across each end of the bridge. This approximation omits current crowding at bolt holes.
+
+At an interior strip node $(m,k)$ away from terminals, Kirchhoff's current law (KCL) gives
+\begin{equation*}
+I_{R,k}^{(m-1)}+I_{L,k}^{(m)}+I_{y,(m,k-1)}-I_{y,(m,k)}=0.
+\end{equation*}
+Here $I_L$ and $I_R$ enter the spans at their left and right ends. At the left bank of a seam, an unbridged strip has no $I_{L,k}^{(m)}$ term. The transverse branches then balance the current at the end of that strip. A bridged strip retains the seam-span current. The same rule applies at the opposite bank with left and right interchanged.
+
+\subsubsection{Four-wire benchmark}
+At each end of a wire pair, both legs connect to a common center tap through individual loads $R_L$ and arms of inductance $L_{\mathrm{arm}}=\frac{\mu_0s}{4\pi}[\ln(s/r_a)-1]$, where $s$ is the wire spacing and $r_a=0.055$~mm. A vertical pin of inductance $L_{\mathrm{gnd}}=\frac{\mu_0h}{2\pi}[\ln(2h/r_a)-1]$ connects each tap to strips within a window of width $w_t=5$~mm. Strip $k$ receives admittance $(w_k/w_t)/(j\omega L_{\mathrm{gnd}})$. These connections form $\mathbf Y_{\mathrm{term}}$. With source vector $\mathbf I_{\mathrm{src}}$, the assembled equations are
+\begin{align}
+    \mathbf{Y}_{\mathrm{TC\text{-}DG}}(\omega)\mathbf{V}(\omega) &= \mathbf{I}_{\mathrm{src}}(\omega), \label{eq:Yglob}\\
+    \mathbf{Y}_{\mathrm{TC\text{-}DG}}(\omega) &= \mathbf{Y}_{x,n}(\omega) + \mathbf{Y}_{y,n}(\omega) + \mathbf{Y}_{\mathrm{term}}(\omega). \label{eq:Ysum}
+\end{align}
+After diagonal equilibration and LU solution, we recover $\mathbf I_y=\mathbf Z_y^{-1}\mathbf A_y\mathbf V$. The span-averaged estimate $J_{x,k}^{(m)}=(I_{L,k}^{(m)}-I_{R,k}^{(m)})/(2w_k)$ reverses the inward current at the right end. Since transverse branches point along $-y$, $J_{y,p}=-I_{y,p}/\Delta x_m$.
+
+Ports 1--2 and 3--4 are the near and far ends of the aggressor pair. Ports 5--6 and 7--8 are the corresponding victim ports. We drive ports 1--2 with $\mathbf e_{\mathrm{CM}}=[0.5,0.5]^T$ or $\mathbf e_{\mathrm{DM}}=[-0.5,0.5]^T$ for common-mode (CM) or differential-mode (DM) excitation. All other source voltages vanish. At port $p$ with wire voltage $V_{w,p}$ and tap voltage $V_{N_p}$, $i_p=(e_p+V_{N_p}-V_{w,p})/(R_L+j\omega L_{\mathrm{arm}})$. Both TC-DG-MTL and the surface PEEC comparison use the port gap voltage $v_p=e_p-R_Li_p$, which includes the arm drop.
+
+For ordered pair voltages $v_1,v_2$, let $v_c=(v_1+v_2)/2$ and $v_d=v_2-v_1$. We normalize the near- or far-end victim voltage ($p=\mathrm{NE},\mathrm{FE}$) by the loaded drive voltage \cite{rotgerink2021},
+\begin{align}
+    \mathrm{XT}_{\mathrm{CM}}^{(p)} &= \frac{v_{p,c}}{v_{\mathrm{drv},c}}, \label{eq:xt_cm}\\
+    \mathrm{XT}_{\mathrm{DM}}^{(p)} &= \frac{v_{p,d}}{v_{\mathrm{drv},d}}. \label{eq:xt_dm}
+\end{align}
+Under single-mode excitation with matched loads $Z_{\mathrm{CM}}=R_L/2$ and $Z_{\mathrm{DM}}=2R_L$, these ratios are $S_{cc,p1}/(1+S_{cc11})$ and $S_{dd,p1}/(1+S_{dd11})$, respectively. For unequal loads, we also use $H_{\mathrm{oc}}^{(p)}=v_{p,c}/V_{\mathrm{oc}}$, referenced to the open-circuit source voltage.
+
+\begin{theorem}[Reciprocity, Per-Frequency Passivity, and Structural Reduction]
+Assume a nonsingular assembled system, finite span admittances, reciprocal line matrices with nonnegative series resistance and shunt conductance, real symmetric $\mathbf L_y$, positive sheet conductivities and loads, and $\Re Z_{c,f}\ge0$. At each real $\omega>0$ the source-free nodal admittance is symmetric and $\Re(\mathbf V^H\mathbf Y_{\mathrm{TC\text{-}DG}}\mathbf V)\ge0$ for all $\mathbf V$. On a homogeneous panel a virtual seam recovers the continuous model on the same stations when every strip continues with the same material, thickness and cross section, contact impedance vanishes, and transverse volumes are restored across the interface.
+\end{theorem}
+\begin{proof}
+For two solutions of a reciprocal MTL span the derivative of $\mathbf v_1^T\mathbf i_2-\mathbf i_1^T\mathbf v_2$ vanishes by the telegrapher equations. Using inward port currents gives a symmetric terminal admittance. The real power entering the span equals
+\begin{equation*}
+\tfrac12\int_0^{\ell_m}(\mathbf i^H\Re\mathbf Z_x^{\mathrm{lon}}\mathbf i+
+\mathbf v^H\mathbf G_x^{\mathrm{lon}}\mathbf v)\,\mathrm dx\ge0.
+\end{equation*}
+For $\delta_\alpha=\sqrt{2/(\omega\mu_0\sigma_\alpha)}$ and $\xi=t_g/\delta_\alpha>0$, \eqref{eq:Zs} gives $\Re Z_{s,\alpha}=[\sinh(2\xi)+\sin(2\xi)]/\{\sigma_\alpha\delta_\alpha[\cosh(2\xi)-\cos(2\xi)]\}>0$. The transverse admittance in \eqref{eq:Yperp} is symmetric. With $\mathbf u=\mathbf Z_y^{-1}\mathbf A_y\mathbf V$, $\Re(\mathbf V^H\mathbf Y_{y,n}\mathbf V)=\mathbf u^H\Re(\mathbf Z_{y,\mathrm{int}})\mathbf u\ge0$. Adding reciprocal passive terminations preserves both properties. Under the stated virtual-seam conditions, each span and each transverse patch has the same admittance contribution as on the continuous plate.
+\end{proof}
+
+\begin{table}[!t]
+\centering
+\caption{Longitudinal and Return-Path Models}
+\label{tab:operators}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2.2pt}
+\scriptsize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Method} & \textbf{Along the line} & \textbf{Return network} \\
+\midrule
+Seg-DG (adapted from \cite{rotgerink2021}) & Analytical MTL & End ties only \\
+Surface PEEC \cite{bandinelli2015,ye2020} & Partial inductances & Surface currents \\
+PEEC--TL \cite{wollenberg1999,du2025} & Uniform TL spans & PEEC regions \\
+GMTL--MPIE \cite{wang2018,wang2019} & Generalized MTL & Surface MPIE \\
+\textbf{TC-DG-MTL} & Analytical MTL & Same-plate $\mathbf L_y$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:operators} distinguishes the partition by current direction on one plate from the partition by region in PEEC--TL hybrids \cite{wollenberg1999,du2025}. Dense elimination of the transverse currents and the nodal solve cost $O(N_y^3+N_{\mathrm{tot}}^3)$. The intra-station approximation reduces the first term to $O(MN_g^3)$. Section~III also tests the effect of restricting the transverse network to fixed windows for longer spans.
+

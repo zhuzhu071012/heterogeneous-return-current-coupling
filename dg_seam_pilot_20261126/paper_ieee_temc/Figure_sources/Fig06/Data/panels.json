@@ -1,0 +1,199 @@
+[
+  {
+    "tag": "F6a",
+    "kind": "curves",
+    "limits": [
+      0.06701066645934387,
+      447.68992139783256,
+      -69.0968641921082,
+      -27.594830539067914
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(a) 20:1 Anisotropic CFRP (Model Prediction)",
+    "series": [
+      {
+        "name": "F6a_01",
+        "label": "Iso 2 kS/m",
+        "kind": "line",
+        "marker": "None",
+        "color": "#0000ff",
+        "style": "--",
+        "width": 1.4,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6a_02",
+        "label": "UD 90 deg",
+        "kind": "line",
+        "marker": "None",
+        "color": "#00bfbf",
+        "style": "-",
+        "width": 1.4,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6a_03",
+        "label": "Iso 16.5 kS/m",
+        "kind": "line",
+        "marker": "None",
+        "color": "#000000",
+        "style": "-",
+        "width": 1.4,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6a_04",
+        "label": "UD 0 deg",
+        "kind": "line",
+        "marker": "None",
+        "color": "#ff0000",
+        "style": "-",
+        "width": 1.4,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6a_05",
+        "label": "Iso 40 kS/m",
+        "kind": "line",
+        "marker": "None",
+        "color": "#008000",
+        "style": "--",
+        "width": 1.4,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6a_06",
+        "label": "FEKO 2 kS/m",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#0000ff",
+        "style": "None",
+        "width": 1.5,
+        "N": 9,
+        "visible": 9
+      },
+      {
+        "name": "F6a_07",
+        "label": "FEKO 16.5 kS/m",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 22,
+        "visible": 22
+      },
+      {
+        "name": "F6a_08",
+        "label": "FEKO 40 kS/m",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#008000",
+        "style": "None",
+        "width": 1.5,
+        "N": 9,
+        "visible": 9
+      }
+    ]
+  },
+  {
+    "tag": "F6b",
+    "kind": "curves",
+    "limits": [
+      0.06701066645934387,
+      447.68992139783256,
+      -61.871912202719116,
+      -27.53641012323437
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(b) Fastener Contact Impedance (Isolated $L_c$ Toggle)",
+    "series": [
+      {
+        "name": "F6b_01",
+        "label": "Ideal Al",
+        "kind": "line",
+        "marker": "None",
+        "color": "#000000",
+        "style": "-",
+        "width": 1.45,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6b_02",
+        "label": "Sheet 50 mOhm",
+        "kind": "line",
+        "marker": "None",
+        "color": "#0000ff",
+        "style": "-",
+        "width": 1.45,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6b_03",
+        "label": "500 mOhm 0 nH",
+        "kind": "line",
+        "marker": "None",
+        "color": "#ff0000",
+        "style": "-",
+        "width": 1.45,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6b_04",
+        "label": "500 mOhm 2 nH",
+        "kind": "line",
+        "marker": "None",
+        "color": "#bf00bf",
+        "style": "--",
+        "width": 1.45,
+        "N": 66,
+        "visible": 66
+      },
+      {
+        "name": "F6b_05",
+        "label": "FEKO 0 mOhm",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 22,
+        "visible": 22
+      },
+      {
+        "name": "F6b_06",
+        "label": "FEKO 50 mOhm",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#0000ff",
+        "style": "None",
+        "width": 1.5,
+        "N": 16,
+        "visible": 16
+      },
+      {
+        "name": "F6b_07",
+        "label": "FEKO 500 mOhm",
+        "kind": "scatter",
+        "marker": "^",
+        "color": "#ff0000",
+        "style": "None",
+        "width": 1.5,
+        "N": 16,
+        "visible": 16
+      }
+    ]
+  }
+]

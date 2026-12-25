@@ -1,0 +1,56 @@
+PDF pages 14 Refs 35
+TC_DG_MTL_IEEE_TEMC_10page.pdf fa4780829acdb017a47507e846b79f14caeb3255a510bdf6f815d52fe8f945ee
+main_10page.pdf fa4780829acdb017a47507e846b79f14caeb3255a510bdf6f815d52fe8f945ee
+main_10page.tex 2fac689a0fe62443749e6545d1bd2c5e4fc05badabeaca13dd5dbb2385564d60
+main_10page.bbl 661fb25356bf4dc0fa64096682c15c36b4cfab97b2115c1caf947a0b8b1b1df1
+TC_DG_MTL_TEMC_h4_g0p5_LaTeX.zip adbaf339687b3d047b539e48c5ef7a6c3a1fe1f2d3e68e00b6fb8b8487396965
+page 1 e windowing around seams so computational cost remains nearly independent of total harness length, and preserves direct compatibility with multi-bra
+page 3 Fig. 1. Return paths at a metal–CFRP seam. (a) Fasteners bridge the gap at discrete positions. (b) Conventional discrete-ground multiconductor transmission- 
+page 4 ransverse partial inductance. Sec- tion III quantifies each of these approximations against a nonretarded 3-D surface PEEC baseline. 2) Transverse branches: A
+page 5 Fig. 2. TC-DG-MTL circuit for one of the two wire pairs. Longitudinal multiconductor transmission-line (MTL) spans (blue) share strip node voltages with tran
+page 6 per benchmark frequency for these 240-mm panels (Ltot ≃0.24λ). Above 300 MHz on M3, CM NEXT phase error grows from 9.4◦at 300 MHz to 21
+page 7 Fig. 3. Crosstalk for Seg-DG, Sheet impedance only (no Ly), Self-inductance only (diag Ly), and Full TC-DG-MTL (full Ly) compared with FEKO [17] Mesh-1. (a),
+page 8 heet capacitance therefore alters CM NEXT by less than 0.08 dB through 300 MHz. B. Return Currents, Bridge Position, and Material Propert
+page 9 Fig. 4. Surface current density |Js| under CM excitation at 100 MHz. Panels (a), (b) compare FEKO [17] and Full TC-DG-MTL on S1, and (c), (d) compare them on
+page 9 .26 dB increase; Full TC-DG-MTL predicts the reduction within 0.193 dB across those eight points (0.230 dB over all 11 samples from 0.3 to 300
+page 10 Fig. 5. Effect of moving the second-seam bridge pair inward from y = ±40 mm (M2) to y = ±10 mm (M4) at fixed bridge area. (a) CM NEXT magnitude. (b) CM NEXT 
+page 10 Fig. 6. S1 CM NEXT sensitivity to (a) CFRP principal conductivities and (b) bridge contact impedance. Markers (from 0.3 MHz) show FEKO [17] results for isotr
+page 11 Fig. 7. Power-to-controller area network (CAN) harness example. (a) Cross-sectional geometry and terminations. (b) Near-end CM voltage transfer ratio Hoc rel
+page 11 -DG-MTL tracks the FEKO [17] fault-induced peak voltage increase within 5%. (a)
+page 11 Fig. 8. Two-wire experimental setup and through transmission. (a) Vector network analyzer (VNA) bench with C2. (b) Perspective-corrected C2 detail from (a) s
+page 12 Fig. 9. Measured and modeled two-wire near-end crosstalk (NEXT, top) and far-end crosstalk (FEXT, bottom). (a), (d) Magnitude for C1, C2, and C3 comparing me
+page 13 7.71 MHz for NEXT and 9.78 MHz for FEXT, compared with 7.05 and 7.41 MHz for Full TC-DG-MTL, 9.15 and 9.70 MHz for Self-inductance only, a
+page 13 tatic localization restricts accuracy to roughly Ltot ≲0.24λ (300 MHz here), two-level MoM checks leave sub-decibel solver rankings wit
+main_10page.tex differs  
+figures/fig1_modeling_concept.pdf differs 420x177-0f6747fc1628 414x179-5d2bc6588cb0
+figures/fig2_tc_dg_circuit.pdf differs 414x221-6e7820e3bafc 414x202-2f5d90d16c68
+figures/fig10p_master_validation.pdf differs 510x302-5aaee235a6c7 510x305-13b532726eab
+figures/fig10p_currents_2x2.pdf differs 524x272-762324dab087 524x283-3e5fc89314b3
+figures/fig10p_causal_m2m4.pdf differs 524x180-0dcb77cd9239 524x202-258cc447e8ca
+figures/fig5_anisotropy_zc.pdf differs 524x214-29e22fe13ba8 467x208-fea928b2fe99
+figures/fig10p_power_app.pdf differs 524x183-3dc6d5f88d27 524x195-ce4914e63425
+figures/fig10p_exp_setup_thru.pdf differs 503x196-1b7c73b0bc11 503x201-1f3c257c2ea3
+figures/fig10p_exp_validation.pdf differs 504x275-d5f62d72d3b2 517x275-c7a68c7923fa
+['intact_V', 1.2440862465955183, 1.1991280696140496, 3.613750823505857]
+['open_V', 1.6538549775128304, 1.5764858071405745, 4.67811092412761]
+['increase_V', 0.40976873091731214, 0.3773577375265249, 7.909581904463936]
+['increase_percent', 32.93732504789417, 31.46934402494481, 4.456892054272066]
+Table V(b) length, MHz, speedup, N/F dB, N/F deg
+[0.24, 10.0, 2.3, 0.94, 0.94, 0.57, 0.59]
+[0.48, 10.0, 21.0, 0.61, 0.62, 0.42, 0.4]
+[0.96, 10.0, 155.9, 0.35, 0.36, 0.28, 0.23]
+[1.44, 10.0, 524.5, 0.24, 0.25, 0.19, 0.13]
+C1 < 1MHz, range per coupling port
+[(-85.77365, -74.48591), (-89.6309, -73.6419)]
+Absolute magnitude errors >=30 MHz, peak, number > 1 dB
+TC [[1.35521324 1.54838393]
+ [0.4593103  0.20217338]] [[ 27 134]
+ [  0   0]]
+diag [[0.78093736 0.27523653]
+ [0.55688132 0.24187945]] [[0 0]
+ [0 0]]
+CFRP (frequencies per label and crossover on log f)
+66 [5.35128589]
+Rc_500mOhm Rc_0mOhm 0.11144843131507542 0.19357319359529868
+Zc_500m_2nH Zc_500m_0nH 0.7474746365238119 0.9976668513830589
+Zc_500m_0nH Rc_500mOhm -0.13270839769618448 -0.09472773162049464

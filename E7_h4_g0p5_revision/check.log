@@ -1,0 +1,12 @@
+15 S2P hashes match
+Through direction 2 1 ohm [0.43371322 0.82700457]
+Through direction 1 2 ohm [0.56677016 0.79881881]
+Table VII OK Seg-DG & 16.60 & 27.01 & 17.21 & 20.88 & 13.47 & 14.32 & 13.66 & 6.02 & 3.13 & 3.55
+Table VII OK Sheet impedance only & 4.15 & 8.68 & 3.56 & 4.15 & 0.63 & 4.84 & 0.45 & 3.34 & 3.54 & 3.12
+Table VII OK Self-inductance only & 0.64 & 9.21 & 0.22 & 7.18 & 0.24 & 5.35 & 0.11 & 5.09 & 0.57 & 0.20
+Table VII OK Intra-station coupling & 1.70 & 9.04 & 2.12 & 9.34 & 0.14 & 6.28 & 0.07 & 6.41 & 1.67 & 2.06
+Table VII OK Full TC-DG-MTL & 0.91 & 8.39 & 1.34 & 7.95 & 0.16 & 5.95 & 0.08 & 5.76 & 1.02 & 1.41
+Min/mean/max signed position error (dB, NEXT FEXT) [0.69414599 0.97423216] [1.02201573 1.40733462] [1.80008287 1.59562903]
+Uncondensed check low 110 max complex difference 9.630972873067322e-11
+Uncondensed check spot 3 max complex difference 2.405028100345319e-11
+Exported 401-point magnitude, principal phase and C3 minus C4 columns

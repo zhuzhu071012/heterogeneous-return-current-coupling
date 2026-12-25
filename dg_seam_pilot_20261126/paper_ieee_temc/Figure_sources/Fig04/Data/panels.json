@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "F4a",
+    "kind": "map",
+    "title": "(a) FEKO MoM ($50\\,\\Omega$): S1 at 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 2400,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4b",
+    "kind": "map",
+    "title": "(b) Full TC-DG-MTL ($50\\,\\Omega$): S1 at 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 912,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4c",
+    "kind": "map",
+    "title": "(c) FEKO MoM ($50\\,\\Omega$): M3 at 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 2496,
+    "xmin": 0.0,
+    "xmax": 240.0
+  },
+  {
+    "tag": "F4d",
+    "kind": "map",
+    "title": "(d) Full TC-DG-MTL ($50\\,\\Omega$): M3 at 100 MHz",
+    "shape": [
+      240,
+      480
+    ],
+    "n": 1056,
+    "xmin": 0.0,
+    "xmax": 240.0
+  }
+]

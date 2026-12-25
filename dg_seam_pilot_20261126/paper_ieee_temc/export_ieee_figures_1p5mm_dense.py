@@ -121,28 +121,32 @@ def plot_current_panel(ax, x_nodes, y_edges, x_mid, sy, Jx, Jy, title, seams_mm,
     u_vec = np.nan_to_num(u_vec, nan=0.0)
     v_vec = np.nan_to_num(v_vec, nan=0.0)
 
-    gap_x_list = [0.5 * (xL + xR) for xL, xR, _ in (seams_mm or [])]
-    if is_feko:
-        # Subsample denser FEKO x-grid cleanly for readable quiver arrows
-        sx_idx = [i for i in range(1, len(x_mid) - 1, 2)
-                  if all(abs(x_mid[i] - gx) > 1.2 for gx in gap_x_list)]
-        # Also include stations immediately flanking each seam
-        for gx in gap_x_list:
-            for target_x in (gx - 3.0, gx + 3.0):
-                i_near = int(np.argmin(np.abs(x_mid - target_x)))
-                if i_near not in sx_idx:
-                    sx_idx.append(i_near)
-        sx_idx = sorted(set(sx_idx))
-    else:
-        sx_idx = [i for i in range(len(x_mid))
-                  if all(abs(x_mid[i] - gx) > 1.2 for gx in gap_x_list)]
-    sy_idx = np.arange(1, len(sy), 3)
-    X_q, Y_q = np.meshgrid(x_mid[sx_idx], sy[sy_idx], indexing='ij')
-    U_q, V_q = u_vec[np.ix_(sx_idx, sy_idx)], v_vec[np.ix_(sx_idx, sy_idx)]
-    M_q = np.hypot(U_q, V_q)
-    scale_q = np.where(M_q > 1e-4, np.power(M_q / (M_q.max() + 1e-30), 0.38) / (M_q + 1e-30), 0.0)
-    ax.quiver(X_q, Y_q, U_q * scale_q, V_q * scale_q, color='cyan', alpha=0.86,
-              scale=25, width=0.0036, headwidth=3.5, headlength=4.1)
+    # Sample the original piecewise-constant field on a common physical lattice.
+    # A 20 mm pitch puts the nearest columns 7.5 mm from either seam centre.
+    # Rows clear the wires at +/-10 mm, and leave the upper band for labels.
+    xx = np.r_[np.arange(12.5, 120, 20), np.arange(127.5, 240, 20)]
+    if len(seams_mm or []) == 2:
+        xx = np.r_[12.5, 32.5, 52.5, 72.5, 87.5, 107.5, 132.5, 152.5, 167.5, 187.5, 207.5, 227.5]
+    yy = np.array([-48.75, -33.75, -18.75, -1.25, 18.75, 33.75, 48.75])
+    X, Y = np.meshgrid(xx, yy, indexing='ij')
+    ij = (np.searchsorted(x_nodes, X, side='right') - 1,
+          np.searchsorted(y_edges, Y, side='right') - 1)
+    U, V = u_vec[ij], v_vec[ij]
+    strength = Jmag[ij] / np.nanmax(Jmag)
+    projected = np.hypot(U, V)
+    keep = (strength >= 0.015) & (projected > 1e-12)
+    # Protect all material labels and the open gaps, including bridge symbols.
+    for x_label in ([40, 120, 200] if len(seams_mm or []) == 2 else [55, 185]):
+        keep &= (Y < 42) | (abs(X - x_label) > 20)
+    for left, right, _ in seams_mm or []:
+        keep &= (X < left - 6) | (X > right + 6)
+    length = 5.8 + 8.0 * strength[keep] ** 0.35  # mm, monotonically increasing
+    factor = length / projected[keep]
+    ax.quiver(X[keep], Y[keep], U[keep] * factor, V[keep] * factor,
+              angles='xy', scale_units='xy', scale=1, pivot='middle',
+              color='white', edgecolor='#291927', linewidth=0.28,
+              width=0.00465, headwidth=3.1, headlength=3.20,
+              headaxislength=2.68, minshaft=1.0, joinstyle='round', zorder=5)
 
     if seams_mm:
         for xL, xR, bridges in seams_mm:
@@ -159,11 +163,14 @@ def plot_current_panel(ax, x_nodes, y_edges, x_mid, sy, Jx, Jy, title, seams_mm,
     else:
         ax.axvline(120.0, color='white', ls=':', lw=0.6, alpha=0.65)
 
-    ax.plot([20, 220], [-10, -10], color='#ffee33', lw=1.35, label='Aggressor')
-    ax.plot([20, 220], [+10, +10], color='#66ccff', lw=1.25, ls='--', label='Victim')
-    ax.scatter([20, 220, 20, 220], [-10, -10, 10, 10], c=['#ffee33', '#ffee33', '#66ccff', '#66ccff'],
-               edgecolors='black', s=15, lw=0.45, zorder=6)
-    ax.set(xlim=(0, 240), ylim=(-60, 60), title=title)
+    # Hairline casing separates the yellow wire from high-current cells.
+    ax.plot([20, 220], [-10, -10], color='#51222b', lw=1.72, zorder=5.5)
+    ax.plot([20, 220], [-10, -10], color='#fde047', lw=1.12, label='Aggressor pair', zorder=6)
+    ax.plot([20, 220], [+10, +10], color='#38bdf8', lw=1.40, ls='--', label='Victim pair', zorder=6)
+    ax.scatter([20, 220, 20, 220], [-10, -10, 10, 10], c=['#fde047', '#fde047', '#38bdf8', '#38bdf8'],
+               edgecolors='black', s=16, lw=0.5, zorder=7)
+    ax.set(xlim=(0, 240), ylim=(-60, 60))
+    ax.set_title(title, fontsize=8.8, fontweight='normal')
     return im
 
 

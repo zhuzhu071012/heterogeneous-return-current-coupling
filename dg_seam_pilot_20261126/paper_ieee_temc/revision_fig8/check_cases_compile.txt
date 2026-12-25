@@ -1,0 +1,708 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+entering extended mode
+
+(e:/Document_E/我的论文/Heterogeneous Material Interface Return-Current Cou
+pling/dg_seam_pilot_20261126/paper_ieee_temc/revision_fig8/verify_case_numbers/
+main_10page.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/ieeetran/IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/cite/cite.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(e:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file main_10page.aux.
+-- Lines per column: 58 (exact).
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+
+LaTeX Warning: Citation `rotgerink2021' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `sarto2008' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `holloway2005' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `alachkar2020' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `plaza2021' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `laudani2021' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `monferran2020p2' on page 1 undefined on input line 55.
+
+
+
+LaTeX Warning: Citation `rotgerink2020compare' on page 1 undefined on input lin
+e 55.
+
+
+LaTeX Warning: Citation `liaw1996' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `wu2013' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `kim2005split' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `ye2020' on page 1 undefined on input line 55.
+
+
+LaTeX Warning: Citation `paul2008mtl' on page 1 undefined on input line 57.
+
+
+LaTeX Warning: Citation `tesche1996emc' on page 1 undefined on input line 57.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 1 undefined on input line 57.
+
+
+LaTeX Warning: Citation `rao1982rwg' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `senior1995ibc' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `feko2020manual' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `ruehli1972peec' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `ruehli2017book' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `bandinelli2015' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `yang2021return' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `wollenberg1999' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `du2025' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `wang2018' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `wang2019' on page 1 undefined on input line 59.
+
+
+LaTeX Warning: Citation `ouyang2020harness' on page 1 undefined on input line 5
+9.
+
+
+LaTeX Warning: Reference `fig:concept' on page 1 undefined on input line 68.
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+
+LaTeX Warning: Citation `rotgerink2021' on page 1 undefined on input line 73.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 1 undefined on input line 73.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 1 undefined on input line 79.
+
+[1{e:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{e:/texlive/202
+6/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+
+LaTeX Warning: Citation `paul2008mtl' on page 2 undefined on input line 86.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 2 undefined on input line 86.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 2 undefined on input line 98.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:dg_lii' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:dg_lij' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:Lx' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:dg_zcyl' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:Zs' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:Am' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `eq:Bm' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `tab:dg_upgrade' on page 2 undefined on input line 125
+.
+
+
+LaTeX Warning: Citation `rosa1908gmd' on page 2 undefined on input line 125.
+
+
+LaTeX Warning: Citation `paul2008mtl' on page 2 undefined on input line 125.
+
+
+LaTeX Warning: Citation `rosa1908gmd' on page 2 undefined on input line 130.
+
+
+LaTeX Warning: Citation `schelkunoff1934' on page 2 undefined on input line 140
+.
+
+
+LaTeX Warning: Citation `senior1995ibc' on page 2 undefined on input line 140.
+
+
+LaTeX Warning: Citation `feko2020manual' on page 2 undefined on input line 140.
+
+
+(e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd) [2 <./figures/fig1_mode
+ling_concept.pdf>]
+
+LaTeX Warning: Reference `eq:orthog' on page 3 undefined on input line 185.
+
+
+LaTeX Warning: Reference `fig:circuit' on page 3 undefined on input line 195.
+
+
+LaTeX Warning: Reference `eq:mpie' on page 3 undefined on input line 204.
+
+
+LaTeX Warning: Citation `ruehli1972peec' on page 3 undefined on input line 209.
+
+
+
+LaTeX Warning: Citation `ruehli2017book' on page 3 undefined on input line 209.
+
+
+
+LaTeX Warning: Reference `eq:Zy_mat' on page 3 undefined on input line 226.
+
+
+LaTeX Warning: Reference `eq:Zx' on page 3 undefined on input line 230.
+
+[3]
+
+LaTeX Warning: Citation `rotgerink2021' on page 4 undefined on input line 248.
+
+
+LaTeX Warning: Citation `rotgerink2019rules' on page 4 undefined on input line 
+248.
+
+
+LaTeX Warning: Citation `bockelman1995mixed' on page 4 undefined on input line 
+253.
+
+[4 <./figures/fig2_tc_dg_circuit.pdf>]
+
+LaTeX Warning: Reference `eq:Zs' on page 5 undefined on input line 264.
+
+
+LaTeX Warning: Reference `eq:Yperp' on page 5 undefined on input line 264.
+
+
+LaTeX Warning: Citation `rotgerink2021' on page 5 undefined on input line 286.
+
+
+LaTeX Warning: Citation `bandinelli2015' on page 5 undefined on input line 286.
+
+
+
+LaTeX Warning: Citation `ye2020' on page 5 undefined on input line 286.
+
+
+LaTeX Warning: Citation `wollenberg1999' on page 5 undefined on input line 286.
+
+
+
+LaTeX Warning: Citation `du2025' on page 5 undefined on input line 286.
+
+
+LaTeX Warning: Citation `wang2018' on page 5 undefined on input line 286.
+
+
+LaTeX Warning: Citation `wang2019' on page 5 undefined on input line 286.
+
+
+LaTeX Warning: Reference `tab:operators' on page 5 undefined on input line 289.
+
+
+
+LaTeX Warning: Citation `wollenberg1999' on page 5 undefined on input line 289.
+
+
+
+LaTeX Warning: Citation `du2025' on page 5 undefined on input line 289.
+
+
+LaTeX Warning: Reference `tab:geom' on page 5 undefined on input line 292.
+
+
+LaTeX Warning: Reference `fig:master' on page 5 undefined on input line 322.
+
+
+LaTeX Warning: Reference `tab:acc' on page 5 undefined on input line 322.
+
+
+LaTeX Warning: Reference `tab:geom' on page 5 undefined on input line 367.
+
+[5]
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig10p_master_validation.pdf>]
+
+LaTeX Warning: Reference `tab:perf' on page 7 undefined on input line 421.
+
+
+LaTeX Warning: Reference `eq:tributary' on page 7 undefined on input line 423.
+
+
+LaTeX Warning: Reference `tab:topdown' on page 7 undefined on input line 435.
+
+
+LaTeX Warning: Reference `tab:acc' on page 7 undefined on input line 464.
+
+
+LaTeX Warning: Reference `fig:currents' on page 7 undefined on input line 476.
+
+
+LaTeX Warning: Reference `fig:causal' on page 7 undefined on input line 480.
+
+[7]
+
+LaTeX Warning: Citation `khan2019conductivity' on page 8 undefined on input lin
+e 491.
+
+
+LaTeX Warning: Reference `fig:aniso' on page 8 undefined on input line 491.
+
+
+LaTeX Warning: Reference `fig:aniso' on page 8 undefined on input line 491.
+
+
+LaTeX Warning: Reference `fig:power_app' on page 8 undefined on input line 501.
+
+
+[8 <./figures/fig10p_currents_2x2.pdf> <./figures/fig10p_causal_m2m4.pdf>]
+
+LaTeX Warning: Reference `fig:exp_setup' on page 9 undefined on input line 511.
+
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+LaTeX Warning: Citation `scholle2021contacts' on page 9 undefined on input line
+ 520.
+
+[9 <./figures/fig5_anisotropy_zc.pdf> <./figures/fig10p_power_app.pdf>]
+
+LaTeX Warning: Reference `fig:exp_setup' on page 10 undefined on input line 524
+.
+
+
+LaTeX Warning: Citation `ren2025cables' on page 10 undefined on input line 524.
+
+
+
+LaTeX Warning: Reference `eq:xt_cm' on page 10 undefined on input line 524.
+
+
+LaTeX Warning: Reference `eq:xt_dm' on page 10 undefined on input line 524.
+
+
+LaTeX Warning: Reference `fig:exp_setup' on page 10 undefined on input line 527
+.
+
+
+LaTeX Warning: Citation `urabe2006ferrite' on page 10 undefined on input line 5
+27.
+
+
+LaTeX Warning: Reference `fig:exp_val' on page 10 undefined on input line 541.
+
+
+LaTeX Warning: Reference `eq:estimated' on page 10 undefined on input line 549.
+
+
+
+LaTeX Warning: Citation `malik2025contact' on page 10 undefined on input line 5
+51.
+
+
+LaTeX Warning: Citation `plaza2021' on page 10 undefined on input line 551.
+
+
+LaTeX Warning: Reference `tab:exp' on page 10 undefined on input line 578.
+
+[10 <./figures/fig10p_exp_setup_thru.pdf>]
+
+LaTeX Warning: Reference `fig:exp_val' on page 11 undefined on input line 582.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [11 <./fig
+ures/fig10p_exp_validation.pdf>] (./main_10page.bbl) [12] (./main_10page.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main_10page.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)<e:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmbx8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10
+.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><e:/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><e:/texlive/2026/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmr5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb
+><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><e:/texlive/2026/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msam10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb>
+<e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><e:/texlive/2026/t
+exmf-dist/fonts/type1/urw/times/utmbi8a.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/urw/times/utmr8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utm
+ri8a.pfb>
+Output written on main_10page.pdf (12 pages, 1780947 bytes).
+SyncTeX written on main_10page.synctex.gz.
+
+Transcript written on main_10page.log.
+This is BibTeX, Version 0.99e (TeX Live 2026)
+The top-level auxiliary file: main_10page.aux
+The style file: IEEEtran.bst
+Database file #1: references_10page.bib
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+entering extended mode
+
+(e:/Document_E/我的论文/Heterogeneous Material Interface Return-Current Cou
+pling/dg_seam_pilot_20261126/paper_ieee_temc/revision_fig8/verify_case_numbers/
+main_10page.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/ieeetran/IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/cite/cite.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(e:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./main_10page.aux)
+-- Lines per column: 58 (exact).
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./main_10page.out) (./main_10page.out)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{e:/texlive/2026/texm
+f-var/fonts/map/pdftex/updmap/pdftex.map}{e:/texlive/2026/texmf-dist/fonts/enc/
+dvips/base/8r.enc}] (e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd)
+[2 <./figures/fig1_modeling_concept.pdf>] [3] [4 <./figures/fig2_tc_dg_circuit.
+pdf>] [5]
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig10p_master_validation.pdf>] [7] [8 <./figures/fig10p_currents_2x2.pdf> <
+./figures/fig10p_causal_m2m4.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [9 <./figu
+res/fig5_anisotropy_zc.pdf> <./figures/fig10p_power_app.pdf>] [10 <./figures/fi
+g10p_exp_setup_thru.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [11 <./fig
+ures/fig10p_exp_validation.pdf>] (./main_10page.bbl) [12] (./main_10page.aux) )
+(see the transcript file for additional information)<e:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmbx8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10
+.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><e:/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><e:/texlive/2026/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmr5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb
+><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><e:/texlive/2026/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msam10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb>
+<e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><e:/texlive/2026/t
+exmf-dist/fonts/type1/urw/times/utmbi8a.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/urw/times/utmr8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utm
+ri8a.pfb>
+Output written on main_10page.pdf (12 pages, 1787791 bytes).
+SyncTeX written on main_10page.synctex.gz.
+
+Transcript written on main_10page.log.
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+entering extended mode
+
+(e:/Document_E/我的论文/Heterogeneous Material Interface Return-Current Cou
+pling/dg_seam_pilot_20261126/paper_ieee_temc/revision_fig8/verify_case_numbers/
+main_10page.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/ieeetran/IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(e:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/cite/cite.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(e:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./main_10page.aux)
+-- Lines per column: 58 (exact).
+(e:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (e:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(e:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./main_10page.out) (./main_10page.out)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{e:/texlive/2026/texm
+f-var/fonts/map/pdftex/updmap/pdftex.map}{e:/texlive/2026/texmf-dist/fonts/enc/
+dvips/base/8r.enc}] (e:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd)
+[2 <./figures/fig1_modeling_concept.pdf>] [3] [4 <./figures/fig2_tc_dg_circuit.
+pdf>] [5]
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active [6 <./figu
+res/fig10p_master_validation.pdf>] [7] [8 <./figures/fig10p_currents_2x2.pdf> <
+./figures/fig10p_causal_m2m4.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [9 <./figu
+res/fig5_anisotropy_zc.pdf> <./figures/fig10p_power_app.pdf>] [10 <./figures/fi
+g10p_exp_setup_thru.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active [11 <./fig
+ures/fig10p_exp_validation.pdf>] (./main_10page.bbl) [12] (./main_10page.aux) )
+(see the transcript file for additional information)<e:/texlive/2026/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmbx10.pfb><e:/texlive/2026/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmbx8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmex10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10
+.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><e:/t
+exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><e:/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><e:/texlive/2026/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmmi8.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmr10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmr5.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr6.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb
+><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><e:/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><e:/texlive/2026/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><e:/texlive/2026/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy6.pfb><e:/texlive/2026/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy7.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmsy8.pfb><e:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msam10.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb>
+<e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><e:/texlive/2026/t
+exmf-dist/fonts/type1/urw/times/utmbi8a.pfb><e:/texlive/2026/texmf-dist/fonts/t
+ype1/urw/times/utmr8a.pfb><e:/texlive/2026/texmf-dist/fonts/type1/urw/times/utm
+ri8a.pfb>
+Output written on main_10page.pdf (12 pages, 1787791 bytes).
+SyncTeX written on main_10page.synctex.gz.
+
+Transcript written on main_10page.log.
+[INFO] Using recipe: pdflatex-bibtex
+[INFO] Steps: pdflatex -> bibtex -> pdflatex -> pdflatex
+[INFO] Working directory: E:\Document_E\我的论文\Heterogeneous Material Interface Return-Current Coupling\dg_seam_pilot_20261126\paper_ieee_temc\revision_fig8\verify_case_numbers
+
+[STEP 1/4] Running pdflatex...
+
+[STEP 2/4] Running bibtex...
+
+[STEP 3/4] Running pdflatex...
+
+[STEP 4/4] Running pdflatex...
+
+[SUCCESS] PDF generated: E:\Document_E\我的论文\Heterogeneous Material Interface Return-Current Coupling\dg_seam_pilot_20261126\paper_ieee_temc\revision_fig8\verify_case_numbers\main_10page.pdf

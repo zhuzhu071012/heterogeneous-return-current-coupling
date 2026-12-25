@@ -1,0 +1,484 @@
+{
+  "manuscript_sha256": "b8bc728f489f0e5f796b8397cf46ad307b8e4764b2ffa8d4b40ab36e2aa47de8",
+  "format": "Origin OPJU with graph and worksheet or matrix data, Visio VSDX with editable drawing objects",
+  "figures": {
+    "Fig01": {
+      "included_pdf": "fig1_modeling_concept.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 311,
+        "texts": 136,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig01.pdf": "e7d3344e863885257009cea541d5d94ec5d4e60b1df37c0be087c6f10c6b5eaa",
+        "Fig01.vsdx": "5da561104fa3cfadf2916f8510f54c78eae7219059f6409b141171378d361963"
+      }
+    },
+    "Fig02": {
+      "included_pdf": "fig2_tc_dg_circuit.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 518,
+        "texts": 249,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig02.pdf": "f21904fe1e23d3de097c4f41505be02994b4b4b85d91e51e3e0abad48d917466",
+        "Fig02.vsdx": "b1608c48d9c34b866392983b23e19ddb0ca3c3d44a6c2e7f337b51993ad518d8"
+      }
+    },
+    "Fig03": {
+      "included_pdf": "fig10p_master_validation.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 707,
+        "texts": 94,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig03.pdf": "d8477a6c47e2e9a8665edbf098b249fe4d610b46dff24ab506d10021751a459e",
+        "Fig03.vsdx": "37c4b56ff8d67dd790d980cb82145a0eccb902b33ad83510342f9b84796d6778",
+        "Fig03.opju": "f3eeb18de9558c3d82df39217bf59a6eea5a4c4935b771b607a8f1dbe70e9bcd"
+      },
+      "origin": {
+        "graphs": {
+          "F3a": {
+            "plots": 5,
+            "limits": [
+              0.28,
+              330.0,
+              -61.6303379627102,
+              -15.021620570895035
+            ]
+          },
+          "F3b": {
+            "plots": 3,
+            "limits": [
+              0.28,
+              330.0,
+              -59.22770063736045,
+              -16.286296153545138
+            ]
+          },
+          "F3c": {
+            "plots": 3,
+            "limits": [
+              0.28,
+              520.0,
+              -82.0,
+              4.0
+            ]
+          },
+          "F3d": {
+            "plots": 5,
+            "limits": [
+              0.28,
+              330.0,
+              -140.0,
+              120.0
+            ]
+          },
+          "F3e": {
+            "plots": 3,
+            "limits": [
+              0.28,
+              520.0,
+              -122.0,
+              -25.0
+            ]
+          },
+          "F3f": {
+            "plots": 3,
+            "limits": [
+              0.28,
+              520.0,
+              -190.0,
+              190.0
+            ]
+          }
+        },
+        "cells": {
+          "DF3a": 444,
+          "DF3b": 244,
+          "DF3c": 304,
+          "DF3d": 444,
+          "DF3e": 304,
+          "DF3f": 304
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig04": {
+      "included_pdf": "fig10p_currents_2x2.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 1671,
+        "texts": 92,
+        "pictures": 5
+      },
+      "sha256": {
+        "Fig04.pdf": "ed532b9c2490396d685e074e4499c8806babadc09b3324673630f509de02d6f6",
+        "Fig04.vsdx": "ab0a228801b41ed047be15eebba1766233e7fcbcacb9eccc4a0d3cd24a24eb5f",
+        "Fig04.opju": "2fb4563b1c4369e53d1cd956a19b6dba5eb23342dc1afe30b9e6eb2ad7eb0a6e"
+      },
+      "origin": {
+        "graphs": {
+          "F4a": {
+            "plots": 1,
+            "limits": [
+              0.0,
+              240.0,
+              -60.0,
+              60.0
+            ],
+            "log10_level_limits": [
+              -3.3979400087,
+              -0.096910013
+            ]
+          },
+          "F4b": {
+            "plots": 1,
+            "limits": [
+              0.0,
+              240.0,
+              -60.0,
+              60.0
+            ],
+            "log10_level_limits": [
+              -3.3979400087,
+              -0.096910013
+            ]
+          },
+          "F4c": {
+            "plots": 1,
+            "limits": [
+              0.0,
+              240.0,
+              -60.0,
+              60.0
+            ],
+            "log10_level_limits": [
+              -3.3979400087,
+              -0.096910013
+            ]
+          },
+          "F4d": {
+            "plots": 1,
+            "limits": [
+              0.0,
+              240.0,
+              -60.0,
+              60.0
+            ],
+            "log10_level_limits": [
+              -3.3979400087,
+              -0.096910013
+            ]
+          }
+        },
+        "cells": {
+          "CellsF4a": 26136,
+          "UVF4a": 1536,
+          "CellsF4b": 10032,
+          "UVF4b": 1152,
+          "CellsF4c": 26916,
+          "UVF4c": 1600,
+          "CellsF4d": 11616,
+          "UVF4d": 1280,
+          "MatF4a": 114320,
+          "MatF4b": 114320,
+          "MatF4c": 113400,
+          "MatF4d": 113400
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig05": {
+      "included_pdf": "fig10p_causal_m2m4.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 332,
+        "texts": 84,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig05.pdf": "00d50915b334e486baba1f035aa5fcbefc1e76e77d9e04da72ceb997cc719cdf",
+        "Fig05.vsdx": "56da4d7904aa7f33ef5859f3ab4a9419de009887bfd9486a9c81af1def3e9f2c",
+        "Fig05.opju": "e7a9f03e3d577139a8b44b51c1fbcec179b41303e7a3f991b25ecaad73eb64ad"
+      },
+      "origin": {
+        "graphs": {
+          "F5a": {
+            "plots": 6,
+            "limits": [
+              0.28,
+              330.0,
+              -61.13361247957786,
+              -7.086616211709307
+            ]
+          },
+          "F5b": {
+            "plots": 3,
+            "limits": [
+              0.28,
+              330.0,
+              -8.0,
+              36.0
+            ]
+          },
+          "F5c": {
+            "plots": 2,
+            "limits": [
+              0.5,
+              8.5,
+              0.0,
+              5.95
+            ]
+          }
+        },
+        "cells": {
+          "DF5a": 340,
+          "DF5b": 170,
+          "Bridges": 48
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig06": {
+      "included_pdf": "fig5_anisotropy_zc.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 382,
+        "texts": 87,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig06.pdf": "11fe6601f03d507b65fc05fd5b4e309fc4ee78ab669bbf3025c09894ae423f71",
+        "Fig06.vsdx": "49e22618e7a0e359cd2cc030cbce15610a4d96f237e6d06d372eacd919afbfd4",
+        "Fig06.opju": "944712029971689232b7d68e051c6c71ea6e091a3c5cb0173e4fd183c14b117c"
+      },
+      "origin": {
+        "graphs": {
+          "F6a": {
+            "plots": 8,
+            "limits": [
+              0.06701066645934387,
+              447.68992139783256,
+              -69.0968641921082,
+              -27.594830539067914
+            ]
+          },
+          "F6b": {
+            "plots": 7,
+            "limits": [
+              0.06701066645934387,
+              447.68992139783256,
+              -61.871912202719116,
+              -27.53641012323437
+            ]
+          }
+        },
+        "cells": {
+          "DF6a": 740,
+          "DF6b": 636
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig07": {
+      "included_pdf": "fig10p_power_app.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 352,
+        "texts": 127,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig07.pdf": "109cc9fe463e850ece23e3e0dbea73aad38a20c36201c0068de54538bea6b8ab",
+        "Fig07.vsdx": "39a6289ac4246824e19465091c8d62ed6240fd63a33db816f5aefa132f5940ab",
+        "Fig07.opju": "31809fe61a95b1411d81281214747e1f3ea63e1c11a6f074bc1f18adbcd5c084"
+      },
+      "origin": {
+        "graphs": {
+          "F7b": {
+            "plots": 6,
+            "limits": [
+              0.14,
+              330.0,
+              -78.0,
+              -18.5
+            ]
+          },
+          "F7c": {
+            "plots": 4,
+            "limits": [
+              8.0,
+              92.0,
+              -0.35,
+              2.28
+            ]
+          },
+          "F7i": {
+            "plots": 4,
+            "limits": [
+              10.0,
+              75.0,
+              -1.2,
+              10.6
+            ]
+          }
+        },
+        "cells": {
+          "DF7b": 644,
+          "DF7c": 9608,
+          "DF7i": 9608
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig08": {
+      "included_pdf": "fig10p_exp_setup_thru.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 135,
+        "texts": 44,
+        "pictures": 4
+      },
+      "sha256": {
+        "Fig08.pdf": "542c75ccce6cdb90741e8b2f4f1809670d21bc5115e28cb9ce1db3d7cc647d5b",
+        "Fig08.vsdx": "b5198f2bd2046b29c1ec9f16c8cec2cabd030db29af15c22b5d74a47958c1dbf",
+        "Fig08.opju": "c7f3c4c04550615987c6b9a805d7b04df7560a16a9d6cb3114201abc9cd454b4"
+      },
+      "origin": {
+        "graphs": {
+          "F8e": {
+            "plots": 7,
+            "limits": [
+              0.277,
+              329.0,
+              -6.05,
+              0.37
+            ]
+          }
+        },
+        "cells": {
+          "RawF8e": 2807,
+          "DF8e": 3262
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    },
+    "Fig09": {
+      "included_pdf": "fig10p_exp_validation.pdf",
+      "visio": {
+        "Visio_opened": true,
+        "pages": 1,
+        "shapes": 538,
+        "texts": 121,
+        "pictures": 0
+      },
+      "sha256": {
+        "Fig09.pdf": "339490e1798f9f977a43c57d03b063e40f7a40fd45e3082018bbc959feecab9a",
+        "Fig09.vsdx": "80c01181425dd8a6dc2dc1a350540a32fc7b5bd22d7f8d520fd397851ab2e5e4",
+        "Fig09.opju": "99b84b945818a14e9be09ba0d0bd0facdb9738f338190f044387e9f18fb65322"
+      },
+      "origin": {
+        "graphs": {
+          "F9a": {
+            "plots": 6,
+            "limits": [
+              0.277,
+              329.0,
+              -93.0,
+              -20.0
+            ]
+          },
+          "F9b": {
+            "plots": 4,
+            "limits": [
+              0.277,
+              329.0,
+              -66.0,
+              69.0
+            ]
+          },
+          "F9c": {
+            "plots": 3,
+            "limits": [
+              0.277,
+              329.0,
+              -6.7,
+              8.25
+            ]
+          },
+          "F9d": {
+            "plots": 6,
+            "limits": [
+              0.277,
+              329.0,
+              -93.0,
+              -20.0
+            ]
+          },
+          "F9e": {
+            "plots": 4,
+            "limits": [
+              0.277,
+              329.0,
+              78.0,
+              245.0
+            ]
+          },
+          "F9f": {
+            "plots": 3,
+            "limits": [
+              0.277,
+              329.0,
+              -6.7,
+              8.25
+            ]
+          }
+        },
+        "cells": {
+          "RawF9a": 2807,
+          "DF9a": 2508,
+          "RawF9b": 2005,
+          "DF9b": 1672,
+          "RawF9c": 1203,
+          "DF9c": 1638,
+          "RawF9d": 2807,
+          "DF9d": 2508,
+          "RawF9e": 2005,
+          "DF9e": 1672,
+          "RawF9f": 1203,
+          "DF9f": 1638
+        },
+        "readback": true
+      },
+      "source_rerender_equal_108dpi": true
+    }
+  },
+  "summary": {
+    "Visio_files": 9,
+    "Visio_shapes": 4946,
+    "Origin_projects": 7,
+    "Origin_graph_pages": 25,
+    "numeric_cells_checked": 589281,
+    "measurement_series_with_401_points": 15
+  }
+}

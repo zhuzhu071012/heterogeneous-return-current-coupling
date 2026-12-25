@@ -1,0 +1,340 @@
+[
+  {
+    "tag": "F3a",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      330.0,
+      -61.6303379627102,
+      -15.021620570895035
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(a) S1 CM magnitude",
+    "series": [
+      {
+        "name": "F3a_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3a_02",
+        "label": "No Ly",
+        "kind": "line",
+        "marker": "None",
+        "color": "#984ea3",
+        "style": "-.",
+        "width": 1.2,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3a_03",
+        "label": "Diagonal Ly",
+        "kind": "line",
+        "marker": "None",
+        "color": "#377eb8",
+        "style": ":",
+        "width": 1.45,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3a_04",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3a_05",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 22,
+        "visible": 22
+      }
+    ]
+  },
+  {
+    "tag": "F3b",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      330.0,
+      -59.22770063736045,
+      -16.286296153545138
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(b) S2 CM magnitude",
+    "series": [
+      {
+        "name": "F3b_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3b_02",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3b_03",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 22,
+        "visible": 22
+      }
+    ]
+  },
+  {
+    "tag": "F3c",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      520.0,
+      -82.0,
+      4.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(c) M3 CM magnitude",
+    "series": [
+      {
+        "name": "F3c_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3c_02",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3c_03",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 30,
+        "visible": 30
+      }
+    ]
+  },
+  {
+    "tag": "F3d",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      330.0,
+      -140.0,
+      120.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT phase (deg)",
+    "title": "(d) S1 CM phase",
+    "series": [
+      {
+        "name": "F3d_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3d_02",
+        "label": "No Ly",
+        "kind": "line",
+        "marker": "None",
+        "color": "#984ea3",
+        "style": "-.",
+        "width": 1.2,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3d_03",
+        "label": "Diagonal Ly",
+        "kind": "line",
+        "marker": "None",
+        "color": "#377eb8",
+        "style": ":",
+        "width": 1.45,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3d_04",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 50,
+        "visible": 50
+      },
+      {
+        "name": "F3d_05",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 22,
+        "visible": 22
+      }
+    ]
+  },
+  {
+    "tag": "F3e",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      520.0,
+      -122.0,
+      -25.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "DM NEXT (dB)",
+    "title": "(e) M1 DM magnitude",
+    "series": [
+      {
+        "name": "F3e_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3e_02",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3e_03",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 30,
+        "visible": 30
+      }
+    ]
+  },
+  {
+    "tag": "F3f",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      520.0,
+      -190.0,
+      190.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT phase (deg)",
+    "title": "(f) M3 CM phase",
+    "series": [
+      {
+        "name": "F3f_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.25,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3f_02",
+        "label": "Full TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.65,
+        "N": 61,
+        "visible": 61
+      },
+      {
+        "name": "F3f_03",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 30,
+        "visible": 30
+      }
+    ]
+  }
+]

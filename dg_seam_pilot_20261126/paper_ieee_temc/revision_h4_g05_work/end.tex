@@ -1,0 +1,61 @@
+\section{Two-Wire Measurements}
+\label{sec:exp}
+
+\subsection{Coupon and Port Definitions}
+Figure~\ref{fig:exp_setup}(a)--(c) shows the test bench and the two strap arrangements on a single seam. Two 1.0-mm-diameter enameled copper wires run 200~mm between flange-mounted SMA connectors at $x=20$ and 220~mm. The wire centers are at $y=\pm10$~mm. The nominal panel dimensions are $240\times120\times1.5$~mm. The measured wire-center height above the plate is $h=4.0$~mm and the measured gap between the panels is $g=0.5$~mm.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=0.96\textwidth]{figures/fig10p_exp_setup_thru.pdf}
+    \caption{Two-wire measurements. (a) Test bench. (b) Perspective-corrected C2 detail from (a). (c) C3 and ports P1--P4. Arrows mark the straps. (d) Four ferrite cores per cable. (e) Through transmission. Open symbols show selected measurements. Lines show TC-DG-MTL for C1, C2, and C3 and the calibration check.}
+    \label{fig:exp_setup}
+\end{figure*}
+
+C1 uses a continuous 5052 aluminum plate. C2 and C3 join 5052 aluminum to 3K T300 CFRP with two nominally $14\times5\times1.5$~mm aluminum straps and M3 bolts. The straps lie near the edges at $y=\pm40$~mm in C2 and near the center at $y=0$ and $+10$~mm in C3. Surface preparation and contact material affect CFRP contact resistance \cite{scholle2021contacts}. We exposed the fibers by abrasion and applied conductive silver paste under the straps and CFRP-side connector flanges.
+
+We checked the wire height after preliminary C1 comparisons and used the measured height throughout. C1 thus serves as a fixture check. The model uses 48 strips, 20 stations, 5-mm-wide bridges from $x=119.75$ to 120.25~mm for C2 and C3, and isotropic conductivities of 20~MS/m for aluminum and 16.5~kS/m for CFRP. We neglect wire loss. Each SMA launch has a 5-mm equipotential flange tap and a 1.227-nH series pin inductance (pin radius 0.635~mm).
+
+A Ceyear 3656D two-port vector network analyzer (VNA) drove port P1 in Fig.~\ref{fig:exp_setup}(c). We moved the receiver between P2, P3, and P4, with $50\,\Omega$ loads on both unused ports \cite{ren2025cables}. The recorded $S_{21}$ then gives the four-port $S_{21}$ (through), $S_{31}$ (NEXT), or $S_{41}$ (FEXT). We compare these single-ended scattering parameters here. Section~III uses loaded voltage ratios \eqref{eq:xt_cm} and \eqref{eq:xt_dm}.
+
+\subsection{Measurement Conditions and Repeatability}
+We swept 401 logarithmically spaced frequencies from 0.3 to 300~MHz at 0~dBm with a 100-Hz intermediate-frequency bandwidth. To reduce shield currents, we placed four snap-on NiZn ferrite cores (2436-1330, 13-mm bore) near the SMA plug on each cable [Fig.~\ref{fig:exp_setup}(d)]. Ferrite attenuation depends on frequency \cite{urabe2006ferrite}. We did not measure the residual shield current.
+
+We measured C1 in the afternoon and C2 and C3 that evening. Both sessions used short--open--load--thru calibration with adapter delay correction and no isolation step. The thru checks stayed within 0.024~dB of unity. From 10 to 300~MHz, the two-port ratio $S_{21}/S_{12}$ stayed within 0.26~dB and $0.39^\circ$ of unity in all coupon sweeps.
+
+We use the first C2 and C3 crosstalk sweeps for comparison. Repeat sweeps on the same assemblies gave mean absolute differences of 0.05--0.11~dB and $0.17^\circ$--$0.30^\circ$ for NEXT and FEXT. These differences describe short-term repeatability within each assembly.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=0.98\textwidth]{figures/fig10p_exp_validation.pdf}
+    \caption{Two-wire NEXT (top) and FEXT (bottom). (a), (d) Magnitude for C1, C2, and C3. (b), (e) Phase for C2 and C3, with FEXT phase displayed on a $0^\circ$--$360^\circ$ scale. (c), (f) Magnitude difference in decibels (C2 minus C3). Positive values mean stronger coupling in C2. Open symbols show every 25th measurement. Both models use the same resistance estimate for each assembly.}
+    \label{fig:exp_val}
+\end{figure*}
+
+\subsection{Aluminum Reference and Effective Strap Resistance}
+In Fig.~\ref{fig:exp_val}, the C1 signals fall below $-80$~dB at some frequencies below 1~MHz. We report the C1 comparison over 1--300~MHz (331 points). Mean absolute magnitude errors are 0.03~dB for $S_{21}$ and 0.16~dB for $S_{11}$. The NEXT errors are 1.04~dB and $1.67^\circ$, and the FEXT errors are 1.20~dB and $3.06^\circ$.
+
+For each split assembly $i$ we estimate one effective series resistance per strap from low-frequency through transmission. Let $T_i=20\log_{10}|S_{21,i}|$ and $D_i=T_i-T_{\mathrm{C1}}$. Superscript $0$ denotes the full model with no added contact impedance. For the set $\mathcal F_L$ of 110 points from 0.3 to 2~MHz we compute
+\begin{align}
+E_i &= \underset{f\in\mathcal F_L}{\operatorname{median}}
+   \big[D_i^0(f)-D_i^{\mathrm{meas}}(f)\big], \label{eq:excess}\\
+R_{c,i} &= 4Z_0\big(10^{E_i/20}-1\big),\quad Z_0=50\,\Omega. \label{eq:estimated}
+\end{align}
+Equation~\eqref{eq:estimated} treats the two equal strap resistances as a parallel pair in series with a matched line. The series resistance $R_{c,i}/2$ gives a through amplitude of $[1+R_{c,i}/(4Z_0)]^{-1}$. The excess losses of 0.01882 and 0.03584~dB give 0.434 and 0.827~$\Omega$ per strap for C2 and C3, respectively. We use these values with $L_c=0$ for all five models. Neither NEXT nor FEXT enters the estimate.
+
+The median change in the calibration thru over the same band was $+0.0080$~dB from afternoon to evening. We applied no correction for this change. Using $S_{12}$ in place of $S_{21}$ for both the reference and split plates gives 0.567 and 0.799~$\Omega$ per strap. The estimate can include current spreading in CFRP \cite{malik2025contact}, flange losses, and shield effects. Isolating the interface resistance requires a separate measurement \cite{plaza2021}.
+
+% EXP_TABLE
+
+\subsection{Crosstalk in the Two Assemblies}
+Table~\ref{tab:exp} compares all five models from 30 to 300~MHz, above both the estimation band and the crossings of the measured C2 and C3 curves. For C2 and C3, respectively, the mean NEXT magnitude errors fall from 16.60 and 13.47~dB with Seg-DG to 0.91 and 0.16~dB with the full model. The improvement persists with $R_c=0$. In that case the corresponding errors are 16.61 and 13.48~dB for Seg-DG and 0.85 and 0.20~dB for the full model.
+
+Including the low frequencies makes the choice of $R_c$ more important. Over all 401 points, using the forward estimates in the full model reduces the C2 NEXT errors from 4.04~dB and $23.12^\circ$ to 0.54~dB and $4.07^\circ$. The C3 errors fall from 8.17~dB and $29.47^\circ$ to 0.14~dB and $2.61^\circ$. With the reverse estimates, the errors are 1.33~dB and $3.76^\circ$ on C2 and 0.23~dB and $3.00^\circ$ on C3.
+
+Figures~\ref{fig:exp_val}(c) and (f) show the C2 minus C3 magnitude difference, $\Delta H=20\log_{10}|H_{\mathrm{C2}}/H_{\mathrm{C3}}|$ for $H=S_{31}$ or $S_{41}$. The measured coupling is weaker in C2 at low frequencies and stronger in C2 above the crossing. Log-frequency interpolation gives crossings of 7.71~MHz for NEXT and 9.78~MHz for FEXT. The full model gives 7.05 and 7.41~MHz, respectively. From 30 to 300~MHz, the measured mean differences are $+5.46$~dB for NEXT ($+5.40$~dB on the repeat) and $+4.99$~dB for FEXT. The full model gives $+6.48$ and $+6.40$~dB, respectively, and overestimates both differences throughout this band.
+
+With self-inductance alone, the mean absolute errors in the NEXT and FEXT differences fall to 0.57 and 0.20~dB. At 300~MHz, however, the C2 NEXT phase error rises from $19.93^\circ$ to $23.50^\circ$. The full model's C3 NEXT phase error is $20.73^\circ$. Because the estimated strap resistances differ, the test cannot isolate the effect of strap position.
+
+\section{Conclusion}
+TC-DG-MTL allows return current to move between strips near a seam. In the four-wire simulations, adding these paths accounted for most of the reduction in CM NEXT error. Moving two bridges inward at fixed area reduced coupling in both the thin-sheet MoM and TC-DG-MTL models. Seg-DG predicted an increase.
+
+In the two-wire test, TC-DG-MTL overestimated the mean edge-minus-center NEXT difference by 1.02~dB over 30--300~MHz. Self-inductance alone gave a closer estimate of this difference. The full model's NEXT phase errors approached $20^\circ$ at 300~MHz. Applying the model to another joint requires an estimate of its effective strap resistance.

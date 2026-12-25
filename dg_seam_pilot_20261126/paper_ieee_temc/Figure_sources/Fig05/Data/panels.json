@@ -1,0 +1,147 @@
+[
+  {
+    "tag": "F5a",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      330.0,
+      -61.13361247957786,
+      -7.086616211709307
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "CM NEXT (dB)",
+    "title": "(a) CM NEXT magnitude",
+    "series": [
+      {
+        "name": "F5a_01",
+        "label": "M2 TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "-",
+        "width": 1.65,
+        "N": 37,
+        "visible": 37
+      },
+      {
+        "name": "F5a_02",
+        "label": "M2 FEKO",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#1f77b4",
+        "style": "None",
+        "width": 1.5,
+        "N": 11,
+        "visible": 11
+      },
+      {
+        "name": "F5a_03",
+        "label": "M4 TC-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "-",
+        "width": 1.65,
+        "N": 37,
+        "visible": 37
+      },
+      {
+        "name": "F5a_04",
+        "label": "M4 FEKO",
+        "kind": "scatter",
+        "marker": "s",
+        "color": "#d62728",
+        "style": "None",
+        "width": 1.5,
+        "N": 11,
+        "visible": 11
+      },
+      {
+        "name": "F5a_05",
+        "label": "M2 Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1f77b4",
+        "style": "--",
+        "width": 1.0,
+        "N": 37,
+        "visible": 37
+      },
+      {
+        "name": "F5a_06",
+        "label": "M4 Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.0,
+        "N": 37,
+        "visible": 37
+      }
+    ]
+  },
+  {
+    "tag": "F5b",
+    "kind": "curves",
+    "limits": [
+      0.28,
+      330.0,
+      -8.0,
+      36.0
+    ],
+    "log": true,
+    "xlabel": "Frequency (MHz)",
+    "ylabel": "M4 - M2 CM NEXT (dB)",
+    "title": "(b) $\\Delta$NEXT = M4$-$M2",
+    "series": [
+      {
+        "name": "F5b_01",
+        "label": "Seg-DG",
+        "kind": "line",
+        "marker": "None",
+        "color": "#d62728",
+        "style": "--",
+        "width": 1.2,
+        "N": 37,
+        "visible": 37
+      },
+      {
+        "name": "F5b_02",
+        "label": "TC-DG-MTL",
+        "kind": "line",
+        "marker": "None",
+        "color": "#1b9e77",
+        "style": "-",
+        "width": 1.7,
+        "N": 37,
+        "visible": 37
+      },
+      {
+        "name": "F5b_03",
+        "label": "FEKO MoM",
+        "kind": "scatter",
+        "marker": "o",
+        "color": "#000000",
+        "style": "None",
+        "width": 1.5,
+        "N": 11,
+        "visible": 11
+      }
+    ]
+  },
+  {
+    "tag": "F5c",
+    "kind": "bars",
+    "limits": [
+      0.5,
+      8.5,
+      0.0,
+      5.95
+    ],
+    "labels": [
+      "FEKO MoM",
+      "TC-DG-MTL"
+    ]
+  }
+]

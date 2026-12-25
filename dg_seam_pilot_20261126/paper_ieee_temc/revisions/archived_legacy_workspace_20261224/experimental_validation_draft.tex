@@ -1,0 +1,75 @@
+% ==============================================================================
+% Draft Experimental Validation Section for IEEE T-EMC Manuscript (main_10page.tex)
+% Placement: Insert as \section{Experimental Validation} immediately before \section{Conclusion}
+%            (or as \subsection{Experimental Validation on a Bolted Al--CFRP Seam} at the end of Section III).
+% Note: Original main_10page.tex is untouched; all numerical metrics are verified directly from
+%       E7_Experimental_Data/Round3 (C1) and Round4 (ZY1: C3, C4).
+% ==============================================================================
+
+\section{Experimental Validation}
+\label{sec:exp}
+
+\subsection{Test Coupon, Measurement Protocol, and Data Quality}
+To validate TC-DG-MTL on a physical metal--composite joint, we constructed a two-wire crosstalk fixture over $240\times 120\times 1.5$~mm reference plates elevated on an expanded-polystyrene foam frame to minimize bench coupling (Fig.~\ref{fig:exp_val}(a)). Two 1.0-mm-diameter enameled copper wires ($r_w = 0.5$~mm, $L = 200$~mm, center-to-center spacing $s = 20$~mm, wire center height $h = 3.9$~mm above the plate) connect directly to four flange-mounted SMA jacks at $x = 20$ and $220$~mm. Three plate configurations were tested: a monolithic 5052 aluminum reference plate (\emph{C1}), and a split 5052 Al--3K T300 CFRP plate separated by a 2.0-mm insulating gap bridged by two $14\times 5\times 1.5$~mm aluminum straps bolted with M3 hardware either near the lateral edges at $y = \pm 40$~mm (\emph{C3}) or near the center at $y = \{0, +10\}$~mm (\emph{C4}). Because the as-cured CFRP surface carries an insulating epoxy layer, the strap mating pads and the CFRP-side SMA flange footprints were abraded to expose carbon fibers and coated with conductive silver paste prior to torquing.
+
+Two-port $S$-parameters were measured from 300~kHz to 300~MHz using a Ceyear 3656D vector network analyzer (401 logarithmic points, 100-Hz IF bandwidth, 0-dBm drive) with $50\,\Omega$ loads terminating the two unused SMA ports. Because a finite-impedance seam can divert return current through the outer shields of the VNA coaxial cables, five snap-on NiZn ferrite cores (13-mm inner diameter) were installed near the SMA plug of each test cable (10 cores total) to suppress common-mode shield bypass. Full two-port SOLT calibration was performed with offset-delay compensation for the SMA female--female thru adapter; start-of-session thru verifications yielded $|S_{21}|$ within $\pm 0.023$~dB of 0~dB, return loss better than 46.8~dB, and maximum singular value $\sigma_{\max} \le 1.0020$. The monolithic baseline \emph{C1} and the dual-silver-pasted seam cases \emph{C3}/\emph{C4} were recorded in same-day sessions under identical 401-point logarithmic sweep and 10-core choking conditions. Across all 11 \emph{C3}/\emph{C4} files and the \emph{C1} files, passivity remained within $\sigma_{\max} \le 1.0024$, reciprocity $|S_{21}-S_{12}|$ over 10--300~MHz stayed below 0.19~dB (except one \emph{C4} FEXT sweep peaking at 0.26~dB, whose repeat stayed below 0.08~dB), and repeated \emph{C3}/\emph{C4} NEXT and FEXT pairs agreed within 0.05--0.11~dB and $0.17^\circ$--$0.30^\circ$ mean absolute difference.
+
+\subsection{Baseline Verification, Contact Impedance Identification, and Topology Comparison}
+Figure~\ref{fig:exp_val} compares the measured and modeled responses, and Table~\ref{tab:exp} summarizes the quantitative errors using the same complex error definitions as Table~\ref{tab:acc}. On the monolithic aluminum baseline \emph{C1}, TC-DG-MTL agrees closely with measurement over 1--300~MHz without any empirical tuning: the mean absolute errors are 0.02~dB on through transmission ($S_{21}$), 0.20~dB on port reflection ($S_{11}$), 0.68~dB and $2.1^\circ$ on NEXT, and 0.78~dB on FEXT. Below 1~MHz, \emph{C1} crosstalk approaches the $-80$~dB instrument noise floor. This baseline confirms the fixture geometry, SMA pin inductance model, and VNA reference plane before introducing seam effects.
+
+\begin{table}[!t]
+\centering
+\caption{Measured vs. Modeled Mean Absolute Errors on the Physical Two-Wire Al--CFRP Fixture ($h=3.9$~mm)}
+\label{tab:exp}
+\renewcommand{\arraystretch}{1.06}
+\setlength{\tabcolsep}{3.8pt}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Case (Band)} & \textbf{Model} & \textbf{Thru} & \textbf{NEXT} & \textbf{FEXT} & \textbf{NEXT ph.} \\
+\midrule
+C1 Al (1--300~MHz) & TC-DG-MTL & 0.02~dB & 0.68~dB & 0.78~dB & $2.1^\circ$ \\
+\midrule
+\multirow{3}{*}{C3 Edge (30--300~MHz)}
+ & Seg-DG ($R_c=0$) & --- & 16.55~dB & 17.13~dB & $26.8^\circ$ \\
+ & TC-DG-MTL ($R_c=0$) & 0.14~dB & 2.09~dB & 2.45~dB & $11.7^\circ$ \\
+ & TC-DG-MTL (Thru-$R_c$)$^*$ & 0.05~dB & 2.18~dB & 2.62~dB & $7.9^\circ$$^\dagger$ \\
+\midrule
+\multirow{3}{*}{C4 Center (30--300~MHz)}
+ & Seg-DG ($R_c=0$) & --- & 13.35~dB & 13.50~dB & $13.8^\circ$ \\
+ & TC-DG-MTL ($R_c=0$) & 0.12~dB & 0.23~dB & 0.16~dB & $15.8^\circ$ \\
+ & TC-DG-MTL (Thru-$R_c$)$^*$ & 0.03~dB & 0.31~dB & 0.35~dB & $4.4^\circ$$^\dagger$ \\
+\midrule
+\multirow{2}{*}{$\Delta$(C3$-$C4) (30--200~MHz)}
+ & Seg-DG ($R_c=0$) & --- & 3.62~dB & 4.07~dB & --- \\
+ & \textbf{TC-DG-MTL} ($R_c=0$ / Thru-$R_c$) & --- & \textbf{1.72 / 1.82~dB} & \textbf{2.52 / 2.28~dB} & --- \\
+\bottomrule
+\multicolumn{6}{@{}l@{}}{\scriptsize $^*$Per-strap $R_c$ identified solely from 0.3--30~MHz Thru ($1.07\,\Omega$ for C3, $1.24\,\Omega$ for C4)}\\
+\multicolumn{6}{@{}l@{}}{\scriptsize \phantom{$^*$}and frozen for NEXT/FEXT prediction. $^\dagger$Full-band (0.3--300~MHz) NEXT phase MAE.}
+\end{tabular}%
+}
+\end{table}
+
+On the bolted Al--CFRP configurations \emph{C3} and \emph{C4}, the measured through transmission drops to only $-0.12$ and $-0.10$~dB at 10~MHz (0.08--0.09~dB mean deviation from ideal TC-DG-MTL across 1--300~MHz), confirming that dual silver-pasting at the straps and CFRP-side SMA flanges eliminated parasitic port-ground loss. At low frequencies (0.3--3~MHz), both \emph{C3} and \emph{C4} exhibit a flat resistive crosstalk plateau ($-51.4$~dB for \emph{C3} and $-46.5$~dB for \emph{C4} at 1~MHz, with $|S_{\mathrm{NEXT}}|$ and $|S_{\mathrm{FEXT}}|$ matching within 0.3~dB) accompanied by near-$0^\circ$ NEXT phase, which is characteristic of finite common-impedance contact resistance at the Al--CFRP bolted interface. To evaluate predictive capability without fitting crosstalk directly, a single per-strap resistance $R_c$ was identified solely from the 0.3--30~MHz through transmission ($R_c = 1.07\,\Omega$/strap for \emph{C3} and $1.24\,\Omega$/strap for \emph{C4}) and then frozen to predict NEXT and FEXT across the entire 0.3--300~MHz band. With this frozen parameter, TC-DG-MTL reproduces the full-band \emph{C4} NEXT and FEXT within 1.96 and 1.81~dB (and $4.4^\circ$--$4.6^\circ$ phase), improving to 0.31 and 0.35~dB over 30--300~MHz. On \emph{C3}, the frozen prediction captures both the low-frequency-to-high-frequency phase turnover ($7.9^\circ$ full-band phase error) and the 30--300~MHz magnitude within 2.18~dB (NEXT) and 2.62~dB (FEXT); the low-frequency plateau is slightly overpredicted because the Thru-extracted $R_c$ lumps roughly $0.2$--$0.3\,\Omega$ of non-shared series wire and flange resistance into the bridge term (whereas 1-MHz NEXT and FEXT consistently indicate a shared strap contact resistance of $0.41$--$0.42\,\Omega$/strap on \emph{C3} and $0.85$--$0.89\,\Omega$/strap on \emph{C4}).
+
+In the inductive transverse-coupling regime (30--300~MHz), moving the two straps from the center (\emph{C4}) to the lateral edges (\emph{C3}) while keeping board geometry, gap width, and fastener count fixed raises the measured crosstalk by $+5.22$ to $+5.71$~dB (NEXT, mean $+5.48$~dB over 30--200~MHz) and $+4.52$ to $+5.36$~dB (FEXT, mean $+5.06$~dB). Neglecting transverse plate redistribution, Seg-DG incurs 16.55 and 13.35~dB mean NEXT errors on \emph{C3} and \emph{C4} (30--300~MHz) and overpredicts the \emph{C3}$-$\emph{C4} shift to $+7.1$--$+11.1$~dB (3.62~dB NEXT and 4.07~dB FEXT shift error over 30--200~MHz). By contrast, TC-DG-MTL reduces the absolute 30--300~MHz NEXT errors to 2.09~dB on \emph{C3} and 0.23~dB on \emph{C4}, and halves the 30--200~MHz topology-shift error to 1.72--1.82~dB (NEXT) and 2.28--2.52~dB (FEXT). The residual $\sim 2$~dB offset on \emph{C3} above 50~MHz is attributable to slight inward spread of conductive silver paste around the edge straps (shortening the effective lateral return detour), minor wire-height tolerance between the monolithic and split coupons, and uncalibrated CFRP panel conductivity.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=0.94\textwidth]{figures/fig10p_exp_validation.pdf}
+    \caption{Experimental validation on the two-wire $1.5$-mm Al--CFRP fixture ($h=3.9$~mm, $s=20$~mm, $50\,\Omega$ terminations, 10 ferrite cores). (a) Measured vs. TC-DG-MTL NEXT for monolithic aluminum (C1) and bolted Al--CFRP coupons with edge (C3) and center (C4) straps, using per-strap $R_c$ identified solely from 0.3--30~MHz through transmission. (b) Corresponding FEXT responses. (c) NEXT phase showing the transition from low-frequency resistive contact coupling ($0^\circ$) to high-frequency inductive return-current coupling. (d) Topology-induced crosstalk shift $\Delta(\mathrm{C3}-\mathrm{C4})$ comparing measurements with TC-DG-MTL and Seg-DG.}
+    \label{fig:exp_val}
+\end{figure*}
+
+% ==============================================================================
+% Suggested 2-sentence revision to \section{Conclusion} (replacing line 508):
+% ==============================================================================
+% Physical VNA measurements on a two-wire 1.5-mm Al--CFRP coupon confirmed both the
+% monolithic baseline (0.68-dB mean NEXT error) and the lateral-redistribution
+% mechanism: over 30--300~MHz, TC-DG-MTL reduced absolute NEXT errors on the edge-
+% and center-strapped joints from 16.55 and 13.35~dB (Seg-DG) to 2.09 and 0.23~dB,
+% while reproducing the measured +5.5-dB edge-versus-center crosstalk increase with
+% half the shift error of Seg-DG. Independent four-probe characterization of anisotropic
+% CFRP conductivity and high-frequency inductive contact models remain topics for
+% future work.
